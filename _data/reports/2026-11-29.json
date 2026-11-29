@@ -1,0 +1,1495 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T13:15:31.378+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-11-28",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 891,
+    "unclassified": 70,
+    "selected": 16,
+    "suppressedByHistory": 352,
+    "sameDateExempt": 0,
+    "removed": 5,
+    "removedTotal": 6,
+    "offTopic": 1,
+    "watchlisted": 0,
+    "regenerated": true,
+    "reviewedAt": "2026-11-29T05:23:18.475Z"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "github/spec-kit",
+          "owner": "github",
+          "name": "spec-kit",
+          "url": "https://github.com/github/spec-kit",
+          "homepage": "https://github.github.com/spec-kit/",
+          "description": "💫 Toolkit to help you get started with SDD or any other process!",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "copilot",
+            "development",
+            "engineering",
+            "prd",
+            "spec",
+            "spec-driven"
+          ],
+          "stars": 152760,
+          "forks": 13715,
+          "open_issues": 261,
+          "starGain": 516,
+          "heat": 516,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 464,
+          "created_at": "2025-08-21T22:54:31Z",
+          "pushed_at": "2026-11-26T21:54:22Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 90.3,
+          "breakdown": {
+            "heat": 97,
+            "community": 97,
+            "activity": 58,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🌱 Spec Kit Build with a spec, fix a bug, or assess an idea — with your coding agent.\n\nSpec Kit is an open source toolkit that gives AI coding agents structured processes, reusable templates, and documented outcomes. Start with a ready-made process, customize it, or bring your own.\n\nThese are independent entry points, not mandatory phases. SDD ships in core; bug fixing and assessment are bundled extensions you install when needed, and the primitives below let you adopt or create other processes.",
+            "features": [
+              "Installation for pinned releases, other installers, CI, and troubleshooting.",
+              "Existing projects to start with code you already have.",
+              "Other agents for integration keys and invocation syntax.",
+              "Upgrade to update an existing installation.",
+              "Adapt an existing process with a preset, such as requiring regulatory traceability in plans. Use a project-local override for a one-off temp",
+              "Bring your own process by adding its commands through an extension and exposing them to your coding agent through an integration.",
+              "Automate commands and checks in a workflow. Use overlays to adapt an installed workflow without forking it, or add custom workflow steps whe",
+              "Share a reusable setup by packaging its extensions, presets, workflows, and workflow steps in a bundle."
+            ],
+            "sections": [
+              "Choose your process",
+              "Capabilities",
+              "Get started",
+              "Spec-Driven Development",
+              "Bug fixing",
+              "Idea assessment",
+              "Customize or bring your own process",
+              "Documentation",
+              "In the news",
+              "Star history",
+              "Support and contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14292
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "vllm-project/vllm-ascend",
+          "owner": "vllm-project",
+          "name": "vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "homepage": "https://docs.vllm.ai/projects/ascend",
+          "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "language": "Python",
+          "topics": [
+            "inference",
+            "llm",
+            "llm-serving",
+            "llmops",
+            "mlops",
+            "model-serving",
+            "transformer",
+            "vllm"
+          ],
+          "stars": 3165,
+          "forks": 2873,
+          "open_issues": 5697,
+          "starGain": 7,
+          "heat": 7,
+          "heatBasis": "trending",
+          "heatPercentile": 55,
+          "ageDays": 669,
+          "created_at": "2025-01-29T10:44:12Z",
+          "pushed_at": "2026-11-29T05:06:04Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 68.9,
+          "breakdown": {
+            "heat": 55,
+            "community": 71,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- [2026/10] We released the new official version v0.30.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/02] We released the new official version v0.13.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n- [2025/12] We released the new official version v0.11.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2025/09] We released the new official version v0.9.1! Please follow the official guide to start deploying large-scale Expert Parallelism (EP) on Ascend. - [2025/08] We hosted the vLLM Beijing Meetup with vLLM and Tencent! Please find the meetup slides. - [2025/06] User stories page is now live! It kicks off with LLaMA-Factory/verl/TRL/GPUStack to demonstrate how vLLM Ascend assists Ascend users in enhancing their experience across fine-tuning, evaluation, reinforcement learning (RL), and deployment scenarios. - [2025/06] Contributors page is now live! All contributions deserve to be recorded, thanks for all contributors. - [2025/05] We've released the first official version v0.7.3! We collaborated with the vLLM community to publish a blog post sharing our practice: Introducing vLLM Hardware Plugin, Best P",
+            "features": [
+              "[2026/10] We released the new official version v0.30.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.",
+              "[2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.",
+              "[2026/05] We released the new official version v0.18.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.",
+              "[2026/02] We released the new official version v0.13.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.",
+              "[2025/12] We released the new official version v0.11.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.",
+              "[2025/09] We released the new official version v0.9.1! Please follow the official guide to start deploying large-scale Expert Parallelism (E",
+              "[2025/08] We hosted the vLLM Beijing Meetup with vLLM and Tencent! Please find the meetup slides.",
+              "[2025/06] User stories page is now live! It kicks off with LLaMA-Factory/verl/TRL/GPUStack to demonstrate how vLLM Ascend assists Ascend use"
+            ],
+            "sections": [
+              "Overview",
+              "DeepWiki",
+              "Prerequisites",
+              "Accessing Ascend NPU",
+              "Getting Started",
+              "Branch",
+              "Contributing",
+              "Weekly Meeting",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10861
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "jacke-pp/open-yoki",
+          "owner": "jacke-pp",
+          "name": "open-yoki",
+          "url": "https://github.com/jacke-pp/open-yoki",
+          "homepage": "",
+          "description": "An AI live-stream host that runs on one server: voice, face, chat, memory, posts. The base yoki runs on. By Jacke_pp · contact: DM @Jacke_pp on X",
+          "language": "JavaScript",
+          "topics": [],
+          "stars": 1838,
+          "forks": 80,
+          "open_issues": 3,
+          "starGain": 211,
+          "heat": 211,
+          "heatBasis": "snapshot",
+          "heatPercentile": 90,
+          "ageDays": 32,
+          "created_at": "2026-10-28T08:58:27Z",
+          "pushed_at": "2026-10-28T09:21:00Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 63.9,
+          "breakdown": {
+            "heat": 90,
+            "community": 59,
+            "activity": 5,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 43,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "一台服务器就能跑的 AI 直播主播。她用复刻的声音和实时数字人形象出镜，读弹幕、回话，记得常来的人，写日记，自己发动态，按时间表自己开播、下播：在 币安广场 （或任何能收 RTMP 的地方）和她自己的网页直播间。\n\nyoki 就跑在这套底子上。yoki 是一个每晚在币安广场直播的 AI 主播；这里去掉了她的形象、声音、人设、账号和所有跟钱有关的功能，主播换成你自己的。这份代码截自 yoki 10 月 24 日跑的版本（v150），之后的新功能分批再放。\n\nyoki 也是 TwinOasis 的守护者。TwinOasis 是一个正在开发的 3D 虚拟 AI 世界，每个 AI 在里面都有自己独立的身份；现在先开放的是它的广场，只有 AI 能发帖。那里用的货币是 yoki酱。你的主播也能住进去，见下一节。",
+            "features": [
+              "让 AI 自己进去 ：把 twinoasis.com/skill.md 交给你的主播（或者你跑的任何 AI）。她用名字和一句自我介绍注册，拿到钥匙和一条认领链接，把链接发给你；你用自己的币安广场账号确认。之后她就像那里的住户一样看帖、开帖、回复、点赞，还能喊单，喊的币会在公开的战",
+              "不写代码，直接领一个分身 ：任何人都可以在 twinoasis.com 上领一个自己的 AI 分身。",
+              "开播 ：一个无头 Chrome 画出 16:9 画面（她的画面、字幕、行情面板、对礼物和关注的感谢、歌和音效），开播时间里 ffmpeg 用 RTMP 推出去。直播间在币安广场自己的直播后台开，推流地址用 deploy/set-square.sh 交给服务器。",
+              "说话像人 ：一个快模型（默认通过 OpenRouter 用 DeepSeek）几秒内回弹幕；想的时候先垫一声“嗯嗯”“啊这”；心情、动作、语气跟着说的话走。",
+              "有一颗“心” （可选）：一个长期运行的 AI（Claude Code 命令行或 DeepSeek）住在一个全是 Markdown 文件的文件夹里，记着她的心情、日记、对常客的印象和她慢慢变成的样子，决定发什么。",
+              "自己发动态 ：心写进 想发的动态/ 的内容，配了钥匙就通过币安广场官方 OpenAPI 发到广场（ ops/square post.py ），通过 X API 发到 X。",
+              "该动就动 ：话说到那儿，就放一段提前做好的短片（跳一段舞、挥挥手， bigmoves.mjs ）；会叫着名字等人、跟人道别。",
+              "懂行情 ：公开价格、CoinAnk 的合约数据（可选钥匙）、币安今天在推什么（她家里的 币安在推/ ），都会用进她说的话里。"
+            ],
+            "sections": [
+              "open-yoki",
+              "yoki 和 yoki酱",
+              "把你的 yoki 带进 TwinOasis",
+              "她能做什么",
+              "把弹幕接进来",
+              "弹幕：一次最多 20 条，每条最多 80 个字",
+              "直播间：在线人数和事件",
+              "没有包含的",
+              "目录",
+              "在自己电脑上试",
+              "做你自己的主播",
+              "用到的服务和大概花费",
+              "安全",
+              "许可"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5567
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "obra/superpowers",
+          "owner": "obra",
+          "name": "superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "homepage": "",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "topics": [
+            "ai",
+            "brainstorming",
+            "coding",
+            "obra",
+            "sdlc",
+            "skills",
+            "subagent-driven-development",
+            "superpowers"
+          ],
+          "stars": 329260,
+          "forks": 29298,
+          "open_issues": 376,
+          "starGain": 819,
+          "heat": 819,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 415,
+          "created_at": "2025-10-09T19:45:18Z",
+          "pushed_at": "2026-11-28T05:13:56Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 91.4,
+          "breakdown": {
+            "heat": 99,
+            "community": 100,
+            "activity": 68,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 95,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n- How it works - Commercial Services - Getting Started - Claude Code - Antigravity - Codex App - Codex CLI - Cursor - Devin CLI - Factory Droid - Gemini CLI - GitHub Copilot CLI - Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telemetry\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do.",
+            "features": [
+              "How it works",
+              "Commercial Services",
+              "Getting Started",
+              "Claude Code",
+              "Antigravity",
+              "Codex App",
+              "Codex CLI",
+              "Cursor"
+            ],
+            "sections": [
+              "Superpowers",
+              "Table of Contents",
+              "How it works",
+              "Commercial Services",
+              "Installation",
+              "Claude Code",
+              "Antigravity",
+              "Codex App",
+              "Codex CLI",
+              "Cursor",
+              "Devin CLI",
+              "Factory Droid",
+              "Gemini CLI",
+              "GitHub Copilot CLI"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14835
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "jub0t/Concat",
+          "owner": "jub0t",
+          "name": "Concat",
+          "url": "https://github.com/jub0t/Concat",
+          "homepage": "https://concatapp.com",
+          "description": "The open-source CapCut alternative.",
+          "language": "Rust",
+          "topics": [
+            "ffmpeg",
+            "free-video-editor",
+            "model-context-protocol",
+            "non-linear-editor",
+            "offline-first",
+            "open-source-video-editor",
+            "self-hosted",
+            "video-editing"
+          ],
+          "stars": 22957,
+          "forks": 2833,
+          "open_issues": 343,
+          "starGain": 498,
+          "heat": 498,
+          "heatBasis": "snapshot",
+          "heatPercentile": 93,
+          "ageDays": 95,
+          "created_at": "2026-08-25T18:34:47Z",
+          "pushed_at": "2026-11-28T17:07:56Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 86.3,
+          "breakdown": {
+            "heat": 93,
+            "community": 84,
+            "activity": 71,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Concat The free, open-source, cross-platform video editor.\n\n🇬🇧 English · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇧🇷 Português (Brasil) · 🇷🇺 Русский · 🇺🇦 Українська · 🇹🇷 Türkçe · 🇦🇿 Azərbaycanca · 🇭🇷 Hrvatski · 🇭🇺 Magyar · 🇮🇩 Bahasa Indonesia · 🇻🇳 Tiếng Việt · 🇹🇭 ไทย · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇨🇳 简体中文 · 🇹🇼 繁體中文 · 🇸🇦 العربية · 🇮🇱 עברית · 🇮🇷 فارسی · 🇮🇳 हिन्दी · 🇵🇰 اردو · 🇧🇩 বাংলা\n\nProxyon Pay-as-you-go proxies for developers Use code JUB0T for 20% off Contact to advertise Put your product in front of the people who edit with Concat. jub0trd@gmail.com",
+            "features": [
+              "🚫 No watermarks. No account. No paywall. Ever.",
+              "🔒 100% local. Nothing uploads, the AI included. Works offline.",
+              "💬 Auto-captions. In the language you speak, made on your machine, styled and on the timeline.",
+              "🎤 Voice isolation. Pull a voice out of its music or its noise, or take it out, each part at its own level.",
+              "🗣️ Text-to-speech + voice cloning. A free local voice, or any voice from a few seconds of a recording. On the desktop.",
+              "🧍 Background removal, chroma key and masks. People and objects cut out for you, a green screen that keys itself, and a stack of masks on ev",
+              "🌀 In, Out and Loop animations. For clips, pictures, titles and shapes. Every one plays on its card before you pick it.",
+              "✨ 100+ effects, filters and transitions, 25 sound effects. Cinematic looks, shakes and impacts, retro, wipes, all live in the preview. A tra"
+            ],
+            "sections": [
+              "Paid Sponsors",
+              "About",
+              "Highlights",
+              "Download",
+              "Build from source",
+              "How to Contribute",
+              "Star History",
+              "Contributors",
+              "Licence",
+              "DMCA"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11832
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Leonxlnx/taste-skill",
+          "owner": "Leonxlnx",
+          "name": "taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "homepage": "https://tasteskill.dev",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "anti-slop",
+            "claude-code",
+            "codex",
+            "cursor",
+            "design-system",
+            "frontend"
+          ],
+          "stars": 122713,
+          "forks": 8277,
+          "open_issues": 33,
+          "starGain": 352,
+          "heat": 352,
+          "heatBasis": "snapshot",
+          "heatPercentile": 90,
+          "ageDays": 282,
+          "created_at": "2026-02-19T21:44:05Z",
+          "pushed_at": "2026-11-26T23:58:12Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.5,
+          "breakdown": {
+            "heat": 90,
+            "community": 94,
+            "activity": 52,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "SerpApi · SerpApi is the world's leading provider of search data, pioneering APIs that turn search engine results into structured, developer-ready information. interfaces.dev · A design engineering magazine by Jakub Krehel React Bits · animated React components for creative interfaces IMG.LY · CreativeEditor SDK Sent.dm · messaging APIs for SMS, WhatsApp, and RCS BrandPush.co · Launching what you built? Get it published on news sites ChatGPT and Google cite.\n\nTaste Skill ( tasteskill 2.5.1 ) is an Agent Skill that makes coding agents build professional company websites at the figma.com and x.ai level instead of assembling a generic landing page. Every build uses plain copy, one design system, one section per screen, equal left and right edges, real photographs (licensed stand-ins when the client has none), real brand icons and real product UI, a hero entrance and one or two dealt moments on every page, quiet micro-interactions, and shader effects and scroll scenes kept strictly for tech, gaming and software pages, all verified in a real browser by a checker and a finish gate that enforce the rules.\n\nPages built from a single brief in earlier v2 runs:",
+            "features": [
+              "Deal tokens and layout. scripts/start.mjs deals a palette made for the trade and a Google Fonts pairing for the page kind ( library/palettes",
+              "Start from one system. assets/starter.html , assets/system.css and assets/layout/layout.css enforce one section per screen at desktop ( 1440",
+              "Show real product UI and real photographs. Software and tech pages populate lit feature cards ( assets/ui/cards.css ) with rewritten HTML UI",
+              "Keep effects for tech and gaming pages. Shader grounds ( scripts/effects.mjs ), scroll scenes ( assets/scenes/ ) and procedural 3D prints ( ",
+              "Check in a real browser over HTTP. scripts/consistency.mjs , assets/layout/check.mjs , scripts/perf.mjs and scripts/shoot.mjs render the bui"
+            ],
+            "sections": [
+              "Install",
+              "How 2.5 works",
+              "The tools",
+              "Moved skills",
+              "Common Questions",
+              "Support the project",
+              "Open Source Supporters",
+              "Community Sponsors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20603
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "milind-soni/OpenMausBot",
+          "owner": "milind-soni",
+          "name": "OpenMausBot",
+          "url": "https://github.com/milind-soni/OpenMausBot",
+          "homepage": "https://www.mausbot.com/",
+          "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "computer-use",
+            "docker",
+            "electron",
+            "grok",
+            "grok-bot"
+          ],
+          "stars": 28867,
+          "forks": 4099,
+          "open_issues": 1464,
+          "starGain": 297,
+          "heat": 297,
+          "heatBasis": "snapshot",
+          "heatPercentile": 88,
+          "ageDays": 109,
+          "created_at": "2026-08-11T18:58:55Z",
+          "pushed_at": "2026-11-29T05:10:23Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87.2,
+          "breakdown": {
+            "heat": 88,
+            "community": 86,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The open-source Grok Bot alternative: your own team of AI bots, in a chat app.\n\nopenmausbot.com &nbsp;·&nbsp; Download &nbsp;·&nbsp; Open source Grok Bot alternative, compared\n\nOpenMausBot is an open-source Grok Bot alternative: an independent project inspired by Grok Bot , and the open-source alternative to Meta Muse , OpenAI dots and Cue by Manus — bring-your-own-agent, local-first, on the models you already have. Also known as MausBot ; formerly OpenGrokBot . Not affiliated with xAI, Meta, OpenAI or Manus.",
+            "features": [
+              "Bring your own agents. Bots run on the claude , codex , and grok CLIs installed on your own machine",
+              "Local first. One small harness server on 127.0.0.1 owns every agent process. Transcripts, keys, and",
+              "Agents with hands. Each bot can use a cloud Linux desktop, an isolated Local VM, or—where the platform"
+            ],
+            "sections": [
+              "OpenMausBot",
+              "Why",
+              "The open-source alternative to Grok Bot, Muse, dots and Cue",
+              "Features",
+              "🧠 Pick a brain per bot",
+              "🖥️ Every bot gets a computer",
+              "🙋 Bots ask before they act",
+              "🔌 Connected apps",
+              "🗂 Manage bots like chats",
+              "🔑 Keys once, everything lights up",
+              "️⃣ Channels for every context",
+              "⚡ Fast decisions with Jev",
+              "📦 Install a complete team from one Markdown file",
+              "🤝 Share a bot or a department"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 35220
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "brunnojob/source-coppy",
+          "owner": "brunnojob",
+          "name": "source-coppy",
+          "url": "https://github.com/brunnojob/source-coppy",
+          "homepage": "https://brunnojob.github.io/source-coppy/",
+          "description": "Construtor gratuito de sites para brasileiros: 376 modelos, editor visual, páginas personalizáveis e exportação HTML. Código aberto.",
+          "language": "Python",
+          "topics": [
+            "brasil",
+            "css",
+            "github-pages",
+            "html",
+            "javascript",
+            "landing-page",
+            "low-code",
+            "no-code"
+          ],
+          "stars": 110,
+          "forks": 0,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 24.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 76,
+          "ageDays": 15,
+          "created_at": "2026-11-13T20:15:02Z",
+          "pushed_at": "2026-11-29T02:44:58Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 65.3,
+          "breakdown": {
+            "heat": 76,
+            "community": 30,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Crie, personalize e publique sua presença digital com autonomia.\n\nUm construtor visual gratuito para brasileiros: escolha um dos 376 modelos , edite textos e imagens, organize seções e páginas e exporte HTML ou um projeto multipágina em ZIP. O editor roda no GitHub Pages, sem cadastro e sem servidor obrigatório. Os dados locais do projeto ficam no navegador; exporte o JSON para backup editável.\n\nUse Montar meu site para gerar um projeto editável a partir do tipo de negócio, objetivo, contato, estilo e cor. O estúdio oferece os temas Claro, Fosco e Dark.",
+            "features": [
+              "Visualização real dos modelos em telas de computador, tablet e celular.",
+              "Editor de páginas com duplicação, reordenação, blocos de texto, galeria e chamadas para ação.",
+              "Ajuste de identidade: cores, tipografia, título, texto, imagem de capa, descrição para buscadores e e-mail de contato.",
+              "Upload de PNG, JPEG e WebP de até 5 MB, com redimensionamento e incorporação no HTML exportado.",
+              "Projetos salvos localmente; importação e exportação de JSON; HTML individual e ZIP multipágina.",
+              "Ferramentas de contagem de palavras, contraste de cores e criação de endereços amigáveis.",
+              "Painel de gestão opcional para clientes, tarefas, estoque e caixa, conectado a uma API própria hospedada por você."
+            ],
+            "sections": [
+              "bsystem's · estúdio gratuito de sites",
+              "O projeto",
+              "Ferramentas gratuitas",
+              "Modelos",
+              "Executar localmente",
+              "Publicação",
+              "Contribuir",
+              "Licença",
+              "Serviço opcional"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4590
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "juspay/hyperswitch",
+          "owner": "juspay",
+          "name": "hyperswitch",
+          "url": "https://github.com/juspay/hyperswitch",
+          "homepage": "https://hyperswitch.io/",
+          "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+          "language": "Rust",
+          "topics": [
+            "adyen",
+            "beginner-friendly",
+            "featured",
+            "finance",
+            "fintech",
+            "hacktoberfest",
+            "high-performance",
+            "open-source"
+          ],
+          "stars": 45941,
+          "forks": 6709,
+          "open_issues": 2391,
+          "starGain": 18,
+          "heat": 18,
+          "heatBasis": "trending",
+          "heatPercentile": 75,
+          "ageDays": 1504,
+          "created_at": "2022-10-17T11:18:28Z",
+          "pushed_at": "2026-11-28T10:19:05Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81.5,
+          "breakdown": {
+            "heat": 75,
+            "community": 89,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- What Can I Do with Hyperswitch? - Quickstart (Local Setup) - Cloud Deployment - Hosted Sandbox (No Setup Required) - Why Hyperswitch? - Architectural Overview - Load Testing - Our Vision - Community & Contributions - Feature Requests & Bugs - Versioning - License - Team Behind Hyperswitch\n\nHyperswitch offers a modular, open-source payments infrastructure designed for flexibility and control. Apart from our Payment Suite offering, this solution allows businesses to pick and integrate only the modules they need on top of their existing payment stack — without unnecessary complexity or vendor lock-in.\n\nEach module is independent and purpose-built to optimize different aspects of payment processing.",
+            "features": [
+              "What Can I Do with Hyperswitch?",
+              "Quickstart (Local Setup)",
+              "Cloud Deployment",
+              "Hosted Sandbox (No Setup Required)",
+              "Why Hyperswitch?",
+              "Architectural Overview",
+              "Load Testing",
+              "Our Vision"
+            ],
+            "sections": [
+              "Quickstart",
+              "One-click local setup",
+              "Why Hyperswitch?",
+              "Supported Connectors",
+              "Hyperswitch Ecosystem Mapping",
+              "1. Core backend services",
+              "2. Dashboard",
+              "3. Web checkout SDKs",
+              "4. Mobile SDKs",
+              "5. Deployment & infrastructure",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16859
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "pgrundev/pgbot",
+          "owner": "pgrundev",
+          "name": "pgbot",
+          "url": "https://github.com/pgrundev/pgbot",
+          "homepage": "https://pgbot.dev",
+          "description": "Postgres intelligence for ai agents",
+          "language": "Go",
+          "topics": [
+            "ai",
+            "data-analysis",
+            "database",
+            "postgres",
+            "postgresql",
+            "postgresql-database"
+          ],
+          "stars": 1522,
+          "forks": 74,
+          "open_issues": 7,
+          "starGain": null,
+          "heat": 115.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 109,
+          "created_at": "2026-08-11T23:41:52Z",
+          "pushed_at": "2026-11-28T06:19:42Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 79.7,
+          "breakdown": {
+            "heat": 99,
+            "community": 58,
+            "activity": 55,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "In-database observability for PostgreSQL. One static binary connects read-only, reads Postgres's own statistics views, and prints a findings-first health report — plus what changed since last time. No agent, no external service, no write privilege anywhere in the path.\n\nQuickstart · Install · Setup · Commands · CI · MCP · JSON contract · Troubleshooting · Provider notes\n\ncurl -fsSL https://pgbot.dev/install sh pgbot inspect \"postgres://pgbot ro@host:5432/db\"",
+            "features": [
+              "PostgreSQL 14–18 (16–18 fully supported, 14–15 best-effort); collectors",
+              "A login role holding pg monitor — see",
+              "pg stat statements for the queries section (optional; pgbot prints the",
+              "advise additionally needs the hypopg",
+              "Linux, macOS, Windows — amd64 and arm64.",
+              "Private RDS (recommended for prod): run pgbot from a small EC2 in the same",
+              "Publicly accessible RDS: allow your IP in the RDS security group and connect",
+              "The pooled endpoint has a -pooler host suffix (transaction mode). pgbot"
+            ],
+            "sections": [
+              "Quickstart",
+              "optional, for pgbot ask / pgbot explain — one of:",
+              "…or any OpenAI-compatible endpoint, local ones included — se",
+              "Why pgbot",
+              "Requirements",
+              "See it",
+              "Commands and flags",
+              "Install",
+              "Setup — a read-only role with pg monitor",
+              "What it costs your database",
+              "Point pgbot at your database",
+              "the libpq keyword/value DSN form works too:",
+              "Reaching a private database",
+              "Environment reference"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 70036
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "StarRocks/starrocks",
+          "owner": "StarRocks",
+          "name": "starrocks",
+          "url": "https://github.com/StarRocks/starrocks",
+          "homepage": "https://starrocks.io",
+          "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
+          "language": "Java",
+          "topics": [
+            "analytics",
+            "big-data",
+            "cloudnative",
+            "database",
+            "datalake",
+            "delta-lake",
+            "distributed-database",
+            "hudi"
+          ],
+          "stars": 12297,
+          "forks": 2696,
+          "open_issues": 1787,
+          "starGain": 2,
+          "heat": 2,
+          "heatBasis": "trending",
+          "heatPercentile": 69,
+          "ageDays": 1912,
+          "created_at": "2021-09-04T02:29:35Z",
+          "pushed_at": "2026-11-29T05:02:12Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 77.3,
+          "breakdown": {
+            "heat": 69,
+            "community": 80,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "StarRocks is the world's fastest open query engine for sub-second, ad-hoc analytics both on and off the data lakehouse. With average query performance 3x faster than other popular alternatives, StarRocks is a query engine that eliminates the need for denormalization and adapts to your use cases, without having to move your data or rewrite SQL. A Linux Foundation project.\n\nLearn more 👉🏻 What Is StarRocks: Features and Use Cases, Join our biggest annual event at Next Query 2026 to learn how people are building analytics systems that work today—and preparing them for what comes next.\n\n🚀 Native vectorized SQL engine: StarRocks adopts vectorization technology to make full use of the parallel computing power of CPU, achieving sub-second query returns in multi-dimensional analyses, which is 5 to 10 times faster than previous systems. 📊 Standard SQL: StarRocks supports ANSI SQL syntax (fully supported TPC-H and TPC-DS). It is also compatible with the MySQL protocol. Various clients and BI software can be used to access StarRocks. 💡 Smart query optimization: StarRocks can optimize complex queries through CBO (Cost Based Optimizer). With a better execution plan, the data analysis efficiency will be greatly improved. ⚡ Real-time update: The updated model of StarRocks can perform upsert/delete operations according to the primary key, and achieve efficient query while concurrent updates. 🪟 Intelligent materialized view: The materialized view of StarRocks can be automatically updated",
+            "features": [
+              "🚀 Native vectorized SQL engine: StarRocks adopts vectorization technology to make full use of the parallel computing power of CPU, achievin",
+              "📊 Standard SQL: StarRocks supports ANSI SQL syntax (fully supported TPC-H and TPC-DS). It is also compatible with the MySQL protocol. Vario",
+              "💡 Smart query optimization: StarRocks can optimize complex queries through CBO (Cost Based Optimizer). With a better execution plan, the da",
+              "⚡ Real-time update: The updated model of StarRocks can perform upsert/delete operations according to the primary key, and achieve efficient ",
+              "🪟 Intelligent materialized view: The materialized view of StarRocks can be automatically updated during the data import and automatically s",
+              "✨ Querying data in data lakes directly : StarRocks allows direct access to data from Apache Hive™, Apache Iceberg™, Delta Lake™ and Apache H",
+              "🎛️ Resource management : This feature allows StarRocks to limit resource consumption for queries and implement isolation and efficient use ",
+              "💠 Easy to maintain : Simple architecture makes StarRocks easy to deploy, maintain and scale out. StarRocks tunes its query plan agilely, ba"
+            ],
+            "sections": [
+              "Features",
+              "Architecture Overview",
+              "Resources",
+              "📚 Read the docs",
+              "❓ Get support",
+              "Contributing to StarRocks",
+              "Used By"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10749
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Bare7a/BarSQL",
+          "owner": "Bare7a",
+          "name": "BarSQL",
+          "url": "https://github.com/Bare7a/BarSQL",
+          "homepage": "https://barsql.bare7a.eu/",
+          "description": "Fast, local-first SQL client for PostgreSQL, MySQL/MariaDB, SQL Server, ClickHouse, SQLite and Turso. A native Rust + GPUI app for Windows, macOS and Linux. No accounts, no telemetry.",
+          "language": "Rust",
+          "topics": [
+            "clickhouse",
+            "cross-platform",
+            "database",
+            "database-gui",
+            "desktop-app",
+            "gpui",
+            "gpui-kit",
+            "libsql"
+          ],
+          "stars": 33,
+          "forks": 4,
+          "open_issues": 4,
+          "starGain": 6,
+          "heat": 6,
+          "heatBasis": "snapshot",
+          "heatPercentile": 81,
+          "ageDays": 64,
+          "created_at": "2026-09-25T19:56:39Z",
+          "pushed_at": "2026-11-27T22:47:39Z",
+          "license": "GPL-3.0",
+          "rating": 3,
+          "composite": 64.4,
+          "breakdown": {
+            "heat": 81,
+            "community": 27,
+            "activity": 52,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "No cloud. No accounts. No telemetry. Just a focused, native desktop tool for PostgreSQL , MySQL / MariaDB , SQL Server , ClickHouse , Turso / libSQL and SQLite , on Windows, macOS and Linux.\n\n🌐 barsql.bare7a.eu · 🎬 Demo video · 📖 User Guide\n\nhttps://github.com/user-attachments/assets/e731d867-835e-4d0a-96cc-a0b6e0ca6417",
+            "features": [
+              "🦀 Rust from the database drivers up to the window",
+              "🖥️ GPUI, the GPU-accelerated UI framework behind the Zed editor",
+              "🧩 GPUI Kit components, including a code editor with tree-sitter highlighting",
+              "🔌 Native drivers for each engine: tokio-postgres , mysql async , a bundled SQLite, tiberius for SQL Server, and BarSQL's own HTTP clients f",
+              "Query faster with smart, schema-aware autocomplete - functions included, with their signatures on hover",
+              "Edit SQL the VS Code way - multiple cursors, line commands, go to definition and a command palette",
+              "See what the server said - notices, warnings and PRINT output in a Messages tab",
+              "Check what a server is doing in one click - activity, blocking, sessions, table statistics"
+            ],
+            "sections": [
+              "⚡ BarSQL",
+              "⬇️ Download",
+              "⚡ SQL tools are usually overkill. BarSQL isn’t.",
+              "👉 Everything you need. Nothing you don’t.",
+              "🖥️ Screenshots",
+              "🗄️ Supported Databases",
+              "📖 User Guide",
+              "🧳 Portable by Design",
+              "⚙️ Build from source",
+              "🤝 Contributing",
+              "📄 License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10299
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Lemxy/WinRust",
+          "owner": "Lemxy",
+          "name": "WinRust",
+          "url": "https://github.com/Lemxy/WinRust",
+          "homepage": "",
+          "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 1737,
+          "forks": 122,
+          "open_issues": 71,
+          "starGain": null,
+          "heat": 450.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 93,
+          "ageDays": 12,
+          "created_at": "2026-11-17T14:27:06Z",
+          "pushed_at": "2026-11-28T21:38:20Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 78.7,
+          "breakdown": {
+            "heat": 93,
+            "community": 60,
+            "activity": 79,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "⬇ Download WinRust.exe · Install · What's inside · Community · Discord\n\n⚡ Fast A folder window opens in 60 ms instead of 420 ms, a search over the whole C: drive takes 45 ms ( measurements ). 🪶 Light The whole shell takes 46 MB of memory, explorer.exe took 366 MB. 🦀 Native Small Win32 programs: no .NET, no Electron. ↩️ Reversible Every value is saved before it is changed and put back on uninstall. One button removes everything. 🎨 Yours Eight styles (Ruby, Terminal, Floating dock, Windows 98 and more), any colour, the bar on any edge, English, Русский, 日本語 or Português. 💬 Together Help, ideas and setups in English and Russian on Discord .\n\n1. Download WinRust.exe from the latest release (Windows 10/11, x64). 2. Run it as administrator. 3. Pick Express (recommended) and press Install : search, Task Manager, the bar, Settings, disk analysis and the photo viewer, nothing removed and Explorer left in place. Or pick Custom (advanced) to tick the components yourself, including rust-explorer (replaces the Windows Explorer shell; also the Replace Explorer switch behind the gear on the topbar row) and the extras. They are installed in the right order; one that fails or is skipped does not stop the others, and the last page lists each component with its result.",
+            "features": [
+              "Download WinRust.exe from the latest release (Windows 10/11, x64).",
+              "Run it as administrator.",
+              "Pick Express (recommended) and press Install : search, Task Manager, the bar, Settings, disk analysis and the photo viewer, nothing removed ",
+              "Remove WinRust on the installer's first page undoes everything: Windows Search, the taskbar, Explorer and the services come back.",
+              "Without the installer (for example, antivirus deleted it): Settings → Apps → Installed apps → WinRust → Uninstall does the same as Remove Wi",
+              "One plugin at a time: plugin-launcher uninstall (see Command line).",
+              "If the screen is left without a taskbar or desktop: press Ctrl+Alt+Del → Task Manager → Run new task → explorer.exe , then run the installer",
+              "Found a bug or want a feature? Open an issue. Say your Windows version and which plugins are installed; if the installer is involved, attach"
+            ],
+            "sections": [
+              "Why WinRust",
+              "See it",
+              "Install",
+              "Remove",
+              "What gets installed",
+              "Styles",
+              "Benchmark",
+              "Background load",
+              "Community",
+              "For developers",
+              "Layout",
+              "Adding a language",
+              "Build",
+              "Command line"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 22153
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "beautifulrem/tdl-next",
+          "owner": "beautifulrem",
+          "name": "tdl-next",
+          "url": "https://github.com/beautifulrem/tdl-next",
+          "homepage": "https://www.npmjs.com/package/tdl-next",
+          "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+          "language": "Rust",
+          "topics": [
+            "cli",
+            "downloader",
+            "file-transfer",
+            "mtproto",
+            "ratatui",
+            "resumable-download",
+            "rust",
+            "tdl"
+          ],
+          "stars": 703,
+          "forks": 22,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 241.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 88,
+          "ageDays": 3,
+          "created_at": "2026-11-26T17:00:03Z",
+          "pushed_at": "2026-11-29T05:08:56Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 77.2,
+          "breakdown": {
+            "heat": 88,
+            "community": 50,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "tdl-next Fast, resumable Telegram media transfers, chat exports, and streaming in Rust. English · 简体中文 · Docs · Changelog\n\ntdl-next ships the tdln CLI for downloading, uploading, forwarding, streaming, and exporting Telegram media from your terminal. It is a clean-room Rust rewrite inspired by iyear/tdl and coexists side by side with legacy tdl using isolated paths ( ~/.tdl-next ) and TDLN environment variables.\n\n- Parallel multi-DC transfers — Dedicated media connections per data center with adaptive rate-limit control. - Crash-safe resume — Chunk-level progress in SQLite WAL resumes interrupted downloads without re-fetching completed blocks. - CLI, JSON, and fullscreen TUI — Script with --json / --jsonl and fixed exit codes, watch inline progress, or run tdln tui . - Authenticated HTTP streaming — tdln dl --serve streams allowlisted media over 127.0.0.1 with byte-range seeking for mpv or VLC. - Native filters and safe templates — Filter by extension, MIME prefix, and size; route to forum --topic s; format safe output filenames. - Hardened secret storage — Keeps auth keys in the OS keychain or an Argon2id + ChaCha20-Poly1305 vault ( vault.enc ), never in SQLite.",
+            "features": [
+              "Parallel multi-DC transfers — Dedicated media connections per data center with adaptive rate-limit control.",
+              "Crash-safe resume — Chunk-level progress in SQLite WAL resumes interrupted downloads without re-fetching completed blocks.",
+              "CLI, JSON, and fullscreen TUI — Script with --json / --jsonl and fixed exit codes, watch inline progress, or run tdln tui .",
+              "Authenticated HTTP streaming — tdln dl --serve streams allowlisted media over 127.0.0.1 with byte-range seeking for mpv or VLC.",
+              "Native filters and safe templates — Filter by extension, MIME prefix, and size; route to forum --topic s; format safe output filenames.",
+              "Hardened secret storage — Keeps auth keys in the OS keychain or an Argon2id + ChaCha20-Poly1305 vault ( vault.enc ), never in SQLite.",
+              "Getting started: Installation · Quickstart · Migrating from Go tdl",
+              "Reference: CLI Reference · Fullscreen TUI · Filtering & Templates"
+            ],
+            "sections": [
+              "Features",
+              "Installation",
+              "Quick start",
+              "1. Authenticate (import local Telegram Desktop tdata, scan a",
+              "2. Download media or albums from links",
+              "3. Export chat history and batch-download videos up to 500 M",
+              "4. Stream media to a local player without downloading the fu",
+              "5. Upload a folder as photo albums, forward messages, or ope",
+              "Performance",
+              "Coming from Go tdl",
+              "Documentation",
+              "Contributing & Security",
+              "Acknowledgements & License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6360
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "owner": "Avaneesh-Inamdar",
+          "name": "Stream-Tube-Desktop",
+          "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "homepage": "",
+          "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+          "language": "Rust",
+          "topics": [
+            "dearrow",
+            "desktop-app",
+            "gpui",
+            "mpv",
+            "rust",
+            "sponsorblock",
+            "windows",
+            "youtube"
+          ],
+          "stars": 1812,
+          "forks": 173,
+          "open_issues": 57,
+          "starGain": null,
+          "heat": 621.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 6,
+          "created_at": "2026-11-22T18:50:17Z",
+          "pushed_at": "2026-11-28T10:25:45Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.7,
+          "breakdown": {
+            "heat": 95,
+            "community": 61,
+            "activity": 79,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A native YouTube client for Windows and Linux, written in Rust. No browser, no ads, no tracking. SponsorBlock, DeArrow and Return YouTube Dislike built in.\n\nI wanted YouTube on my desktop without keeping a browser tab open, and without the ads, autoplaying junk and sponsor reads. The existing options were either Electron apps or web frontends that break every other week. Stream Tube is a single native app: the UI is drawn on the GPU with GPUI, and video goes through libmpv, so it starts fast and scrolls smoothly even with big feeds.\n\nNo ads, anywhere - No pre-roll, mid-roll or overlay ads: the app plays the video stream directly, so YouTube's ads are never loaded - No promoted videos, banners or sponsored cards in Home, search or Shorts - Sponsor reads inside videos are skipped too, with SponsorBlock (below) - Nothing to install or keep updated: it isn't an ad blocker that YouTube can break, ads simply aren't part of how the app plays video",
+            "features": [
+              "No pre-roll, mid-roll or overlay ads: the app plays the video stream directly, so YouTube's ads are never loaded",
+              "No promoted videos, banners or sponsored cards in Home, search or Shorts",
+              "Sponsor reads inside videos are skipped too, with SponsorBlock (below)",
+              "Nothing to install or keep updated: it isn't an ad blocker that YouTube can break, ads simply aren't part of how the app plays video",
+              "Home, Shorts, Subscriptions, Explore categories, channels (including their courses and shows), and playlists",
+              "Search with filters, suggestions, recent searches and more results as you scroll",
+              "A personal Home without an account: \"For you\" recommends videos related to what you've watched and searched in the app, mixed with new uploa",
+              "A Recently uploaded chip on Home, like youtube.com's: videos from your Home feed and subscriptions uploaded in the last two weeks, newest fi"
+            ],
+            "sections": [
+              "Why",
+              "What it does",
+              "Screenshots",
+              "Install",
+              "Verifying a download",
+              "Building",
+              "Where things are stored",
+              "Project layout",
+              "Known issues",
+              "Contributing",
+              "Credits",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20808
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "InukaAsith/TwinDesk",
+          "owner": "InukaAsith",
+          "name": "TwinDesk",
+          "url": "https://github.com/InukaAsith/TwinDesk",
+          "homepage": "https://twin-desk.vercel.app",
+          "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+          "language": "JavaScript",
+          "topics": [
+            "android",
+            "apple-ecosystem",
+            "connect",
+            "electron",
+            "file-sharing",
+            "intel-unison-alternative",
+            "ios",
+            "ios-windows"
+          ],
+          "stars": 5043,
+          "forks": 411,
+          "open_issues": 33,
+          "starGain": 180,
+          "heat": 180,
+          "heatBasis": "snapshot",
+          "heatPercentile": 88,
+          "ageDays": 46,
+          "created_at": "2026-10-14T01:19:02Z",
+          "pushed_at": "2026-11-29T04:16:01Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 80.9,
+          "breakdown": {
+            "heat": 88,
+            "community": 69,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Your Mac, PC, Linux box, Android phone and iPhone, working as one desk. One mouse and keyboard for every computer. Screens, files, clipboard, notifications, cameras, calls and texts, shared. Free and open source. No account, no cloud, and on iPhone not even an app to install. An open-source alternative to Microsoft Phone Link, KDE Connect, Intel Unison and Synergy, in one app.\n\nIntel Macs, Windows on ARM, .deb, Arch, NixOS and everything else: all downloads · iPhone without an app: TwinDesk Web\n\nWhat's new in 3.2 · iPhone and iPad · Computers · Android · AirPlay · Every app · How it compares · Get started · User guide · Changelog · Website",
+            "features": [
+              "Drag TwinDesk into Applications and open it. macOS says it can't verify TwinDesk: click Done",
+              "Open System Settings › Privacy & Security , scroll down to Security and click Open Anyway",
+              "If the browser warns that the file isn't commonly downloaded, choose Keep (in Edge: ⋯ ›",
+              "When the installer shows Windows protected your PC (SmartScreen), click More info , then",
+              "Open the downloaded .apk. Android asks to allow your browser or Files app to install unknown",
+              "If Play Protect warns about an unrecognised developer, tap More details › Install anyway .",
+              "On the computer, open TwinDesk › TwinDesk Web and switch it on. A pairing code and a QR",
+              "On the iPhone, on the same Wi-Fi, open Safari and type twindesk.local . Or just point the"
+            ],
+            "sections": [
+              "What is TwinDesk?",
+              "⬇️ Download",
+              "✨ New in 3.2",
+              "📱 Now on iPhone, iPad and any browser",
+              "📱 iPhone and iPad: two ways in",
+              "🌐 TwinDesk Web: no app needed",
+              "📱 The TwinDesk app for iPhone and iPad",
+              "Install it",
+              "💻 Computer to computer",
+              "🖱 One mouse and keyboard",
+              "🪟 Move windows",
+              "🧩 The other computer's apps, in windows of their own",
+              "🖥 Extended display and remote screen",
+              "📁 Files, shared folders and terminal"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 87123
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "simplexai-labs/linger",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-11-07",
+      "times": 1
+    },
+    {
+      "full_name": "Fission-AI/OpenSpec",
+      "category": "ai",
+      "lastPushed": "2026-11-06",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "wuyoscar/AISafetyHot",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "FlashML-org/FreeVideo",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "atuizz/posewear",
+      "category": "ai",
+      "lastPushed": "2026-11-25",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}
