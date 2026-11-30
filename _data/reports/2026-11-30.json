@@ -1,0 +1,1824 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T09:49:53.405+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-11-29",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 893,
+    "unclassified": 71,
+    "selected": 20,
+    "suppressedByHistory": 365,
+    "sameDateExempt": 0,
+    "removed": 1,
+    "removedTotal": 1,
+    "offTopic": 1,
+    "watchlisted": 0,
+    "regenerated": true,
+    "watchlist": [],
+    "reviewedAt": "2026-11-30T02:05:24.853Z"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "sous-labs/songe",
+          "owner": "sous-labs",
+          "name": "songe",
+          "url": "https://github.com/sous-labs/songe",
+          "homepage": "https://souslabs.ai/songe",
+          "description": "A training engine for your local model, using your idle compute",
+          "language": "Python",
+          "topics": [
+            "coding-agents",
+            "distillation",
+            "fine-tuning",
+            "llm",
+            "local-llm",
+            "lora",
+            "mlx"
+          ],
+          "stars": 1116,
+          "forks": 91,
+          "open_issues": 37,
+          "starGain": null,
+          "heat": 321.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 10,
+          "created_at": "2026-11-20T11:01:20Z",
+          "pushed_at": "2026-11-30T01:29:41Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 56,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A training engine for your local model, using your idle compute.\n\nInstall • How it works • Commands • Roadmap • Discord • Website\n\nSonge is a training engine for the model you already run locally. It sits between your agent and your model server as an OpenAI-compatible proxy and records what happened. While the agent is idle, it fine-tunes a LoRA adapter for your model: conversations → lessons → practice scenes → LoRA trained by self-distillation → check on your own conversations → served only if better than the version in use. vLLM, llama.cpp and mlx-lm load the adapter beside the base model; LM Studio and Ollama get a merged copy. Everything stays on your machine unless you enable the optional cloud learning.",
+            "features": [
+              "Learns from how you work. Your corrections, stated preferences and the",
+              "Two kinds of Dreams. A Quick Dream adds your preferences to the model's",
+              "Safe by default. A new version is used only if it does better on your",
+              "Stays out of the way. Runs only when your agent is quiet, memory is free",
+              "Private. No account, no telemetry, no cloud unless you opt in: songe",
+              "Reading. Songe reads each conversation for the moments that teach",
+              "Practice. For each lesson your model writes short practice scenes in",
+              "Training. The model as it was, shown the lesson, is the teacher; the"
+            ],
+            "sections": [
+              "✨ Highlights",
+              "📥 Install",
+              "🌙 How it works",
+              "⌨️ Commands",
+              "🧭 Roadmap and contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10465
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "NB-Corp/gpt-with-taste",
+          "owner": "NB-Corp",
+          "name": "gpt-with-taste",
+          "url": "https://github.com/NB-Corp/gpt-with-taste",
+          "homepage": "https://nb-corp.github.io/gpt-with-taste/",
+          "description": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-harness",
+            "agents-md",
+            "ai-agents",
+            "ai-coding",
+            "anti-slop",
+            "claude-code",
+            "codex",
+            "codex-cli"
+          ],
+          "stars": 906,
+          "forks": 53,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 107.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 85,
+          "ageDays": 48,
+          "created_at": "2026-10-12T16:40:29Z",
+          "pushed_at": "2026-11-29T18:47:25Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 73.2,
+          "breakdown": {
+            "heat": 85,
+            "community": 53,
+            "activity": 53,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 43,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "GPT with Taste — Make GPT-6.2 speak plain human language across Codex, Cursor, Claude Code, Grok Build, and Kiki\n\nOne behavioral recipe and event-steering layer for 12 coding harnesses: make ordinary decisions, drop defensive compliance tails, keep real coding accuracy, and deliver readable engineering work. Calibrated for GPT-6.2 Sol and GPT-6.2 Astra (and earlier GPT reasoning models). Replies follow the language you write in.\n\nInteractive Showcase · Harnesses (12) · Quick Start · GPT-6.2 Before vs. After · What Changes · How It Works · Research · FAQ",
+            "features": [
+              "合法的 HTTP 日期会变成几乎立即重试。 src/retry.mjs:16–21 把 Retry-After 一律转成数字。实测服务端要求 60 秒后再试的日期值，在 Node 里只安排了 1 ms 的定时器。空值、负数等非法值也会绕过正常退避。建议分别解析非负整数秒和 HTT",
+              "服务端给出的等待时间绕过 maxDelayMs 。 src/retry.mjs:17–19 中， Retry-After: 120 会安排 120 秒的等待，即使默认上限是 5 秒；更大的值还可能让 Node 定时器溢出，反而只等 1 ms。建议等待超出预算时直接返回当前响应，不",
+              "Prefix-stable standing instructions ( main.md / sub.md ). A compact English recipe sets standing priorities for judgment, continuous executi",
+              "Event-driven Steer reminders. On harnesses that support hooks or extensions, short scoped reminders ( ~250–350 tokens, well under Codex 0.17",
+              "Why GPT-6.2 feels terse and rigid: AA-PersonalityBench ( n = 900 ) shows GPT-6.2 compressed output length by 34%–40% and collapsed headings ",
+              "Why static rules decay: OpenAI's GPT-6.2 in ChatGPT System Card (§5.1.1.1, Nov 23, 2026, n = 87 ) reports a 12.0 percentage-point drop in St",
+              "Why we reject theatrical personas: arXiv:2603.18507v1 (MMLU 71.6% → 66.3% , MT-Bench Coding -0.65 ) and arXiv:2602.12285 (up to 26.2% agenti"
+            ],
+            "sections": [
+              "Harnesses",
+              "Quick Start",
+              "OpenAI Codex (with Hooks)",
+              "Cursor (Plugin, Local ~/.cursor , or Project .cursor/ for Cl",
+              "Local Editor and Self-Hosted Workers (~/.cursor/rules/gpt-wi",
+              "Project repo (required for hosted Cursor Cloud Agents, which",
+              "Grok Build",
+              "All Other Harnesses (Unified Switcher)",
+              "GPT-6.2 Before vs. After (Verified codex-cli 0.172.0 )",
+              "Verbatim Excerpt 1 · gpt-6.2-astra Oncall Handoff ( zh-oncal",
+              "Verbatim Excerpt 2 · gpt-6.2-sol Code Review & README ( doc-",
+              "What Changes",
+              "How It Works",
+              "Research"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16312
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "apache/seatunnel",
+          "owner": "apache",
+          "name": "seatunnel",
+          "url": "https://github.com/apache/seatunnel",
+          "homepage": "https://seatunnel.apache.org/",
+          "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
+          "language": "Java",
+          "topics": [
+            "apache",
+            "batch",
+            "cdc",
+            "change-data-capture",
+            "data-ingestion",
+            "data-integration",
+            "elt",
+            "embeddings"
+          ],
+          "stars": 9842,
+          "forks": 2481,
+          "open_issues": 1187,
+          "starGain": 3,
+          "heat": 3,
+          "heatBasis": "trending",
+          "heatPercentile": 46,
+          "ageDays": 3404,
+          "created_at": "2017-08-05T09:14:47Z",
+          "pushed_at": "2026-11-29T11:36:34Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 65.6,
+          "breakdown": {
+            "heat": 46,
+            "community": 78,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 30,
+            "ai": 100,
+            "data": 56
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "SeaTunnel is a multimodal, high-performance, distributed data integration tool, capable of synchronizing vast amounts of data daily. It's trusted by numerous companies for its efficiency and stability.\n\nSeaTunnel addresses common data integration challenges: - Diverse Data Sources : Seamlessly integrates with hundreds of evolving data sources. - Multimodal Data Integration : Supports the integration of video, images, binary files, structured and unstructured text data. - Complex Synchronization Scenarios : Supports various synchronization methods, including real-time, CDC, and full database synchronization. - Resource Efficiency : Minimizes computing resources and JDBC connections for real-time synchronization. - Quality and Monitoring : Provides data quality and monitoring to prevent data loss or duplication.\n\n- Diverse Connectors : Offers support for over 160 connectors, with ongoing expansion. - Batch-Stream Integration : Easily adaptable connectors simplify data integration management. - Distributed Snapshot Algorithm : Ensures data consistency across synchronized data. - Multi-Engine Support : Works with SeaTunnel Zeta Engine, Flink, and Spark. - JDBC Multiplexing and Log Parsing : Efficiently synchronizes multi-tables and databases. - High Throughput and Low Latency : Provides high-throughput data synchronization with low latency. - Real-Time Monitoring : Offers detailed insights during synchronization.",
+            "features": [
+              "Diverse Data Sources : Seamlessly integrates with hundreds of evolving data sources.",
+              "Multimodal Data Integration : Supports the integration of video, images, binary files, structured and unstructured text data.",
+              "Complex Synchronization Scenarios : Supports various synchronization methods, including real-time, CDC, and full database synchronization.",
+              "Resource Efficiency : Minimizes computing resources and JDBC connections for real-time synchronization.",
+              "Quality and Monitoring : Provides data quality and monitoring to prevent data loss or duplication.",
+              "Diverse Connectors : Offers support for over 160 connectors, with ongoing expansion.",
+              "Batch-Stream Integration : Easily adaptable connectors simplify data integration management.",
+              "Distributed Snapshot Algorithm : Ensures data consistency across synchronized data."
+            ],
+            "sections": [
+              "Apache SeaTunnel",
+              "Overview",
+              "Why Choose SeaTunnel",
+              "Key Features",
+              "SeaTunnel Workflow",
+              "Supported Connectors",
+              "Getting Started",
+              "Multimodal Data Integration",
+              "Apache SeaTunnel Tools",
+              "Users",
+              "Code of Conduct",
+              "Contributors",
+              "How to Compile",
+              "Contact Us"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5813
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "DeadInternetStudios/100x-engineer-skill",
+          "owner": "DeadInternetStudios",
+          "name": "100x-engineer-skill",
+          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+          "homepage": "",
+          "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "cursor",
+            "formal-verification"
+          ],
+          "stars": 2334,
+          "forks": 297,
+          "open_issues": 1,
+          "starGain": 456,
+          "heat": 456,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 7,
+          "created_at": "2026-11-23T11:06:07Z",
+          "pushed_at": "2026-11-29T23:24:48Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 64,
+            "activity": 72,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code. I use it to ship over 1,000 PRs to production every month, with a rollback rate below 2%.\n\nEnglish · Español · 中文 · Português · Русский · 日本語 · Français · Deutsch · العربية · हिन्दी · 한국어 · Bahasa Indonesia · Türkçe · Tiếng Việt · বাংলা · Italiano · Polski · ไทย · Українська · Nederlands\n\nYour agent says it's done. You open it and it kinda works. It always looks fine, but it's never quite ready to ship.",
+            "features": [
+              "Exhaustive : every state of the model was visited, so the property holds for that model and its bounds",
+              "Bounded : the search hit a limit and found nothing in what it saw, which is not a proof, and liveness is never decided on it",
+              "Sampled : chosen or random cases, good at finding bugs and silent about the rest",
+              "The moment: the one thing that should make you want it",
+              "Must not break: the hard test, and whether it passed",
+              "Review: what the second model flagged, and what the builder did with it",
+              "Asks: the requirements from the prompt, each closed only with evidence",
+              "Next likely asks: what you'd probably ask for next, built or listed already"
+            ],
+            "sections": [
+              "100× ENGINEER SKILL",
+              "No more \"almost works\" agentic coding",
+              "Formal verification, one small block at a time",
+              "Six questions for every block",
+              "Small blocks add up to a big system",
+              "It stays true",
+              "someone swaps Math.floor for Math.round in the split",
+              "What verified means here",
+              "Why agents stop at \"almost works\"",
+              "1. Nobody wrote down what \"works\" actually means",
+              "2. The agent checks its own work",
+              "3. The summary comes from memory",
+              "Send one message and walk away",
+              "What you get"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 28484
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "xikhar/papercraft",
+          "owner": "xikhar",
+          "name": "papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "homepage": "",
+          "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+          "language": "JavaScript",
+          "topics": [],
+          "stars": 1764,
+          "forks": 163,
+          "open_issues": 2,
+          "starGain": 300,
+          "heat": 300,
+          "heatBasis": "snapshot",
+          "heatPercentile": 91,
+          "ageDays": 9,
+          "created_at": "2026-11-21T00:29:56Z",
+          "pushed_at": "2026-11-28T00:04:30Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 74.4,
+          "breakdown": {
+            "heat": 91,
+            "community": 60,
+            "activity": 58,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An agent skill for building games, interactive scenes, web pages, animations and videos in one handcrafted pop-up papercraft style , for any subject: printed cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens looking down into the world, calm hinge motion and soft paper sounds.\n\nIt teaches the method and carries the hard-won numbers from a shipped three.js pop-up game: what makes a frame read as a photographed paper model (matte paper, every print a small layered paper collage with contrasting accents, a thin dark cut edge with a pale highlight on the lit side, soft shadows tinted by the world, a dense world of chunky pieces, a tilt-shift macro lens), how to build any piece from a set of structure types you can extend (slotted crosses, layered flats, folded boxes and prisms, domes, printed water, and built decks, bridges and stairs for anything walked on), how paper moves, lives and sounds, how to build a character whose cards never cut into each other, and a measure-and-critique loop.\n\nYour prompt and your references decide the world: its palette, ground, buildings, creatures and weather. References are one way to set the direction: a shot of a paper model can be the look target itself, while photos, sketches or a moodboard give the theme and the designs, which the agent rebuilds in paper. It uses an image generator only when you ask it to, and everything can be made in code. ",
+            "features": [
+              "\"make our bakery landing page feel like a pop-up storybook\"",
+              "\"a small three.js scene of a harbour town that folds up out of the ground\"",
+              "\"a dome on Mars as a paper diorama, with a rover that pops up\"",
+              "\"a 20-second paper diorama animation of a city waking up, rendered to mp4\"",
+              "\"a night market on stilts over a lagoon, in the colours of the photos I attached\"",
+              "\"a forest shrine from this moodboard; generate a few concept frames first and let me pick one\"",
+              "\"an 8-second vertical Reel of a paper lighthouse town waking up at dawn\""
+            ],
+            "sections": [
+              "papercraft",
+              "Install",
+              "What is inside",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8057
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "tianma-if/edgeever",
+          "owner": "tianma-if",
+          "name": "edgeever",
+          "url": "https://github.com/tianma-if/edgeever",
+          "homepage": "https://edgeever.org",
+          "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "cloudflare",
+            "cloudflare-workers",
+            "diagrams",
+            "docker",
+            "evernote",
+            "evernote-alternative",
+            "knowledge-base"
+          ],
+          "stars": 3805,
+          "forks": 1940,
+          "open_issues": 82,
+          "starGain": 68,
+          "heat": 68,
+          "heatBasis": "trending",
+          "heatPercentile": 72,
+          "ageDays": 157,
+          "created_at": "2026-06-26T06:59:58Z",
+          "pushed_at": "2026-11-29T16:58:09Z",
+          "license": "AGPL-3.0",
+          "rating": 3.5,
+          "composite": 74.3,
+          "breakdown": {
+            "heat": 72,
+            "community": 71,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. 简体中文 繁體中文 English Español Deutsch Français 日本語 Polski Русский Telegram Group &nbsp; &nbsp; 🌐 Live Demo &nbsp; &nbsp; 🗺️ Roadmap &nbsp; &nbsp; 📱 Clients & Extension &nbsp; &nbsp; Feature Matrix & Capabilities &nbsp; &nbsp; 📥 Note Migration\n\nEdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency three-pane productivity workflow (Tree View · Note List · Editor) while offering an open data architecture and seamless AI Agent integration for complete ownership and smart productivity.\n\nMany users of note-taking apps and personal knowledge bases simply want a reliable, open, and fast personal knowledge base. However, existing mainstream solutions all present tradeoffs:",
+            "features": [
+              "Evernote : Offers the smoothest, most seamless multi-device cloud sync experience. Yet as it evolved into a full-featured commercial suite, ",
+              "Obsidian : Open Markdown files, closed-source core. Official Sync requires an ongoing subscription tiered by storage and vault count, while ",
+              "Joplin : A veteran open-source three-pane note app, yet its UI design and editing experience feel stuck more than a decade in the past, lack",
+              "Memos & Stream Notes : Clean and simple, but their social-timeline layouts differ fundamentally from the structured productivity of a classi",
+              "SiYuan & Block-based PKMs : Powerful with self-hosting support, but their UI and interaction feel closer to heavy Obsidian-style PKMs than t",
+              "Demo: https://demo.edgeever.org",
+              "Extract clean Markdown from web articles, clip selected text and images, or capture custom webpage regions directly to your self-hosted inst",
+              "Deep structured clipping for 20+ platforms: social (X, Xiaohongshu, Instagram, WeChat, Jike, Douban, Threads, Bluesky), dev & reading commun"
+            ],
+            "sections": [
+              "Why EdgeEver",
+              "Online Demo",
+              "All-Platform Clients & Browser Extension",
+              "Client Downloads",
+              "Browser Web Clipper Extension",
+              "Feature Matrix & Capabilities",
+              "Deployment",
+              "Option A: Deploy with an AI Agent (Recommended)",
+              "Option B: Manual Online Deployment",
+              "Option C: Docker on a VPS or NAS",
+              "Advanced Configuration & Management",
+              "Data Backup, Export & Migration",
+              "AI & MCP Protocol Integration",
+              "Multi-Account Login & Storage Management"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 39369
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "wshobson/agents",
+          "owner": "wshobson",
+          "name": "agents",
+          "url": "https://github.com/wshobson/agents",
+          "homepage": "https://sethhobson.com",
+          "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "anthropic",
+            "antigravity",
+            "claude",
+            "claude-code",
+            "claude-code-marketplace"
+          ],
+          "stars": 43064,
+          "forks": 4571,
+          "open_issues": 13,
+          "starGain": 49,
+          "heat": 49,
+          "heatBasis": "trending",
+          "heatPercentile": 65,
+          "ageDays": 493,
+          "created_at": "2025-07-24T23:28:14Z",
+          "pushed_at": "2026-11-30T01:08:36Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 74.7,
+          "breakdown": {
+            "heat": 65,
+            "community": 88,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "New: A deterministic judge scored the Verified versions of two workflows. See the scorecards or join the agents Verified waitlist. Verified is a paid product from Major7 Apps, founded by this repository’s maintainer.\n\nUse one collection of plugins, agents, skills, and commands across Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. A harness is the coding tool that loads and runs the components.\n\nContributors write each component once, in Markdown, in the Claude Code plugin format. Adapters under tools/adapters/ generate the format each harness reads, map model aliases to that harness's models, and translate tool permissions where the harness supports them. CI regenerates the artifacts for every harness, validates them, and runs the OpenCode, Antigravity CLI, and Pi artifacts through their installed CLIs. The capability matrix lists what each harness supports, and ARCHITECTURE.md describes the design.",
+            "features": [
+              "Method and current scores: docs/verified",
+              "Join the waitlist for agents Verified, the tuned and re-tested versions."
+            ],
+            "sections": [
+              "Plugins, agents, and skills for AI coding tools",
+              "Multi-harness support",
+              "How it works",
+              "Quality evaluation",
+              "Verified workflows",
+              "Quick start",
+              "Claude Code",
+              "Codex CLI",
+              "Cursor",
+              "Skills only",
+              "Install from a clone",
+              "What's inside",
+              "Documentation map",
+              "External memory integration"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11307
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "JDhruv14/line-art-animation",
+          "owner": "JDhruv14",
+          "name": "line-art-animation",
+          "url": "https://github.com/JDhruv14/line-art-animation",
+          "homepage": "",
+          "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
+          "language": "TypeScript",
+          "topics": [
+            "claude-skill",
+            "line-art",
+            "svg-animation",
+            "typescript"
+          ],
+          "stars": 1436,
+          "forks": 196,
+          "open_issues": 4,
+          "starGain": null,
+          "heat": 278.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 96,
+          "ageDays": 20,
+          "created_at": "2026-11-10T09:25:25Z",
+          "pushed_at": "2026-11-28T12:02:52Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 77.7,
+          "breakdown": {
+            "heat": 96,
+            "community": 60,
+            "activity": 56,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An agent plugin and a small TypeScript library for animated line-art components: ink-on-paper figures that walk, ride and react, in scenes that run from day to night. Everything is drawn live in SVG, so it stays sharp at any size and responds to the pointer.\n\nClone this repository, or download it for clients other than Cursor. Run the commands below from the repository root, or replace \"$PWD\" with its absolute path. Node 22.18 or newer must be on the agent client's PATH. The skill and MCP server work without npm install .\n\nCursor uses its own MCP path variables. Run the following from a Git clone of this repository. The archive omits the portable manifests so Cursor loads its native configuration.",
+            "features": [
+              "“Make a line-art animation of a bakery at dawn with a baker carrying trays.”",
+              "“Turn this clip into a looping line-art component that matches its walk.”",
+              "“Add a day-night cycle and render a 30-second 1080p video.”"
+            ],
+            "sections": [
+              "line-art-animation",
+              "What's in the repo",
+              "Install the plugin",
+              "Run the examples",
+              "The library in brief",
+              "Render a video",
+              "Match a reference clip",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7986
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "aidenleads/css-animation-snippets",
+          "owner": "aidenleads",
+          "name": "css-animation-snippets",
+          "url": "https://github.com/aidenleads/css-animation-snippets",
+          "homepage": "https://aidenleads.github.io/css-animation-snippets/",
+          "description": "Free copy-paste CSS animations for business websites. No frameworks, no build step, accessible by default. Love Yall ❤️",
+          "language": "CSS",
+          "topics": [
+            "css",
+            "css-animations",
+            "free-resources",
+            "frontend",
+            "small-business",
+            "ui",
+            "web-design"
+          ],
+          "stars": 215,
+          "forks": 136,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 27.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 79,
+          "ageDays": 42,
+          "created_at": "2026-10-19T03:47:01Z",
+          "pushed_at": "2026-10-19T20:46:05Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 59.2,
+          "breakdown": {
+            "heat": 79,
+            "community": 46,
+            "activity": 0,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Free, copy-paste CSS animations for business websites. No frameworks and no build step: one CSS file, plus an optional 2 KB script for scroll effects.\n\n- 25+ animations: entrances, scroll reveals, hover effects, loaders, attention seekers, text effects - Works on any site: plain HTML, WordPress, Shopify, Webflow, Squarespace (custom code), React, etc. - Rebrand everything by changing a few CSS variables - Built-in accessibility: honors the visitor's \"Reduce motion\" setting and keyboard focus - MIT licensed, free for personal and commercial use\n\n1. Get the files. Download the ZIP from the green Code button, or:",
+            "features": [
+              "25+ animations: entrances, scroll reveals, hover effects, loaders, attention seekers, text effects",
+              "Works on any site: plain HTML, WordPress, Shopify, Webflow, Squarespace (custom code), React, etc.",
+              "Rebrand everything by changing a few CSS variables",
+              "Built-in accessibility: honors the visitor's \"Reduce motion\" setting and keyboard focus",
+              "MIT licensed, free for personal and commercial use",
+              "WordPress: upload the files to your theme (or use a \"custom CSS/JS\" plugin), then add classes in the block's Advanced → Additional CSS class",
+              "Shopify: upload to Assets , then link them in theme.liquid inside .",
+              "Webflow / Squarespace / Wix: paste the contents of animations.css into the site-wide custom code area inside a tag, and scroll-reveal.js ins"
+            ],
+            "sections": [
+              "CSS Animation Snippets",
+              "Quick start",
+              "Snippet reference",
+              "Entrance (play once on page load)",
+              "Scroll reveal (needs scroll-reveal.js )",
+              "Hover (also react to keyboard focus)",
+              "Loaders",
+              "Attention seekers",
+              "Text",
+              "Utilities",
+              "Customize",
+              "Using with website builders",
+              "Browser support",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 4921
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "hackclub/orchard",
+          "owner": "hackclub",
+          "name": "orchard",
+          "url": "https://github.com/hackclub/orchard",
+          "homepage": "https://orchard.hackclub.com",
+          "description": "Open-source, self-hosted Deployment Platform. Deploy from Git to your own server with one command.",
+          "language": "TypeScript",
+          "topics": [
+            "deployment",
+            "docker",
+            "hackclub",
+            "homelab",
+            "kubernetes",
+            "mcp",
+            "paas",
+            "paas-devops"
+          ],
+          "stars": 163,
+          "forks": 18,
+          "open_issues": 19,
+          "starGain": 10,
+          "heat": 10,
+          "heatBasis": "snapshot",
+          "heatPercentile": 74,
+          "ageDays": 13,
+          "created_at": "2026-11-17T03:13:58Z",
+          "pushed_at": "2026-11-28T23:24:09Z",
+          "license": "AGPL-3.0",
+          "rating": 3.5,
+          "composite": 67.6,
+          "breakdown": {
+            "heat": 74,
+            "community": 40,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 100,
+            "devops": 100,
+            "ai": 42,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Turn a Linux server into a private hosting platform.\n\nHack Club Orchard is an open-source, self-hosted platform as a service (PaaS). Connect a repository from GitHub, GitLab, Gitea or another Git host, and Orchard builds it and runs it behind HTTPS, with a Postgres database that has point-in-time restore from S3-compatible storage, logs, metrics and rollbacks. Use the dashboard, the CLI, or your AI agent through the MCP server.\n\nOrchard runs on Kubernetes, but you do not have to touch Kubernetes. One command turns a single Linux server into a k3s cluster with everything Orchard needs, which suits a home lab, a side project, a small team, or a trial. For production, run the Helm chart on a multi-node cluster such as Talos Linux, with components you operate, such as Harbor for the registry. Hack Club runs Orchard this way, on six Talos Linux nodes. Choose how to run Orchard explains the difference.",
+            "features": [
+              "Deploy from anywhere. Deploy from GitHub, GitLab, Gitea or another Git host, from a container",
+              "HTTPS and domains. Every web port can get an HTTPS URL (self-signed on a LAN install), and you can add your own domains or use a wildcard ce",
+              "Tailscale. Put an app on your tailnet instead of the public internet.",
+              "Managed Postgres. Add a database with backups to S3-compatible storage and point-in-time restore.",
+              "Logs and metrics. Search logs and see requests, errors and resource use for each app. Request data",
+              "Rollbacks. Go back to an earlier version when a deploy goes wrong.",
+              "Templates. Deploy any of 90+ ready-made apps.",
+              "Teams. Organizations, roles, SSO and audit logs."
+            ],
+            "sections": [
+              "Hack Club Orchard",
+              "A project made by Leafd",
+              "Installation",
+              "Already running Kubernetes, or going to production?",
+              "How Hack Club Orchard compares",
+              "Works with your agent",
+              "Features",
+              "Limitations",
+              "Contributing",
+              "Help",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 8192
+          },
+          "guard": {
+            "score": 1.5,
+            "signals": [
+              "batchCluster"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "changexbc/workbuddy-switch",
+          "owner": "changexbc",
+          "name": "workbuddy-switch",
+          "url": "https://github.com/changexbc/workbuddy-switch",
+          "homepage": "",
+          "description": "WorkBuddy、CodeBuddy  账号切换，支持积分到期监控、积分统计与 Token 统计，agent 状态悬浮窗。",
+          "language": "Rust",
+          "topics": [
+            "account-switcher",
+            "codebuddy",
+            "rust",
+            "tauri",
+            "workbuddy"
+          ],
+          "stars": 1994,
+          "forks": 284,
+          "open_issues": 67,
+          "starGain": 6,
+          "heat": 6,
+          "heatBasis": "snapshot",
+          "heatPercentile": 68,
+          "ageDays": 106,
+          "created_at": "2026-08-16T06:24:29Z",
+          "pushed_at": "2026-10-12T15:57:55Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 58.3,
+          "breakdown": {
+            "heat": 68,
+            "community": 63,
+            "activity": 14,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 42,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "WorkBuddy、CodeBuddy IDE、CodeBuddy CLI 与 VS Code CodeBuddy 插件账号切换桌面 App（Tauri），四者均支持国内版 / 国际版，并提供积分到期与 Token 用量监控。\n\n多账号共享登录态，一键切换 WorkBuddy 登录账号。 会话复制 ：把当前账号的会话以新 id 复制给目标账号，源账号数据不受影响，云端归属目标账号。 关联会话 ：复制过的会话会自动建立跨账号关联，集中查看各账号副本状态，并把新增内容同步过去。\n\n在线演示 ：打开 GitHub Pages 演示（只读演示；账号、积分与请求记录均为虚构数据，所有业务操作均已禁用，另含只读的会话悬浮栏演示）",
+            "features": [
+              "添加与导出账号 ：账号页 →「OAuth 扫码登录」「导入备份」；「导出」可将勾选账号备份为 JSON",
+              "切换账号与账号信息 ：账号卡片 →「切换」，可勾选复制当前会话；「账号信息」可给账号添加备注，并选择卡片上显示账号名 / 手机号 / 备注",
+              "查看积分与统计 ：账号页自动查询各账号积分到期情况，点「刷新积分」手动更新；侧栏进入「积分统计」「Token 统计」查看用量明细",
+              "切换各客户端账号 ：CodeBuddy CLI、CodeBuddy IDE、VS Code CodeBuddy 插件均可在账号卡片一键切换；CodeBuddy IDE 与 VS Code 插件支持在弹窗中勾选复制当前账号的会话。CodeBuddy IDE 首次使用前需先手动打开并",
+              "管理关联会话 ：侧栏「关联会话」按客户端查看同一会话在各账号中的副本状态，把新增内容增量同步到目标账号、处理内容分歧；「新增关联会话」可把会话复制到新账号并建立关联",
+              "开关各端入口 ：设置 →「支持工具」可按客户端逐个开启 / 关闭入口；关闭后该端在账号页隐藏、不再轮询状态，不影响账号库。JetBrains 端默认关闭",
+              "自动轮换 ：设置 → CodeBuddy CLI 自动轮换，开启后按积分紧迫程度自动设置默认账号",
+              "更新 ：应用会自动检查公开 GitHub Releases；发现新版本后可在左下角直接升级，也可从设置页打开 Release 页面手动下载"
+            ],
+            "sections": [
+              "workbuddy-switch",
+              "快速开始",
+              "功能",
+              "支持的工具",
+              "会话悬浮窗（Agent Companion）",
+              "使用",
+              "界面预览",
+              "管理 WorkBuddy 与 CodeBuddy 账号",
+              "关联会话",
+              "积分统计",
+              "Token 统计",
+              "macOS 权限说明",
+              "npm / webui 版本",
+              "致谢"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5849
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "runzhliu/deepseek-harness-docker",
+          "owner": "runzhliu",
+          "name": "deepseek-harness-docker",
+          "url": "https://github.com/runzhliu/deepseek-harness-docker",
+          "homepage": "",
+          "description": "Community Docker and Kubernetes packaging for DeepSeek Harness (@deepseek-ai/dsh), with a hardened image, Compose stack, Helm chart, Web UI, and headless CLI.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-runtime",
+            "ai-agents",
+            "cli",
+            "deepseek",
+            "deepseek-ai",
+            "deepseek-harness",
+            "docker",
+            "docker-compose"
+          ],
+          "stars": 199,
+          "forks": 35,
+          "open_issues": 8,
+          "starGain": 3,
+          "heat": 3,
+          "heatBasis": "snapshot",
+          "heatPercentile": 62,
+          "ageDays": 108,
+          "created_at": "2026-08-13T15:41:41Z",
+          "pushed_at": "2026-11-29T13:49:44Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 58.8,
+          "breakdown": {
+            "heat": 62,
+            "community": 43,
+            "activity": 59,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 100,
+            "devops": 100,
+            "ai": 37,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "DeepSeek Harness（DSH）以本地使用为中心，桌面版也延续了这一形态。企业内部推进 Agent 化，需要把运行环境部署到云上，按任务创建实例、动态分配资源，并支持快速迭代。 云上运行、动态供给、快速迭代，是企业内部 Agent 化的基础。\n\n本项目将官方 DSH npm 发行物封装为可复现的 Docker 运行环境，为通过 Kubernetes 部署和管理独立的 Agent 实例提供基础。默认提供 Web UI、非 root 的 Node.js 24 运行时与可视 Chromium/noVNC 桌面，可选插件市场和受保护局域网入口，不修改 DSH 源码。\n\nDeepSeek Harness 最早一批非官方 Docker 镜像项目之一，自 2026 年 8 月 13 日 起持续维护。 提供 Docker Hub / GHCR 双架构镜像、Docker Compose、Rootless Podman 和 Helm 部署，持续跟进官方版本。",
+            "features": [
+              "CLI 与 Profile。 dsh web 是 Web profile 的快捷入口， dsh --profile headless 则走一次性或自动化场景。Profile 不是一份封闭配置，而是基础 bundle、界面 bundle、用户 patch 和命令行 --patch ",
+              "Cordis 组合层。 Harness 通过 Cordis Loader 把模型、会话、工具、Web Server、目录选择器等能力装成插件图；依赖注入决定激活顺序，配置 patch 通过稳定 id 覆盖目标行。本项目没有 fork 源码，而是复用这条官方扩展缝隙覆盖容器监听地址",
+              "Agent 核心。 模型路由、系统提示词、会话持久化、工具调用、目标/计划、子 Agent 与工作区都在 Host 侧组合。Web 只是浏览器客户端，不是另一个 Agent 实现。",
+              "Surface。 Web surface 提供浏览器交互，Headless surface 适合 CLI、CI 和批处理。二者共享核心插件与 $DSH HOME 数据模型。",
+              "profiles/ ：profile 的包清单、Cordis 配置和用户 patch；",
+              "settings.yaml 与凭据文件：模型设置及 Secret 引用/托管凭据；",
+              "sessions/ ：会话日志；",
+              "storages/ ：Workspace 等领域状态。"
+            ],
+            "sections": [
+              "DeepSeek Harness Docker",
+              "项目状态",
+              "DeepSeek Harness 深入分析",
+              "它是什么，不是什么",
+              "运行时分层",
+              "数据与持久化边界",
+              "为什么容器化并不只是 npx",
+              "容器与 Harness 沙箱的关系",
+              "为什么 Kubernetes 使用 StatefulSet",
+              "为什么不只是写 FROM node + npx",
+              "快速开始",
+              "Rootless Podman",
+              "可选的 HTTPS 局域网访问",
+              "浏览器桌面、官方 Browser Use 与人工接管"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 31039
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "LeoAlecksey/opsdeck",
+          "owner": "LeoAlecksey",
+          "name": "opsdeck",
+          "url": "https://github.com/LeoAlecksey/opsdeck",
+          "homepage": "https://leoalecksey.github.io/opsdeck/",
+          "description": "DevOps cockpit in one window: terminal with local AI, Kubernetes, SSH, databases, IDE with git, alerts, notes and KeePass. Free, open source, Linux/Windows/macOS. Рабочее место DevOps-инженера в одном окне.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-assistant",
+            "cross-platform",
+            "desktop-app",
+            "devops",
+            "devops-tools",
+            "k8s",
+            "keepass",
+            "kubernetes"
+          ],
+          "stars": 225,
+          "forks": 23,
+          "open_issues": 4,
+          "starGain": 2,
+          "heat": 2,
+          "heatBasis": "snapshot",
+          "heatPercentile": 55,
+          "ageDays": 63,
+          "created_at": "2026-09-28T08:07:18Z",
+          "pushed_at": "2026-11-28T23:33:03Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 56.9,
+          "breakdown": {
+            "heat": 55,
+            "community": 43,
+            "activity": 53,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 100,
+            "devops": 100,
+            "ai": 42,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Рабочее место DevOps-инженера для Linux, Windows и macOS. Терминал с AI, Kubernetes, SSH, IDE с git, базы данных, веб-панели, алерты, заметки, задачи и хранилища паролей — в одном приложении.\n\n📖 Подробная Wiki — установка, настройка и работа со всеми разделами\n\nСкачайте пакет для своей ОС из Releases. Требования, инструкции установки и сборки — в руководстве. Обновление из приложения: ⚙ → Обновления .",
+            "features": [
+              "Включите нужные разделы кнопкой ⊞ .",
+              "Добавьте SSH-хост, kubeconfig или другое подключение в соответствующем разделе.",
+              "Кнопка ! открывает справку, Ctrl+Shift+P — палитру команд."
+            ],
+            "sections": [
+              "OpsDeck",
+              "Установка и обновления",
+              "Начало работы",
+              "Участие и поддержка"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2275
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "GanymedeNil/Keypost",
+          "owner": "GanymedeNil",
+          "name": "Keypost",
+          "url": "https://github.com/GanymedeNil/Keypost",
+          "homepage": "",
+          "description": "Self-hosted license keys and file delivery on Stripe. A drop-in, API-compatible replacement for Lemon Squeezy Digital Fulfillment, with one-click data import. Go + Next.js.",
+          "language": "Go",
+          "topics": [
+            "admin-dashboard",
+            "data-migration",
+            "digital-downloads",
+            "digital-fulfillment",
+            "golang",
+            "lemon-squeezy",
+            "lemonsqueezy",
+            "license-keys"
+          ],
+          "stars": 185,
+          "forks": 0,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 47.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 12,
+          "created_at": "2026-11-18T03:08:58Z",
+          "pushed_at": "2026-11-18T04:04:10Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 64.2,
+          "breakdown": {
+            "heat": 98,
+            "community": 34,
+            "activity": 12,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 71,
+            "devops": 41,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Quick start · Migrate from Lemon Squeezy · Connect Stripe · API compatibility · Architecture\n\nLemon Squeezy stops processing transactions on March 31, 2027 . Its official advice is to move to Stripe Managed Payments, but that only collects payments: it does not deliver license keys, files or download links, and your historical orders, keys and files are not migrated. Keypost fills in that layer.\n\nDrop-in compatibility layer The License API, JSON:API and outgoing webhooks match Lemon Squeezy, including error messages and event order. Replace api.lemonsqueezy.com with your own domain and you are done. Stripe fulfillment Verified, idempotent handling of Checkout, renewals, failures, cancellations and refunds. Orders, subscriptions and license keys are created automatically and receipt e-mails go out. Complete data migration Import from the LS API or an offline archive. Dry run, ID-conflict guard, LS-to-Stripe customer mapping, auto-match and a mapping report. Back office Orders (refund, resend receipt, export), customers, subscriptions, license keys, products and files, webhook delivery log, Stripe event replay, API keys, members and an audit log. English and Chinese, light and dark themes. Secure by default Two-factor authentication (TOTP) is mandatory for every member, with \"Sign in with Stripe\" supported. Secrets are stored AES-GCM encrypted; sessions, downloads and magic links are signed and rate limited. Easy to deploy A Go binary plus Next.js, PostgreSQL 18 (SQLite also wo",
+            "features": [
+              "Backend : Go (standard-library net/http + GORM), PostgreSQL 18 (recommended) or SQLite. There is no third-party Stripe SDK; a small built-in",
+              "Frontend : Next.js App Router, Tailwind v4 and shadcn/ui. It proxies same-origin, so the browser only talks to :3000 .",
+              "Keys : in the back office, Settings → Stripe & login , enter the Secret key . A restricted key is recommended, with read and write on Checko",
+              "Webhook : on the Stripe page click \"Create / update webhook endpoint in Stripe\". It creates PUBLIC URL/webhooks/stripe in Stripe and stores ",
+              "Catalog : Stripe → Catalog imports Stripe Products and Prices as products, variants and prices in one click (or link a variant to Stripe by ",
+              "Delivery rules : on a variant, turn on \"Generate license keys\", set the activation limit and validity, upload files and add external links (",
+              "Buy link : use the product's buy now url ( /checkout/buy/{variant slug} ) or POST /v1/checkouts (same parameters as LS: checkout data.email/",
+              "In the back office open Migration , enter your LS API key (read-only is enough), run a dry run first to see the counts and any ID conflicts,"
+            ],
+            "sections": [
+              "Why Keypost",
+              "Features",
+              "Product tour",
+              "Orders and refunds",
+              "License keys and delivery rules",
+              "Subscriptions",
+              "Migration center",
+              "Team and security",
+              "What your customers see",
+              "How it works",
+              "Quick start",
+              "Docker Compose (production shape)",
+              "Local development",
+              "Key settings"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 21500
+          },
+          "guard": {
+            "score": 2,
+            "signals": [
+              "noFork",
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "govijr/fix-storage",
+          "owner": "govijr",
+          "name": "fix-storage",
+          "url": "https://github.com/govijr/fix-storage",
+          "homepage": "",
+          "description": "A CLI to fix your mac's & linux machine's storage problems, just run fix-storage.",
+          "language": "TypeScript",
+          "topics": [
+            "cli",
+            "memory",
+            "pixel",
+            "pixel-art",
+            "storage",
+            "terminal",
+            "typescript"
+          ],
+          "stars": 371,
+          "forks": 22,
+          "open_issues": 13,
+          "starGain": null,
+          "heat": 82.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 84,
+          "ageDays": 15,
+          "created_at": "2026-11-14T16:44:16Z",
+          "pushed_at": "2026-11-28T15:33:18Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 70.3,
+          "breakdown": {
+            "heat": 84,
+            "community": 46,
+            "activity": 64,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 47,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "See what is filling your disk on macOS or Linux, find the culprit, and clear what is safe to clear, from the terminal.\n\ncurl -fsSL https://raw.githubusercontent.com/govijr/fix-storage/main/install.sh sh\n\n\"System Data: 86 GB\" and a full disk warning don't tell you what to do. fix-storage measures your disk the way Finder's Storage panel does, then goes further:",
+            "features": [
+              "Finds the culprit. Under every big folder it prints where the space actually is, following the biggest subfolder down: └ mostly in app/node ",
+              "Labels everything. Each item is tagged junk , unused , system or left as yours, with a one-line reason: rebuilds with npm install · not touc",
+              "Shows when you last used it. Last-opened dates come from Spotlight (on Linux, from file access times), so an app you haven't opened in two y",
+              "Every drive, dual boot included (Linux). Each mounted drive gets its own scan; a Windows partition or another Linux install is shown look on",
+              "Clears safely. Caches and the Trash are cleared for good; everything else goes to the Trash so you can get it back. Nothing is removed witho",
+              "Feels like a terminal tool. One monospace font, keyboard first, mouse optional, with a live dot-matrix disk meter drawn in real pixels.",
+              "macOS (Apple silicon or Intel), or Linux (x86 64 or arm64)",
+              "Node.js 20.11 or newer ( brew install node , or your distribution's nodejs and npm packages)"
+            ],
+            "sections": [
+              "fix-storage",
+              "Why",
+              "Install",
+              "A specific version",
+              "Somewhere else",
+              "From source",
+              "On Linux, if npm install fails with EXDEV (a tmpfs /tmp):",
+              "Usage",
+              "Linux",
+              "Keys",
+              "Linux, drives and dual boot",
+              "How it decides",
+              "Labels",
+              "Culprits"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 11526
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "govijr/terminal-phone",
+          "owner": "govijr",
+          "name": "terminal-phone",
+          "url": "https://github.com/govijr/terminal-phone",
+          "homepage": "",
+          "description": "Your Real iPhone or iOS Simulator in your Terminal.",
+          "language": "Swift",
+          "topics": [
+            "appstore",
+            "cli",
+            "gui",
+            "ios",
+            "phone",
+            "terminal",
+            "tui"
+          ],
+          "stars": 406,
+          "forks": 33,
+          "open_issues": 1,
+          "starGain": null,
+          "heat": 66.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 80,
+          "ageDays": 27,
+          "created_at": "2026-11-03T03:21:47Z",
+          "pushed_at": "2026-11-27T07:40:48Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 64.6,
+          "breakdown": {
+            "heat": 80,
+            "community": 47,
+            "activity": 40,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An interactive iPhone in your terminal, shared with your AI agents.\n\nterminal-phone puts an iOS simulator, or your own paired iPhone, inline in your terminal: sharp images in Ghostty, kitty, Rex, iTerm2, WezTerm, Warp and VS Code, text graphics everywhere else, and a native split beside your shell. You click, type, drag and scroll on it like a real phone. Your coding agent drives the same phone through a JSON CLI or an MCP server, with element references, postcondition checks and safe recovery, so it can build your app, install it, tap through it and verify the result.\n\n- Sharp and fast: a 30 fps stream sized to your pane's real pixels, drawn through terminal shared memory instead of base64 over the pty. - Feels like a phone: an iPhone frame in twelve finishes (Silver, Space Black, Cosmic Orange, Deep Blue, Red and more), a device switcher, zoom, and Home, Lock, Screenshot, Record and Dark mode controls. - Built for agents: observe , act , wait and an MCP server. Agents get accessibility elements in display points, references that reject stale screens, and receipts that never replay uncertain input. - Real iPhones too: through WebDriverAgent over USB or Wi-Fi. They stay view-only until you, the owner, allow control.",
+            "features": [
+              "Sharp and fast: a 30 fps stream sized to your pane's real pixels, drawn through terminal shared memory instead of base64 over the pty.",
+              "Feels like a phone: an iPhone frame in twelve finishes (Silver, Space Black, Cosmic Orange, Deep Blue, Red and more), a device switcher, zoo",
+              "Built for agents: observe , act , wait and an MCP server. Agents get accessibility elements in display points, references that reject stale ",
+              "Real iPhones too: through WebDriverAgent over USB or Wi-Fi. They stay view-only until you, the owner, allow control.",
+              "launch: com.example.app",
+              "tap: \"Sign in\"",
+              "fill: {id: email, text: \"me@example.com\"}",
+              "expect: \"Welcome\""
+            ],
+            "sections": [
+              "terminal-phone",
+              "Install",
+              "Use it",
+              "Terminals and splits",
+              "Build, test and record",
+              "With your AI agent (MCP)",
+              "Real iPhone",
+              "Documentation",
+              "Contributing and security",
+              "License",
+              "Sponsor"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10018
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "clipy-recorder/clipy",
+          "owner": "clipy-recorder",
+          "name": "clipy",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "homepage": "https://clipy.online",
+          "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+          "language": "Rust",
+          "topics": [
+            "agent-readable",
+            "ai-agents",
+            "arec",
+            "claude-code",
+            "codex",
+            "cursor",
+            "local-first",
+            "macos"
+          ],
+          "stars": 1388,
+          "forks": 3938,
+          "open_issues": 495,
+          "starGain": null,
+          "heat": 461.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 7,
+          "created_at": "2026-11-22T16:08:49Z",
+          "pushed_at": "2026-11-29T05:39:55Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 88.1,
+          "breakdown": {
+            "heat": 98,
+            "community": 67,
+            "activity": 85,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The open-source, AI-native screen recorder. Let your AI agents watch any video and see your screen.\n\nHighly recommended: start with the Chrome extension. It is the quickest way to get a feel for Clipy. Record a bug, share the link, and see how your team and your AI agent act on it. Free to start.\n\n/plugin marketplace add clipy-recorder/clipy /plugin install watch@clipy",
+            "features": [
+              "Show, don't type. Record a tab, a window or the whole screen, talk it",
+              "Your agent watches too. Every recording becomes an",
+              "Share in seconds. Clipy uploads while you record, so the link is ready",
+              "Runs on your machine. The desktop app and the CLI in this repository",
+              "Everywhere you record. macOS, Windows, Linux (CLI), Chrome, iPhone and",
+              "Bring any video. Hand your agent a YouTube link, a Loom link or a video",
+              "Download Clipy from clipy.online/download",
+              "Pick a tab, window or screen, and turn the camera and mic on or off."
+            ],
+            "sections": [
+              "Give your AI agent eyes in 30 seconds",
+              "Show Claude your screen",
+              "Codex, Cursor and any other agent",
+              "How it works",
+              "What Clipy is",
+              "Watch: Clipy open source in 90 seconds",
+              "Why Clipy",
+              "Screenshots",
+              "Get Clipy",
+              "Record with the Clipy app",
+              "Try Clipy and help shape it",
+              "Self-hosting",
+              "Deployment options",
+              "Build the desktop app"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18877
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "sol1560/Captae",
+          "owner": "sol1560",
+          "name": "Captae",
+          "url": "https://github.com/sol1560/Captae",
+          "homepage": "",
+          "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+          "language": "Rust",
+          "topics": [
+            "browser-extension",
+            "downloader",
+            "mcp",
+            "media-library",
+            "rust",
+            "tauri",
+            "video-downloader",
+            "yt-dlp"
+          ],
+          "stars": 1207,
+          "forks": 156,
+          "open_issues": 3,
+          "starGain": null,
+          "heat": 413.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 3,
+          "created_at": "2026-11-26T17:28:47Z",
+          "pushed_at": "2026-11-29T13:10:46Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 81.1,
+          "breakdown": {
+            "heat": 97,
+            "community": 58,
+            "activity": 74,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 21,
+            "devops": 14,
+            "ai": 21,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "macOS、Windows、Linux 上的本地媒体下载和管理工具。粘贴一个链接，或者在浏览器里点视频旁边的「下载」，Captae 挑好清晰度、下载、存成好用的文件，放进能搜字幕的素材库； Claude、Cursor 这些 AI 助手也能通过 MCP 让它下载、找素材、转文字。所有文件、素材和登录状态都只在你自己的电脑上。开源，AGPL-3.0 许可。\n\n- 下载 ：YouTube、B 站、X、抖音 / TikTok、Instagram 等网站的视频和音频（网页交给 yt-dlp），M3U8（HLS）流和媒体直链。 下载前能看每一档清晰度多大；播放列表、多视频帖子、B 站分 P 可以挑着下；可以只下视频里的一段（输入框的「+」›「只下一段…」）；正在直播的可以「从现在开始录」，录够了「停止并保存」。 - 要登录的也能下 ：在 Captae 自带的登录窗口里登录一次，或者用浏览器插件带上浏览器里的登录状态（见下面「登录」）。 - 说清楚为什么下不了 ：要登录、要验证、地区限制、被网络拦截、视频已删除、受 DRM 保护……每种都有对应的说法和下一步按钮，不是一句笼统的「失败」。 - 素材库 ：下好的文件自动入库，按标题、标签和字幕里的话搜；转换格式（MP4、WebM、MOV、ProRes、MP3、FLAC……）、精确剪辑、拼接、换音轨、生成和烧录字幕、在访达中显示。 可以用你自己的 AI 模型（DeepSeek、OpenAI、本地的 Ollama……，自己填密钥）按内容分好类、加标签，分好的类能改名、合并，新下载的自动放进去；发过去的只有标题、简介和来源，看不出内容时附上封面和字幕的开头一段（最多 300 字）。 - 语音转文字 ：没有字幕的视频在本机识别成字幕和文字稿（faster-whisper，声音不上传）。 - 发给 AI ：把一个视频整理成文字稿 + 关键画面，放进剪贴板，贴进 AI 对话就能让它理解视频内容。 - 复制了链接也能下 ：复制了视频链接、1 分钟内打开 Captae，它在下载页问一句要不要下（复制的那一刻什么都不弹）；Captae 里也能直接粘贴。 - 浏览器插件 ：网页里的视频旁边出现下载按钮和清晰度菜单，右下角显示进度；工具栏面板列出这一页能下的视频、声音和图片，最近找到的也会出现在 Captae 的侧栏里。 YouTube、X、小红书、B 站、TikTok、抖音、Instagram、Facebook 上，「下载」按钮直接放进网站自己的那一排按钮里（点赞、分享旁边），信息流里每条帖子下的就是这条帖子的视频； 小红书图文和 X 的图片帖能直接下原图；有字幕的视频，菜单里能单独下字幕（SRT）。 - 存网页 ：在网页上点右键「把这个网页存下来」，或者插件面板里「存下 › 存成网页」，整个网页存成一个 .html，图片、字体、样式和视频当时的画面都在文件里，断网也能打开；Captae 开着就放进素材库。 - 复刻整站 ：右键「复刻整站…」，把网页（可以连同链接到的同站网页，最多 30 页）打开时的每个请求原样录下来放进素材库；以后打开时 Captae 在你的电脑上回放，原网站的脚本照样运行，能点能翻页，断网也行。 - 用 AI 复刻成可改的工程 ：电脑上装着 magpie 时，可以让 magpie 里的模型照复刻下来的网页写一份干净的 HTML / CSS 工程，写好以后和原网页截图对照、差得多就再改（最多 3 轮）。用的是 magpie 里的模型额度。 - AI 助手 ：MCP 服务器提供下载、转换、字幕、剪辑、拼接、查素材库",
+            "features": [
+              "下载 ：YouTube、B 站、X、抖音 / TikTok、Instagram 等网站的视频和音频（网页交给 yt-dlp），M3U8（HLS）流和媒体直链。",
+              "要登录的也能下 ：在 Captae 自带的登录窗口里登录一次，或者用浏览器插件带上浏览器里的登录状态（见下面「登录」）。",
+              "说清楚为什么下不了 ：要登录、要验证、地区限制、被网络拦截、视频已删除、受 DRM 保护……每种都有对应的说法和下一步按钮，不是一句笼统的「失败」。",
+              "素材库 ：下好的文件自动入库，按标题、标签和字幕里的话搜；转换格式（MP4、WebM、MOV、ProRes、MP3、FLAC……）、精确剪辑、拼接、换音轨、生成和烧录字幕、在访达中显示。",
+              "语音转文字 ：没有字幕的视频在本机识别成字幕和文字稿（faster-whisper，声音不上传）。",
+              "发给 AI ：把一个视频整理成文字稿 + 关键画面，放进剪贴板，贴进 AI 对话就能让它理解视频内容。",
+              "复制了链接也能下 ：复制了视频链接、1 分钟内打开 Captae，它在下载页问一句要不要下（复制的那一刻什么都不弹）；Captae 里也能直接粘贴。",
+              "浏览器插件 ：网页里的视频旁边出现下载按钮和清晰度菜单，右下角显示进度；工具栏面板列出这一页能下的视频、声音和图片，最近找到的也会出现在 Captae 的侧栏里。"
+            ],
+            "sections": [
+              "Captae",
+              "能做什么",
+              "只下一段",
+              "录直播",
+              "连接 AI 助手",
+              "支持范围",
+              "下载",
+              "安装（macOS，Apple Silicon）",
+              "安装（Windows 10 / 11，x64）",
+              "安装（Linux，x86 64）",
+              "更新",
+              "装浏览器插件",
+              "登录要登录的网站",
+              "开发"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10407
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Koimsurai/Arke",
+          "owner": "Koimsurai",
+          "name": "Arke",
+          "url": "https://github.com/Koimsurai/Arke",
+          "homepage": "",
+          "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "language": "Rust",
+          "topics": [
+            "file-explorer",
+            "file-manager",
+            "gpui",
+            "rust",
+            "windows",
+            "windows-11"
+          ],
+          "stars": 1763,
+          "forks": 83,
+          "open_issues": 173,
+          "starGain": null,
+          "heat": 327.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 21,
+          "created_at": "2026-11-08T17:57:47Z",
+          "pushed_at": "2026-11-29T15:35:46Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 81.4,
+          "breakdown": {
+            "heat": 97,
+            "community": 59,
+            "activity": 75,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "It stays responsive. Listing, sorting, thumbnails, folder sizes, search and file operations all run off the UI thread. An unreachable network share or a folder with 100,000 files doesn't stop you from scrolling, typing or switching tabs.\n\nIt finds anything, instantly. Arke keeps a file name index of your local drives. With the optional background service it reads the NTFS master file table directly, indexing millions of files in seconds, and follows the change journal so the index is current the moment you open it.\n\nFile operations don't keep you waiting. A folder of 20,000 files goes to the Recycle Bin in 0.2 s instead of 47 s in File Explorer, and restores as usual. Copies and moves show their progress, queue up on the same drive, can be paused, and can be undone.",
+            "features": [
+              "Details, icons (any size up to 256 px, Ctrl+mouse wheel) and columns views. In Details, folders",
+              "Each folder remembers its view and sort.",
+              "Tabs you can pin or save as workspaces. Split a tab into two panes with one shared preview,",
+              "The search box sits in the middle of the title bar and searches the active pane. Each pane has",
+              "Drag a tab out to give it a window of its own, or drop files on a tab to copy or move them into",
+              "Favorites at the top of the sidebar and on Home, as tiles and a list: add a folder or a tab from",
+              "One window by default (since 0.7): folders from other apps, Win+E and starting Arke again add a",
+              "With \"New windows open to: Last tabs\", the windows open when you quit Arke (or Windows shuts"
+            ],
+            "sections": [
+              "Why Arke",
+              "Features",
+              "Performance",
+              "Install",
+              "Search syntax",
+              "Keyboard",
+              "Accessibility",
+              "FAQ",
+              "Reporting a problem",
+              "Building from source",
+              "Acknowledgements",
+              "Code signing policy",
+              "Privacy",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 29391
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "biolend83/tubehaus",
+          "owner": "biolend83",
+          "name": "tubehaus",
+          "url": "https://github.com/biolend83/tubehaus",
+          "homepage": "https://github.com/biolend83/tubehaus/releases/latest",
+          "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+          "language": "JavaScript",
+          "topics": [
+            "alternative-frontend",
+            "android",
+            "android-tv",
+            "compose-multiplatform",
+            "degoogle",
+            "docker",
+            "innertube",
+            "invidious"
+          ],
+          "stars": 1020,
+          "forks": 67,
+          "open_issues": 28,
+          "starGain": null,
+          "heat": 129.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 43,
+          "created_at": "2026-10-18T10:02:50Z",
+          "pushed_at": "2026-11-29T15:09:34Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 78.5,
+          "breakdown": {
+            "heat": 92,
+            "community": 55,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 12,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "On the TV, the phone, the PC and the iPad. Run it on your own server, or just install the app.\n\n⬇ Get the app &nbsp;·&nbsp; 🖥️ Run the server &nbsp;·&nbsp; 📖 How it works &nbsp;·&nbsp; ❓ FAQ &nbsp;·&nbsp; 💬 Discord &nbsp;·&nbsp; English · 한국어\n\nIndependent open-source software, not affiliated with YouTube or Google. Please read the disclaimer.",
+            "features": [
+              "YouTube's layout throughout: home, search, channels, playlists, subscriptions, history, library, trending, and YouTube's own topic pages (Mu",
+              "A player on Shaka Player (DASH/HLS): chapters, storyboard seek previews, the \"Most replayed\" wave over the progress bar, speed, sleep timer,",
+              "One library for every device: subscriptions with an RSS-based feed, watch history, resume positions, Watch Later, likes, playlists",
+              "Comments, transcripts, the exact upload time on hover",
+              "Import from Google Takeout, Invidious, NewPipe, FreeTube, OPML or a TubeHaus backup; export to all of them",
+              "Accounts (the easy way): pick \"just me\" or \"family\" on the first start, or turn on \"Sign in with accounts\" in Settings → Server settings. Si",
+              "Built-in password: TUBEHAUS AUTH=basic , TUBEHAUS USER and TUBEHAUS PASSWORD HASH in .env (hash from docker compose run --rm caddy caddy has",
+              "An account for each person: TUBEHAUS AUTH=accounts gives a sign-in page and a library per person"
+            ],
+            "sections": [
+              "TubeHaus",
+              "YouTube as you know it, without Google looking over your sho",
+              "At a glance",
+              "🎬 It is the YouTube layout",
+              "🔒 Nothing for Google",
+              "🏠 One library for the house",
+              "🛡️ Keeps playing when YouTube pushes back",
+              "Pick your TubeHaus",
+              "Get the app",
+              "Fast, with its own YouTube engine",
+              "Why TubeHaus",
+              "How it compares",
+              "Quick start (Docker)",
+              "plain HTTP on a LAN, at http://192.168.1.10:8080"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 123331
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "github/spec-kit",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 2
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-11-07",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "simplexai-labs/linger",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "Fission-AI/OpenSpec",
+      "category": "ai",
+      "lastPushed": "2026-11-06",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "FlashML-org/FreeVideo",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "KKKKhazix/AIHOT",
+      "category": "ai",
+      "lastPushed": "2026-11-10",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

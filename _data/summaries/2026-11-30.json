@@ -1,0 +1,82 @@
+{
+  "sous-labs/songe": {
+    "summary_zh": "本地模型的自蒸馏训练引擎：以 OpenAI 兼容代理的形式挂在你的 agent 与本地模型服务之间，记录对话；在 agent 空闲、内存富余时，用你自己的对话微调一份 LoRA 适配器，再拿真实对话做对照，只有赢过当前版本才上线。Python、Apache-2.0、1,116 星、10 天、37 个未结 issue。",
+    "highlight_zh": "值得看的是「判据在本地」：新版本必须先在同一批真实对话上通过对照才启用，跑输就退回原模型。vLLM、llama.cpp、mlx-lm 直接加载适配器，LM Studio 与 Ollama 则换取合并后的整份权重——代价是后者要占额外磁盘。"
+  },
+  "NB-Corp/gpt-with-taste": {
+    "summary_zh": "面向 12 种编码工具的常驻提示词与事件钩子：用一份英文配方设定判断与执行优先级，再在支持钩子的工具上挂短提醒，目标是让 GPT-6.2 少说套话、去掉防御性免责尾句，同时保持代码准确率。JavaScript、MIT、906 星、48 天、零未结 issue。",
+    "highlight_zh": "它不做能力增强，只做表达与取舍的校准：一份前缀稳定的常驻指令加若干按事件触发的短提醒，体积控制在数百 token 内，避免每次都重写一遍系统提示。适配层按工具分别生成配置，Cursor、Codex、Claude Code 各有自己的落点。"
+  },
+  "apache/seatunnel": {
+    "summary_zh": "Apache 旗下的分布式数据集成引擎：批流一体，支持 CDC 与全量同步，160 多个连接器，覆盖结构化数据、文本、图像与二进制文件；可跑在自研 Zeta 引擎、Flink 或 Spark 上，靠分布式快照保证一致性。Java、Apache-2.0、9,842 星、九年多、1,187 个未结 issue。",
+    "highlight_zh": "这一期它出现在 AI 方向，是因为连接器里已包含向量库与嵌入相关目标——数据侧的「喂料」环节正在和大模型侧接上。选型时要先看目标端是否在支持列表内，再评估引擎：Zeta 省一套调度，Flink 与 Spark 则复用既有集群。"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "summary_zh": "把「写完即算完」改成「可验证才算完」的技能包：按小块推进，每块先回答六个问题（此刻最关键的一处、不能破坏的约束、复核意见等），再由第二模型复核；结论分为穷尽、有界、抽样三档，只有穷尽才当作证明。JavaScript、MIT、2,336 星、7 天、1 个未结 issue。",
+    "highlight_zh": "它最实用的部分是那三档标签：把「搜到边界没找到反例」和「真的证明了」分开写，避免把随机测试当结论。技能同时提供 Claude Code、Codex、Cursor、Grok 的插件清单与一套评测用例，二十种语言的说明也一并带上。"
+  },
+  "xikhar/papercraft": {
+    "summary_zh": "把「纸艺立体书」这一种视觉风格固化成 agent 技能：模型按结构类型拼装零件——插接十字、层叠平面、折叠盒体、穹顶、印刷水面，再套上倾斜移轴镜头与柔和阴影，产出可交互场景、网页或 20 秒动画。JavaScript、MIT、1,764 星、9 天、2 个未结 issue。",
+    "highlight_zh": "真正起作用的是那套数字：卡纸厚度的暗边、受光侧的浅高光、按环境着色的阴影、铰链的运动曲线，都是一次次实做之后固定下来的参数，而不是让模型每次重新猜。仓库里还带一个「测量—批评」循环，让模型先量再改。"
+  },
+  "tianma-if/edgeever": {
+    "summary_zh": "自托管的笔记与知识库：保留三栏式（目录—列表—编辑器）的高效结构，提供全平台客户端、网页剪藏、表格/思维导图/图表/海报等富文本，并内置 MCP 供 agent 调用。可部署在 Cloudflare 或自有 Docker，AGPL-3.0、TypeScript、3,805 星、157 天、82 个未结 issue。",
+    "highlight_zh": "它的定位很明确：拿 Obsidian 的开放数据、Evernote 的同步体验、Joplin 的开源许可各取一段，把「同步要订阅、核心要闭源」这个取舍拆掉。代价是自托管要自己管存储与备份，官方也把迁移路径写成了独立章节。"
+  },
+  "wshobson/agents": {
+    "summary_zh": "跨工具复用的 agent 组件库：插件、agent、技能与命令只写一次 Markdown（按 Claude Code 插件格式），再由适配器生成 Codex、Cursor、Copilot、OpenCode 等各端能读的格式，CI 负责重新生成、校验并跑通各端 CLI。Python、MIT、4.3 万星、493 天、13 个未结 issue。",
+    "highlight_zh": "值得看的是工程化程度：能力矩阵列出每端支持什么，架构文档说明生成链路，评测目录给出评分。需要留意的是仓库顶部标注了维护者的付费产品「Verified」，属商业与开源并行的结构，选型时要把免费部分与付费部分分开看。"
+  },
+  "JDhruv14/line-art-animation": {
+    "summary_zh": "线稿动画的 agent 插件与 TypeScript 库：人物、场景全部用 SVG 实时绘制，放大不失真、能响应指针，自带昼夜循环；可把一段参考视频转成循环动画，或直接渲染 30 秒 1080p 视频。TypeScript、MIT、1,436 星、20 天、4 个未结 issue。",
+    "highlight_zh": "它把「风格」拆成可传参的东西：线条粗细、纸张底色、人物步态、日夜色板都能调，所以同一个库能出烘焙店清晨，也能出港口夜景。技能与 MCP 服务不依赖 npm install 即可跑，Cursor 需要走自己的 MCP 路径变量。"
+  },
+  "aidenleads/css-animation-snippets": {
+    "summary_zh": "面向企业站点的 CSS 动画片段集：25 种以上的入场、滚动显现、悬停、加载与文字效果，一份 CSS 文件加一个 2 KB 可选脚本，不依赖框架与构建；换几个 CSS 变量即可整体改风格，默认遵循系统的「减少动态效果」设置。CSS、MIT、215 星、42 天。",
+    "highlight_zh": "它的价值在于「能直接贴进任何站点」：WordPress、Shopify、Webflow、Squarespace 的代码块都能用，不引入运行时。无障碍不是附加项——键盘焦点与减弱动效都写进了默认行为，这对面向客户的门户站是硬需求。"
+  },
+  "hackclub/orchard": {
+    "summary_zh": "自托管的部署平台：连上 GitHub、GitLab 或 Gitea 的仓库，它负责构建、签发 HTTPS 并运行，附带可从 S3 兼容存储做时间点恢复的 Postgres、日志、指标与回滚；一条命令能把单台 Linux 服务器变成 k3s 集群。TypeScript、AGPL-3.0、163 星、13 天、19 个未结 issue。",
+    "highlight_zh": "它把「你不需要懂 Kubernetes」做成了产品承诺：家用、侧项目、小团队用一条命令，生产环境再上 Helm 多节点。Hack Club 自己就跑在六台 Talos 节点上，这条自证比任何基准测试都有说服力。MCP 入口让 agent 也能发起部署。"
+  },
+  "changexbc/workbuddy-switch": {
+    "summary_zh": "WorkBuddy 与 CodeBuddy 全家桶的账号切换器（Tauri 桌面应用）：覆盖 IDE、CLI 与 VS Code 插件，国内版与国际版通用，附带积分到期提醒、积分与 Token 统计，以及 agent 状态悬浮窗。Rust、MIT、1,994 星、106 天、67 个未结 issue。",
+    "highlight_zh": "会话迁移是它区别于普通切换器的部分：把当前账号的会话以新 id 复制给目标账号，源账号数据不动，并建立跨账号关联以增量同步。这类工具处理的都是登录态，选型时要看它是否把凭据留在本机、是否提供导出备份。"
+  },
+  "runzhliu/deepseek-harness-docker": {
+    "summary_zh": "DeepSeek Harness 的社区容器化封装：把官方 npm 发行物打成非 root 的 Node 24 镜像，默认带 Web UI 与 noVNC 可视化桌面，提供 Compose、Rootless Podman 与 Helm 三种部署方式，不修改上游源码。JavaScript、MIT、199 星、108 天、8 个未结 issue。",
+    "highlight_zh": "它把「为什么容器化不只是 npx」讲清楚了：环境可复现、实例可按任务起停、数据边界固定在挂载卷上，Kubernetes 侧因此用 StatefulSet 而非 Deployment。适配方式是复用官方的插件组合层覆盖监听地址，而不是拉一个分叉。"
+  },
+  "LeoAlecksey/opsdeck": {
+    "summary_zh": "把运维常用面板收进一个窗口的桌面应用：带本地 AI 的终端、Kubernetes、SSH、数据库、含 git 的编辑器、告警、笔记与 KeePass 密码库，Linux / Windows / macOS 三端。TypeScript、MIT、225 星、63 天、4 个未结 issue。",
+    "highlight_zh": "这类「全家桶」的成败在边界：它把各模块做成可开关的分区，默认只加载你打开的那几个，而不是一次性拉起全部连接。内置本地模型而非强制云端，对不便把集群信息外发的环境更合适。文档以俄语为主，英文说明偏薄。"
+  },
+  "GanymedeNil/Keypost": {
+    "summary_zh": "自托管的授权码与文件交付服务，跑在 Stripe 上：License API、JSON:API 与出站 webhook 与 Lemon Squeezy 保持一致，替换域名即可迁移，并提供订单、订阅、授权码与文件的导入向导。Go + Next.js、MIT、185 星、12 天。",
+    "highlight_zh": "它押的是一个确定的时间点：Lemon Squeezy 将于 2027 年 3 月 31 日停止处理交易，而官方建议的迁移路径只解决收款、不解决授权码与下载交付，历史订单也不会跟着走。兼容层因此成了卖点——错误码与事件顺序都要对齐才算数。"
+  },
+  "govijr/fix-storage": {
+    "summary_zh": "macOS 与 Linux 的磁盘占用排查 CLI：像「储存空间」面板那样统计，但会继续往下钻到具体子目录，给每一项打上垃圾、闲置、系统或自有的标签并附一句理由，再用最后打开时间判断该不该清。TypeScript、MIT、371 星、15 天、13 个未结 issue。",
+    "highlight_zh": "它把「敢不敢删」做成了可见的判断依据：重建缓存、装完就没用的安装包、三周前的录屏各有说法，只有缓存与废纸篓是直接清，其余先进废纸篓可回退。双系统机器上还能只读查看另一个分区，避免误删。"
+  },
+  "govijr/terminal-phone": {
+    "summary_zh": "把 iPhone 或 iOS 模拟器搬进终端的工具：30 fps 画面按终端窗格真实像素走共享内存渲染，可点击、输入、拖拽；agent 通过 JSON CLI 或 MCP 驱动同一台设备，带元素引用、后置条件校验与过期引用拒绝。Swift、MIT、406 星、27 天、1 个未结 issue。",
+    "highlight_zh": "关键设计是「引用会失效」：agent 拿到的是带版本的元素引用，界面一变旧引用即被拒，避免照着过期坐标乱点。真机走 WebDriverAgent，USB 或 Wi-Fi 都行，画面只读；模拟器才可以真正操作。"
+  },
+  "clipy-recorder/clipy": {
+    "summary_zh": "面向 agent 的录屏工具：录屏时可同时口述，录制结果转成 agent 可读的格式，人看视频、agent 读结构化描述；边录边传，链接很快可用；提供 macOS/Windows/Linux 客户端、Chrome 扩展与插件市场入口。Rust、Apache-2.0、1,388 星、7 天、495 个未结 issue。",
+    "highlight_zh": "它解决的是「怎么把屏幕上的事讲给模型听」：画面帧、操作与语音被组织成同一份记录，agent 不必逐帧猜。仓库的 fork 数高于星标，属从上游仓迁入组织账号时继承的网络规模，不是本期新增的二次开发量。"
+  },
+  "sol1560/Captae": {
+    "summary_zh": "本地媒体下载与管理工具：粘贴链接或点浏览器插件按钮即可下载 YouTube、B 站、X、抖音等站点的音视频与 HLS 流，支持只下一段、录制直播；下载后自动入库，可按字幕内容检索、转码、剪辑、生成字幕。Rust + Tauri、AGPL-3.0、1,207 星、3 天。",
+    "highlight_zh": "它的取舍是「全在本机」：转写用 faster-whisper，声音不上传；交给模型的只有标题、简介与来源，必要时附封面与字幕开头。失败原因也分类说明——要登录、有地区限制、受 DRM 保护，各有对应的下一步，而不是一句「下载失败」。"
+  },
+  "Koimsurai/Arke": {
+    "summary_zh": "Windows 文件管理器，Rust + GPUI 重写：列目录、排序、缩略图、算文件夹大小、搜索与文件操作全部在 UI 线程之外，网络盘掉线或十万文件的目录都不会卡住滚动；可选后台服务直读 NTFS 主文件表并跟随变更日志建索引。AGPL-3.0、1,763 星、21 天、173 个未结 issue。",
+    "highlight_zh": "性能数字给得很具体：两万个文件进回收站 0.2 秒，资源管理器要约 47 秒；同盘复制与移动会排队、可暂停、可撤销。代价是 Windows 专属，且直读主文件表需要提权安装后台服务，权限边界要自己评估。"
+  },
+  "biolend83/tubehaus": {
+    "summary_zh": "私有 YouTube 客户端：一套 docker compose 起自托管网页版，另有 Android、Android TV、Windows、macOS、Linux 与 iPad/iPhone 原生端；保留原站的布局与播放器能力，订阅、历史、稍后再看在各设备间共用。JavaScript、AGPL-3.0、1,020 星、43 天、28 个未结 issue。",
+    "highlight_zh": "它把「不用 Google 账号」做得比较彻底：库靠 RSS 订阅与本地记录维持，可从 Takeout 导入；播放器基于 Shaka，章节、故事板预览、重播热度曲线都在。项目声明与 YouTube、Google 无关联，并附免责说明。"
+  }
+}

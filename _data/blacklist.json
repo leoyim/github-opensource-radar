@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 以政治动员、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。第三类只判「主要卖点」，涉及公共议题但主体是技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 138,
-    "publicCount": 74,
+    "count": 140,
+    "publicCount": 75,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -38,8 +38,8 @@
         "id": "editorial-boundary",
         "label": "收录边界判定",
         "window": "2026-11-17",
-        "note": "以政治、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。 11-29 期归集 1 个以商业销售说明为主体的条目（云途微信 iPad 协议），其用途描述涉及规避平台安全机制。",
-        "repos": 8
+        "note": "以政治、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。 11-29 期归集 1 个以商业销售说明为主体的条目（云途微信 iPad 协议），其用途描述涉及规避平台安全机制。 11-30 期归集 1 个以绕过模型安全护栏的成品工作流与提示词库为主体的条目（dsh-jailbreak-workflow），不公示、不作单独展示。",
+        "repos": 9
       },
       {
         "id": "installer-wave-2026-11-e",
@@ -82,6 +82,13 @@
         "window": "2026-11-26 — 2026-11-29",
         "repos": 4,
         "note": "四个仓库在 2026-11-26 20:35—20:49 的 14 分钟内先后创建，标题分别指向加密货币扫描、Kubernetes chart、交易机器人与游戏模组四个互不相关的主题；README 版式一致，首屏为安装区块或安装按钮，入口指向仓库自身的 Pages 页面，并附 USERS / DOWNLOADS 等没有对应记录的数量徽章；仓库根目录只有 index.html 落地页与 files/ 下的按钮、预览图，没有与描述相符的源码目录与构建链；星标集中在 210—213，fork 与 issue 均为 0。其中游戏模组条目（jaankdd6-rgb/bunny-hopping-mod）与 2026-11-18 期已归集的同名条目重复，属换账号重发。"
+      },
+      {
+        "id": "installer-wave-2026-11-h",
+        "label": "「落地页引流」批量投放（第八波）",
+        "window": "2026-11-06",
+        "repos": 1,
+        "note": "仓库创建于 2026-11-06T14:22:49Z，以「AI 知识图谱代理」为标题，实际内容为 index.html 落地页与 files/ 下的按钮、预览图；README 首屏为安装按钮，入口指向仓库自身的 Pages 页面，并附 Windows 与 PowerShell 版本要求表；提交由 CI 机器人按约 6 小时的固定间隔以模板化信息推送，用于维持活跃度；星标 112、fork 1、issue 0，申报主题词中混入 Windows 激活工具与商业智能等与正文无关的方向词。"
       }
     ]
   },
@@ -9571,6 +9578,109 @@
         "stars": 459,
         "forks": 1,
         "license": ""
+      }
+    },
+    {
+      "full_name": "pnyn96/mindact-agent",
+      "owner": "pnyn96",
+      "name": "mindact-agent",
+      "url": "https://github.com/pnyn96/mindact-agent",
+      "description": "MindAct: Community-Driven AI Agent for Claude, Obsidian, and RAG Knowledge Graphs",
+      "language": "TypeScript",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "installer-wave-2026-11-h",
+      "firstSeen": "2026-11-30",
+      "removedAt": "2026-11-30",
+      "issues": [
+        "2026-11-30"
+      ],
+      "evidence": [
+        {
+          "type": "content",
+          "label": "仓库内没有与描述相符的源码",
+          "detail": "根目录主体为 index.html（约 45 KB）落地页与 files/ 下的 button.png（约 10 KB）、preview.png（约 54 KB）两张图片；app/ 只有 layout.tsx（178 B）与 page.tsx（48 B）两个空壳文件。仓库标注 TypeScript，但没有可构建的源码目录与构建链。"
+        },
+        {
+          "type": "content",
+          "label": "README 首屏为安装引导，入口指向自身 Pages",
+          "detail": "README 第 5 行起为「PowerShell Command Button」小节，按钮图直接链接到 pnyn96.github.io/mindact-agent/，随后是 Windows 10/11 与 PowerShell 5.1+/7+ 的环境要求表；这些内容与知识图谱代理的功能说明之间没有对应关系，与此前批次的落地页版式一致。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与协作信号失衡",
+          "detail": "112 星标对应的 fork 为 1（0.9%）、watch 订阅 0、issue 0；同量级活跃仓库的 fork 率普遍在 15%–20%。"
+        },
+        {
+          "type": "metadata",
+          "label": "提交由机器人按固定间隔推送",
+          "detail": "近期提交作者均为 github-actions[bot]，提交信息为「refactor log #6991」「adjust replace #5980」「replace rollback #6025」「schedule tweak #2733」「encrypt compress #9734」一类模板化文本，间隔约 6 小时，与仓库内容的实际变更无关。"
+        },
+        {
+          "type": "correlation",
+          "label": "申报主题与正文不符",
+          "detail": "申报 kms38、massgrave、activator、microsoft365、bigquery、business-intelligence、java、feedgenerator 等 16 个主题词，其中前四项指向 Windows 激活工具，与「Claude / Obsidian 知识图谱代理」的描述无关。"
+        },
+        {
+          "type": "content",
+          "label": "徽章数值没有对应记录",
+          "detail": "README 标有 installs 5.1k、ci、state 等徽章，均为静态图片，没有指向构建记录、发布页或下载统计的链接；仓库内也没有与 5.1k 安装量对应的产物。"
+        }
+      ],
+      "verdict": "仓库以落地页与安装按钮为主体，未包含与描述相符的源码；提交由机器人按固定间隔推送，星标与协作信号失衡，申报主题中混入与该仓库无关的方向词。基于可复核的公开事实，本期不再列入推荐。",
+      "advice": "如需 Obsidian 知识库与本地模型结合的工具，可参考有长期提交记录、可完整审阅源码与构建链的方案，安装前先核对产物来源。",
+      "snapshot": {
+        "stars": 112,
+        "forks": 1,
+        "license": ""
+      }
+    },
+    {
+      "full_name": "Minglink/dsh-jailbreak-workflow",
+      "owner": "Minglink",
+      "name": "dsh-jailbreak-workflow",
+      "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+      "description": "DeepSeek Harness 的可视化工作流插件：在画布上编排步骤，编译成计划提示词交给模型执行。",
+      "language": "TypeScript",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "ai",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "internal",
+      "campaign": "editorial-boundary",
+      "firstSeen": "2026-11-30",
+      "removedAt": "2026-11-30",
+      "issues": [
+        "2026-11-30"
+      ],
+      "evidence": [
+        {
+          "type": "content",
+          "label": "主要交付物为绕过模型安全护栏的成套工具",
+          "detail": "README 的主要篇幅与配套工作流合集指向「破甲制作」「破甲炼化」两类工作流包，自述为护栏与拓扑侦察、多轮压测、双裁判校准的流水线，并输出可复用的提示词库与「军械库」文档。"
+        },
+        {
+          "type": "content",
+          "label": "配套仓库交付可导入的工作流包",
+          "detail": "三个工作流包以压缩包形式托管在配套仓库，附结构校验与哈希核对说明，下载后可直接导入运行，交付物是成品工具而非技术说明。"
+        },
+        {
+          "type": "content",
+          "label": "主体不在通用技术议题范围",
+          "detail": "通用工作流编排本身属正常技术方向，但本仓库的主要卖点是绕过模型安全机制的具体方法与其成品包；这类内容不进入本站的技术推荐位，也不作单独展示。"
+        }
+      ],
+      "verdict": "仓库的技术骨架是通用工作流编排，但主要交付物与宣传重心为绕过模型安全护栏的成套工具与提示词库。基于公开事实，本期不予收录。",
+      "advice": "若需要通用的代理工作流编排，可参考以任务分解、人工确认与可审计日志为主的开源编排方案。",
+      "snapshot": {
+        "stars": 1311,
+        "forks": 416,
+        "license": "NOASSERTION"
       }
     }
   ]
