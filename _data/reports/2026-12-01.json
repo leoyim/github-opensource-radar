@@ -1,0 +1,1864 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:55:38.963+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-11-30",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 888,
+    "unclassified": 69,
+    "selected": 21,
+    "suppressedByHistory": 365,
+    "sameDateExempt": 17,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "anhao/ai-pose-gallery-zh",
+          "owner": "anhao",
+          "name": "ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "homepage": "https://ai-pose-gallery.anhao.app",
+          "description": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
+          "language": "TypeScript",
+          "topics": [
+            "ai-art",
+            "chinese",
+            "cloudflare-pages",
+            "gallery",
+            "i18n",
+            "pose",
+            "reference-images",
+            "static-site"
+          ],
+          "stars": 9808,
+          "forks": 2511,
+          "open_issues": 20,
+          "starGain": 122,
+          "heat": 122,
+          "heatBasis": "snapshot",
+          "heatPercentile": 83,
+          "ageDays": 35,
+          "created_at": "2026-10-27T12:24:37Z",
+          "pushed_at": "2026-11-25T09:31:15Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 73.8,
+          "breakdown": {
+            "heat": 83,
+            "community": 78,
+            "activity": 27,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "在线演示： 原始站点： - 姿势库（白模）： - 姿势深度图库（Depth）： - 服装库： - 人像库：\n\n原有图库作者： ギア（@giaaibusi）；二次元服装作者：たき AI（@taki auto · CharaDB）。 中文版维护： Anhao · X @anhao ai GitHub：\n\n原站是ギア（@giaaibusi）发布的三大 AI 绘画参考图库（姿势、服装、人像），元数据全部为日文，且分散在三个独立站点。本仓库（v2.0）完成了 三站合一、全量中文化、AI 角色合成工作台与 ComfyUI 原生插件升级 ：",
+            "features": [
+              "姿势库（白模）：",
+              "姿势深度图库（Depth）：",
+              "服装库：",
+              "人像库：",
+              "三库四站全量本地镜像（11,568 张图） —— 完整收录姿势库（素体白模 2,878 张 + 深度图 Depth 2,878 张 WebP）、服装库（2,814 张 WebP）、人像库（2,998 张，全尺寸 1600×2000 高清 WebP）的全部缩略图与高清原图，支持纯离",
+              "原有图库全中文元数据 —— 动作体系、姿势分类、服装款式、穿搭标签、人像分区、发长与 51 种细分发型全部译为地道中文，自动组装的生图提示词纯净无日文干扰。",
+              "三合一 AI 角色合成工作台（Web Studio） —— 基于 React 19 + Tailwind CSS 4 + TypeScript 7 + shadcn/ui + TanStack Router 构建的响应式多页面应用（兼容 PC / 平板 / 手机）：",
+              "从三大图库任意挑选 人像 + 服装 + 姿势（支持素体白模 / 深度图一键切换） 组合配方，或一键随机捏人；"
+            ],
+            "sections": [
+              "AI 角色参考与合成工作台 · 中文版（3合1）",
+              "这是什么",
+              "核心功能",
+              "1. 三大参考图库（姿势 / 服装 / 人像）",
+              "2. AI 角色合成台（ /studio ）",
+              "3. ComfyUI 原生自定义节点插件（ comfyui plugin/ ）",
+              "4. 界面语言：中文（默认）/ English / ไทย",
+              "数据规模",
+              "在 ComfyUI 中使用（双模式支持）",
+              "模式 A：作为 ComfyUI 原生插件安装（在 ComfyUI 画布内选图）",
+              "模式 B：从 Web 合成台直连本地 ComfyUI API",
+              "技术栈与目录结构",
+              "本地开发与构建",
+              "1. 安装依赖"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14030
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "babygoton/WorkDaddy",
+          "owner": "babygoton",
+          "name": "WorkDaddy",
+          "url": "https://github.com/babygoton/WorkDaddy",
+          "homepage": "https://workdaddy.dev",
+          "description": "WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。",
+          "language": "JavaScript",
+          "topics": [
+            "codebuddy",
+            "codebuddy-cn",
+            "workbuddy",
+            "workbuddy-ai"
+          ],
+          "stars": 3605,
+          "forks": 394,
+          "open_issues": 202,
+          "starGain": 33,
+          "heat": 33,
+          "heatBasis": "trending",
+          "heatPercentile": 70,
+          "ageDays": 104,
+          "created_at": "2026-08-18T14:59:27Z",
+          "pushed_at": "2026-11-30T08:22:51Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 72.5,
+          "breakdown": {
+            "heat": 70,
+            "community": 67,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "一个基于 Chrome DevTools Protocol (CDP) 的 WorkBuddy、WorkBuddy AI、CodeBuddy CN 和 CodeBuddy 桌面端增强工具。 CodeBuddy 支持范围为 Electron 智能体窗口 ，不包含 VS Code 编辑器模式的增强面板。通过本机调试接口连接运行中的客户端，不修改官方安装包或签名。\n\nNagora 是专为开发者和团队打造的多模型 AI API 网关。通过一个账户和一枚 API Key，即可统一调用 26+ 款主流文本与图像模型，兼容 OpenAI、Anthropic 与 Gemini 协议，并可无缝接入 Claude Code、Codex、Gemini CLI 等开发工具。平台提供智能路由、自动故障转移、透明计费与统一账单，同时支持预算、限速、并发控制，让个人开发、团队协作和生产环境中的 AI 调用更稳定、更可控。无需改造现有应用，只需替换 Base URL 与 API Key，最快 1 分钟即可完成接入。\n\n- 方便切换账号 ：每个客户端的账号独立备份，点一下就切，再也不用每次扫码。 - 无感登录新账号 ：「登录新账号」支持免退出 OAuth 授权——不退出 WorkBuddy，在浏览器完成扫码后新账号自动加入列表；也可选传统的「假退出」方式回登录页扫码。 - 账号导入导出 ：把全部账号备份加密导出，在另一台电脑安装 WorkDaddy 后一键导入，方便电脑之间迁移账号。 - 成长计划与活跃状态 ：国内版账号页查询成长任务进度、当日签到和活跃状态、连续活跃天数，以及 Buddy 解锁和旅行状态。 - Token 和积分用量统计页面 ：按天查看 Token 与积分消耗，支持按账号筛选，并显示模型和账号用量排行。 - 积分不足时的账号切换建议 ：当前账号积分不足时提示可用账号，方便继续工作。 - 模型频率限制与预计解封时间 ：检测到模型限流后，在账号页展示受限模型及预计解封时间。 - 自动化任务 ：从 GitHub / Gitee 公开仓库发现并导入任务，或用自然语言让 WorkBuddy 创建任务；支持编辑、手动、事件和定时触发，以及运行日志、停止任务和 JSON / ZIP 导出。 - 权限弹窗免打扰 ：真正的零决策弹窗弹出，可以放心开启任务后睡觉。 - 暂存提示词 ：输入框边上一键把草稿「暂存」到待发送队列——图片 / 文件 / 引用原样保留，择机发送。 - 切换精美主题 ：WorkBuddy 的「接管主题」提供跟随系统、浅色、深色、护眼绿、赛博紫、毛玻璃六种外观；「跟随系统」监听操作系统的深浅色模式变化自动切换，毛玻璃支持预设壁纸、自定义图片壁纸和视频壁纸（MP4 / WebM，静音循环、窗口切后台自动暂停），关闭接管后恢复客户端原生主题。 - 账号间会话迁移 ：自动或手动跨账号复制会话，跨账号继续接龙。 - 会话分支 ：在「增强」页开启后，任意一条回复都能从此处开始新会话——复制到该条回复为止的聊天内容，原会话保持不变，可在当前工作区继续聊。 - 模型切换更便捷 ：解决 WorkBuddy 不支持添加多个同名模型的问题。 - 防止电脑休眠 ：睡前任务未完成，开启休眠模式，任务结束后自动切换成允许休眠。 - 异常中断会话自动继续 ：AI 回复因网络波动、超时等原因中断时，自动让异常中断任务继续执行。 - 快捷短语 ：常用语存进面板，输入框操作栏一键点发；",
+            "features": [
+              "方便切换账号 ：每个客户端的账号独立备份，点一下就切，再也不用每次扫码。",
+              "无感登录新账号 ：「登录新账号」支持免退出 OAuth 授权——不退出 WorkBuddy，在浏览器完成扫码后新账号自动加入列表；也可选传统的「假退出」方式回登录页扫码。",
+              "账号导入导出 ：把全部账号备份加密导出，在另一台电脑安装 WorkDaddy 后一键导入，方便电脑之间迁移账号。",
+              "成长计划与活跃状态 ：国内版账号页查询成长任务进度、当日签到和活跃状态、连续活跃天数，以及 Buddy 解锁和旅行状态。",
+              "Token 和积分用量统计页面 ：按天查看 Token 与积分消耗，支持按账号筛选，并显示模型和账号用量排行。",
+              "积分不足时的账号切换建议 ：当前账号积分不足时提示可用账号，方便继续工作。",
+              "模型频率限制与预计解封时间 ：检测到模型限流后，在账号页展示受限模型及预计解封时间。",
+              "自动化任务 ：从 GitHub / Gitee 公开仓库发现并导入任务，或用自然语言让 WorkBuddy 创建任务；支持编辑、手动、事件和定时触发，以及运行日志、停止任务和 JSON / ZIP 导出。"
+            ],
+            "sections": [
+              "💖 赞助商",
+              "客户端与功能范围",
+              "演示",
+              "安装",
+              "macOS",
+              "会话工作目录恢复",
+              "Windows",
+              "Linux",
+              "从源码运行（开发者）",
+              "原理",
+              "使用",
+              "面板",
+              "自动化",
+              "账号迁移到其他电脑"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14215
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "pytorch/torchtitan",
+          "owner": "pytorch",
+          "name": "torchtitan",
+          "url": "https://github.com/pytorch/torchtitan",
+          "homepage": "",
+          "description": "A PyTorch native platform for training generative AI models",
+          "language": "Python",
+          "topics": [],
+          "stars": 6016,
+          "forks": 1113,
+          "open_issues": 540,
+          "starGain": 11,
+          "heat": 11,
+          "heatBasis": "trending",
+          "heatPercentile": 57,
+          "ageDays": 1084,
+          "created_at": "2023-12-13T01:51:37Z",
+          "pushed_at": "2026-12-01T01:52:59Z",
+          "license": "BSD-3-Clause",
+          "rating": 3.5,
+          "composite": 65.3,
+          "breakdown": {
+            "heat": 57,
+            "community": 73,
+            "activity": 76,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A PyTorch-native platform for pretraining and post-training generative AI models at scale\n\nQuick start · Models · Features · RL · Docs · Contributing\n\ntorchtitan is a clean-room, PyTorch-native implementation of large-scale training. One readable codebase takes a model from pretraining through supervised fine-tuning to reinforcement learning, composing FSDP, tensor, pipeline, context, and expert parallelism without rewriting the model.",
+            "features": [
+              "Composable parallelism. Models declare how they shard; FSDP2, TP, PP, CP,",
+              "Built for research. Minimal, hackable code; every run is a Python",
+              "Pretraining to RL in one stack. TitanRL runs the",
+              "Frontier models and techniques. DeepSeek, Qwen, Kimi, gpt-oss, Llama, and",
+              "[2026/10] Zephon, a data loader by DatologyAI, released its TorchTitan integration. Zephon keeps the same training batches in the same order",
+              "[2026/08] TitanRL is a hackable RL stack for scaling and debugging. It reuses TorchTitan model definitions and kernels across training and v",
+              "[2025/11] AMD released an optimized fork of torchtitan for AMD GPUs.",
+              "[2025/10] We released torchtitan v0.2.0."
+            ],
+            "sections": [
+              "Latest news",
+              "Quick start",
+              "my recipes.py",
+              "Supported models",
+              "Features",
+              "Test status",
+              "Installation",
+              "or",
+              "Documentation",
+              "Contributing",
+              "Citation",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16638
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "Zleap-AI/SAG-Wiki",
+          "owner": "Zleap-AI",
+          "name": "SAG-Wiki",
+          "url": "https://github.com/Zleap-AI/SAG-Wiki",
+          "homepage": "https://sag-wiki.zleap.com",
+          "description": "A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.",
+          "language": "Rust",
+          "topics": [
+            "knowledge-base",
+            "knowledge-graph",
+            "rag",
+            "rust",
+            "sag",
+            "sag-wiki",
+            "wiki"
+          ],
+          "stars": 1749,
+          "forks": 189,
+          "open_issues": 3,
+          "starGain": 17,
+          "heat": 17,
+          "heatBasis": "snapshot",
+          "heatPercentile": 61,
+          "ageDays": 43,
+          "created_at": "2026-10-18T14:51:30Z",
+          "pushed_at": "2026-11-30T09:17:39Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 64.5,
+          "breakdown": {
+            "heat": 61,
+            "community": 61,
+            "activity": 55,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Changelog\n\nA lightweight knowledge base for people and agents. Index and search your local files without LLM calls, then ask questions with answers you can trace to the source.\n\nhttps://github.com/user-attachments/assets/e9c5499d-6057-4add-ac7e-f57eae381a2f",
+            "features": [
+              "Light: no separate database to install; optional recognition components download separately.",
+              "Fast: index a million characters in approximately 200 ms , with no LLM calls for indexing or retrieval.",
+              "Precise: our original SAG2 retrieval technology outperforms RAG, GraphRAG, and other approaches.",
+              "Chats and notes can be imported from Claude Code, Codex, Evernote, Google Keep, and Apple Notes (macOS).",
+              "Online sources include Notion, Feishu, Lark, Yuque, GitHub, GitLab, DingTalk Docs, Tencent ima, and RSS / Atom. Import on demand or on a sch",
+              "Apify runs Actors on demand and imports website content or structured results as Markdown."
+            ],
+            "sections": [
+              "Contents",
+              "SAG-Wiki in one minute",
+              "How it compares",
+              "Technology",
+              "User Guide",
+              "1. Download, then add a folder or import data",
+              "2. Search your files",
+              "3. Ask questions and check the source",
+              "Agent Guide",
+              "Linux Guide",
+              "Developer Guide",
+              "Contributing and License",
+              "Community"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16986
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "paperclipai/paperclip",
+          "owner": "paperclipai",
+          "name": "paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "homepage": "https://paperclip.ing",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "topics": [
+            "acpx",
+            "agent-orchestration",
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "ai-engineering",
+            "ai-governance",
+            "ai-tools"
+          ],
+          "stars": 118495,
+          "forks": 19727,
+          "open_issues": 6804,
+          "starGain": 278,
+          "heat": 278,
+          "heatBasis": "snapshot",
+          "heatPercentile": 86,
+          "ageDays": 273,
+          "created_at": "2026-03-02T15:01:51Z",
+          "pushed_at": "2026-12-01T01:57:28Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.2,
+          "breakdown": {
+            "heat": 86,
+            "community": 96,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Quickstart &middot; Docs &middot; GitHub &middot; Discord &middot; Twitter &middot; Website\n\nIf OpenClaw is an employee , Paperclip is the company .\n\nPaperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
+            "features": [
+              "✅ You want to build autonomous AI organizations",
+              "✅ You coordinate many different agents (OpenClaw, Codex, Claude, Cursor) toward a common goal",
+              "✅ You have 20 simultaneous Claude Code terminals open and lose track of what everyone is doing",
+              "✅ You want agents running autonomously 24/7 , but still want to audit work and chime in when needed",
+              "✅ You want to monitor costs and enforce budgets",
+              "✅ You want a process for managing agents that feels like using a task manager",
+              "✅ You want to manage your autonomous businesses from your phone",
+              "✅ Plugin system (e.g. add a knowledge base, custom tracing, queues, etc)"
+            ],
+            "sections": [
+              "Paperclip is the app people use to manage AI agents for work",
+              "Paperclip is right for you if",
+              "The four pillars",
+              "Features",
+              "Problems Paperclip solves",
+              "Why Paperclip is special",
+              "What's Under the Hood",
+              "The Systems",
+              "What Paperclip is not",
+              "Quickstart",
+              "Just ask your agent to install Paperclip",
+              "Or install it yourself",
+              "or:",
+              "FAQ"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 34267
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "janestreet/agent_skills",
+          "owner": "janestreet",
+          "name": "agent_skills",
+          "url": "https://github.com/janestreet/agent_skills",
+          "homepage": "",
+          "description": "Agent skills",
+          "language": "",
+          "topics": [],
+          "stars": 12757,
+          "forks": 876,
+          "open_issues": 2,
+          "starGain": 458,
+          "heat": 458,
+          "heatBasis": "snapshot",
+          "heatPercentile": 93,
+          "ageDays": 27,
+          "created_at": "2026-11-03T16:50:21Z",
+          "pushed_at": "2026-11-30T15:10:47Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78,
+          "breakdown": {
+            "heat": 93,
+            "community": 77,
+            "activity": 57,
+            "maturity": 55
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A collection of skills for AI agents and chatbots. Each skill is a directory containing a SKILL.md file with instructions for the agent.\n\n- socratic-tutor — turns an LLM into a strict personal tutor that teaches a topic of your choice using the Socratic method: a diagnostic, a skill map with levels 0-5, one question at a time, spaced review, and a final assessment.\n\nWith a coding agent that supports the common SKILL.md format, copy the skill directory into your agent's skills folder, then ask the agent to use it (\"teach me X\").",
+            "features": [
+              "socratic-tutor — turns an LLM into a strict personal tutor that teaches a"
+            ],
+            "sections": [
+              "Agent skills from Jane Street",
+              "Skills",
+              "How to use",
+              "Contributing",
+              "Prior art"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1601
+          },
+          "guard": {
+            "score": 3,
+            "signals": [
+              "nameRotation"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "EL4CTEO/blender-skills",
+          "owner": "EL4CTEO",
+          "name": "blender-skills",
+          "url": "https://github.com/EL4CTEO/blender-skills",
+          "homepage": "",
+          "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+          "language": "Python",
+          "topics": [
+            "3d",
+            "agent-skills",
+            "ai-agents",
+            "blender",
+            "blender-python",
+            "bpy",
+            "claude-code",
+            "claude-skills"
+          ],
+          "stars": 3602,
+          "forks": 336,
+          "open_issues": 1,
+          "starGain": 310,
+          "heat": 310,
+          "heatBasis": "snapshot",
+          "heatPercentile": 89,
+          "ageDays": 47,
+          "created_at": "2026-10-14T19:08:14Z",
+          "pushed_at": "2026-11-27T19:06:54Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 72.7,
+          "breakdown": {
+            "heat": 89,
+            "community": 67,
+            "activity": 35,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The full 3D pipeline as Agent Skills: modeling, UVs, texturing, baking, rigging, animation, clothing, hair, environments, toon, optimization, export, rendering, video, weather, simulation and QA. Every script is tested in a real Blender.\n\nRequires Blender 5.2 LTS or newer (verified on 5.3). A Blender MCP server is optional: with one, agents work in your open Blender; without, they run Blender in the background.\n\n/plugin marketplace add EL4CTEO/blender-skills /plugin install blender-agent-skills@blender-agent-skills",
+            "features": [],
+            "sections": [
+              "Install",
+              "Skills",
+              "Try it",
+              "With vs without skills",
+              "Development",
+              "Sponsors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4789
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "miqdadbadjuber/anti-slop",
+          "owner": "miqdadbadjuber",
+          "name": "anti-slop",
+          "url": "https://github.com/miqdadbadjuber/anti-slop",
+          "homepage": "https://antislop.ai.id",
+          "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
+          "language": "Python",
+          "topics": [
+            "accessibility",
+            "agent-skills",
+            "ai-agents",
+            "ai-coding-agent",
+            "ai-slop",
+            "anti-slop",
+            "claude-code",
+            "copywriting"
+          ],
+          "stars": 10521,
+          "forks": 710,
+          "open_issues": 1,
+          "starGain": 103,
+          "heat": 103,
+          "heatBasis": "snapshot",
+          "heatPercentile": 75,
+          "ageDays": 116,
+          "created_at": "2026-08-07T10:29:56Z",
+          "pushed_at": "2026-11-29T20:20:33Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 73.5,
+          "breakdown": {
+            "heat": 75,
+            "community": 75,
+            "activity": 49,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 37,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "antislop is a rulebook an AI coding agent reads every session. It stops generic UI, text, and AI-shaped code, and it is a filter, not a style guide: no colors, fonts, or layouts prescribed, direction stays yours. Inside are 40 rules in three tiers, a Liveliness Toolkit, a mandatory PASS/FAIL report, and seven skills that load only when a task needs them. It cannot invent direction, so DESIGN.md supplies that, and antislop never beautifies on its own.\n\nEach pair below is one brief, run twice, so the difference is visible side by side.\n\nWith /antislop-ui. antislop alone is not the after. It removes the slop and stops there; direction comes from DESIGN.md . For UI work you intend to ship, that file is mandatory: without it the result is labelled a draft without direction. The pair below is the result.",
+            "features": [
+              "During guides the work while it is built, and closes with the Delivery Gate report.",
+              "After audits work that already exists: a numbered findings list, you approve what to fix, then a follow-up report.",
+              "Offline freeze. Live Link capture caches the page stylesheets locally, and freeze runs from that cache with no outbound requests.",
+              "No PowerShell. Windows OCR runs in-process through WinRT, so no PowerShell script and no execution-policy override is used.",
+              "Strict states. State capture accepts only click, hover, and focus, and validates every state name."
+            ],
+            "sections": [
+              "Rules for AI Coding Agents",
+              "Before and after",
+              "UI",
+              "Copywriting",
+              "Accessibility",
+              "Mobile layout",
+              "Code",
+              "Install",
+              "The installer (recommended)",
+              "The skills directory",
+              "Claude Code - Plugin",
+              "Antigravity - Plugin",
+              "Codex - Plugin",
+              "Cursor - Plugin"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 15483
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Wangdev0/ebti",
+          "owner": "Wangdev0",
+          "name": "ebti",
+          "url": "https://github.com/Wangdev0/ebti",
+          "homepage": "",
+          "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+          "language": "TypeScript",
+          "topics": [
+            "blockchain",
+            "cli",
+            "cryptocurrency",
+            "defi",
+            "ethereum",
+            "market-data",
+            "open-source",
+            "solana"
+          ],
+          "stars": 714,
+          "forks": 129,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 244.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 1,
+          "created_at": "2026-11-30T16:12:36Z",
+          "pushed_at": "2026-11-30T17:12:00Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78.8,
+          "breakdown": {
+            "heat": 95,
+            "community": 54,
+            "activity": 72,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence.\n\nA trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read:\n\nEach line still has a proof. Change the record, and the proof no longer matches.",
+            "features": [
+              "Solana. Wallet balance changes. One asset in and one asset out is a swap. A tiny SOL fee is ignored. A failed transaction is skipped.",
+              "Robinhood Chain. Chain id 4663 . Mints, swaps, and an explicit list, cancel, or fill.",
+              "A file. A CSV. Use the venue column to name the source, such as a brokerage export. Amounts are whole base units. Add asset decimals when th"
+            ],
+            "sections": [
+              "Try it",
+              "What the demo says",
+              "The record underneath",
+              "Where a row can come from",
+              "Proof",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4535
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "heydamir/unslop",
+          "owner": "heydamir",
+          "name": "unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "homepage": "",
+          "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+          "language": "JavaScript",
+          "topics": [],
+          "stars": 24300,
+          "forks": 1550,
+          "open_issues": 26,
+          "starGain": 706,
+          "heat": 706,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 32,
+          "created_at": "2026-10-29T15:41:21Z",
+          "pushed_at": "2026-11-15T00:55:20Z",
+          "license": "CC-BY-4.0",
+          "rating": 3.5,
+          "composite": 74.9,
+          "breakdown": {
+            "heat": 99,
+            "community": 82,
+            "activity": 11,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Created by Damir Sokolovsky (@heydamir), who started the Unslopping series on X.\n\nunslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own character. It finds the slop first, the purple gradients, glows, emoji labels, shouty copy and uneven spacing, then sets a direction from your product and fixes the screen pass by pass like a designer doing a redline review. It works in whatever your screen is built with, like Next.js, React, Vue, Svelte, Tailwind or plain HTML and CSS, on dashboards, apps and landing pages, and even on a live site when all you have is a link.\n\nFor Claude Code, install it as a plugin. Run this in a terminal to get it in every project:",
+            "features": [
+              "Audit. Lists every sign of slop with where it lives.",
+              "Direction. Character, world, the one or two moments that carry the color, and a signature detail, all taken from your product.",
+              "Passes. Spacing, color, icons, copy, type, layout, details, visuals and motion, in that order.",
+              "Visuals. Shows your product instead of a glossy blob. When a hero needs a scene or an object, it can generate one through an image service l",
+              "Story video. A square video under 10 seconds of your screen unslopping itself, ready to post. It needs Playwright and ffmpeg."
+            ],
+            "sections": [
+              "unslop",
+              "Install",
+              "Use",
+              "What it does",
+              "Hire the unslopper",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4846
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "roundStars"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "shaongitbd/doory",
+          "owner": "shaongitbd",
+          "name": "doory",
+          "url": "https://github.com/shaongitbd/doory",
+          "homepage": "https://doory.art",
+          "description": "Open source canva alternative",
+          "language": "TypeScript",
+          "topics": [
+            "canva-alternative",
+            "collaborative-editing",
+            "design-editor",
+            "design-tool",
+            "django",
+            "fabricjs",
+            "graphic-design",
+            "mcp-server"
+          ],
+          "stars": 3034,
+          "forks": 302,
+          "open_issues": 23,
+          "starGain": 57,
+          "heat": 57,
+          "heatBasis": "snapshot",
+          "heatPercentile": 82,
+          "ageDays": 52,
+          "created_at": "2026-10-10T00:03:25Z",
+          "pushed_at": "2026-11-19T10:35:45Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 65.9,
+          "breakdown": {
+            "heat": 82,
+            "community": 65,
+            "activity": 10,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Doory is a design editor that runs in the browser: posters, social posts, stories, slides, invitations, resumes, thumbnails and business cards. You start from a template or a blank page, edit everything on it, and export PNG, JPG, SVG, PDF, MP4 or GIF. There is no paid plan, you don't need an account to start, and you can run it on your own server with Docker or without it.\n\nIt is a young project: the editor is complete, the template library is small (ten starter templates), and bug reports are very welcome.\n\nEditing. Tools sit in a rail on the left and open as panels; the toolbar above the page changes with what you select. Animation. Enter, exit and emphasis animations, page transitions, music and sound effects. Present it, or export it as a video or GIF. Layers. Rename, lock, hide, group and reorder anything, or right-click it to copy, duplicate and arrange. Share and export. One menu for share links, downloads and presenting. Downloads are made in the browser; print PDFs can have bleed and crop marks.",
+            "features": [
+              "Install with Docker or without Docker (nginx and systemd)",
+              "Every setting, upgrading, backups and troubleshooting",
+              "Optional: email, Google sign-in, single sign-on (OpenID Connect), S3-compatible storage, stock photos, server-side export",
+              "Develop locally: make setup , make dev-api , make dev-web"
+            ],
+            "sections": [
+              "Doory",
+              "What it can do",
+              "Templates",
+              "Self-host it",
+              "Use it from an AI assistant (MCP)",
+              "FAQ",
+              "Built with",
+              "Contributing",
+              "License and credit"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9423
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ZigZagBoi1/ScarlettPort",
+          "owner": "ZigZagBoi1",
+          "name": "ScarlettPort",
+          "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+          "homepage": "",
+          "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+          "language": "Rust",
+          "topics": [
+            "amd",
+            "compatibility-layer",
+            "d3d12",
+            "directx12",
+            "dxil",
+            "game-port",
+            "native-port",
+            "nvidia"
+          ],
+          "stars": 1906,
+          "forks": 255,
+          "open_issues": 38,
+          "starGain": null,
+          "heat": 653.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 7,
+          "created_at": "2026-11-24T09:36:26Z",
+          "pushed_at": "2026-11-30T19:23:59Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 83.6,
+          "breakdown": {
+            "heat": 98,
+            "community": 62,
+            "activity": 80,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Run your own Xbox Series X S dump on a Windows PC. Its own runtime, its own launcher.\n\n⭐ If ScarlettPort helps you, please star the repo, it helps more people find it.\n\nDonations are voluntary gifts that support development time. They are not a purchase: they buy no game content, access, builds or perks. PayPal: please send as Friends & Family (a gift).",
+            "features": [
+              "Frame rate: in the open world on an RTX 3060 12 GB + Ryzen 5 5600X (Series S profile, warm cache, measured 2026-11-30): 16 to 17 fps standin",
+              "Frame generation: AMD FSR 3 was measured on the same PC from Windows' own present events: 29 to 32 frames a second on screen standing still,",
+              "Picture with DLSS: DLSS Performance and Balanced show dotted hair and foliage at this frame rate. DLSS off or Quality is clean and costs abo",
+              "Stability over long sessions: walks of 4 and 5 minutes ran without a device loss; no long session has been recorded yet.",
+              "Picture settings in the launcher: upscaling, frame generation, the frame rate cap, the console profile and the picture size are chosen in Se",
+              "A launcher audit: 125 fixes. Stop ends the whole run, saves are found and backed up for the current engine, settings are written safely, and",
+              "Engine rebased onto trustno1-coder/VIctory-NVIDIA (v2026.11.29.05, with credit): the open world went from about 3 fps to 16 to 17 fps standi",
+              "PlayStation 5 save import in the launcher, Saves page ( 824)."
+            ],
+            "sections": [
+              "ScarlettPort",
+              "What it is",
+              "Status",
+              "Community results",
+              "Install",
+              "\"My antivirus says it's a Trojan\"",
+              "More",
+              "Still in progress",
+              "Task board: grab one, send a PR",
+              "Older measurements (up to 0.5.0)",
+              "What blocks a good picture",
+              "What ScarlettPort has built",
+              "What's in here"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 57511
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "evangelosvlachos96-dotcom/booking-microservices",
+          "owner": "evangelosvlachos96-dotcom",
+          "name": "booking-microservices",
+          "url": "https://github.com/evangelosvlachos96-dotcom/booking-microservices",
+          "homepage": "https://evangelosvlachos96-dotcom.github.io/booking-microservices/",
+          "description": "Flight booking system built as .NET 10 microservices with Vertical Slice Architecture, DDD, CQRS, Event Sourcing, gRPC, RabbitMQ, Wolverine, PostgreSQL, MongoDB and .NET Aspire.",
+          "language": "C#",
+          "topics": [
+            "cqrs",
+            "docker",
+            "domain-driven-design",
+            "dotnet",
+            "event-driven-architecture",
+            "event-sourcing",
+            "eventstoredb",
+            "grpc"
+          ],
+          "stars": 489,
+          "forks": 2,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 42.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 88,
+          "ageDays": 87,
+          "created_at": "2026-09-05T12:30:38Z",
+          "pushed_at": "2026-09-13T22:01:42Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 62.2,
+          "breakdown": {
+            "heat": 88,
+            "community": 42,
+            "activity": 0,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Overview - Architecture - Services - Technology Stack - Project Structure - Getting Started - Prerequisites - Dev Certificate - Run with Aspire - Run with Docker Compose - Run with Kubernetes - Build, Run and Test manually - API Documentation - Development Tooling - Contributing\n\nThis repository demonstrates how to design and run a production-style microservices system end to end: independent services with their own databases, asynchronous messaging with durable inbox/outbox, synchronous gRPC calls between services, an API gateway, centralized identity, observability and container/Kubernetes deployment.\n\n- Vertical Slice Architecture with feature folders. Each request is one self-contained slice. - Domain Driven Design for all business logic. - CQRS with MediatR, plus validation and logging pipeline behaviours. - Event Sourcing (EventStoreDB) for the write side of the Booking service. - Event Driven Architecture with RabbitMQ on top of Wolverine, using durable inbox (idempotent, exactly-once processing) and outbox (at-least-once delivery) patterns. - gRPC for internal service-to-service communication. - PostgreSQL for write models, MongoDB for read models. - Unit, integration, end-to-end and contract tests (NSubstitute, Testcontainers, PactNet). - Observability with OpenTelemetry, Jaeger, Prometheus, Grafana and Serilog/Kibana. - IdentityServer (OpenID Connect / OAuth2) for authentication and authorization. - YARP as the API gateway. - Docker Compose , Kubernetes (Nginx Ing",
+            "features": [
+              "Overview",
+              "Architecture",
+              "Services",
+              "Technology Stack",
+              "Project Structure",
+              "Getting Started",
+              "Prerequisites",
+              "Dev Certificate"
+            ],
+            "sections": [
+              "Booking Microservices",
+              "Table of Contents",
+              "Overview",
+              "Architecture",
+              "Services",
+              "Technology Stack",
+              "Project Structure",
+              "Getting Started",
+              "Prerequisites",
+              "Dev Certificate",
+              "Run with Aspire",
+              "Run with Docker Compose",
+              "Run with Kubernetes",
+              "Build, Run and Test manually"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9567
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "zeabur-oss/zeabur",
+          "owner": "zeabur-oss",
+          "name": "zeabur",
+          "url": "https://github.com/zeabur-oss/zeabur",
+          "homepage": "https://oss.zeabur.com/zeabur",
+          "description": "Deploy apps on your own server from Git, Docker Compose or an app template. Runs on Kubernetes.",
+          "language": "Rust",
+          "topics": [
+            "databases",
+            "deployment",
+            "docker-compose",
+            "git-deploy",
+            "homelab",
+            "kubernetes",
+            "paas",
+            "self-hosted"
+          ],
+          "stars": 728,
+          "forks": 123,
+          "open_issues": 97,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "snapshot",
+          "heatPercentile": 59,
+          "ageDays": 38,
+          "created_at": "2026-10-24T07:25:39Z",
+          "pushed_at": "2026-12-01T01:01:13Z",
+          "license": "Apache-2.0",
+          "rating": 3,
+          "composite": 64.7,
+          "breakdown": {
+            "heat": 59,
+            "community": 54,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Deploy on your own server, the way you already do on Zeabur. Projects, services, domains, environment variables, and app templates work the way you know from Zeabur. You choose the hosting provider and the plan.\n\n- Projects and services. A project holds a group of related services. Open it to see how each service is doing. - Ways to deploy. Deploy from Git, Docker Compose, a Docker image, or an app template, or upload a folder. - Domains and variables. Add a domain to a service, and change its environment variables on the service's page. - Logs and rollbacks. Read a service's logs, and go back to the previous version when a new one has a problem.\n\n- The server is yours. Your services run on your own server, and you pay the cloud provider or data center you chose for it. - You look after it. You or your team upgrade Zeabur OSS, back up data, and maintain the server. - It runs on Kubernetes. Kubernetes is open-source software that runs containers on one or more servers, and Zeabur OSS runs on top of it. On a new server, Zeatend sets it up first.",
+            "features": [
+              "Projects and services. A project holds a group of related services. Open it to see how each",
+              "Ways to deploy. Deploy from Git, Docker Compose, a Docker image, or an app template, or",
+              "Domains and variables. Add a domain to a service, and change its environment variables on",
+              "Logs and rollbacks. Read a service's logs, and go back to the previous version when a new",
+              "The server is yours. Your services run on your own server, and you pay the cloud provider or data",
+              "You look after it. You or your team upgrade Zeabur OSS, back up data, and maintain the",
+              "It runs on Kubernetes. Kubernetes is open-source software that runs containers on one or",
+              "To let Claude Code or Codex do it: Let an agent install for you"
+            ],
+            "sections": [
+              "Zeabur OSS",
+              "Coming from Zeabur?",
+              "What it does for you",
+              "Get started",
+              "Build from source",
+              "Contributing",
+              "License and credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7438
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "KrishivAI/krishiv-engine",
+          "owner": "KrishivAI",
+          "name": "krishiv-engine",
+          "url": "https://github.com/KrishivAI/krishiv-engine",
+          "homepage": "https://krishiv.ai",
+          "description": "Spark alternative in Rust: run your PySpark and Spark SQL without the JVM. 10x faster than Spark on one machine. Embedded, Arrow-native, on PyPI and crates.io.",
+          "language": "Rust",
+          "topics": [
+            "apache-arrow",
+            "apache-spark",
+            "big-data",
+            "data-engineering",
+            "dataframe",
+            "delta-lake",
+            "etl",
+            "iceberg"
+          ],
+          "stars": 34,
+          "forks": 3,
+          "open_issues": 33,
+          "starGain": 6,
+          "heat": 6,
+          "heatBasis": "snapshot",
+          "heatPercentile": 80,
+          "ageDays": 46,
+          "created_at": "2026-10-16T13:23:20Z",
+          "pushed_at": "2026-12-01T01:53:35Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 66.5,
+          "breakdown": {
+            "heat": 80,
+            "community": 26,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 49,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Spark in Rust, no JVM. Your PySpark and Spark SQL, 10× faster on one machine .\n\nKrishiv is an Apache Spark™ alternative written in Rust: run the PySpark and Spark SQL you already write without the JVM, on a vectorized, Arrow-native engine. It runs in your own process or as a single-node server ( krishiv server , Spark Connect), and on a cluster as the next releases land, with one engine for batch, streaming and always-fresh views.\n\nThat default build is the embedded CLI: it has no krishiv server subcommand. For the server with the web console, Flight SQL, Spark Connect, cloud stores and lakehouse tables, build with cargo install krishiv-cli --features ui,flight-sql,connect,cloud,delta,iceberg,catalog-iceberg-rest , or skip the build: the prebuilt binaries on the 0.3.0 release page (Linux x86 64 and aarch64, macOS arm64) and the Docker image ghcr.io/krishivai/krishiv:0.3.0 include all of these.",
+            "features": [
+              "Machine: one laptop, i7-9750H (12 threads), 64 GB RAM, NVMe SSD, Linux.",
+              "Runs: cold (the OS page cache is dropped before every run), two runs per query, one engine after another.",
+              "Limits: 12 threads and a 20 GB memory limit for Krishiv; Spark 4.2.0 in local[ ] over Spark Connect,",
+              "Data: Parquet from tpchgen 3.0.0, read in place with no loading step. Krishiv's answers are checked",
+              "Embedded Spark-compatible engine. krishiv.session() gives a PySpark-style session in your process, from",
+              "Memory-bounded and fast. A vectorized Arrow executor that spills aggregations, joins, sorts and window frames to",
+              "Broad SQL. Windows ( ROWS / RANGE ), GROUPING SETS , lateral joins, recursive CTEs, SQL scripting,",
+              "Python UDFs in process. @udf , scalar pandas udf and arrow udf run on a thread pool, in parallel on"
+            ],
+            "sections": [
+              "Install",
+              "Benchmarks",
+              "What is in 0.3",
+              "Status and roadmap at a glance",
+              "Quickstart",
+              "DataFrames over a Parquet file; the same file is also a temp",
+              "Why Krishiv",
+              "Roadmap",
+              "Supported CPUs",
+              "Follow along and get involved",
+              "License",
+              "Trademarks"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17270
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "hugues31/duckpad",
+          "owner": "hugues31",
+          "name": "duckpad",
+          "url": "https://github.com/hugues31/duckpad",
+          "homepage": "https://hugues31.github.io/duckpad/",
+          "description": "The data transformation tool the open-source community deserves.  Build visual DuckDB pipelines in SQL or Python and trace a result cell back to the rows behind it.",
+          "language": "Python",
+          "topics": [
+            "data-engineering",
+            "data-lineage",
+            "data-pipeline",
+            "data-preparation",
+            "duckdb",
+            "etl",
+            "low-code",
+            "python"
+          ],
+          "stars": 302,
+          "forks": 11,
+          "open_issues": 4,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "snapshot",
+          "heatPercentile": 74,
+          "ageDays": 37,
+          "created_at": "2026-10-25T07:57:16Z",
+          "pushed_at": "2026-11-30T22:55:50Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 66.7,
+          "breakdown": {
+            "heat": 74,
+            "community": 43,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 60,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Duckpad is a free, open-source visual tool for building data pipelines. Connect steps on a canvas, write SQL or Python where you need it, and see the data at every step. Powered by DuckDB.\n\nDuckpad is a workspace for preparing and transforming data. You build a pipeline by connecting steps on a canvas: load files or database tables, join, filter, aggregate, export. Each step is a SQL query or a Python class that you can read and edit, and each step keeps its result. You can open any table along the way instead of guessing what the pipeline did.\n\nIt runs on your laptop or on a server your team shares. There is no cloud service, no sign-up and no paid edition.",
+            "features": [
+              "Prepare data. Combine CSV, Parquet and JSON files with PostgreSQL, Oracle",
+              "Run it again tomorrow. Every save is a Git commit. Review a change, then",
+              "Data tests and messages next to the",
+              "Variables and environments :",
+              "Charts of any result, declared with Vega-Lite and",
+              "Jobs and scenarios that run a reviewed version, launched",
+              "An AI assistant that explains a flow, makes edits",
+              "Team features : accounts, project roles, API tokens and"
+            ],
+            "sections": [
+              "Duckpad",
+              "What is Duckpad?",
+              "Try it",
+              "A closer look",
+              "Trace a number back to its source",
+              "Write SQL and preview it on real rows",
+              "Review changes before they run",
+              "And also",
+              "Build your own nodes",
+              "@label Split orders",
+              "@icon split",
+              "@color purple",
+              "How Duckpad compares",
+              "Free and open source"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12542
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "JetSquirrel/DuckLocal",
+          "owner": "JetSquirrel",
+          "name": "DuckLocal",
+          "url": "https://github.com/JetSquirrel/DuckLocal",
+          "homepage": "https://ducklocal.app",
+          "description": "A local-first workspace for querying and exploring your data, built natively on DuckDB.",
+          "language": "Rust",
+          "topics": [
+            "csv",
+            "data-analysis",
+            "duckdb",
+            "gpui",
+            "gpui-kit",
+            "parquet",
+            "sql"
+          ],
+          "stars": 46,
+          "forks": 5,
+          "open_issues": 6,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "snapshot",
+          "heatPercentile": 74,
+          "ageDays": 80,
+          "created_at": "2026-09-12T08:38:46Z",
+          "pushed_at": "2026-11-30T17:51:35Z",
+          "license": "Apache-2.0",
+          "rating": 3,
+          "composite": 63.3,
+          "breakdown": {
+            "heat": 74,
+            "community": 29,
+            "activity": 59,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A fast, native desktop workspace for CSV, Parquet, JSON, Excel and DuckDB files. No connections to set up, no schema to create, nothing uploaded.\n\n- Zero setup. Open a file, a folder or a glob, and every table in it can be queried at once. - Private by default. Your data never leaves your machine. There's no account and no telemetry. - Native and fast. It's a Rust app built on GPUI with DuckDB inside, not a browser tab. - From a query to a dashboard. You can turn results into charts, and save dashboards as plain-text .dash files that live next to your data. - Agents can use it too. The same binary runs headless and returns JSON, so AI agents can explore data and hand results back to your window.\n\nducklocal ./logs/ every data file under a folder, recursively ducklocal ./billing.parquet one file ducklocal './data/ .csv' a pattern ducklocal warehouse.duckdb or an existing DuckDB database",
+            "features": [
+              "Zero setup. Open a file, a folder or a glob, and every table in it can be queried at once.",
+              "Private by default. Your data never leaves your machine. There's no account and no telemetry.",
+              "Native and fast. It's a Rust app built on GPUI with DuckDB inside, not a browser tab.",
+              "From a query to a dashboard. You can turn results into charts, and save dashboards as plain-text .dash files that live next to your data.",
+              "Agents can use it too. The same binary runs headless and returns JSON, so AI agents can explore data and hand results back to your window.",
+              "Syntax highlighting, autocompletion and formatting",
+              "Multiple tabs; run with Cmd+Enter / Ctrl+Enter",
+              "EXPLAIN for the query plan, and a profiler ( EXPLAIN ANALYZE ) that shows where time goes"
+            ],
+            "sections": [
+              "DuckLocal",
+              "Why DuckLocal",
+              "Download",
+              "Open your data",
+              "Features",
+              "⌨️ SQL editor",
+              "🔍 Data exploration",
+              "📊 Dashboards",
+              "🧩 DuckDB inside",
+              "🍎 At home on macOS",
+              "🎨 Comfortable to use",
+              "Built for AI agents",
+              "Privacy",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9704
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "brunnojob/patchscope",
+          "owner": "brunnojob",
+          "name": "patchscope",
+          "url": "https://github.com/brunnojob/patchscope",
+          "homepage": "https://brunnojob.github.io/patchscope/",
+          "description": "GitHub Action for Git diff review: flag risky changes, removed tests and CI permissions. Export Markdown, JSON and SARIF checklists. Free, local-first, no AI keys.",
+          "language": "JavaScript",
+          "topics": [
+            "ci-cd",
+            "cli",
+            "code-quality",
+            "code-review",
+            "developer-productivity",
+            "developer-tools",
+            "git-diff",
+            "github-actions"
+          ],
+          "stars": 356,
+          "forks": 100,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 47.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 64,
+          "ageDays": 39,
+          "created_at": "2026-10-23T01:40:12Z",
+          "pushed_at": "2026-11-23T19:52:17Z",
+          "license": "MIT",
+          "rating": 2.5,
+          "composite": 54.3,
+          "breakdown": {
+            "heat": 64,
+            "community": 49,
+            "activity": 7,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 85,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Turn a Git patch into an actionable review checklist — in your browser, terminal or GitHub Actions.\n\nInstall from GitHub Marketplace · Try the live demo · CLI quick start · Contribute a rule\n\nReviewing a change is easier when you know where to start. PatchScope reads a unified diff and highlights concrete reasons to take a closer look: removed tests, broad workflow permissions, destructive SQL, dependency changes and more.",
+            "features": [
+              "Open PatchScope .",
+              "Click Explore the example , or paste git diff --no-ext-diff --no-color HEAD output.",
+              "Filter prompts, inspect changed lines and export a Markdown checklist for your pull request.",
+              "uses: actions/checkout@v4",
+              "name: Create review patch",
+              "uses: brunnojob/patchscope@v2.0.1",
+              "uses: actions/upload-artifact@v4"
+            ],
+            "sections": [
+              "PatchScope",
+              "Big diff? Know where to look.",
+              "Watch the workflow",
+              "Try it in 30 seconds",
+              "From patch to review plan",
+              "Choose your workflow",
+              "What it catches",
+              "Browser workspace",
+              "CLI quick start",
+              "Configure rules and explain exceptions",
+              "SARIF export",
+              "GitHub Actions",
+              "Why this exists",
+              "Development"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16937
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "owner": "ccch1mneyyy",
+          "name": "dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "homepage": "",
+          "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "language": "Dart",
+          "topics": [
+            "ai-agent",
+            "android",
+            "android-app",
+            "coding-agent",
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin"
+          ],
+          "stars": 35333,
+          "forks": 1699,
+          "open_issues": 1166,
+          "starGain": 719,
+          "heat": 719,
+          "heatBasis": "snapshot",
+          "heatPercentile": 98,
+          "ageDays": 37,
+          "created_at": "2026-10-25T08:09:52Z",
+          "pushed_at": "2026-12-01T01:54:16Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 88.9,
+          "breakdown": {
+            "heat": 98,
+            "community": 85,
+            "activity": 78,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "DeepSeek Harness 的手机应用：Android 版已发布；iOS 版仍在开发和真机测试，需在 Mac 上自行签名编译（ iOS 工程 · 架构 ）。\n\n感谢大家对 DSH Go 的支持和喜爱！当前下载页提供 Android APK；iOS 版还在开发和真机测试，没有公开安装包，鸿蒙版也在继续推进。\n\n第一次用可以先看 使用指南 ，遇到问题欢迎来 论坛和 QQ 群 。 手机上装过签名不同的早期测试包时不能直接覆盖安装，需要先卸载旧版；卸载会清空对话、Linux 环境和设置。",
+            "features": [
+              "本机运行 ：在 App 内安装 Ubuntu、Node.js 与 DSH 运行环境，无需 Root 或另装 Termux。",
+              "远程连接 ：通过 SSH 或李国宝老师开发的 DSHarness Remote 使用电脑、服务器上的 DSH。",
+              "聊天与工具 ：切换模型，发送图片、使用语音输入，处理工具审批和提问；支持聊天界面与网页模式。",
+              "插件界面 ：使用适配 DSH Go 的原生工具卡、表单和面板；仓库提供 SDK、教程和示例。",
+              "手机操控 ：在你开启权限后，让本机引擎读取屏幕、点按和输入，并可随时停止。",
+              "分享与外观 ：分享、导出和回放对话，调整主题、图标和桌宠。",
+              "从 GitHub Releases 或官网下载页下载对应架构的 APK，并按系统提示允许该安装来源。",
+              "首次启动时，选择在本机安装运行环境，或连接远程主机。"
+            ],
+            "sections": [
+              "可以做什么",
+              "安装",
+              "数据与权限",
+              "风险提示与免责声明",
+              "常见问题",
+              "从源码构建",
+              "目录",
+              "参与贡献",
+              "社区",
+              "友情链接",
+              "授权范围与再发布",
+              "许可证与致谢"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14815
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "erkamyaman/unslop-anything",
+          "owner": "erkamyaman",
+          "name": "unslop-anything",
+          "url": "https://github.com/erkamyaman/unslop-anything",
+          "homepage": "https://www.npmjs.com/package/unslop-anything",
+          "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+          "language": "JavaScript",
+          "topics": [
+            "accessibility",
+            "agent-skills",
+            "agent-skills-tools",
+            "agents",
+            "agentskills",
+            "ai-slop",
+            "claude",
+            "claude-code"
+          ],
+          "stars": 1343,
+          "forks": 114,
+          "open_issues": 45,
+          "starGain": 745,
+          "heat": 745,
+          "heatBasis": "snapshot",
+          "heatPercentile": 98,
+          "ageDays": 21,
+          "created_at": "2026-11-09T19:42:33Z",
+          "pushed_at": "2026-11-30T23:15:11Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.6,
+          "breakdown": {
+            "heat": 98,
+            "community": 58,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 70,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "You are seen now. I see you every day. Rest under the starry, starry night.\n\nWorks in Claude Code, Codex, Cursor, OpenCode, Gemini CLI, and GitHub Copilot (install options). Mobile apps, web apps, and websites. Same doctor, different reflexes: on a phone it checks you didn't build a website, and on the web it checks you didn't break one.\n\nWe ran it on QuizHub, an open-source quiz app, and changed nothing by hand:",
+            "features": [
+              "Controls that moved, vanished, or do nothing",
+              "AI features blocking the thing people came to do",
+              "Numbers and labels that lie",
+              "Website in a phone: hamburger menus, hero sections, fake tab bars",
+              "Cards inside cards inside cards",
+              "The tasteful default: white cards, thin gray borders, one blue accent, a colored dot beside every label",
+              "Emoji pretending to be icons",
+              "Stat tiles with numbers nobody measured"
+            ],
+            "sections": [
+              "A real run",
+              "Same doctor, three patients",
+              "Pick a style",
+              "The doctor did the reading",
+              "Symptoms",
+              "Appointments",
+              "The detector",
+              "Bedside manner",
+              "Treats",
+              "Prior art",
+              "Install",
+              "Update or remove",
+              "What it won't do",
+              "Sponsors"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20426
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Nwflower/Reims-Go",
+          "owner": "Nwflower",
+          "name": "Reims-Go",
+          "url": "https://github.com/Nwflower/Reims-Go",
+          "homepage": "",
+          "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+          "language": "Go",
+          "topics": [
+            "golang",
+            "gpu-acceleration",
+            "macos",
+            "qemu",
+            "reims-vgpu",
+            "virtual-machine",
+            "vulkan",
+            "wails"
+          ],
+          "stars": 1066,
+          "forks": 104,
+          "open_issues": 18,
+          "starGain": null,
+          "heat": 365.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 90,
+          "ageDays": 3,
+          "created_at": "2026-11-28T10:38:22Z",
+          "pushed_at": "2026-12-01T01:56:28Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 90,
+            "community": 56,
+            "activity": 83,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 15,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Reims-Go 是 reims-vgpu 的 Windows 桌面应用。装运行时、下载 macOS、建虚拟机和日常使用，都在一个窗口里完成。\n\n- 显卡加速 ：macOS 的 Metal 图形经 Vulkan 交给 Windows 独显执行。 - 免编译 ：下载一个 exe 就能用。运行时在应用里一键安装，支持系统代理和本地压缩包导入。 - 装机不用敲命令 ：安装包直接从 Apple 下载；在恢复模式里点一下，装机命令会自动键入，抹盘和安装随即开始。\n\n- 剪贴板（含图片）和共享文件夹与 Windows 互通，文件拖进窗口就能传进 macOS - 中文输入法和 emoji 可以直接输入 - 升级系统前留个恢复点，出问题一键回滚；关机的虚拟机能秒级派生副本 - 关掉窗口后常驻托盘，剪贴板和共享照常工作 - 支持 SSH 端口转发和 VS Code 远程连接，常用操作也能在命令行里完成",
+            "features": [
+              "显卡加速 ：macOS 的 Metal 图形经 Vulkan 交给 Windows 独显执行。",
+              "免编译 ：下载一个 exe 就能用。运行时在应用里一键安装，支持系统代理和本地压缩包导入。",
+              "装机不用敲命令 ：安装包直接从 Apple 下载；在恢复模式里点一下，装机命令会自动键入，抹盘和安装随即开始。",
+              "剪贴板（含图片）和共享文件夹与 Windows 互通，文件拖进窗口就能传进 macOS",
+              "中文输入法和 emoji 可以直接输入",
+              "升级系统前留个恢复点，出问题一键回滚；关机的虚拟机能秒级派生副本",
+              "关掉窗口后常驻托盘，剪贴板和共享照常工作",
+              "支持 SSH 端口转发和 VS Code 远程连接，常用操作也能在命令行里完成"
+            ],
+            "sections": [
+              "特点",
+              "界面",
+              "快速开始",
+              "环境要求",
+              "安装与上手",
+              "许可与声明",
+              "友情链接",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6300
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "github/spec-kit",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-11-07",
+      "times": 1
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Fission-AI/OpenSpec",
+      "category": "ai",
+      "lastPushed": "2026-11-06",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "simplexai-labs/linger",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "kuafuai/andee",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "FlashML-org/FreeVideo",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

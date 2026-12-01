@@ -1,0 +1,86 @@
+{
+  "anhao/ai-pose-gallery-zh": {
+    "summary_zh": "日文 AI 绘画参考图库的中文化整合：把原本分散在三个站点的姿态、服装、人像图库合成一个零依赖静态画廊（1,439 组 / 2,878 张），补上中文元数据，再挂一个角色合成台与 ComfyUI 原生插件。TypeScript、35 天、9,808 星、2,511 fork、20 个未结 issue。",
+    "highlight_zh": "真正的差异化在「打通最后一公里」：ComfyUI 插件让选图与出图在同一画布完成，Web 合成台也能直连本地 ComfyUI API，不必再手动拖文件。代价是素材版权与二次分发边界需自行确认——原图作者署名保留在页内，商用前建议回原站核对授权。"
+  },
+  "babygoton/WorkDaddy": {
+    "summary_zh": "通过 Chrome DevTools Protocol 连接 WorkBuddy、CodeBuddy 桌面端的外部增强面板：多账号独立备份与免退出切换、跨账号会话迁移、异常中断自动续接、暂存提示词、六套主题与毛玻璃壁纸。JavaScript、104 天、3,605 星、394 fork、202 个未结 issue。",
+    "highlight_zh": "它不改安装包也不动签名，只挂在客户端已开放的调试端口上，这让「增强」与「破解」保持了距离，也让版本升级后随时可能失效。最实用的是权限弹窗免打扰与断线自动续跑——把无人值守长任务的最大摩擦点去掉了，代价是你也在放弃逐个确认的机会。"
+  },
+  "pytorch/torchtitan": {
+    "summary_zh": "PyTorch 官方的原生大模型训练平台：一份可读代码走完预训练、监督微调与强化学习，把 FSDP2、张量并行、流水并行、上下文并行与专家并行组合起来而不必改写模型。Python、BSD-3-Clause、6,016 星、1,113 fork、1,084 天、540 个未结 issue。",
+    "highlight_zh": "值得看的是「并行组合」这一层的抽象：并行策略以配置而非代码分支的形式进入，换并行方式不需要动模型定义。适合当作理解大规模训练工程结构的范本；它不是开箱即用的训练框架，学习曲线与硬件门槛都在。"
+  },
+  "Zleap-AI/SAG-Wiki": {
+    "summary_zh": "面向人与 agent 的轻量本地知识库：先对本地文件做索引与检索（不调用大模型），再在需要时用模型作答，并给出可回溯到原文的引用。Rust、MIT、43 天、1,749 星、189 fork、3 个未结 issue。",
+    "highlight_zh": "它把「找得到」和「说得对」拆成两步：检索阶段完全本地、零 API 成本，生成阶段才引入模型，答案必须指回具体段落。对资料量大、又不想把文件外发的场景，这个分工比一步到位的 RAG 更可控；代价是索引对文件格式与目录结构的规整度更敏感。"
+  },
+  "paperclipai/paperclip": {
+    "summary_zh": "把一支 AI agent 团队当作公司来管的工作台：Node 服务加 React 界面，给每个 agent 指目标、配模型与执行壳、看任务与成本，权限、技能与历史集中在一处。TypeScript、MIT、273 天、118,495 星、19,727 fork、6,804 个未结 issue。",
+    "highlight_zh": "它的取舍是把「编排」变成「组织」：不是画流程图，而是维护角色、目标与账本。适合已经同时跑多个 agent、开始算成本与权限的团队；issue 数量说明复杂度真实存在，单人轻量使用会显得重。"
+  },
+  "janestreet/agent_skills": {
+    "summary_zh": "Jane Street 从内部仓库导出的一份 agent 技能集，目前只有一个：socratic-tutor，用诊断、0—5 级技能图、一次一问、间隔复习与结课评估把聊天模型变成严格的家教。仓库极小（4 KB），MIT、27 天、12,757 星、876 fork。",
+    "highlight_zh": "值得看的是「拒绝扩写」的贡献政策：不接收新技能，也不接收改写既有文本的 PR，只留 issue 通道。这在一份只有 5 KB 的 SKILL.md 上说得通——技能的质量来自反复试用后的收敛，而不是条目数量；想改就直接复制一份自用。"
+  },
+  "EL4CTEO/blender-skills": {
+    "summary_zh": "把 Blender 5.x 的整条 3D 流程拆成 agent 技能：建模、UV、PBR、烘焙、绑定、动画、布料与毛发、环境、卡通渲染、优化、导出、渲染与质检，每段脚本都在真实 Blender 里跑过。Python、MIT、47 天、3,602 星、336 fork、1 个未结 issue。",
+    "highlight_zh": "它把「有没有 MCP」做成了可选项：接上 MCP 就在你已打开的 Blender 里操作，没接就后台起一个 Blender 跑批。这是少见的把「交互式」与「批处理」两条路径都留全的技能集；对 5.2 LTS 以上版本的硬要求也意味着旧工程要先升级。"
+  },
+  "miqdadbadjuber/anti-slop": {
+    "summary_zh": "给编码 agent 读的规则手册：40 条规则分三档，外加一套「活泼度工具箱」和强制 PASS/FAIL 报告，专门拦掉模板化 UI、套话文案与 AI 味的代码。Python、MIT、116 天、10,521 星、710 fork、1 个未结 issue。",
+    "highlight_zh": "它明确说自己「是过滤器，不是风格指南」：不指定颜色、字体与布局，方向必须由你另写一份 DESIGN.md 提供，否则产出会被标成「无方向的草稿」。这个自我限制很关键——去掉了 AI 味，但不会替你决定要什么，缺方向的项目反而会更明显地暴露出来。"
+  },
+  "Wangdev0/ebti": {
+    "summary_zh": "把三种互不相像的市场事件压成同一条记录：Solana 链上成交、Robinhood Chain 的铸造、以及导出的券商文件，统一成「谁、做了什么、哪个标的、什么时间」，并附一段可重算的证明。TypeScript、MIT、1 天、714 星、129 fork。",
+    "highlight_zh": "关键设计是「证明」而非「日志」：改一条记录，附带的证明就对不上，因此记录本身可被第三方复算，不必信任写入方。这类做法在审计与对账场景比事件溯源更轻；但它只解决「没被篡改」，不解决「来源本身是否可信」，第一天的新仓库还需时间验证。"
+  },
+  "heydamir/unslop": {
+    "summary_zh": "一个专治「AI 味界面」的技能：先找出紫色渐变、发光边、emoji 当图标、喊话式文案与不均匀间距，再按产品自身气质定方向，像设计师做红笔批注一样逐屏修。JavaScript、CC-BY-4.0、32 天、24,300 星、1,550 fork。",
+    "highlight_zh": "它不依赖特定框架：Next.js、React、Vue、Svelte、Tailwind 或纯 HTML 都能改，甚至只给一个线上链接也能在实时页面上操作。这类「末段打磨」正好补上 vibe coding 的短板；代价是方向判断仍需人来定，技能只负责把明显的问题挑出来并按批注修改。"
+  },
+  "shaongitbd/doory": {
+    "summary_zh": "浏览器里跑的开源 Canva 替代：海报、社媒图、幻灯片、简历、名片都能从模板或空白页起手，支持动画与页面切换，导出 PNG、JPG、SVG、PDF、MP4 或 GIF。TypeScript、52 天、3,034 星、302 fork、23 个未结 issue。",
+    "highlight_zh": "编辑、动画、导出全在浏览器完成，PDF 还能带出血与裁切线；同时提供 MCP 服务，让 AI 助手直接调用它的画布能力。值得留意的是它的自述相当克制——模板只有十个、承认项目年轻，这种坦诚比功能列表更能说明成熟度。"
+  },
+  "ZigZagBoi1/ScarlettPort": {
+    "summary_zh": "把主机版游戏搬回 PC 的兼容层：游戏自身的 x64 代码直接在你的 CPU 上跑，RDNA2 的 GPU 代码则实时重编译成你的显卡能执行的着色器，思路接近 Wine 与 Proton 而非模拟器。Rust、GPL、7 天、1,906 星、255 fork、38 个未结 issue。",
+    "highlight_zh": "它坚持「自带副本」：仓库不含任何游戏内容，你提供自己合法购买的转储。真正硬的部分是着色器重编译与管线缓存——把游戏自带的预编译缓存读进来，提前补齐管线库，让首次进入世界从漫长等待缩到一分钟左右；README 也直接把杀软误报的原因与 VirusTotal 结果摊开。"
+  },
+  "evangelosvlachos96-dotcom/booking-microservices": {
+    "summary_zh": "一份把 .NET 微服务拆解讲透的示例工程：垂直切片架构、DDD、CQRS、事件溯源、Wolverine 的收件箱/发件箱、gRPC 内部调用，配上 PostgreSQL 写模型、MongoDB 读模型、YARP 网关、IdentityServer 鉴权与 OpenTelemetry 观测。C#、MIT、87 天、489 星。",
+    "highlight_zh": "它把「生产级」的几处硬骨头都摆出来了：幂等的收件箱、至少一次投递的发件箱、以及跨服务契约测试（PactNet）。适合当架构参照来读——fork 仅 2 个也说明多数人是在读而不是在用，把它当可复用库会失望。"
+  },
+  "zeabur-oss/zeabur": {
+    "summary_zh": "Zeabur 的自托管版本：在自己的服务器上从 Git、Docker Compose、镜像或应用模板部署服务，项目、域名、环境变量、日志与回滚都按云端那套来。Rust、Apache-2.0、38 天、728 星、123 fork、97 个未结 issue。",
+    "highlight_zh": "定位很明确——把托管平台的体验搬到自己的机器上，代价是服务器与升级、备份都归你管。技术上它跑在 Kubernetes 之上，新机器由 Zeatend 先做初始化，这决定了它更适合已有 k8s 经验的团队，而不是想要「一键部署」的个人。"
+  },
+  "KrishivAI/krishiv-engine": {
+    "summary_zh": "用 Rust 重写的 Spark 替代品：已有的 PySpark 与 Spark SQL 代码不必改，但没有 JVM，也不靠集群——在单机上以 Arrow 原生、向量化的方式执行，可嵌入进程内或起单节点服务。Apache-2.0、46 天、34 星、33 个未结 issue。",
+    "highlight_zh": "它把「兼容 Spark 接口」当作硬约束：能跑老脚本，才谈得上替换。反过来说，34 星与 33 个 issue 的比例说明它处在早期——issue 密度高是活跃，也是坑多的信号；生产替换前需要自己跑一遍基准与边界用例。"
+  },
+  "hugues31/duckpad": {
+    "summary_zh": "可视化搭 DuckDB 数据管道：画布上连线，每一步就是一个可读可改的 SQL 查询或 Python 类，每步都保留结果，随时点开中间表核对。MIT、37 天、302 星、11 fork、4 个未结 issue。",
+    "highlight_zh": "最实用的是单元格级溯源：任意一个结果数字都能反查回它是哪几行算出来的。配合「执行前先预览变更」，它把数据准备里最耗时的「这数是怎么来的」变成了可点击的问题；代价是每步留存结果，内存与磁盘占用随管道长度上升。"
+  },
+  "JetSquirrel/DuckLocal": {
+    "summary_zh": "原生桌面版 DuckDB 工作台：把文件、文件夹或通配路径直接打开就能查，CSV、Parquet、JSON、Excel 与 .duckdb 都支持，结果可转成图表并把仪表盘存成纯文本 .dash 文件放在数据旁边。Rust、Apache-2.0、80 天、46 星。",
+    "highlight_zh": "两个决定值得注意：数据不出本机（无账号、无遥测），以及同一份二进制可无界面运行、以 JSON 返回结果供 agent 调用。前者是隐私取舍，后者意味着它可以同时当人的工具和 agent 的数据入口；星标很少，成熟度需自行评估。"
+  },
+  "brunnojob/patchscope": {
+    "summary_zh": "把 Git 补丁读成一份评审清单的 GitHub Action：标出被删掉的测试、过宽的 workflow 权限、破坏性 SQL、依赖变更等具体风险点，输出 Markdown、JSON 或 SARIF。JavaScript、MIT、39 天、356 星、100 fork。",
+    "highlight_zh": "它不做「AI 评审」，只做规则命中——本地运行、不需要任何模型密钥，结果可复现。对需要把评审意见接进代码扫描流水线的团队，SARIF 输出比一段自然语言总结更有用；规则可配置、例外可解释，也避免了误报无法收敛。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "summary_zh": "把 DeepSeek Harness 装进手机：Android 版已发布，本机直接跑 agent，也能反过来遥控你的电脑；iOS 版仍在开发与真机测试，需要自己在 Mac 上签名编译。Dart、AGPL-3.0、37 天、35,333 星、1,699 fork、1,166 个未结 issue。",
+    "highlight_zh": "它证明了一件事：手机不只能当客户端的遥控器，也能作为 agent 的执行宿主（自带 Linux 环境）。风险与热度同量级——README 专门写了风险提示与免责声明，AGPL 也限制了再分发的商业用法；1,166 个未结 issue 是真实使用强度的直接体现。"
+  },
+  "erkamyaman/unslop-anything": {
+    "summary_zh": "把「去 AI 味」从网页扩到移动端：一个 agent 技能，专挑 AI 生成界面里的套路化排版、假精致动效与说不通的交互，移动端与 Web 用不同判据。JavaScript、MIT、21 天、1,343 星、114 fork、45 个未结 issue。",
+    "highlight_zh": "它在手机上先查「你是不是把网页硬塞进 App」，在网页上先查「你是不是把移动端布局拉宽了」——同一套方法，两套反射。这种按平台切换判据的做法，比一份通用清单更接近真实设计评审；作者用同一个开源答题应用做了前后对照，改动全部由技能完成。"
+  },
+  "Nwflower/Reims-Go": {
+    "summary_zh": "在 x86 Windows 上跑带图形加速的 macOS 虚拟机：把 Metal 图形经 Vulkan 交给 Windows 独显执行，运行时安装、系统下载、建虚拟机与日常使用都在一个窗口里完成。Go + Wails、Apache-2.0、3 天、1,066 星、104 fork。",
+    "highlight_zh": "它把 QEMU 那套繁琐流程收进图形界面：运行时一键装、系统镜像直接从 Apple 下载、恢复模式里自动键入安装命令。剪贴板与共享文件夹双向互通、恢复点与秒级派生副本也都做了；代价是法律与授权边界（Apple 许可）需自行判断，且 3 天的新项目稳定性待验证。"
+  }
+}

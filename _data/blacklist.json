@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 以政治动员、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。第三类只判「主要卖点」，涉及公共议题但主体是技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 140,
-    "publicCount": 75,
+    "count": 146,
+    "publicCount": 80,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -89,6 +89,20 @@
         "window": "2026-11-06",
         "repos": 1,
         "note": "仓库创建于 2026-11-06T14:22:49Z，以「AI 知识图谱代理」为标题，实际内容为 index.html 落地页与 files/ 下的按钮、预览图；README 首屏为安装按钮，入口指向仓库自身的 Pages 页面，并附 Windows 与 PowerShell 版本要求表；提交由 CI 机器人按约 6 小时的固定间隔以模板化信息推送，用于维持活跃度；星标 112、fork 1、issue 0，申报主题词中混入 Windows 激活工具与商业智能等与正文无关的方向词。"
+      },
+      {
+        "id": "prebuilt-package-2026-12",
+        "label": "同一预编译载荷换名投放",
+        "window": "2026-11-29 09:07 — 2026-11-29 11:50",
+        "repos": 4,
+        "note": "四个账号在同一上午的三个小时内分别上架「Luau 运行时」「Windows PDF 编辑器」「游戏存档备份」「流放之路比价器」四款互不相关的产品，仓库根目录的分发压缩包均为 1,921,359 字节、Git blob 哈希同为 872c6617…，四份发行资产亦为 2,070,4xx 字节且跨四个主版本号字节数不变；每个仓库只有 3—8 条模板化提交，账号各只此一仓，星标 871—902 而 fork、issue 均为 0。判定依据为分发文件的哈希一致性与提交形态，不对作者动机作推断；此类项目不作为推荐内容，也不展示其下载入口。"
+      },
+      {
+        "id": "brand-impersonation-2026-12",
+        "label": "仿冒品牌的分发页",
+        "window": "2026-11-30 04:27",
+        "repos": 1,
+        "note": "仓库以知名钱包品牌为标题，正文称其为 Windows 桌面交易终端，全部下载入口指向仓库之外的第三方分发脚本；仓库本体约 10 KB，只有接口定义与默认参数，没有任何实现。判定依据为品牌归属、正文与文件结构的对应关系以及星标形态。"
       }
     ]
   },
@@ -9681,6 +9695,445 @@
         "stars": 1311,
         "forks": 416,
         "license": "NOASSERTION"
+      }
+    },
+    {
+      "full_name": "ghost075364/luau-windows-runtime",
+      "owner": "ghost075364",
+      "name": "luau-windows-runtime",
+      "url": "https://github.com/ghost075364/luau-windows-runtime",
+      "description": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "prebuilt-package-2026-12",
+      "firstSeen": "2026-12-01",
+      "removedAt": "2026-12-01",
+      "issues": [
+        "2026-12-01"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "创建后一分钟内定型，此后无工程演进",
+          "detail": "仓库创建与最后一次推送相隔不到一分钟（created_at 与 pushed_at 同分钟），全部提交为 3—8 条仪式性提交（Initial commit / Create dependabot.yml / Add funding config / Normalize line endings / Add prettier config），没有任何功能迭代记录；提交账号均只有这一个仓库。"
+        },
+        {
+          "type": "correlation",
+          "label": "四个不同产品共用同一份压缩载荷",
+          "detail": "本仓库根目录的 Luau-Runtime-for-Windows.zip 为 1,921,359 字节，与同期另外三个仓库（windows-pdf-editor、pc-game-save-backup-manager、path-of-exile-price-checker）根目录压缩包的字节数完全一致，四者的 Git blob 哈希同为 872c66170f850283cad8a2b836cfb015a14a47c7，即四份「不同产品」分发的是同一个二进制文件。"
+        },
+        {
+          "type": "metadata",
+          "label": "四个发行版本的资产字节数完全相同",
+          "detail": "releases 下四个标签（跨越 1.x—4.x 多个主版本号）所附压缩包大小逐字节相同，说明版本号是按模板填写的标签，而非真实的迭代产物。"
+        },
+        {
+          "type": "content",
+          "label": "交付物为预编译压缩包，源码与产物无法对应",
+          "detail": "README 首屏给出的步骤是「打开 Releases → 下载压缩包 → 解压 → 双击 exe 运行」，仓库内并未提供可据以构建该压缩包的完整实现；MIT 许可覆盖的是模板化文本与占位工程，与实际分发的二进制不对应。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与派生、讨论严重失衡",
+          "detail": "创建两天内获得 87x—90x 星标，同期 fork 为 0、issue 为 0；作为对照，本日入选的同期项目 fork/星标比例在 15%—26% 之间，本仓库为 0。"
+        },
+        {
+          "type": "metadata",
+          "label": "账号与仓库一一对应",
+          "detail": "四个仓库的作者账号分别创建于 2026-11-15 至 2026-11-23，每个账号名下仅此一个公开仓库，粉丝数为 0。"
+        },
+        {
+          "type": "content",
+          "label": "仓库内附带与本项目无关的运行库与可执行文件",
+          "detail": "根目录另有 latest.exe（1,050,048 字节）与 libvlc.dll（2,288,353 字节）。libvlc 属于 VLC 媒体框架的动态库，与「Luau 脚本运行时」没有技术关联，说明该目录是从别处拼装而来。"
+        },
+        {
+          "type": "content",
+          "label": "描述与实际结构不一致",
+          "detail": "README 以「Rust 引擎、异步 API、文件系统与网络支持」为主线，但同目录的压缩包与其他三个毫不相关的产品完全相同，无法解释这一份载荷如何同时实现四种不同功能。"
+        }
+      ],
+      "verdict": "仓库以预编译压缩包为主要交付物，而该压缩包与同期另外三个不同产品的分发文件逐字节相同，仓库内也没有可据以构建它的实现；考虑到引导用户直接运行未知可执行文件的形态，本期不予收录。",
+      "advice": "如需在 Windows 上运行 Luau 脚本，建议使用 Luau 官方仓库或其包管理器（如 rokit）提供的构建产物，来源与构建过程均可核对。",
+      "snapshot": {
+        "stars": 902,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-29T11:49:38Z",
+        "pushed_at": "2026-11-29T11:50:16Z",
+        "topics": [
+          "asynchronous",
+          "automation",
+          "cli",
+          "command-line",
+          "cross-platform",
+          "developer-tools",
+          "filesystem",
+          "lua"
+        ]
+      }
+    },
+    {
+      "full_name": "Nest5599/windows-pdf-editor",
+      "owner": "Nest5599",
+      "name": "windows-pdf-editor",
+      "url": "https://github.com/Nest5599/windows-pdf-editor",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
+      "language": "Python",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "prebuilt-package-2026-12",
+      "firstSeen": "2026-12-01",
+      "removedAt": "2026-12-01",
+      "issues": [
+        "2026-12-01"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "创建后一分钟内定型，此后无工程演进",
+          "detail": "仓库创建与最后一次推送相隔不到一分钟（created_at 与 pushed_at 同分钟），全部提交为 3—8 条仪式性提交（Initial commit / Create dependabot.yml / Add funding config / Normalize line endings / Add prettier config），没有任何功能迭代记录；提交账号均只有这一个仓库。"
+        },
+        {
+          "type": "correlation",
+          "label": "四个不同产品共用同一份压缩载荷",
+          "detail": "本仓库根目录的 Windows-PDF-Editor--Page-Organizer.zip 为 1,921,359 字节，与同期另外三个仓库（windows-pdf-editor、pc-game-save-backup-manager、path-of-exile-price-checker）根目录压缩包的字节数完全一致，四者的 Git blob 哈希同为 872c66170f850283cad8a2b836cfb015a14a47c7，即四份「不同产品」分发的是同一个二进制文件。"
+        },
+        {
+          "type": "metadata",
+          "label": "四个发行版本的资产字节数完全相同",
+          "detail": "releases 下四个标签（跨越 1.x—4.x 多个主版本号）所附压缩包大小逐字节相同，说明版本号是按模板填写的标签，而非真实的迭代产物。"
+        },
+        {
+          "type": "content",
+          "label": "交付物为预编译压缩包，源码与产物无法对应",
+          "detail": "README 首屏给出的步骤是「打开 Releases → 下载压缩包 → 解压 → 双击 exe 运行」，仓库内并未提供可据以构建该压缩包的完整实现；MIT 许可覆盖的是模板化文本与占位工程，与实际分发的二进制不对应。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与派生、讨论严重失衡",
+          "detail": "创建两天内获得 87x—90x 星标，同期 fork 为 0、issue 为 0；作为对照，本日入选的同期项目 fork/星标比例在 15%—26% 之间，本仓库为 0。"
+        },
+        {
+          "type": "metadata",
+          "label": "账号与仓库一一对应",
+          "detail": "四个仓库的作者账号分别创建于 2026-11-15 至 2026-11-23，每个账号名下仅此一个公开仓库，粉丝数为 0。"
+        },
+        {
+          "type": "content",
+          "label": "主题词与产品自述相互矛盾",
+          "detail": "仓库标注技术栈为 Python，主题词包含 gtk、gtk3、linux，而产品自述与全部截图均为 Windows 桌面程序；主题词更像是为了覆盖检索面而填入，而非描述实现。"
+        }
+      ],
+      "verdict": "仓库以预编译压缩包为主要交付物，该压缩包与同期另外三个不同产品的分发文件逐字节相同，仓库内的工程结构也不足以解释这一份载荷；本期不予收录。",
+      "advice": "如需 PDF 页面整理工具，建议选择可从源码构建的实现（如 PDFsam、Stirling PDF 等），或直接使用系统自带的分页功能。",
+      "snapshot": {
+        "stars": 879,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-29T09:07:47Z",
+        "pushed_at": "2026-11-29T09:08:12Z",
+        "topics": [
+          "desktop-application",
+          "document-management",
+          "file-converter",
+          "gtk",
+          "gtk3",
+          "gui",
+          "linux",
+          "open-source"
+        ]
+      }
+    },
+    {
+      "full_name": "rust504/pc-game-save-backup-manager",
+      "owner": "rust504",
+      "name": "pc-game-save-backup-manager",
+      "url": "https://github.com/rust504/pc-game-save-backup-manager",
+      "description": "Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "prebuilt-package-2026-12",
+      "firstSeen": "2026-12-01",
+      "removedAt": "2026-12-01",
+      "issues": [
+        "2026-12-01"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "创建后一分钟内定型，此后无工程演进",
+          "detail": "仓库创建与最后一次推送相隔不到一分钟（created_at 与 pushed_at 同分钟），全部提交为 3—8 条仪式性提交（Initial commit / Create dependabot.yml / Add funding config / Normalize line endings / Add prettier config），没有任何功能迭代记录；提交账号均只有这一个仓库。"
+        },
+        {
+          "type": "correlation",
+          "label": "四个不同产品共用同一份压缩载荷",
+          "detail": "本仓库根目录的 PC-Game-Save-Backup-Manager.zip 为 1,921,359 字节，与同期另外三个仓库（windows-pdf-editor、pc-game-save-backup-manager、path-of-exile-price-checker）根目录压缩包的字节数完全一致，四者的 Git blob 哈希同为 872c66170f850283cad8a2b836cfb015a14a47c7，即四份「不同产品」分发的是同一个二进制文件。"
+        },
+        {
+          "type": "metadata",
+          "label": "四个发行版本的资产字节数完全相同",
+          "detail": "releases 下四个标签（跨越 1.x—4.x 多个主版本号）所附压缩包大小逐字节相同，说明版本号是按模板填写的标签，而非真实的迭代产物。"
+        },
+        {
+          "type": "content",
+          "label": "交付物为预编译压缩包，源码与产物无法对应",
+          "detail": "README 首屏给出的步骤是「打开 Releases → 下载压缩包 → 解压 → 双击 exe 运行」，仓库内并未提供可据以构建该压缩包的完整实现；MIT 许可覆盖的是模板化文本与占位工程，与实际分发的二进制不对应。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与派生、讨论严重失衡",
+          "detail": "创建两天内获得 87x—90x 星标，同期 fork 为 0、issue 为 0；作为对照，本日入选的同期项目 fork/星标比例在 15%—26% 之间，本仓库为 0。"
+        },
+        {
+          "type": "metadata",
+          "label": "账号与仓库一一对应",
+          "detail": "四个仓库的作者账号分别创建于 2026-11-15 至 2026-11-23，每个账号名下仅此一个公开仓库，粉丝数为 0。"
+        },
+        {
+          "type": "content",
+          "label": "文档体量与提交记录不相称",
+          "detail": "CHANGELOG.md 达 89 KB、CONTRIBUTING.md 近 3 KB，而全部提交只记录了初建仓库与几条模板文件；如此篇幅的变更日志没有对应的提交历史支撑。"
+        }
+      ],
+      "verdict": "仓库以预编译压缩包为主要交付物，该压缩包与同期另外三个不同产品的分发文件逐字节相同；文档篇幅与提交记录也不相匹配，本期不予收录。",
+      "advice": "存档备份可考虑 Ludusavi 一类源码开放、存档路径映射可自行核对的工具。",
+      "snapshot": {
+        "stars": 871,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-29T11:04:18Z",
+        "pushed_at": "2026-11-29T11:05:18Z",
+        "topics": [
+          "automation",
+          "backup",
+          "cli",
+          "cross-platform",
+          "game-backup",
+          "games",
+          "gaming",
+          "gui"
+        ]
+      }
+    },
+    {
+      "full_name": "willow58-lab/path-of-exile-price-checker",
+      "owner": "willow58-lab",
+      "name": "path-of-exile-price-checker",
+      "url": "https://github.com/willow58-lab/path-of-exile-price-checker",
+      "description": "Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows.",
+      "language": "TypeScript",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "frontend",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "prebuilt-package-2026-12",
+      "firstSeen": "2026-12-01",
+      "removedAt": "2026-12-01",
+      "issues": [
+        "2026-12-01"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "创建后一分钟内定型，此后无工程演进",
+          "detail": "仓库创建与最后一次推送相隔不到一分钟（created_at 与 pushed_at 同分钟），全部提交为 3—8 条仪式性提交（Initial commit / Create dependabot.yml / Add funding config / Normalize line endings / Add prettier config），没有任何功能迭代记录；提交账号均只有这一个仓库。"
+        },
+        {
+          "type": "correlation",
+          "label": "四个不同产品共用同一份压缩载荷",
+          "detail": "本仓库根目录的 Path-of-Exile-Price-Checker.zip 为 1,921,359 字节，与同期另外三个仓库（windows-pdf-editor、pc-game-save-backup-manager、path-of-exile-price-checker）根目录压缩包的字节数完全一致，四者的 Git blob 哈希同为 872c66170f850283cad8a2b836cfb015a14a47c7，即四份「不同产品」分发的是同一个二进制文件。"
+        },
+        {
+          "type": "metadata",
+          "label": "四个发行版本的资产字节数完全相同",
+          "detail": "releases 下四个标签（跨越 1.x—4.x 多个主版本号）所附压缩包大小逐字节相同，说明版本号是按模板填写的标签，而非真实的迭代产物。"
+        },
+        {
+          "type": "content",
+          "label": "交付物为预编译压缩包，源码与产物无法对应",
+          "detail": "README 首屏给出的步骤是「打开 Releases → 下载压缩包 → 解压 → 双击 exe 运行」，仓库内并未提供可据以构建该压缩包的完整实现；MIT 许可覆盖的是模板化文本与占位工程，与实际分发的二进制不对应。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与派生、讨论严重失衡",
+          "detail": "创建两天内获得 87x—90x 星标，同期 fork 为 0、issue 为 0；作为对照，本日入选的同期项目 fork/星标比例在 15%—26% 之间，本仓库为 0。"
+        },
+        {
+          "type": "metadata",
+          "label": "账号与仓库一一对应",
+          "detail": "四个仓库的作者账号分别创建于 2026-11-15 至 2026-11-23，每个账号名下仅此一个公开仓库，粉丝数为 0。"
+        },
+        {
+          "type": "content",
+          "label": "配置文件与另一批投放逐字节相同",
+          "detail": "根目录的 .prettierrc（64 字节）、.gitattributes（58 字节）、CONTRIBUTING.md（94 字节）与同期及此前几批同类投放仓库的对应文件字节数一致，目录骨架出自同一套模板。"
+        }
+      ],
+      "verdict": "仓库以预编译压缩包为主要交付物，该压缩包与同期另外三个不同产品的分发文件逐字节相同，目录模板亦与本批投放一致；本期不予收录。",
+      "advice": "交易比价类工具可优先选择有长期提交历史、社区可查的插件（如社区维护的 trade 辅助插件），避免直接运行来源不明的压缩包。",
+      "snapshot": {
+        "stars": 875,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-29T10:31:12Z",
+        "pushed_at": "2026-11-29T10:31:48Z",
+        "topics": [
+          "automation",
+          "desktop",
+          "electron",
+          "game-tools",
+          "gaming",
+          "javascript",
+          "market-data",
+          "no-ai"
+        ]
+      }
+    },
+    {
+      "full_name": "marblekilnwork/metamask-sniper-bot",
+      "owner": "marblekilnwork",
+      "name": "metamask-sniper-bot",
+      "url": "https://github.com/marblekilnwork/metamask-sniper-bot",
+      "description": "MetaMask, MetaMask Trading Bot, MetaMask Sniper Bot Copy Trade MEV CLI, Metamask Sniper Bot Open Source",
+      "language": "TypeScript",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "brand-impersonation-2026-12",
+      "firstSeen": "2026-12-01",
+      "removedAt": "2026-12-01",
+      "issues": [
+        "2026-12-01"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "以第三方钱包品牌为标题，与官方产品无关",
+          "detail": "README 标题直接写作「MetaMask (v3.6.9)」，并称其为「低延迟 RPC 执行引擎与自动化策略终端（x64）」。MetaMask 官方产品是浏览器扩展与移动端钱包，不存在 Windows x64 的独立交易终端；仓库正文只是借用了这一品牌名。"
+        },
+        {
+          "type": "content",
+          "label": "下载入口指向仓库之外的第三方域名",
+          "detail": "README 与 docs/DOWNLOAD.md 的全部按钮、横幅与图片链接都指向 covenantunion.com 的 repo-dist.php 分发脚本，仓库内不含可执行文件，也没有相应的实现，被分发的程序内容与行为无法预先审阅。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库体量与描述的功能不相称",
+          "detail": "整个仓库约 10 KB：src/bot_runner.ts 仅 503 字节、只有一组接口定义与默认参数常量，config/settings.json 为 280 字节，media 目录为一张占位图；没有任何与链上监听、下单或风控相关的代码。"
+        },
+        {
+          "type": "metadata",
+          "label": "一天内获得星标而派生与讨论为空",
+          "detail": "创建于 2026-11-30T04:27:25Z，一天内 381 星标，fork 为 0、watcher 为 0、issue 为 0；作者账号建于 2026-11-15，名下 11 个仓库、粉丝数为 0。"
+        },
+        {
+          "type": "content",
+          "label": "功能定位为交易抢先策略",
+          "detail": "自述功能包括 mempool 监听、MEV 打包提交、优先费动态调整与自动止盈止损，属于依赖速度优势抢先于他人成交的策略包装；同时要求用户在本机保存私钥，风险集中在使用者一侧。"
+        }
+      ],
+      "verdict": "仓库借第三方钱包品牌作为标题，实际交付物是同名程序的外部下载入口，仓库内既无实现也无产物；结合其功能定位与星标形态，本期不予收录。",
+      "advice": "钱包与交易工具请只从官方渠道获取；任何要求从第三方域名下载安装包、并提供私钥或助记词的「交易机器人」都不建议尝试。",
+      "snapshot": {
+        "stars": 381,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-30T04:27:25Z",
+        "pushed_at": "2026-11-30T04:27:46Z",
+        "topics": [
+          "bot",
+          "bundler",
+          "cli",
+          "copy-trading",
+          "crypto-bot",
+          "metamask",
+          "metamask-2026",
+          "metamask-bot"
+        ]
+      }
+    },
+    {
+      "full_name": "Reukix/Reloc",
+      "owner": "Reukix",
+      "name": "Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "mobile",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "editorial-boundary",
+      "firstSeen": "2026-12-01",
+      "removedAt": "2026-12-01",
+      "issues": [
+        "2026-12-01"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "作者已声明停止维护，并说明原因",
+          "detail": "README 首屏的「停更说明」写明项目已停止更新与维护，给出的原因是「近期出现倒卖、灰黑产滥用及部分不可控原因」，同时提醒使用者「切勿花钱购买，更请勿将本项目用于任何灰黑产或违法违规用途」。"
+        },
+        {
+          "type": "content",
+          "label": "核心能力是在本机伪造外设级定位",
+          "detail": "项目通过 CoreAccessories 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权与 NMEA-0183 报文下发，使系统以「标准外设 GPS」的身份接收实时坐标；作者定位为开发调试用途。"
+        },
+        {
+          "type": "content",
+          "label": "能力本身与位置真实性直接冲突",
+          "detail": "这类能力在开发调试之外的主要用途集中在打卡、签到、位置类应用与游戏等场景。作者自己的停更说明已经指出滥用情况，我们据此判断其不适合进入推荐位。"
+        },
+        {
+          "type": "metadata",
+          "label": "热度形态与停更状态不匹配",
+          "detail": "仓库创建五天获得 4,122 星标、1,081 fork，未结 issue 仅 1；在作者宣布停更后热度仍持续，说明传播已脱离维护者可控范围。"
+        }
+      ],
+      "verdict": "项目的技术实现清晰，但作者已因倒卖与灰黑产滥用宣布停止维护，其核心能力与位置真实性直接冲突。基于公开事实与本项目的收录边界，本期不予收录，也不作单独展示。",
+      "advice": "开发调试如需模拟定位，可使用 Apple 官方提供的模拟器定位或 Xcode 的 GPX 路线功能，行为与授权范围都更明确。",
+      "snapshot": {
+        "stars": 4122,
+        "forks": 1081,
+        "open_issues": 1,
+        "license": "AGPL-3.0",
+        "created_at": "2026-11-25T17:29:48Z",
+        "pushed_at": "2026-11-30T07:42:12Z",
+        "topics": []
       }
     }
   ]
