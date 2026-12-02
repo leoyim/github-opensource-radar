@@ -1,0 +1,1816 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T09:53:35.643+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-01",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 906,
+    "unclassified": 72,
+    "selected": 20,
+    "suppressedByHistory": 376,
+    "sameDateExempt": 0,
+    "removed": 2,
+    "removedTotal": 2,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 2,
+          "full_name": "haydenschmitty/floorplan",
+          "owner": "haydenschmitty",
+          "name": "floorplan",
+          "url": "https://github.com/haydenschmitty/floorplan",
+          "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
+          "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+          "language": "JavaScript",
+          "topics": [
+            "ai-coding",
+            "architecture-diagram",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "codebase-visualization",
+            "codex",
+            "codex-plugin"
+          ],
+          "stars": 7432,
+          "forks": 687,
+          "open_issues": 104,
+          "starGain": 63,
+          "heat": 63,
+          "heatBasis": "snapshot",
+          "heatPercentile": 79,
+          "ageDays": 36,
+          "created_at": "2026-10-27T12:03:01Z",
+          "pushed_at": "2026-11-16T16:57:59Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 68.6,
+          "breakdown": {
+            "heat": 79,
+            "community": 73,
+            "activity": 15,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Claude or Codex reads your codebase and draws an interactive map of it. Every part, file and web request gets a plain-English name, and every connection between them is shown.\n\nTry the live demo · Watch the video · Install · Quick start · Compared · Features · See it in action · How it works · Docs · FAQ\n\nYou built an app, probably with a lot of help from AI, and it works. But ask \"what happens when someone checks out?\" or \"what breaks if I change this?\" and the honest answer is no idea .",
+            "features": [
+              "For builders: understand the app you made, in your own words, without reading the code.",
+              "For teams: onboard someone in minutes, from the big picture down to the exact file.",
+              "For working with AI: after every change Claude or Codex makes, see exactly which parts it touched and why.",
+              "In the Codex app, open Plugins and choose Add a marketplace .",
+              "For Source , enter haydenschmitty/floorplan and click Add marketplace .",
+              "Find Floorplan and click + to install it.",
+              "Open your project in Claude Code or Codex. For a frontend and backend in separate repos, open the folder that holds both.",
+              "Explore. The map opens on its own, starting with a short tour."
+            ],
+            "sections": [
+              "Floorplan",
+              "Why Floorplan?",
+              "Floorplan, Archify or Understand Anything?",
+              "Features",
+              "Also: blueprints, for apps you haven't built yet",
+              "See it in action",
+              "Install",
+              "Claude Code",
+              "Codex",
+              "Quick start",
+              "Things to try",
+              "How it works",
+              "What it adds to your project",
+              "Privacy"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 21080
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Luofeng-Cloud/WeChat-AI-AutoReply",
+          "owner": "Luofeng-Cloud",
+          "name": "WeChat-AI-AutoReply",
+          "url": "https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply",
+          "homepage": "",
+          "description": "基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复 —— 100% 鼠标 0 移动、虚拟离屏隐形、毫秒级响应与白名单硬核防火墙 (Zero-Mouse, Virtual Off-Screen AI Auto-Reply Assistant for WeChat PC)",
+          "language": "Python",
+          "topics": [
+            "ai-assistant",
+            "automation",
+            "multimodal",
+            "ocr",
+            "python",
+            "rag",
+            "wechat",
+            "win32"
+          ],
+          "stars": 299,
+          "forks": 143,
+          "open_issues": 6,
+          "starGain": null,
+          "heat": 27.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 72,
+          "ageDays": 76,
+          "created_at": "2026-09-16T16:49:21Z",
+          "pushed_at": "2026-12-01T11:11:04Z",
+          "license": "Apache-2.0",
+          "rating": 3,
+          "composite": 64.5,
+          "breakdown": {
+            "heat": 72,
+            "community": 49,
+            "activity": 57,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复 100% 物理鼠标 0 移动 · 虚拟离屏隐形挂载 · 毫秒级视觉双轨感知 · 白名单硬核物理防火墙\n\n- 🖱️ 100% 物理鼠标 0 移动 摒弃传统自动化工具（PyAutoGUI、按键精灵）抢夺光标的落后方式，采用纯底层的 Win32 消息句柄投递（PostMessage / SendMessage）。在后台极速切入、粘贴、发送消息， 您的鼠标指针完全不移动、键盘打字不被打断 ！\n\n- 👻 虚拟离屏隐形挂载（Off-Screen Mode） 微信窗口可一键收纳进 Windows 虚拟离屏空间（坐标负向离屏区域），桌面 0 弹窗、无视觉干扰。即便微信被完全遮挡或离屏隐身，DWM / PrintWindow 依然能高保真捕捉画面并静默秒回。",
+            "features": [
+              "🖱️ 100% 物理鼠标 0 移动",
+              "👻 虚拟离屏隐形挂载（Off-Screen Mode）",
+              "👁️ 毫秒级双轨视觉感知",
+              "视觉分割线自动校准 ：纯 NumPy 连续边缘投影（2032×1378 仅 ~10ms）自动校准侧边栏、会话列表、顶栏与输入框边界，兼容浅/深色主题、手动拖拽分隔条、超宽最大化窗口与 200% 高 DPI 缩放，异常时平滑回退比例公式。",
+              "局部 ROI 精准裁剪 OCR + 三轨像素哈希缓存 ：将扫描拆分为 Header / Sidebar / Chat 三轨独立哈希缓存与原分辨率 ROI 裁切（自动回投整窗坐标），单侧变动仅重跑对应 1 轨，静态非白名单红点彻底做到 0 次多余 OCR；发送前采用两阶段懒裁剪核验",
+              "RapidOCR 本地高频引擎 ：纯本地 ONNX Runtime 毫秒级文字切片识别，新消息极速捕获，支持连发聚合应答。",
+              "🛡️ 白名单物理级硬核防火墙",
+              "严格仅对 白名单内的指定好友 触发回复；"
+            ],
+            "sections": [
+              "🤖 WeChat-AI-AutoReply",
+              "微信 AI 自动回复 (Zero-Mouse & Off-Screen Edition)",
+              "🌟 核心技术与产品亮点",
+              "📊 架构机制对比",
+              "🚀 极简上手指南 (Quick Start)",
+              "源码运行与开发部署 (Run from Source)",
+              "⚙️ 核心配置说明 ( wechat config.json )",
+              "📁 仓库结构",
+              "⚠️ 免责声明 (Disclaimer)",
+              "📄 开源许可证 (License)"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4642
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "NerverDevs/nervecenter",
+          "owner": "NerverDevs",
+          "name": "nervecenter",
+          "url": "https://github.com/NerverDevs/nervecenter",
+          "homepage": "https://nvcenter.cc",
+          "description": "new-api / sub2api 中转站账号管理中心：余额、API Key、用量、倍率、模型比价 | https://nvcenter.cc",
+          "language": "Go",
+          "topics": [
+            "api-key-management",
+            "api-relay",
+            "claude",
+            "dashboard",
+            "llm",
+            "new-api",
+            "openai",
+            "sub2api"
+          ],
+          "stars": 777,
+          "forks": 1,
+          "open_issues": 0,
+          "starGain": 20,
+          "heat": 20,
+          "heatBasis": "snapshot",
+          "heatPercentile": 63,
+          "ageDays": 39,
+          "created_at": "2026-10-23T15:07:06Z",
+          "pushed_at": "2026-12-01T05:44:08Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 60.4,
+          "breakdown": {
+            "heat": 63,
+            "community": 44,
+            "activity": 50,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 49,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "If you want to use CLIProxyAPI on your desktop, we recommend our EasyCLIProxyAPI desktop client. It provides a graphical configuration UI, automatic updates, system tray integration, and one-click start/stop for the CLIProxyAPI service.\n\nCLIProxyAPI is a proxy server that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces for CLI.\n\nYou can access the following providers locally and with multiple CLI accounts through any OpenAI (including Responses), Gemini (including Interactions), or Claude-compatible client or SDK.",
+            "features": [
+              "OpenAI/Gemini/Claude/Grok compatible API endpoints for CLI models",
+              "OpenAI Codex support (GPT models) via OAuth login",
+              "Claude Code support via OAuth login",
+              "Grok Build support via OAuth login",
+              "Streaming, non-streaming, and WebSocket responses where supported",
+              "Function calling/tools support",
+              "Multimodal input support (text and images)",
+              "Multiple accounts with round-robin load balancing (Gemini, OpenAI, Claude, Grok)"
+            ],
+            "sections": [
+              "CLI Proxy API",
+              "Sponsor",
+              "Overview",
+              "Getting Started",
+              "Management API",
+              "Usage Statistics",
+              "CPA Usage Keeper",
+              "CPA-Manager-Plus",
+              "Oh-My-CPA",
+              "SDK Docs",
+              "Contributing",
+              "Who is with us?",
+              "vibeproxy",
+              "Subtitle Translator"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 36183
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "garrytan/gstack",
+          "owner": "garrytan",
+          "name": "gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "homepage": "",
+          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "code-review",
+            "codex"
+          ],
+          "stars": 143195,
+          "forks": 21115,
+          "open_issues": 44,
+          "starGain": null,
+          "heat": 6652.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 265,
+          "created_at": "2026-03-11T21:22:45Z",
+          "pushed_at": "2026-12-02T02:00:32Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 91.1,
+          "breakdown": {
+            "heat": 100,
+            "community": 98,
+            "activity": 68,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose.\n\nIt works like a small engineering team inside Claude Code and other coding agents: a partner who pushes back on your idea, a reviewer who reads the diff for production bugs, a QA lead who opens a real browser, and a release engineer who ships the PR. Start with /office-hours . You run it with slash commands, and it is free and MIT-licensed. Built by Garry Tan, President & CEO of Y Combinator, who uses it every day.\n\nRead next: How one person's agent crews merged 197 PRs in 14 days, and what that number hides · Every eval, wins and losses · Why gstack",
+            "features": [
+              "/review flags more blocking bugs: +22.6 points. Given 42 known blocking bugs, each reviewed twice, the full procedure flagged 22 of 84 chanc",
+              "The guard caught 98.1% of destructive commands. Replaying 254,322 commands agents ran, the guard in v1.102.1.0 caught 930 of 948 destructive",
+              "3.0x the PRs, issues fixed in a median 2.4 days. In the 14 days from the October 15 fix waves, when a controller started running crews of ag"
+            ],
+            "sections": [
+              "gstack",
+              "Measured",
+              "How it works",
+              "Install — about 30 seconds",
+              "gstack",
+              "Start with four skills",
+              "The rest of the sprint",
+              "Running parallel crews",
+              "Troubleshooting",
+              "Privacy",
+              "Docs",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9609
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "sherwinvishesh/clara",
+          "owner": "sherwinvishesh",
+          "name": "clara",
+          "url": "https://github.com/sherwinvishesh/clara",
+          "homepage": "https://sherwinvishesh.github.io/clara/",
+          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "language": "TypeScript",
+          "topics": [
+            "agile",
+            "ai-agents",
+            "claude-code",
+            "cli",
+            "codex",
+            "coding-agents",
+            "developer-tools",
+            "git-worktree"
+          ],
+          "stars": 565,
+          "forks": 146,
+          "open_issues": 2,
+          "starGain": null,
+          "heat": 193.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 81,
+          "ageDays": 5,
+          "created_at": "2026-11-26T23:46:06Z",
+          "pushed_at": "2026-12-01T04:20:13Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 74.1,
+          "breakdown": {
+            "heat": 81,
+            "community": 53,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Guardrails and memory for AI-written code, living in your repo.\n\nProject management for software teams that work with coding agents. The board is a folder of Markdown files in your repository, so there is no server, no database and no account. People use the command line or a web board; agents use the same board over MCP, claim tickets, work in their own git worktrees and hand their work in for review. Around the board sits a second brain: a wiki of the project that the agents keep, linked to every ticket, document and file of code it names.\n\nWebsite · Try the demo · Getting started · Commands · MCP tools · Concepts · Status · Contributing",
+            "features": [
+              "Guardrails and memory",
+              "Try it in ten seconds",
+              "The loop",
+              "A second brain for the project",
+              "How it compares",
+              "How it works",
+              "What Clara can and cannot do on your machine",
+              "Set up your agent"
+            ],
+            "sections": [
+              "Clara",
+              "Guardrails and memory",
+              "Try it in ten seconds",
+              "The loop",
+              "A second brain for the project",
+              "How it compares",
+              "How it works",
+              "What Clara can and cannot do on your machine",
+              "Set up your agent",
+              "Use it as a library",
+              "Hosting",
+              "Clara's roadmap is a Clara board",
+              "Develop",
+              "FAQ"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 27035
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "sandbox-quantum/switch",
+          "owner": "sandbox-quantum",
+          "name": "switch",
+          "url": "https://github.com/sandbox-quantum/switch",
+          "homepage": "https://www.switchagents.ai",
+          "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
+          "language": "Python",
+          "topics": [
+            "agent-orchestration",
+            "ai-agents",
+            "anthropic",
+            "chatops",
+            "claude-code",
+            "codex",
+            "cursor",
+            "discord"
+          ],
+          "stars": 5017,
+          "forks": 402,
+          "open_issues": 615,
+          "starGain": 61,
+          "heat": 61,
+          "heatBasis": "snapshot",
+          "heatPercentile": 63,
+          "ageDays": 139,
+          "created_at": "2026-07-16T09:52:46Z",
+          "pushed_at": "2026-12-02T01:56:04Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 71.4,
+          "breakdown": {
+            "heat": 63,
+            "community": 69,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost. Self-host it or run it on Switch Cloud , with any agent and any model.\n\nMore than a single AI bot you ask questions to: Switch turns each channel into a room where your team and everyone's AI teammates work together, with shared context.\n\n- 💬 Each channel becomes a room for people and agents . Your agents join the conversation in Slack, Microsoft Teams, Discord, Telegram and Mattermost, and everyone works from the same conversation, decisions and documents. Nobody has to learn a new tool or move anywhere. You can also talk to agents directly in Switch Console, no messaging app required. - 🌍 Any agent, any model, any provider . Your Claude Code agent on your laptop, a teammate's Codex agent on theirs, an Antigravity, Cursor or OpenCode agent on your servers, or even an agent you built yourself with LangChain or ADK. If it speaks the protocol, it can join. - 🧩 AI teammates, not just bots . Give each agent a role, instructions and connectors (Google Workspace, Atlassian, GitHub, Datadog and Airtable), and link rooms the way your team works. Context moves with the work, and an agent only sees the rooms it belongs to. - ☁️ Self-hosted, or Switch Cloud . Run Switch on your own servers, or on Switch Cloud , which we run for you. Either way, your context stays with your company, and you can change agents, models or vendors at any time without losing it. - 🛡️ Run your team with",
+            "features": [
+              "💬 Each channel becomes a room for people and agents . Your agents join the conversation in Slack, Microsoft Teams, Discord, Telegram and Ma",
+              "🌍 Any agent, any model, any provider . Your Claude Code agent on your laptop, a teammate's Codex agent on theirs, an Antigravity, Cursor or",
+              "🧩 AI teammates, not just bots . Give each agent a role, instructions and connectors (Google Workspace, Atlassian, GitHub, Datadog and Airta",
+              "☁️ Self-hosted, or Switch Cloud . Run Switch on your own servers, or on Switch Cloud , which we run for you. Either way, your context stays ",
+              "🛡️ Run your team with confidence . Decide who can talk to which agent, and in which rooms. Workspace admins choose which connectors are on,",
+              "Install Switch Console , the desktop app, for your platform.",
+              "Open it and talk to switch-buddy , your AI assistant in Switch. Choose Switch Cloud or your own server, then tell switch-buddy what you want",
+              "Work on a feature with a colleague and your Claude Code agent, all in one channel."
+            ],
+            "sections": [
+              "Get started in two steps",
+              "Watch it work",
+              "Why Switch",
+              "What Switch is not",
+              "Docs",
+              "Let an agent walk you through them",
+              "Read them yourself",
+              "Telemetry",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 15354
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "genspark-ai/genoffice",
+          "owner": "genspark-ai",
+          "name": "genoffice",
+          "url": "https://github.com/genspark-ai/genoffice",
+          "homepage": "https://genoffice.ai/",
+          "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-agent",
+            "claude-code",
+            "cli",
+            "codex",
+            "cursor",
+            "docx",
+            "excel"
+          ],
+          "stars": 13239,
+          "forks": 1833,
+          "open_issues": 113,
+          "starGain": 44,
+          "heat": 44,
+          "heatBasis": "snapshot",
+          "heatPercentile": 57,
+          "ageDays": 124,
+          "created_at": "2026-07-31T09:40:58Z",
+          "pushed_at": "2026-12-01T11:42:41Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 69.5,
+          "breakdown": {
+            "heat": 57,
+            "community": 79,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Word, Excel, PowerPoint and PDF files, edited by you and your AI, saved back in the real formats.\n\nDownload · Skills · CLI · MCP · Website · Community · X · Privacy\n\nGenOffice is a free, open-source alternative to Microsoft Office for macOS, Windows and Linux. It opens and saves native .docx , .xlsx and .pptx files, edits PDF, Markdown and HTML, and puts an AI agent next to every document — not a chat box bolted on the side, but an editor that reads the file, makes the change, and shows you exactly what it touched. ODF files ( .odt , .ods , .odp and the .ott / .ots / .otp templates) open as editable OOXML copies, and so do legacy Word .doc / .dot , Excel 97 .xls and PowerPoint 97–2003 .ppt files and Hancom documents ( .hwp , .hwpx ); the imports are open-only — saving writes OOXML, never the source format.",
+            "features": [
+              "Real formats, byte-preserving. Only what you edit is rewritten. Everything",
+              "AI you can review. Edits land as tracked changes and diffs with one-click",
+              "Local by design. Files open, edit, save and convert on your machine.",
+              "Find files by what they say. The home screen searches the names,",
+              "Ask your files, with sources. Star a set of documents and Ask AI on",
+              "Your keys or none. Sign in with Genspark and skip keys, or bring your own",
+              "Scriptable and agent-ready. The app ships a genoffice command line and",
+              "Open source , Apache-2.0, built in the open on GitHub."
+            ],
+            "sections": [
+              "Demo",
+              "1 · Docs — open and edit .docx with an AI you can review",
+              "2 · Sheets — .xlsx with live formulas and charts, not pasted",
+              "3 · Slides — from a prompt to a .pptx deck",
+              "4 · PDF — edit PDF text in place, convert PDF to Word on-dev",
+              "5 · HTML — an AI page and UI builder, design brief first",
+              "6 · Markdown — a block editor over plain .md , with Ask AI",
+              "7 · Search — find the file that answers the question, with T",
+              "8 · Ask AI — your starred files, answered with sources",
+              "9 · CLI — your coding agent drives GenOffice, on your machin",
+              "10 · MCP — the same tools over the Model Context Protocol",
+              "11 · Legacy files — .doc , .xls and .ppt from the 2000s open",
+              "Why GenOffice",
+              "AI backends"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 54225
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "thesysdev/open-intelligent-ui",
+          "owner": "thesysdev",
+          "name": "open-intelligent-ui",
+          "url": "https://github.com/thesysdev/open-intelligent-ui",
+          "homepage": "https://www.openui.com/demo/intelligent-ui",
+          "description": "An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI.",
+          "language": "TypeScript",
+          "topics": [
+            "agents",
+            "ai",
+            "ai-agents",
+            "ai-ui",
+            "chat-ui",
+            "chatgpt",
+            "generative-ui",
+            "intelligent-ui"
+          ],
+          "stars": 1089,
+          "forks": 100,
+          "open_issues": 36,
+          "starGain": null,
+          "heat": 120.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 55,
+          "created_at": "2026-10-08T05:37:45Z",
+          "pushed_at": "2026-11-26T11:29:08Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 73.7,
+          "breakdown": {
+            "heat": 94,
+            "community": 56,
+            "activity": 30,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An open-source implementation of the \"Intelligent UI\" experience introduced in ChatGPT, built on OpenUI.\n\nIn ChatGPT's Intelligent UI, a request such as \"plan a day in San Francisco\" returns an interactive answer (a map, photographs and an editable itinerary) rather than text. This repository reproduces that experience with open-source components, so that the same kind of interface can be built, modified and shipped inside any application.\n\nChatGPT's Intelligent UI (left) and this project (right) answering the same request. Select the image to play the video.",
+            "features": [
+              "Layout: Col , Row , Box (background, radius, border, sizes, flex), Grid , Card , Carousel (a scrolling, snapping row), Popover , Divider , S",
+              "Text: Title , Text (inline bold , italic , code , links), Caption , Label , Badge , Link , List and ListItem (bullets, numbers, a timeline),",
+              "Inputs: Button , IconButton , Pressable , Input , TextArea , Select , SegmentedControl , Slider , Checkbox , RadioGroup , DatePicker , Timer",
+              "Media and data: SearchImage (a photo the app finds for a query, like ChatGPT's server-resolved images), Image (a given URL), Icon (lucide na",
+              "More text and play: Text takes a list mixing strings and inline components; Quote , Code (with copy) and Math (KaTeX); Flashcard (flips) and",
+              "Drawing: Svg with G , Circle , Ellipse , Rect , Line , Path , Polyline , Polygon and SvgText , whose attributes take expressions so state ca",
+              "Functions: 59 generic @functions (from the component library) next to the 1.0 built-ins, so an answer can compute with its own state: lists ",
+              "Actions: @CopyToClipboard(text) , for copying a shopping list or a split."
+            ],
+            "sections": [
+              "Open Intelligent UI",
+              "Demo video",
+              "What's in the demo",
+              "Setup",
+              "Use any OpenAI-compatible API",
+              "Run with a local model (Ollama)",
+              "How it works",
+              "Project structure",
+              "For designers",
+              "Checks",
+              "Benchmark",
+              "License",
+              "Clash Royale deck coach ( /clash )",
+              "Chess coach ( /chess )"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 19710
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "oxc-project/tsrs",
+          "owner": "oxc-project",
+          "name": "tsrs",
+          "url": "https://github.com/oxc-project/tsrs",
+          "homepage": "https://www.npmjs.com/package/tsrs",
+          "description": "Rust port of the TypeScript 7 type checker",
+          "language": "Rust",
+          "topics": [],
+          "stars": 3515,
+          "forks": 87,
+          "open_issues": 79,
+          "starGain": 19,
+          "heat": 19,
+          "heatBasis": "trending",
+          "heatPercentile": 63,
+          "ageDays": 61,
+          "created_at": "2026-10-01T15:14:18Z",
+          "pushed_at": "2026-12-01T19:24:58Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 66.5,
+          "breakdown": {
+            "heat": 63,
+            "community": 63,
+            "activity": 67,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "tsrs is a drop-in replacement for the TypeScript 7 compiler and language server, written in Rust. Our goal is 100% conformance, with much lower memory use and faster type checking. Read the announcement.\n\n--fast enables performance optimizations, including adaptive checker counts and additional caches. See fast mode for details.\n\nYou can try tsrs today and give us feedback on performance, memory usage, and conformance. Try checking and emitting code in the browser playground.",
+            "features": [
+              "CLI usage and memory tuning",
+              "Editor setup",
+              "Node API",
+              "WebAssembly for Node and browsers",
+              "Benchmarks and methodology",
+              "Release notes",
+              "Engineering notes",
+              "Depot CI for sponsoring our continuous integration."
+            ],
+            "sections": [
+              "tsrs",
+              "Get started",
+              "Conformance",
+              "Versioning",
+              "Fast mode",
+              "Or enable the same preset through the environment:",
+              "Type-aware lint",
+              "Extra features",
+              "Learn more",
+              "Contributing",
+              "Acknowledgments",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7710
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "lobehub/lobe-mygo",
+          "owner": "lobehub",
+          "name": "lobe-mygo",
+          "url": "https://github.com/lobehub/lobe-mygo",
+          "homepage": "https://mygo.lobehub.com",
+          "description": "🍭 Lobe MyGo - the UI kit for native Go apps: Lobe UI design language for MyGo, drawn on the GPU in pure Go",
+          "language": "Go",
+          "topics": [
+            "design-system",
+            "desktop",
+            "go",
+            "golang",
+            "gpu",
+            "gui",
+            "lobe-ui",
+            "lobehub"
+          ],
+          "stars": 278,
+          "forks": 11,
+          "open_issues": 3,
+          "starGain": null,
+          "heat": 48.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 78,
+          "ageDays": 24,
+          "created_at": "2026-11-08T12:24:46Z",
+          "pushed_at": "2026-11-16T12:48:32Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 59.1,
+          "breakdown": {
+            "heat": 78,
+            "community": 42,
+            "activity": 8,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 25,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Lobe UI components for MyGo native UI, drawn on the GPU in pure Go.\n\nDocs · Catalog · Changelog · [Report Bug][github-issues-link] · [Request Feature][github-issues-link]\n\n- ✨ Why Lobe MyGo? - 🚀 Getting Started - 📦 Packages - 📖 Documentation - 💬 Community - ⌨️ Local Development - 🤝 Contributing - 🩷 Sponsor - 🔗 Links",
+            "features": [
+              "✨ Why Lobe MyGo?",
+              "🚀 Getting Started",
+              "📦 Packages",
+              "📖 Documentation",
+              "💬 Community",
+              "⌨️ Local Development",
+              "🤝 Contributing",
+              "🩷 Sponsor"
+            ],
+            "sections": [
+              "✨ Why Lobe MyGo?",
+              "🚀 Getting Started",
+              "📦 Packages",
+              "📖 Documentation",
+              "💬 Community",
+              "⌨️ Local Development",
+              "🤝 Contributing",
+              "🩷 Sponsor",
+              "🔗 Links"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11446
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "inevolin/k8s-cpu-limits-analyzed",
+          "owner": "inevolin",
+          "name": "k8s-cpu-limits-analyzed",
+          "url": "https://github.com/inevolin/k8s-cpu-limits-analyzed",
+          "homepage": "",
+          "description": "Kubernetes CPU limits make your apps (very) slow and costly. CPU throttling analyzed, with proof.",
+          "language": "Shell",
+          "topics": [
+            "cfs",
+            "cgroups",
+            "cpu",
+            "cpu-limits",
+            "cpu-throttling",
+            "devops",
+            "finops",
+            "kubectl"
+          ],
+          "stars": 180,
+          "forks": 7,
+          "open_issues": 0,
+          "starGain": 48,
+          "heat": 48,
+          "heatBasis": "snapshot",
+          "heatPercentile": 89,
+          "ageDays": 110,
+          "created_at": "2026-08-14T10:13:52Z",
+          "pushed_at": "2026-08-19T13:45:26Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 59.3,
+          "breakdown": {
+            "heat": 89,
+            "community": 38,
+            "activity": 0,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "TL;DR: set requests.cpu , requests.memory , and limits.memory , but remove limits.cpu .\n\nThis isn't new advice. It's a best practice from Kubernetes and Google themselves:\n\nMost teams still set a CPU limit anyway, then spend their time fighting the throttling that follows. This analysis explains why the advice is right, and why so many people still get it wrong. Most charts set two CPU numbers, a request and a limit, and people treat them like the same setting with a bit of headroom.",
+            "features": [
+              "The request is how much CPU is reserved for your pod if",
+              "The limit is a hard cap: hit it and the",
+              "name: DOTNET PROCESSOR COUNT",
+              "allocates its working memory (think: an image being decoded,",
+              "awaits one downstream call,",
+              "does its CPU work,",
+              "frees everything and returns.",
+              "The 8 MiB per request is why it dies in seconds. That is"
+            ],
+            "sections": [
+              "Kubernetes CPU limits: the mistake, the why, and proof",
+              "Why CPU requests are enough",
+              "What average CPU hides",
+              "Proof: the same app with and without a CPU limit",
+              ".NET looks at the limit",
+              "How CPU limits cause memory issues and OOMKills",
+              "Shape 1: the backlog",
+              "Shape 2: GC starvation",
+              "Shape 3: API server",
+              "Conclusion: drop CPU limits, keep requests",
+              "Common questions about Kubernetes CPU limits",
+              "Run the benchmark yourself",
+              "Repo layout",
+              "Deep dives"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 29704
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "prateekjaindev/homelab",
+          "owner": "prateekjaindev",
+          "name": "homelab",
+          "url": "https://github.com/prateekjaindev/homelab",
+          "homepage": "https://blog.prateekjain.dev",
+          "description": "Three-node HA Kubernetes homelab on Talos Linux: Cilium, Gateway API, cert-manager, Cloudflare Tunnel, Tailscale. Companion repo for the blog series.",
+          "language": "",
+          "topics": [
+            "bare-metal",
+            "cert-manager",
+            "cilium",
+            "cloudflare-tunnel",
+            "gateway-api",
+            "homelab",
+            "kubernetes",
+            "tailscale"
+          ],
+          "stars": 81,
+          "forks": 7,
+          "open_issues": 1,
+          "starGain": null,
+          "heat": 6.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 61,
+          "ageDays": 95,
+          "created_at": "2026-08-29T13:31:36Z",
+          "pushed_at": "2026-12-01T16:32:39Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 57.6,
+          "breakdown": {
+            "heat": 61,
+            "community": 33,
+            "activity": 55,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Commands and manifests for Cybertron , a three-node Talos Linux Kubernetes cluster on refurbished mini PCs, as built in the blog series. Each folder matches one part.\n\nIt's a cluster to break on purpose: networking, storage, observability, GitOps, upgrades and node failures on real machines, real Ethernet and real disks, without paying for cloud resources or breaking an environment someone else depends on.\n\nThree identical machines, all control planes, all running workloads:",
+            "features": [
+              "Kubernetes API VIP: https://192.168.1.200:6443 . Talos moves it to a",
+              "etcd: three members, quorum two. One node can go down; two can't.",
+              "No SSH: Talos is immutable and managed through its API. talosctl talks",
+              "Node addresses come from DHCP reservations on the router. The VIP and",
+              "LoadBalancer IPs: Cilium LB IPAM hands out 192.168.1.201–205 , and L2",
+              "No open ports at home: public traffic arrives through one shared",
+              "NetworkPolicy is enforced (it wasn't with Flannel), and Hubble shows",
+              "Five /32 routes, not the LAN: the three node addresses (Talos API), the"
+            ],
+            "sections": [
+              "Homelab",
+              "The cluster",
+              "Hardware",
+              "Networking",
+              "Remote access",
+              "Storage",
+              "Observability",
+              "GitOps",
+              "Secrets",
+              "Versions",
+              "What's next",
+              "Repository layout",
+              "License",
+              "Follow the series"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14108
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "arpanjot-coding/Datly",
+          "owner": "arpanjot-coding",
+          "name": "Datly",
+          "url": "https://github.com/arpanjot-coding/Datly",
+          "homepage": "https://arpanjot-coding.github.io/Datly/",
+          "description": "High-assurance AI data visualization IDE & analytics workbench. Natural language to charts with local ground-truth table verification.",
+          "language": "Python",
+          "topics": [
+            "ai-analytics",
+            "analytics",
+            "bi",
+            "business-intelligence",
+            "dag",
+            "data-analysis",
+            "data-science",
+            "data-visualization"
+          ],
+          "stars": 210,
+          "forks": 1,
+          "open_issues": 7,
+          "starGain": null,
+          "heat": 21.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 64,
+          "created_at": "2026-09-28T20:11:19Z",
+          "pushed_at": "2026-11-30T07:05:52Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 71.4,
+          "breakdown": {
+            "heat": 92,
+            "community": 36,
+            "activity": 50,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 60,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Local-First, Ground-Truth Verifiable Data Exploration with Concept Encoding, Data Threads & Enterprise Warehouse Connectors\n\n🌐 Visit Official Interactive Showcase & Documentation &nbsp; &nbsp; ⚡ 1-Prompt Agent Quickstart &nbsp; &nbsp; 🔌 Enterprise Connectors (15+)\n\n- Executive Summary & Architectural Highlights - Capability & Comparison Matrix - System Architecture & Data Flow Diagrams - 1. Natural Language & Shelf-Based Synthesis Pipeline - 2. Ground-Truth Data Thread Lineage & State Machine - 3. Local-First Zero-Data-Exfiltration Security Boundary - 4. Multi-Tier Modular Software Architecture - Enterprise Data Connectors & Integrations - Core Features in Detail - 1. Data Threads vs Linear Notebook Cells - 2. Concept Encoding & Interactive Visual Shelves - 3. Immediate Ground-Truth Verification (Explore Grid) - 4. Standing Knowledge Base & Custom Analyst Rules - 5. WYSIWYG TipTap Narrative Reports & Pinboard Dashboards - 6. Multi-Model Agnostic LLM Engine (LiteLLM) - 7. Desktop-First Identity & Offline Mode - Visual Feature Gallery - Quick Start: 1-Prompt Automated Setup via AI Assistants (Recommended) - Alternative: Manual Build & Deployment Guide - Prerequisites - Step-by-Step Installation (uv + Yarn) - One-Click Launcher Scripts - Docker Container Deployment - Electron Desktop Application Build - Comprehensive Configuration & Environment Reference - Threat Model & Security Analysis - Diagnostic & Troubleshooting Guide - Frequently Asked Questions (FAQ) & SEO Discoverabi",
+            "features": [
+              "Executive Summary & Architectural Highlights",
+              "Capability & Comparison Matrix",
+              "System Architecture & Data Flow Diagrams",
+              "1. Natural Language & Shelf-Based Synthesis Pipeline",
+              "2. Ground-Truth Data Thread Lineage & State Machine",
+              "3. Local-First Zero-Data-Exfiltration Security Boundary",
+              "4. Multi-Tier Modular Software Architecture",
+              "Enterprise Data Connectors & Integrations"
+            ],
+            "sections": [
+              "Datly — AI-Powered Interactive Data Visualization IDE & Anal",
+              "🛡️ Critical Data Governance, Privacy & Trust Notice",
+              "📑 Table of Contents",
+              "🏛️ Executive Summary & Architectural Highlights",
+              "Core Pillars",
+              "📊 Capability & Comparison Matrix",
+              "📐 System Architecture & Data Flow Diagrams",
+              "1. Natural Language & Shelf-Based Synthesis Pipeline",
+              "2. Ground-Truth Data Thread Lineage & State Machine",
+              "3. Local-First Zero-Data-Exfiltration Security Boundary",
+              "4. Multi-Tier Modular Software Architecture",
+              "🔌 Enterprise Data Connectors & Integrations",
+              "🔒 Core Features in Detail",
+              "1. Data Threads vs Linear Notebook Cells"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 39242
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "yaojingang/GEOInflow",
+          "owner": "yaojingang",
+          "name": "GEOInflow",
+          "url": "https://github.com/yaojingang/GEOInflow",
+          "homepage": "",
+          "description": "Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO). Track visitors, AI search referrals, crawl logs, content coverage, and conversions. Jointly published by 猎看科技 · 北京日报社智源GEO. MIT licensed.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-analytics",
+            "geo",
+            "mit",
+            "postgresql",
+            "self-hosted",
+            "web-analytics"
+          ],
+          "stars": 889,
+          "forks": 267,
+          "open_issues": 6,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "snapshot",
+          "heatPercentile": 72,
+          "ageDays": 37,
+          "created_at": "2026-10-26T03:12:45Z",
+          "pushed_at": "2026-12-01T13:42:38Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 66.8,
+          "breakdown": {
+            "heat": 72,
+            "community": 57,
+            "activity": 58,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 60,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Self-hosted web and AI crawler analytics for Generative Engine Optimization (GEO).\n\nQuick start · Deployment · AI crawler analytics · Architecture · Documentation · Contributing\n\nGEOInflow brings website visitors, AI search referrals, server crawl logs, and content inventories into a shared website context. It helps teams understand which AI crawlers visit their sites, which pages they request, which important pages have no observed crawl activity, where requests fail, and how AI search contributes visitors and conversions.",
+            "features": [
+              "Core website analytics and crawler identification can run on your own infrastructure without a model API key.",
+              "Browser tracking is cookieless by default. Optional recording, event properties, and business integrations use the data scope configured for",
+              "AI analysis is disabled by default. When enabled, users choose model connections and website materials. See the AI configuration guide for t",
+              "GEO Weight is in Beta. It uses qualified AI content access from the most recent 30 complete calendar days, with a documented formula, eviden",
+              "Optional ClickHouse historical log analytics offloads verified historical aggregates while PostgreSQL retains source data and transactional ",
+              "GEO extensions, supplemental journeys, complete exports, and analytics acceleration primarily target PostgreSQL. Retained ClickHouse, link, ",
+              "Automatic server collection requires public HTTPS, an ingestion secret, and signed installation assets. Cloudflare integration also requires",
+              "Search impressions, actual rankings, model-answer citations, training inclusion, and article completion rates require additional data. The d"
+            ],
+            "sections": [
+              "GEOInflow",
+              "Introduction video",
+              "What you can use it for",
+              "AI crawler analytics",
+              "Crawler identity and purpose",
+              "Crawl activity and content coverage",
+              "Investigate access problems with evidence",
+              "AI referrals and business outcomes",
+              "Website analytics",
+              "How data enters the system",
+              "Quick deployment",
+              "PostgreSQL installation",
+              "Keeping analytics current",
+              "Self-hosting and scope"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16277
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "cristipufu/strata-files",
+          "owner": "cristipufu",
+          "name": "strata-files",
+          "url": "https://github.com/cristipufu/strata-files",
+          "homepage": "https://stratafiles.app/",
+          "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
+          "language": "Swift",
+          "topics": [
+            "appkit",
+            "apple-intelligence",
+            "command-palette",
+            "developer-tools",
+            "disk-space-analyzer",
+            "disk-usage",
+            "dual-pane",
+            "duplicate-finder"
+          ],
+          "stars": 373,
+          "forks": 34,
+          "open_issues": 25,
+          "starGain": null,
+          "heat": 42.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 64,
+          "ageDays": 51,
+          "created_at": "2026-10-11T19:48:18Z",
+          "pushed_at": "2026-12-02T01:34:31Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 64.3,
+          "breakdown": {
+            "heat": 64,
+            "community": 47,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The file manager your Mac deserves. Find anything in milliseconds, see exactly where your space went, and fly through your files from the keyboard, in a native app that feels like it shipped with macOS.\n\nEnglish · 日本語 · 한국어 · Русский · Українська · 简体中文 · 繁體中文\n\nFinder is fine until you need to find something, figure out what's eating your disk, or move a few hundred files without a beachball. Strata keeps everything you already know: the look, the shortcuts, drag and drop, Quick Look, tabs. Then it adds what you've been missing:",
+            "features": [
+              "Search that keeps up with you. Every file in your home folder and Applications, searchable as you type.",
+              "Sizes you can trust. Folders show their real size the moment you open them, kept current as files change.",
+              "A keyboard-first workflow. Jump anywhere with ⌘K, type to filter any folder, and keep your hands off the",
+              "File operations without fear. Pause and resume big copies, see conflicts side by side before replacing",
+              "Made for people who build things. Git status on every file, project-aware cleanup, Open in Terminal, and",
+              "Git at a glance. File status appears beside each file, and the current branch stays in the path bar.",
+              "Project tools in the inspector. Strata recognizes Node, Rust, Swift, .NET, Python, Go and more. Run a project's",
+              "Previews alongside your files. Read code, Markdown, HTML, JSON, CSV, SQLite databases and archives in the inspector."
+            ],
+            "sections": [
+              "Why Strata",
+              "Find anything, instantly",
+              "Jump anywhere with ⌘K",
+              "See where your space went",
+              "Look inside. Stay where you are.",
+              "Five views. Two panes.",
+              "Your colors. Still your Mac.",
+              "Made for developers",
+              "Repositories",
+              "Servers",
+              "Containers",
+              "Everything else you'd expect, done right",
+              "Keyboard first",
+              "Private by design"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18361
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "SaladDay/cc-switch-cli",
+          "owner": "SaladDay",
+          "name": "cc-switch-cli",
+          "url": "https://github.com/SaladDay/cc-switch-cli",
+          "homepage": "",
+          "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 5639,
+          "forks": 533,
+          "open_issues": 88,
+          "starGain": 17,
+          "heat": 17,
+          "heatBasis": "trending",
+          "heatPercentile": 52,
+          "ageDays": 374,
+          "created_at": "2025-11-23T11:15:12Z",
+          "pushed_at": "2026-12-01T12:46:10Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 60.9,
+          "breakdown": {
+            "heat": 52,
+            "community": 71,
+            "activity": 66,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Manage Claude Code, Codex, Gemini, OpenCode, Hermes, OpenClaw, and Pi from one interactive TUI or scriptable CLI.\n\n🔄 The WebDAV sync feature is fully compatible with the upstream project.\n\nThanks to 88API Token Aggregation Platform for sponsoring this project! 88API is a one-stop multi-model API platform operated by a Hong Kong company, built mainly for developers, creators and AI application users. A unified interface gives access to text, image, speech and video models, covering common workflows such as AI coding, smart translation, content creation, voice-over, image generation and video generation. You can add it as a provider and switch to it right inside CC-Switch CLI. 88API supports major international payment methods, can issue invoices, and provides enterprise-grade stable service. Register via this link to receive exclusive bonus credits! Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — sign up here to get started. Thanks to Cubence for sponsoring this project! Cubence is an API relay service provider dedicated to offering stable and efficient services to its customers. Operating since September 2025, it has prov",
+            "features": [
+              "If the target already exists, the installer prompts in TTY and refuses to overwrite in non-interactive shells unless CC SWITCH FORCE=1 is se",
+              "On Linux, auto mode uses the static musl build and never falls back to glibc. Set CC SWITCH LINUX LIBC=glibc only when you explicitly need a",
+              "Rustup selects the Rust version pinned in src-tauri/rust-toolchain.toml .",
+              "On Windows, use the MSVC Rust toolchain with the Visual Studio C++ Build Tools.",
+              "Default language: English",
+              "Go to ⚙️ Settings menu to switch language",
+              "SQLite-backed state : Core data lives in ~/.cc-switch/cc-switch.db by default (or under $CC SWITCH CONFIG DIR/ when set); legacy config.json",
+              "Skills SSOT : Skill source files live in ~/.cc-switch/skills/ by default (or under $CC SWITCH CONFIG DIR/skills/ when set), while install st"
+            ],
+            "sections": [
+              "CC-Switch CLI",
+              "📖 About",
+              "❤️ Sponsor",
+              "📸 Screenshots",
+              "🚀 Quick Start",
+              "Use the global --app flag to target specific applications:",
+              "Supported apps: claude (default), codex , gemini , opencode ",
+              "📥 Installation",
+              "Method 1: Quick Install",
+              "Download Universal Binary (recommended, supports Apple Silic",
+              "Extract",
+              "Add execute permission",
+              "Move to PATH",
+              "If you encounter \"cannot be verified\" warning"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 36592
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "readmet3xt-lab/foxhound",
+          "owner": "readmet3xt-lab",
+          "name": "foxhound",
+          "url": "https://github.com/readmet3xt-lab/foxhound",
+          "homepage": "",
+          "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 2824,
+          "forks": 424,
+          "open_issues": 300,
+          "starGain": null,
+          "heat": 968.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 5,
+          "created_at": "2026-11-26T21:26:45Z",
+          "pushed_at": "2026-12-01T18:45:09Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 100,
+            "community": 66,
+            "activity": 88,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A fork of an open-source compatibility layer (see Credits ) that runs an Xbox Series title natively on Windows from files you supply. foxhound is tuned for NVIDIA RTX GPUs: DLSS Super Resolution and DLSS Frame Generation in place of the title's own upscaling, the Series X profile at a native 2560x1440, and fewer stalls at scene cuts.\n\nNo tools, no build, no AI assistant. You need your own copy of the title and about 10 minutes.\n\n1. Download foxhound-windows-x64.zip from the latest release and unpack it anywhere. It holds Foxhound.exe (the launcher), victory.exe (the layer), a README and the licence. Nothing of the title and nothing of NVIDIA's is in it. 2. Start Foxhound.exe . Windows may warn about an unknown publisher (the programs are not signed): \"More info\", then \"Run anyway\". The release notes give each file's SHA-256, and you can build both programs yourself (below). 3. The first start asks once for the folder that holds your copy of the title (the folder with its .exe ; the folder above it is found too) and puts a shortcut \"Foxhound\" on the desktop. 4. Choose your settings and press Play :",
+            "features": [
+              "Download foxhound-windows-x64.zip from the latest release",
+              "Start Foxhound.exe . Windows may warn about an unknown publisher (the programs are not signed): \"More info\",",
+              "The first start asks once for the folder that holds your copy of the title (the folder with its .exe ;",
+              "Choose your settings and press Play :",
+              "Behind a loading screen the launcher translates the title's shaders (2 to 5 minutes, once per version of",
+              "While playing, F1 opens the settings. Each one says whether it takes effect \"at once\" or \"after restart\";",
+              "Install the tools (once). In a PowerShell window:",
+              "Get foxhound and build the release folder (10-15 minutes the first time):"
+            ],
+            "sections": [
+              "foxhound",
+              "Quick start: the ready-made program",
+              "Build it yourself instead",
+              "Where it stands",
+              "Questions people asked",
+              "What you need",
+              "Build",
+              "Set up",
+              "Run",
+              "Shaders and pipelines",
+              "Switches worth knowing",
+              "How it works, and the findings",
+              "Contributing",
+              "Credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 50328
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "anomalyco/opencode-rune",
+          "owner": "anomalyco",
+          "name": "opencode-rune",
+          "url": "https://github.com/anomalyco/opencode-rune",
+          "homepage": "",
+          "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+          "language": "Rust",
+          "topics": [],
+          "stars": 2000,
+          "forks": 100,
+          "open_issues": 67,
+          "starGain": null,
+          "heat": 324.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 27,
+          "created_at": "2026-11-04T17:45:01Z",
+          "pushed_at": "2026-12-02T02:00:37Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 60,
+            "activity": 70,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "OpenCode Desktop, rewritten from scratch in Rust on Rune . 10–100× faster and lighter. Native on macOS, Windows, and Linux — and the same app in the browser over WebGPU.\n\nNo Electron, no DOM, no Chromium at startup. Download the latest dev build:\n\nSet chmod +x on Linux AppImage files. macOS and Windows dev builds auto-update in the background. Want to test a pull request alongside dev ? See docs/trying-opencode-rune.md . Release channels and signing: docs/releasing.md .",
+            "features": [
+              "Windfoil GPU text. Draws each glyph's exact coverage directly from its vector outline on the GPU, so text stays sharp while zooming or movin",
+              "Zero Chromium at startup. The built-in browser pane ( ⌃⌘B / Ctrl+Alt+B ) fetches an isolated CEF sidecar ( apps/browser-engine ) lazily on d",
+              "Real native engines. Ghostty-VT ( libghostty-vt ) terminal tabs, virtualized syntax-highlighted code and split diffs ( opencode-code-view ),",
+              "0 ms UI iteration. Built-in --!strict Luau plugins ( plugins/ ) reload live in place with --plugin-hot without touching rustc .",
+              "Headless eyes, zero tests. By policy, this repo has no automated tests or mocks ( \"Application code is truth\" , see AGENTS.md). The binary r",
+              "Weird things built right in. Pull on the final e of the wordmark on a new-session tab — something lives inside it, and pulling it out pops t"
+            ],
+            "sections": [
+              "Try the dev build",
+              "What's inside",
+              "Run from source",
+              "Other targets",
+              "Architecture",
+              "Checks"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10112
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "roundStars"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "wangzan101/Mika",
+          "owner": "wangzan101",
+          "name": "Mika",
+          "url": "https://github.com/wangzan101/Mika",
+          "homepage": "https://mikaphone.com",
+          "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+          "language": "Kotlin",
+          "topics": [
+            "accessibility",
+            "ai-agent",
+            "android",
+            "automation",
+            "jetpack-compose",
+            "kotlin",
+            "llm",
+            "mobile-agent"
+          ],
+          "stars": 10584,
+          "forks": 2348,
+          "open_issues": 39,
+          "starGain": 144,
+          "heat": 144,
+          "heatBasis": "snapshot",
+          "heatPercentile": 89,
+          "ageDays": 33,
+          "created_at": "2026-10-29T14:34:07Z",
+          "pushed_at": "2026-12-01T18:37:53Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.4,
+          "breakdown": {
+            "heat": 89,
+            "community": 78,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.\n\nIt operates apps, browses the web, runs code, makes images and videos, answers and places calls, and reads and writes your phone's data. It works on a hidden background screen, so you keep using your phone as usual.\n\nEnglish · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Türkçe · Tiếng Việt · Português · Русский · Bahasa Indonesia · العربية · فارسی",
+            "features": [
+              "Apps : \"Sum up what the group chatted about today\"; set Mika as the default digital assistant and long-press the power button to call it wit",
+              "Web : \"See what people say about these earbuds and sum up the pros and cons\", \"Download this paper's PDF and translate it into Chinese\" (a b",
+              "Files : \"Transcribe this recording and turn it into meeting notes\", \"Combine the tables in these screenshots into one Excel sheet\" (each con",
+              "Create : send a photo, \"change the background to a beach\"; \"make a 5-second video from this photo\" (images with OpenAI or Gemini, videos wit",
+              "Calls : \"Call the repairman and ask what time he can come fix the AC tomorrow\"; after a call, draft a follow-up message (real-time voice wit",
+              "Phone data : \"Move tomorrow's meeting to 4 and text everyone invited\", \"What was that verification code just now?\", \"Turn on Do Not Disturb ",
+              "Automation : \"Do my daily check-ins in these shopping apps, and every day at 8 from now on\", \"Tell me when this drops by more than $50\"",
+              "Install : download the APK from Releases."
+            ],
+            "sections": [
+              "Mika",
+              "What it can do for you",
+              "Call it from anywhere",
+              "Get started in three steps",
+              "And more",
+              "Which phones",
+              "Privacy & safety",
+              "How it works",
+              "Community & contributing",
+              "Star History",
+              "Contributors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20866
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "sqlpxc/airhand",
+          "owner": "sqlpxc",
+          "name": "airhand",
+          "url": "https://github.com/sqlpxc/airhand",
+          "homepage": "",
+          "description": "High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser",
+          "language": "Rust",
+          "topics": [],
+          "stars": 2143,
+          "forks": 209,
+          "open_issues": 47,
+          "starGain": 134,
+          "heat": 134,
+          "heatBasis": "snapshot",
+          "heatPercentile": 88,
+          "ageDays": 32,
+          "created_at": "2026-10-31T13:33:04Z",
+          "pushed_at": "2026-12-01T13:37:14Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 74.6,
+          "breakdown": {
+            "heat": 88,
+            "community": 62,
+            "activity": 64,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Airhand is a high-performance, low-latency remote desktop: the screen is encoded on the GPU (AV1 / HEVC / H.264) at up to 120 fps and sent over QUIC; when the network slows down it skips to the latest frame instead of letting lag pile up; and the mouse pointer is drawn locally, so it moves without delay.\n\nThe same program is both the host (the device being controlled) and the controller (the device you control it from). The two sides meet through a relay server that you deploy yourself. It's small, and Docker Compose deploys it with one command. Enter the other side's 6-digit control code to connect.\n\nEvery stage from capture to display is built for low latency:",
+            "features": [
+              "Hardware encoding and decoding : the host encodes on the GPU (NVENC / Quick Sync / AMF, VideoToolbox, MediaCodec) in low-latency mode withou",
+              "The best format : AV1 HEVC H.264, automatically picking the most efficient format both sides support; scaling and color conversion use SIMD,",
+              "No lag build-up : the host limits the bytes in flight (≈ bitrate × (RTT + 50 ms)) and skips to the latest frame on a slow network; the bitra",
+              "Direct path : besides the relay, the two ends punch a direct path through their NATs (on the same LAN, or whenever the NAT isn't symmetric),",
+              "QUIC + BBR : BBR congestion control is steadier than Cubic on lossy networks such as Wi-Fi or long-distance links; control messages, audio a",
+              "Loss doesn't stall the picture : each frame travels on its own QUIC stream, so a lost packet only holds up that frame. A frame that keeps no",
+              "Decode and show : the decoder runs in low-latency mode, and each frame is drawn to a desynchronized canvas as soon as it's decoded, without ",
+              "Local pointer : the remote cursor's shape is mirrored locally, and moving it happens locally"
+            ],
+            "sections": [
+              "Performance",
+              "Features",
+              "Platforms",
+              "How it works",
+              "Quick start",
+              "1. Deploy the relay server",
+              "2. Build the client",
+              "3. Connect",
+              "Without installing a client: the web console",
+              "Documentation",
+              "Security notes",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 15419
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "github/spec-kit",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-11-07",
+      "times": 1
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "Fission-AI/OpenSpec",
+      "category": "ai",
+      "lastPushed": "2026-11-06",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "simplexai-labs/linger",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "opensandbox-group/OpenSandbox",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "kuafuai/andee",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "FlashML-org/FreeVideo",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

@@ -1,0 +1,82 @@
+{
+  "haydenschmitty/floorplan": {
+    "summary_zh": "让 Claude Code 或 Codex 读完整套代码后画出一张可点的结构图：每个模块、文件、网络请求都配一句白话名称，连线表示调用与数据流向。JavaScript、36 天、7,432 星、687 fork、104 个未结 issue。",
+    "highlight_zh": "它解决的是「AI 帮我写完，我却不知道它拼成了什么」这个具体困境——不要求读懂代码，只看图就能回答「改这里会坏哪里」。同一作者还做了 archify 与 Understand Anything，本文的对比章节直接说明三者取舍，这点比功能列表更有信息量。"
+  },
+  "Luofeng-Cloud/WeChat-AI-AutoReply": {
+    "summary_zh": "PC 微信的本地 AI 自动回复：用 Win32 消息句柄投递代替模拟鼠标键盘，窗口可收纳到离屏坐标，靠 RapidOCR 与三轨像素哈希做增量识别，白名单之外一律不响应。Python、76 天、299 星、143 fork、6 个未结 issue。",
+    "highlight_zh": "工程重点全在「不打扰」：鼠标不移动、窗口可隐藏、静态区域零重复 OCR，2032×1378 的边界校准约 10ms，还兼容深色主题与 200% 高 DPI。代价是它依赖客户端界面像素，微信一改版就要重校——这也是此类项目最难长期维护的地方。"
+  },
+  "NerverDevs/nervecenter": {
+    "summary_zh": "把多家 CLI 账号收敛成一个本地兼容层：对外提供 OpenAI / Gemini / Claude / Grok 形态的接口，对内做多账号轮询、用量统计与倍率比价。Go、39 天、777 星、fork 1、0 issue，配 89KB 的配置样例与中英日三语说明。",
+    "highlight_zh": "价值在于「一个入口喂多个 CLI」的调度层，而不是又一个客户端。需要留意的是仓库自述（中转站账号管理）与 README 正文（CLI Proxy API 的完整文档）口径不一致，正文与上游同源，采用前建议先核对两者关系与更新来源。"
+  },
+  "garrytan/gstack": {
+    "summary_zh": "把「评审、QA、危险命令拦截、自带证据的 PR」四个角色做成斜杠命令，塞进 Claude Code 等编码代理。TypeScript、265 天、143,195 星、21,115 fork、44 个未结 issue，作者是 Y Combinator 总裁 Garry Tan。",
+    "highlight_zh": "少见地把「自证」写进产品：用同一模型跑对照组，输掉的技能直接删掉，并把 42 个已知阻塞缺陷、25 万条命令回放的结果公开。这种「敢公开输」的评测方式，比再多功能描述都更能说明它到底有没有用。"
+  },
+  "sherwinvishesh/clara": {
+    "summary_zh": "给「人 + 编码代理」混编的团队做项目管理：看板就是仓库里的一叠 Markdown，没有服务器与数据库；人走 CLI 或网页看板，代理走 MCP 领票、在各自 git worktree 里干活再交回评审。TypeScript、5 天、565 星、146 fork、2 个未结 issue。",
+    "highlight_zh": "把协作状态放回版本库，是一个务实的选择——评审记录、任务状态与代码同源，回滚与审计天然成立。旁边那层「代理自己维护的项目 wiki」是它真正想试的东西：让代理不只改代码，还负责记住为什么这么改。"
+  },
+  "sandbox-quantum/switch": {
+    "summary_zh": "自托管的多代理协作层：让 Claude Code、Codex、Gemini、Cursor 等以「同事」身份进入 Slack、Teams、Discord、Telegram、Mattermost 的频道，共享同一段上下文，并可接 GitHub、Jira、Notion、Linear。Python、139 天、5,017 星、402 fork、615 个未结 issue。",
+    "highlight_zh": "切入点是「不搬家」：团队不必换工具，代理直接进现有频道，权限按「谁能和哪个代理、在哪个房间说话」配置。615 个未结 issue 说明真实部署量不小，也说明自托管的接入成本不低——它更像平台，而不是装完就用的插件。"
+  },
+  "genspark-ai/genoffice": {
+    "summary_zh": "开源的 Office 替代：直接读写 .docx/.xlsx/.pptx 原生格式，PDF、Markdown、HTML 也能改，AI 编辑以修订与 diff 形式落在文档里；另附 CLI 与 agent skill，供 Claude Code、Codex、Cursor 调用。TypeScript、124 天、13,239 星、1,833 fork、113 个未结 issue。",
+    "highlight_zh": "关键取舍在「只重写你改过的那部分」——字节级保留原格式，避免 AI 编辑把整份文档洗一遍。这让它跟「在线文档 + 导出」类方案拉开了差距：文件仍在本地、格式不被降级，代价是复杂排版仍可能露馅。"
+  },
+  "thesysdev/open-intelligent-ui": {
+    "summary_zh": "复刻 ChatGPT 的「智能界面」：回答不再是一段文字，而是地图、图片、图表、可操作控件组成的一屏。基于 OpenUI 构建，TypeScript、55 天、1,089 星、100 fork、36 个未结 issue。",
+    "highlight_zh": "它提供的是组件协议而不是又一个聊天框——Col/Row/Card/Carousel 等布局件加 SearchImage、Slider、DatePicker 等交互件，模型输出结构即可渲染成界面。附带 ollama 本地模型路径与两套示例（棋类教练、卡组教练），适合评估生成式 UI 的渲染边界在哪。"
+  },
+  "oxc-project/tsrs": {
+    "summary_zh": "用 Rust 重写 TypeScript 7 的类型检查器与语言服务，目标是可直接替换 tsc 且行为一致，换取更低内存与更快检查；提供 CLI、编辑器接入、Node API 与浏览器 wasm 版本。Rust、61 天、3,515 星、87 fork、79 个未结 issue。",
+    "highlight_zh": "值得关注的是它把「一致性」当成一号指标公开跟踪，fast 模式再叠加自适应检查器数量与额外缓存。对大型 TS 仓库，内存往往是先撞上的墙，这类替换方案的价值主要体现在 CI 与编辑器两个场景，而不是单次构建秒数。"
+  },
+  "lobehub/lobe-mygo": {
+    "summary_zh": "把 Lobe UI 的设计语言搬到纯 Go 的原生桌面 UI 上，组件由 GPU 直接绘制，不经过 WebView。Go、24 天、278 星、11 fork、3 个未结 issue。",
+    "highlight_zh": "Go 生态长期缺一套像样的桌面设计系统，这个项目的意义在于把「设计规范」与「渲染后端」一起给出，而不是再包一层系统控件。24 天、11 fork 的体量说明它仍在早期，适合当参考实现读，不适合现在压生产。"
+  },
+  "inevolin/k8s-cpu-limits-analyzed": {
+    "summary_zh": "一次针对 Kubernetes CPU limits 的完整论证：从 CFS 配额与节流机制讲起，用同一应用在「有 limit / 无 limit」两种配置下的实测数据，说明为什么应当只设 requests.cpu 与 limits.memory。Shell、110 天、180 星、7 fork。",
+    "highlight_zh": "它把结论、依据与复现脚本放在同一个仓库里——包括 .NET 读取 limit 推导线程数的连锁反应、三种典型故障形态（积压、GC 饥饿、API server 抖动）与内存 OOM 的关联。可以不同意结论，但复现路径是完整的，这点比多数「最佳实践」文章扎实。"
+  },
+  "prateekjaindev/homelab": {
+    "summary_zh": "三节点 Talos Linux 家用 K8s 集群的完整清单：Cilium 做 CNI 与 LB IPAM、Gateway API 出入口、cert-manager 签证书、Cloudflare Tunnel 暴露服务、Tailscale 内网互联，全部控制面同时跑负载。95 天、81 星、7 fork、1 个未结 issue。",
+    "highlight_zh": "价值不在「又一个 homelab」，而在它把可破坏性写成了设计目标：没有 SSH、节点地址靠 DHCP 保留、公网只留一条共享隧道、NetworkPolicy 真实生效。想练故障演练又不想弄坏公司环境的人，可以直接照抄这套拓扑。"
+  },
+  "arpanjot-coding/Datly": {
+    "summary_zh": "本地的 AI 数据分析工作台：自然语言生成图表，但每个数字都能回溯到原始表行，用「数据线程」代替线性 notebook 单元格，附带 15+ 企业数据源连接器。Python、64 天、210 星、7 个未结 issue。",
+    "highlight_zh": "它针对的是 AI 做分析时最要命的问题——数字看着对但来路不明。做法是把生成结果与 ground-truth 校验绑在一起，改动可沿 lineage 反查。功能面铺得很宽（本地优先、零外传、叙述文档），也因此更像一个正在成形的产品，而非轻量工具。"
+  },
+  "yaojingang/GEOInflow": {
+    "summary_zh": "自托管的 GEO 分析：把网站访客、AI 搜索引荐、服务器抓取日志与内容清单放进同一个上下文，看清哪些 AI 爬虫来过、哪些重要页面从没被抓、哪些请求失败。TypeScript、37 天、889 星、267 fork、6 个未结 issue。",
+    "highlight_zh": "「生成式引擎优化」大多还停留在概念阶段，它给的是可观测口径：爬虫身份与用途、抓取覆盖、证据化排障，外加一个公开公式的 GEO Weight 测试指标。默认 cookieless、AI 分析默认关闭，这两条默认值比功能表更能说明作者对数据边界的判断。"
+  },
+  "cristipufu/strata-files": {
+    "summary_zh": "macOS 原生文件管理器：即时搜索、打开即显示真实文件夹大小、磁盘占用图、双栏与 ⌘K 跳转，并针对开发者加了 Git 状态标记与项目感知清理。Swift/AppKit、51 天、373 星、34 fork、25 个未结 issue。",
+    "highlight_zh": "它的差异点是把「找文件」和「看清空间去哪了」合成一个动作，而不是再做一个双栏 Commander。可暂停续传的大文件复制、替换前的冲突并排预览，属于用一次就回不去的细节——这类工具成败往往就在这些地方。"
+  },
+  "SaladDay/cc-switch-cli": {
+    "summary_zh": "一个 TUI/CLI 管住 Claude Code、Codex、Gemini、OpenCode 等多个 CLI 的配置与切换：模型提供方、API Key、技能源文件统一到一处，状态存 SQLite，并可走 WebDAV 同步。Rust、374 天、5,639 星、533 fork、88 个未结 issue。",
+    "highlight_zh": "解决的问题很具体：同时用几个 CLI 时，配置文件散落在各家目录、切一次要改四五处。它把这件事收成一个交互界面加脚本接口，技能文件做单一真源。README 里有赞助商推广段落，属正常商业化，不影响工具本身的可用性判断。"
+  },
+  "readmet3xt-lab/foxhound": {
+    "summary_zh": "在 Windows 上跑 Xbox Series（GDK）可执行文件的兼容层：把主机的 Direct3D 12 与着色器翻译成 PC 的 D3D12/DXIL，并补上内存、文件、音频、输入接口；针对 RTX 卡替换为 DLSS 超分与帧生成。Rust、5 天、2,824 星、424 fork、300 个未结 issue。",
+    "highlight_zh": "5 天 300 个 issue，说明需求真实且集中。它明说只针对一款作品调过、不含任何游戏文件，需要自备副本；首次启动要花 2—5 分钟翻译着色器，之后才进游戏。这类项目的成败不在「能不能跑」，而在着色器翻译的覆盖率与每版更新的跟进速度。"
+  },
+  "anomalyco/opencode-rune": {
+    "summary_zh": "把 OpenCode 桌面端用 Rust 重写：自绘 GPU 文本、终端与代码视图都换原生实现，启动不拉 Chromium，浏览器面板按需加载 CEF 边车；同一套代码可跑 macOS/Windows/Linux，也能通过 WebGPU 在浏览器里运行。Rust、27 天、2,000 星、100 fork、67 个未结 issue。",
+    "highlight_zh": "思路是「把 Web 外壳整层拆掉」：字形轮廓直接在 GPU 光栅化，缩放不糊；插件用 Luau 热重载，改 UI 不用重编 rustc。代价也很清楚——仓库明确不写自动化测试，靠「应用代码即事实」，这种取舍只适合迭代极快的场景。"
+  },
+  "wangzan101/Mika": {
+    "summary_zh": "Android 上的端侧 AI 代理：一句话让它在后台操作 App、浏览网页、跑代码、生成图片视频、代打电话，并读写手机本地数据；用隐藏的后台屏工作，不影响你继续用手机。Kotlin/Compose、33 天、10,584 星、2,348 fork、39 个未结 issue。",
+    "highlight_zh": "它把「代理」落在无障碍与虚拟屏这一层，因此能跨 App 操作，而不是只做自家生态内的自动化。33 天破万星说明需求强烈，但这类能力的风险也最直接——权限、隐私与误操作的边界，README 里给了说明，实际使用仍需自己把关。"
+  },
+  "sqlpxc/airhand": {
+    "summary_zh": "低延迟远程桌面：GPU 硬编 AV1/HEVC/H.264 最高 120fps，走 QUIC + BBR 传输，网络变差时丢帧追最新画面而非累积延迟；鼠标指针本地绘制，连接靠自建中继 + 6 位控制码。Rust、32 天、2,143 星、209 fork、47 个未结 issue。",
+    "highlight_zh": "延迟预算做得细：在途字节按「码率 ×(RTT+50ms)」限流，NAT 允许时打洞直连，编解码两侧都走硬件。同一程序既是主机也是控制器，覆盖 Windows/macOS/Linux/Android/iOS 与浏览器，部署成本集中在中继那一台机器上。"
+  }
+}

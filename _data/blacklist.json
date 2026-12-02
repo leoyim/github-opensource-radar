@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 以政治动员、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。第三类只判「主要卖点」，涉及公共议题但主体是技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 146,
-    "publicCount": 80,
+    "count": 149,
+    "publicCount": 82,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -103,6 +103,20 @@
         "window": "2026-11-30 04:27",
         "repos": 1,
         "note": "仓库以知名钱包品牌为标题，正文称其为 Windows 桌面交易终端，全部下载入口指向仓库之外的第三方分发脚本；仓库本体约 10 KB，只有接口定义与默认参数，没有任何实现。判定依据为品牌归属、正文与文件结构的对应关系以及星标形态。"
+      },
+      {
+        "id": "download-portal-2026-12",
+        "label": "伪装开源仓库的第三方下载站引流",
+        "window": "2026-11-30 02:08 — 20:21",
+        "repos": 2,
+        "note": "两个仓库在 2026-11-30 的 02:08 与 20:21 两个时点创建，均以知名软件（GPT-SoVITS、Chromium）的「Windows x64 便携版」为标题，仓库内只有约 10 KB 的占位工程（数百字节的 .py 与不足 300 字节的配置），README 与 docs 首屏的按钮统一指向与项目无关的第三方域名（ayamgroupe.com、kosaco.pe）索取下载；主题词为同一商品名的机械排列，star 在 1—2 天内达到 149／295 而 watcher 与 issue 均为 0。"
+      },
+      {
+        "id": "affiliate-promo-2026-12",
+        "label": "虚拟卡推广页伪装为技术仓库",
+        "window": "2026-11-09",
+        "repos": 1,
+        "note": "仓库仅含一篇推广文案，homepage 直接填写带邀请码的注册链接，无源码、无许可证、无社区互动；未进入推荐位，仅在内部台账登记。"
       }
     ]
   },
@@ -10134,6 +10148,216 @@
         "created_at": "2026-11-25T17:29:48Z",
         "pushed_at": "2026-11-30T07:42:12Z",
         "topics": []
+      }
+    },
+    {
+      "full_name": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "owner": "drawbridgeoasis19",
+      "name": "gpt-sovits-local-ai-x64",
+      "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "description": "GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup Studio Edition, Gpt Sovits Local AI",
+      "language": "Python",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "ai",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "download-portal-2026-12",
+      "firstSeen": "2026-12-02",
+      "removedAt": "2026-12-02",
+      "issues": [
+        "2026-12-02"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "创建与推送相隔 21 秒，无任何工程演进",
+          "detail": "仓库创建于 2026-11-30T02:08:10Z，最后一次推送为 02:08:31Z；全部 5 条提交集中在 02:08:20—02:08:31 的 11 秒内（Add images/gui.svg → Add config/settings.json → Add src/inference_runner.py → Add docs/SETUP.md → Update documentation and configuration matrix），此后未再更新，也没有 issue 与讨论。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位常量，与自述能力不对应",
+          "detail": "src/inference_runner.py 仅 604 字节，内容是一个 DEFAULT_STUDIO_CONFIG 常量字典加一个读取 config/settings.json 的函数；config/settings.json 275 字节、docs/SETUP.md 1,092 字节、images/gui.svg 2,058 字节，仓库整体约 10 KB。自述所称「内置 CUDA 12.8、Triton、FlashAttention-2、GGUF/FP8 量化、一键 WebUI 与 API 服务」均无对应实现。"
+        },
+        {
+          "type": "content",
+          "label": "下载入口指向与项目无关的第三方站点",
+          "detail": "docs/SETUP.md 首屏的按钮与横幅同时指向 https://ayamgroupe.com/workspace.php?kit=gpt-sovits-local-ai-x64，该域名与仓库、作者均无关联；README 另以一张来自 assets.anakin.ai 的第三方博客配图充当产品截图。仓库内不存在可构建出该「便携版」的工程。"
+        },
+        {
+          "type": "metadata",
+          "label": "主题词由同一商品名派生",
+          "detail": "14 个主题词中 ai／desktop／download／free／gpt／gpt-sovits-local-ai／local／portable／pro／setup／sovits／studio／windows／x64 有 12 个是商品名与「下载／便携／专业版／Windows」的排列组合，用于覆盖检索面而非描述技术栈。"
+        },
+        {
+          "type": "metadata",
+          "label": "star 与 fork、watch、issue 的比例失衡",
+          "detail": "创建两天内获得 295 星，同期 fork 10、watcher 0、issue 0；同日本期其余入选项目的 fork/星比例分布在 2.5%—47.8%，而本仓库虽为 3.4%，却完全没有订阅者与问题反馈——星标增长与真实使用痕迹不同步。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期另一仓库为同一构造模板",
+          "detail": "与 ochrefile411/chromium-web-browser-setup 在文件结构上高度同构：约 1 KB 的 LICENSE、3.5 KB 的 README、单一的 docs 落地页、275—295 字节的 config 配置、380—604 字节的占位 .py、一个 svg 横幅；两者创建于同一天的 02:08 与 20:21，作者账号均为「随机词 + 数字」形式，名下仅此一个仓库。"
+        },
+        {
+          "type": "manual",
+          "label": "借用真实项目名号与版本号",
+          "detail": "仓库名与页面标题直接使用 GPT-SoVITS 这一既有开源项目的名称，并标注 v2.5.6 版本号，容易被视为该项目的官方 Windows 发行版；但原项目并不提供此类预打包分发。"
+        }
+      ],
+      "verdict": "仓库以「Windows 便携版安装包」为名，实际只包含十余 KB 的占位工程与一个指向第三方站点的下载按钮；既无可审阅的实现，也无与页面所述功能对应的构建产物，本期不予收录。",
+      "advice": "如需 GPT-SoVITS，请以其官方仓库的发布页为准；对跳转到陌生域名索取可执行文件的页面，建议先核对域名与项目归属再决定是否下载。",
+      "snapshot": {
+        "stars": 295,
+        "forks": 10,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-30T02:08:10Z",
+        "pushed_at": "2026-11-30T02:08:31Z",
+        "topics": [
+          "ai",
+          "desktop",
+          "download",
+          "free",
+          "gpt",
+          "gpt-sovits-local-ai",
+          "local",
+          "portable"
+        ]
+      }
+    },
+    {
+      "full_name": "ochrefile411/chromium-web-browser-setup",
+      "owner": "ochrefile411",
+      "name": "chromium-web-browser-setup",
+      "url": "https://github.com/ochrefile411/chromium-web-browser-setup",
+      "description": "Chromium Web Browser, Chromium Web Browser Download Free Windows x64, Chromium Web Browser Pro Portable Studio Setup, Chromium Web Browser Setup",
+      "language": "Python",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "frontend",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "download-portal-2026-12",
+      "firstSeen": "2026-12-02",
+      "removedAt": "2026-12-02",
+      "issues": [
+        "2026-12-02"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "创建后 28 秒内完成全部提交",
+          "detail": "仓库创建于 2026-11-30T20:20:58Z，最后一次推送为 20:21:26Z；5 条提交集中在 20:21:12—20:21:26 的 14 秒内（Add assets/overview.svg → Add config/profile.json → Add lib/handler_4b7b.py → Add docs/GETTING_STARTED.md → Update documentation and configuration matrix），无后续迭代。"
+        },
+        {
+          "type": "content",
+          "label": "交付物是 9 KB 的占位工程",
+          "detail": "lib/handler_4b7b.py 仅 381 字节，只有一个 APP_METADATA 字典与一个恒返回布尔值的 verify_environment()；config/profile.json 295 字节、docs/GETTING_STARTED.md 440 字节、assets/overview.svg 1,291 字节、README 3,473 字节，全仓约 9 KB，不存在与浏览器相关的任何实现。"
+        },
+        {
+          "type": "content",
+          "label": "下载入口指向第三方分发页",
+          "detail": "docs/GETTING_STARTED.md 的按钮与横幅均指向 https://kosaco.pe/packages.php?app=chromium-web-browser-setup，域名与项目无关，页面以「v1.3.2 Windows x64 分发与安装」为名引导下载。"
+        },
+        {
+          "type": "metadata",
+          "label": "16 个主题词全部为同一商品名变体",
+          "detail": "主题词 browser／chromium／chromium-web-browser／…-download／…-free／…-portable／…-pro／…-setup／download／free／portable／pro／setup／web／windows／x64 中，13 个是「chromium-web-browser」加后缀的机械组合，属于检索面覆盖而非技术描述。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与互动不成比例",
+          "detail": "创建 1 天内获得 149 星，同期 fork 17、watcher 0、issue 0；没有订阅者、没有一条 issue，也没有任何 release 说明，星标表现与项目实际内容不匹配。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期另一仓库为同一构造模板",
+          "detail": "与 drawbridgeoasis19/gpt-sovits-local-ai-x64 共用同一套文件骨架（约 1 KB LICENSE、单一 docs 落地页、不足 300 字节的 config、不足 700 字节的占位 .py、单个 svg 横幅），创建于同一天相隔 18 小时，账号命名方式一致且各自仅有一个仓库。"
+        },
+        {
+          "type": "manual",
+          "label": "以真实浏览器名称为包装",
+          "detail": "仓库名与页面标题使用 Chromium Web Browser，并标注 v1.3.2 版本号与「官方分发」口吻，易被理解为 Chromium 的 Windows 发行版本；Chromium 本身由开源项目直接提供构建产物，不存在此类第三方「便携工作区」。"
+        }
+      ],
+      "verdict": "仓库以浏览器「便携工作区」为名，实际是 9 KB 的占位工程加一个第三方下载页入口，与浏览器本身没有实现关系，本期不予收录。",
+      "advice": "需要 Chromium 构建产物时，请使用 Chromium 官方提供的下载渠道；第三方「便携版」页面通常会引导安装来源不明的可执行文件。",
+      "snapshot": {
+        "stars": 149,
+        "forks": 17,
+        "open_issues": 0,
+        "license": "MIT",
+        "created_at": "2026-11-30T20:20:58Z",
+        "pushed_at": "2026-11-30T20:21:26Z",
+        "topics": [
+          "browser",
+          "chromium",
+          "chromium-web-browser",
+          "chromium-web-browser-download",
+          "chromium-web-browser-free",
+          "chromium-web-browser-portable",
+          "chromium-web-browser-pro",
+          "chromium-web-browser-setup"
+        ]
+      }
+    },
+    {
+      "full_name": "laurencianaadina-gif/gpt-6-pro-parallel-agents-billing",
+      "owner": "laurencianaadina-gif",
+      "name": "gpt-6-pro-parallel-agents-billing",
+      "url": "https://github.com/laurencianaadina-gif/gpt-6-pro-parallel-agents-billing",
+      "description": "GPT-6 Pro 并行智能体并发扣款避坑（含第三方虚拟卡推荐）",
+      "language": null,
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "backend",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "affiliate-promo-2026-12",
+      "firstSeen": "2026-12-02",
+      "removedAt": "2026-12-02",
+      "issues": [
+        "2026-12-02"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "仓库只含一篇推广文案",
+          "detail": "根目录仅 README.md（2,419 字节），无源码、无许可证、无 issue 与 release；正文主题是「GPT-6 Pro 并行智能体的并发扣款问题」，落点是推荐办理某商业虚拟卡以规避风控。"
+        },
+        {
+          "type": "content",
+          "label": "唯一出口是带邀请码的注册链接",
+          "detail": "仓库 homepage 字段直接填写 https://app.coregold.io/signup?invite_code=ADvlj9b，即带邀请码的注册页；主题词为 api／coregold／gpt-6／gpt-6pro，其中两个是推广品牌与产品名。"
+        },
+        {
+          "type": "metadata",
+          "label": "无实现、无许可、无社区",
+          "detail": "语言标注为空、仓库体积 3 KB、fork 0、watcher 0、issue 0、无 LICENSE；创建于 2026-11-09T06:42:57Z，两分钟后即停止更新。"
+        }
+      ],
+      "verdict": "仓库是一篇带邀请码的虚拟卡推广文案，没有代码、没有许可证、没有社区，也不构成可评估的技术项目；未进入推荐位，仅登记备查。",
+      "advice": "涉及支付与账户凭证的第三方服务，建议自行核实主体资质，不要通过陌生邀请链接注册。",
+      "snapshot": {
+        "stars": 118,
+        "forks": 0,
+        "open_issues": 0,
+        "license": null,
+        "created_at": "2026-11-09T06:42:57Z",
+        "pushed_at": "2026-11-09T06:44:55Z",
+        "topics": [
+          "api",
+          "coregold",
+          "gpt-6",
+          "gpt-6pro"
+        ]
       }
     }
   ]
