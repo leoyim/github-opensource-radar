@@ -8,7 +8,7 @@
   "stats": {
     "candidates": 728,
     "unclassified": 77,
-    "selected": 30,
+    "selected": 29,
     "suppressedByHistory": 121,
     "sameDateExempt": 30,
     "removed": 9,
@@ -1637,92 +1637,6 @@
       "accent": "#ef4444",
       "desc": "编辑器、CLI、终端、协作与工程效率",
       "items": [
-        {
-          "rank": 1,
-          "full_name": "AssassinCreator/steam-stash-value-report-card",
-          "owner": "AssassinCreator",
-          "name": "steam-stash-value-report-card",
-          "url": "https://github.com/AssassinCreator/steam-stash-value-report-card",
-          "homepage": "",
-          "description": "Value your Steam stash in the terminal and print it as a share card: per game, per market, what sold and what sits. One Windows portable build, no account.",
-          "language": "Python",
-          "topics": [
-            "cli",
-            "inventory",
-            "price-check",
-            "python",
-            "report-card",
-            "steam",
-            "steam-market",
-            "valuation"
-          ],
-          "stars": 611,
-          "forks": 54,
-          "open_issues": 0,
-          "starGain": null,
-          "heat": 209.5,
-          "heatBasis": "velocity",
-          "heatPercentile": 94,
-          "ageDays": 1,
-          "created_at": "2026-11-02T00:40:47Z",
-          "pushed_at": "2026-11-02T02:05:21Z",
-          "license": "MIT",
-          "rating": 4,
-          "composite": 76.8,
-          "breakdown": {
-            "heat": 94,
-            "community": 51,
-            "activity": 68,
-            "maturity": 80
-          },
-          "roleScores": {
-            "all": 100,
-            "frontend": 55,
-            "backend": 40,
-            "devops": 83,
-            "ai": 47,
-            "data": 35
-          },
-          "readme": {
-            "path": "README.md",
-            "excerpt": "$ stashcard paste a profile - pick a card - get a PNG worth posting\n\nStashcard values a Steam account and its inventories (CS2, Dota 2, TF2, Rust, Steam community items or any custom app) from your terminal, prices them on Steam and on the big cash marketplaces, and prints the result as a shareable card: a report card, a game card, an inventory picture, a thermal receipt, a marketplace comparison, or a then-vs-now / A-vs-B diff.\n\nEvery number carries its venue and window. LOWEST is the floor listing right now. AVG is the mean of real sales over a window you pick. Steam money is wallet funds; everything else is cash, and the two are never mixed silently. When a source has nothing, Stashcard falls back and says so on the row, in the totals and in the card footer. Nothing unpriced is ever counted as zero.",
-            "features": [
-              "Install Python 3.12 from python.org (tick Add python.exe to",
-              "In PowerShell:",
-              "Use Windows Terminal (the default terminal on Windows 11). It shows colours, the arrow-key",
-              "Net on Steam (wallet) : what you would receive listing at the Steam floor, after the 5 % Steam fee and",
-              "Net at a cash venue : that venue's floor x (1 - seller fee).",
-              "Local only. Settings, cache and scan history live in your user folders ( stashcard config path ).",
-              "Redaction presets. --redact light masks the name ( K•••••l ) and SteamID64 (last 4 digits), blurs",
-              "Clean files. PNGs are written without text chunks or metadata. Sidecars respect the same redaction"
-            ],
-            "sections": [
-              "Download",
-              "Gallery",
-              "Install",
-              "Where to run it",
-              "Windows install",
-              "Quick start",
-              "Modes",
-              "Options",
-              "How prices work",
-              "Price sources",
-              "Privacy",
-              "Accessibility",
-              "Roadmap",
-              "Regenerating the README assets"
-            ],
-            "hasInstall": false,
-            "hasDemo": true,
-            "length": 20609
-          },
-          "guard": {
-            "score": 0.5,
-            "signals": [
-              "noIssues"
-            ]
-          }
-        },
         {
           "rank": 2,
           "full_name": "mvschwarz/openrig",

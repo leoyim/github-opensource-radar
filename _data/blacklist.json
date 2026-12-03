@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 以政治动员、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。第三类只判「主要卖点」，涉及公共议题但主体是技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 149,
-    "publicCount": 82,
+    "count": 151,
+    "publicCount": 84,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -117,6 +117,13 @@
         "window": "2026-11-09",
         "repos": 1,
         "note": "仓库仅含一篇推广文案，homepage 直接填写带邀请码的注册链接，无源码、无许可证、无社区互动；未进入推荐位，仅在内部台账登记。"
+      },
+      {
+        "id": "star-farm-2026-12",
+        "label": "「刷星」流量造假（12 月）",
+        "window": "2026-12-03",
+        "repos": 2,
+        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。"
       }
     ]
   },
@@ -10358,6 +10365,119 @@
           "gpt-6",
           "gpt-6pro"
         ]
+      }
+    },
+    {
+      "full_name": "AssassinCreator/steam-stash-value-report-card",
+      "owner": "AssassinCreator",
+      "name": "steam-stash-value-report-card",
+      "url": "https://github.com/AssassinCreator/steam-stash-value-report-card",
+      "description": "Steam 库存估值与分享卡生成工具（终端）",
+      "language": null,
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-03",
+      "removedAt": "2026-12-03",
+      "issues": [
+        "2026-12-03"
+      ],
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与社区指标背离",
+          "detail": "344 星标对应 14 fork（4.1%）、0 watcher、0 issue；仓库事件流 99 条中 91 条为星标事件，仅 1 条 fork、3 条推送。同为小型工具类仓库，本文其余条目该比例多在 15%–20%。"
+        },
+        {
+          "type": "correlation",
+          "label": "星标账号画像异常",
+          "detail": "抽样 9 个可解析的近期星标账号，其中 5 个账号现已注销或不可访问；6 个为 0 仓库、0 粉丝账号，5 个在星标前 3 天内注册，最短为同日注册后即刻星标。"
+        },
+        {
+          "type": "content",
+          "label": "主要交付物为未签名可执行文件",
+          "detail": "5 个发布版本各只附 1 个资产，形态为 .rar/.zip 与 Stashcard-1.0.1-portable-x64.exe（111.91 MB）；README 明确说明构建未签名，并指导用户在系统安全提示中选择「More info → Run anyway」继续运行。"
+        },
+        {
+          "type": "content",
+          "label": "源码与交付物体量不匹配",
+          "detail": "仓库源码约 350 KB Python（cli.py 35 KB、cards.py 48 KB、pricing.py 24 KB 等）并含 11 个测试文件，正常分发渠道应为包管理器；以 112 MB 单文件可执行程序作为唯一入口，跳过了可审阅的构建链。"
+        },
+        {
+          "type": "metadata",
+          "label": "提交形态与社区规模不匹配",
+          "detail": "全仓累计 5 次提交（4 次仓库作者、1 次名为 claude 的账号），提交信息为「core: the engine, the rules and the main module」「app: the window, the input and the flow」一类泛化描述；344 星标对应的社区互动为零。"
+        },
+        {
+          "type": "correlation",
+          "label": "星标时间集中于少数日期",
+          "detail": "近期星标集中在 2026-11-06、11-07、11-30 三个时段，与上述账号的注册时间高度相邻。"
+        }
+      ],
+      "verdict": "星标增长与社区互动、提交历史不相称，且以未签名的大体积可执行文件为主要分发形态。",
+      "advice": "不建议下载安装其发布页的可执行文件；若需同类工具，优先选择源码可直接运行、构建过程可复现的项目。",
+      "snapshot": {
+        "stars": 344,
+        "forks": 14,
+        "license": "MIT"
+      }
+    },
+    {
+      "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "owner": "Ryze-AI-Adgent",
+      "name": "open-seo-mcp-claude-skills",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "description": "SEO / GEO 数据检索的 Claude 技能包（配套商业 MCP 服务）",
+      "language": null,
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "agent",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-03",
+      "removedAt": "2026-12-03",
+      "issues": [
+        "2026-12-03"
+      ],
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与社区指标背离",
+          "detail": "10,798 星标对应 408 fork（3.8%）、10 watcher；仓库事件流 100 条中 97 条为星标，仅 1 条 fork。"
+        },
+        {
+          "type": "correlation",
+          "label": "星标在极短窗口内密集出现",
+          "detail": "抽样星标记录集中在 2026-12-03 01:17—01:41 的 24 分钟窗口内，抽样 14 个账号中 9 个为 0 仓库、0 粉丝账号。"
+        },
+        {
+          "type": "correlation",
+          "label": "账号注册与星标间隔过短",
+          "detail": "selenaforyou 于 01:17:36 注册、01:18:04 完成星标，间隔 28 秒；adamouaddi16-source 同日 01:20:36 注册、01:26:14 星标；globalwonderlab 于前一日注册后即星标。"
+        },
+        {
+          "type": "content",
+          "label": "仓库主要功能为付费服务引流",
+          "detail": "README 首屏为「托管 Ryze MCP 一键连接」入口与产品页链接，提交信息包括「Tag Ryze links with utm_source=github and the repo name」「README: point CTAs, badges and site links to the company」，正文以对比官方服务、常见问题等形式导向注册。"
+        },
+        {
+          "type": "metadata",
+          "label": "代码贡献以文案与链接调整为主",
+          "detail": "提交以来改动集中于 README、横幅图片与链接，install.sh 为 420 字节的入口脚本，技能内容以说明文件为主，未见可独立运行的实现。"
+        }
+      ],
+      "verdict": "极短时间内出现来源集中、账号新建即星标的增长，仓库主体为付费服务入口而非可独立使用的实现。",
+      "advice": "如需评估同类技能包，建议以技能描述与实际可运行代码为准，不以其页面热度或排名作为判断依据。",
+      "snapshot": {
+        "stars": 10798,
+        "forks": 408,
+        "license": "MIT"
       }
     }
   ]

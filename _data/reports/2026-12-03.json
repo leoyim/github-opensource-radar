@@ -1,0 +1,1801 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T09:40:58.840+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-02",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 907,
+    "unclassified": 72,
+    "selected": 20,
+    "suppressedByHistory": 383,
+    "sameDateExempt": 0,
+    "removed": 2,
+    "removedTotal": 2,
+    "offTopic": 0,
+    "watchlisted": 1,
+    "regenerated": true,
+    "reviewedAt": "2026-12-03T01:54:12.790Z"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "reylosql/reylo",
+          "owner": "reylosql",
+          "name": "reylo",
+          "url": "https://github.com/reylosql/reylo",
+          "homepage": "https://reylo.dev",
+          "description": "Import .sql files into TypeScript with full type inference and zero codegen.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 1835,
+          "forks": 24,
+          "open_issues": 26,
+          "starGain": null,
+          "heat": 231.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 93,
+          "ageDays": 43,
+          "created_at": "2026-10-21T00:16:54Z",
+          "pushed_at": "2026-12-03T00:06:57Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 77.8,
+          "breakdown": {
+            "heat": 93,
+            "community": 56,
+            "activity": 65,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "-- get author.sql select u.id, u.name, count(p.id)::int as post count from users u left join posts p on p.user id = u.id where u.id = :id::int group by u.id\n\nYou can import it directly from a TypeScript file like this:\n\n// main.ts import postgres from \"postgres\"; import getAuthor from \"./get author.sql\";",
+            "features": [
+              "💪 The full power of SQL — any syntax, function or operator your database supports",
+              "🌵 DRY — no redundant hand-written types",
+              "🎯 Checked against your database — a misspelled column is a type error",
+              "🤖 Agent-friendly — DRY code is more maintainable for agents",
+              "🧩 Postgres, MySQL, SQLite and ClickHouse — Neon, PlanetScale, Cloudflare D1, Turso, Aurora DSQL and more",
+              "🔌 Bring your own driver — pg , postgres.js, mysql2 , better-sqlite3 and more",
+              "⚡ No codegen — no generated files, no watcher",
+              "TypeScript 7.1 (still in beta). The first release with content mappers. Install it with npm install -D typescript@next ."
+            ],
+            "sections": [
+              "Setup",
+              ".env",
+              "Usage",
+              "What Reylo infers",
+              "Supported drivers",
+              "Documentation",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7878
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Domush/antigravity-plugin-context-mode",
+          "owner": "Domush",
+          "name": "antigravity-plugin-context-mode",
+          "url": "https://github.com/Domush/antigravity-plugin-context-mode",
+          "homepage": "https://domush.github.io/antigravity-plugin-context-mode/",
+          "description": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.",
+          "language": "JavaScript",
+          "topics": [
+            "agy",
+            "agy-plugin",
+            "agy-skill",
+            "antigravity",
+            "antigravity-extension",
+            "antigravity-plugin",
+            "antigravity-skill",
+            "antigravity-skills"
+          ],
+          "stars": 168,
+          "forks": 13,
+          "open_issues": 1,
+          "starGain": null,
+          "heat": 34,
+          "heatBasis": "velocity",
+          "heatPercentile": 71,
+          "ageDays": 18,
+          "created_at": "2026-11-14T19:48:07Z",
+          "pushed_at": "2026-11-27T12:08:18Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 58.8,
+          "breakdown": {
+            "heat": 71,
+            "community": 39,
+            "activity": 28,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Antigravity Context Mode is a free, local-first plugin built specifically for the Google Antigravity App . It prevents terminal commands, build logs, and multi-megabyte source files from flooding your conversation history — saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.\n\nInstall directly into Google Antigravity using npx :\n\nnpx antigravity-plugin-context-mode install --workspace",
+            "features": [
+              "Running Get-Content Logs/Editor.log dumps 65 KB (~16,000 tokens) into your prompt.",
+              "Running test suites, compiler outputs, or git diffs dumps 100+ KB of repetitive text.",
+              "Reading large files or documentation dumps thousands of lines of irrelevant boilerplate.",
+              "Agent Amnesia : Important system instructions, user constraints, and earlier architectural decisions get drowned out.",
+              "Slower Responses : Generation times climb as the context window fills up with raw text.",
+              "Burned Quota : You hit model context ceilings and rate limits after only a few turns.",
+              "🛡️ Automated Interception : Blocks unbounded file dumps and commands before they bloat your context window.",
+              "🧠 Intelligent Language-Aware Chunking (v2.0) : Intelligently chunks source code (JS, TS, Python, Java, C , Go, Rust, Ruby, PHP, C/C++, Shel"
+            ],
+            "sections": [
+              "Antigravity Context Mode",
+              "Major 2.0 update - Update now. See below for details",
+              "Quick Install (10 Seconds)",
+              "Global install (available across all Antigravity chats)",
+              "Or per-project install (scoped to current workspace only)",
+              "The Problem: Context Window Bloat",
+              "Why this hurts:",
+              "How It Works",
+              "Proven Results",
+              "Key Features",
+              "📊 Release Summary Matrix",
+              "Available MCP Tools",
+              "Managing the Plugin",
+              "Enable / Disable Anytime"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8426
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "microsoft/BitNet",
+          "owner": "microsoft",
+          "name": "BitNet",
+          "url": "https://github.com/microsoft/BitNet",
+          "homepage": "",
+          "description": "Official inference framework for 1-bit LLMs",
+          "language": "C++",
+          "topics": [],
+          "stars": 42594,
+          "forks": 4027,
+          "open_issues": 387,
+          "starGain": 15,
+          "heat": 15,
+          "heatBasis": "trending",
+          "heatPercentile": 59,
+          "ageDays": 850,
+          "created_at": "2024-08-05T09:07:38Z",
+          "pushed_at": "2026-07-27T05:52:06Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 59.8,
+          "breakdown": {
+            "heat": 59,
+            "community": 88,
+            "activity": 20,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "07/23/2026: 📣 We released VibeASR.cpp — a real-time multilingual ASR inference engine on CPU using BitNet I2 S quantization, achieving RTF Code ] [ Models ] [ Report ]\n\n07/20/2026: 📣 We released BitNet-embedding-0.6B and BitNet-embedding-270M on Hugging Face — the first 1-bit embedding models that deliver competitive embedding quality with significantly faster inference on CPUs. - 1.42x to 2.28x speedup over F16 on BitNet-embedding-0.6B prefill (8 threads) - 1.32x to 1.74x speedup over F16 on BitNet-embedding-270M prefill (8 threads) - Supports I2 S conversion with optimized kernels on x86 CPUs - Lossless inference with 2 bits per weight\n\n07/16/2026: 📣 Released BitNet Embeddings 0.6B/270M: I2 S Conversion and Inference Optimization — detailed guide for converting and running BitNet embedding models with optimized I2 S kernels.",
+            "features": [
+              "1.42x to 2.28x speedup over F16 on BitNet-embedding-0.6B prefill (8 threads)",
+              "1.32x to 1.74x speedup over F16 on BitNet-embedding-270M prefill (8 threads)",
+              "Supports I2 S conversion with optimized kernels on x86 CPUs",
+              "Lossless inference with 2 bits per weight",
+              "Fast CPU Inference : Achieves up to 6.17x speedup on x86 CPUs and 5.07x on ARM CPUs compared to full-precision models.",
+              "Energy Efficient : Reduces energy consumption by up to 82.2% on x86 and 70.0% on ARM.",
+              "GPU Support : Official GPU inference kernel available for accelerated deployment.",
+              "Chat-Ready : Supports conversational mode for interactive use."
+            ],
+            "sections": [
+              "bitnet.cpp",
+              "Overview",
+              "Model Releases",
+              "1. BitNet-b1.58-2B-4T - 1-bit Large Language Model",
+              "2. BitNet-embedding-0.6B - 1-bit Embedding Model",
+              "3. BitNet-embedding-270M - Lightweight 1-bit Embedding Model",
+              "Supported Models",
+              "Installation",
+              "Requirements",
+              "Build from source",
+              "(Recommended) Create a new conda environment",
+              "Manually download the model and run with local path",
+              "Usage",
+              "Basic usage"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 20592
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "karanb192/awesome-claude-code-mods",
+          "owner": "karanb192",
+          "name": "awesome-claude-code-mods",
+          "url": "https://github.com/karanb192/awesome-claude-code-mods",
+          "homepage": "https://mods.aidojo.si/",
+          "description": "9,000+ Claude Code mods, with what each one can access before you install it. Context and usage meters, prompt cache warmers, status lines, guards and more, with install hints.",
+          "language": "JavaScript",
+          "topics": [
+            "anthropic",
+            "awesome",
+            "awesome-list",
+            "claude",
+            "claude-code",
+            "claude-code-hooks",
+            "claude-code-mod",
+            "claude-code-mods"
+          ],
+          "stars": 1120,
+          "forks": 229,
+          "open_issues": 59,
+          "starGain": 5,
+          "heat": 5,
+          "heatBasis": "snapshot",
+          "heatPercentile": 46,
+          "ageDays": 79,
+          "created_at": "2026-09-15T05:56:55Z",
+          "pushed_at": "2026-12-02T19:19:54Z",
+          "license": "CC0-1.0",
+          "rating": 3,
+          "composite": 59.3,
+          "breakdown": {
+            "heat": 46,
+            "community": 58,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, prompt cache warmers, status lines, guards and more, with install hints. A mod is a plugin that uses JavaScript or TypeScript functions to change Claude Code's interface or behavior, on Claude Code 2.1.287+ . Browse the catalogue.\n\nAdd a browser beside your conversation, keep usage in view, or check a command before it runs. Install a community mod or ask Claude to build one.\n\nThis community catalogue scans public GitHub repositories and records what Claude's validator reports each mod can read, write, run or send over the network. It is an independent scan, not an official Anthropic directory.",
+            "features": [
+              "Featured",
+              "Use mods",
+              "Every mod the scanner found",
+              "How the scan works",
+              "Related",
+              "cache-tax - Keeps the prompt cache warm during breaks and stops a cold send once to show its estimated cost. Warming uses tokens and needs a",
+              "image-view - Shows thumbnails of pasted images above the prompt so you can check each image before sending. Needs a kitty-graphics terminal ",
+              "prismantis - Renders tables, code, Mermaid diagrams and charts in the transcript, with copy buttons. Its default diagram hints add about 190"
+            ],
+            "sections": [
+              "Awesome Claude Code Mods",
+              "Contents",
+              "Featured",
+              "Use mods",
+              "Building mods",
+              "Every mod the scanner found",
+              "How the scan works",
+              "Contributing",
+              "Related"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9750
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "patch-gg/pixelfx",
+          "owner": "patch-gg",
+          "name": "pixelfx",
+          "url": "https://github.com/patch-gg/pixelfx",
+          "homepage": "https://patch-gg.github.io/pixelfx/",
+          "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "animation",
+            "canvas",
+            "claude-code-plugin",
+            "gamedev",
+            "pixel-art",
+            "sprite-sheet",
+            "vfx"
+          ],
+          "stars": 10622,
+          "forks": 1331,
+          "open_issues": 23,
+          "starGain": 238,
+          "heat": 238,
+          "heatBasis": "snapshot",
+          "heatPercentile": 86,
+          "ageDays": 34,
+          "created_at": "2026-10-30T06:43:25Z",
+          "pushed_at": "2026-11-13T08:43:39Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 71.8,
+          "breakdown": {
+            "heat": 86,
+            "community": 77,
+            "activity": 10,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "244 pixel art effects and animations, every one a small piece of code. Fire, explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor and mirror them, drop them into a browser game, or export sprite sheets for any engine. Plus a Claude Code skill that makes new ones the way a picky pixel artist would: draft, render, look, refine.\n\nEvery effect that involves a character is acted out : he winds up, lets go, freezes on contact and recovers, and a target takes the hit. Twelve whole moves chain the effects into attacks from wind-up to recovery.\n\nIt's also a block on Patch: play pixelfx on Patch, pick an effect and a palette, and start a browser game from it.",
+            "features": [
+              "\"Add a frost nova to my mage's ultimate.\"",
+              "\"Make five takes on a coin pickup sparkle and show me the best two.\"",
+              "\"Export the fire and explosions categories as sprite sheets for Godot.\"",
+              "\"This hit effect feels floaty. Make it punchier.\"",
+              "\"Give this spell a wind-up and make the enemy react to it.\"",
+              "Two kinds of effect, no images. Pure effects export draw(p, t, o) , the frame at t seconds from t alone, so",
+              "Two buffers. color takes pixels: opaque, dithered or truly translucent. light takes additive glow, added on",
+              "Seeded everything. Every random number comes from the effect's seed, so frame 40 is the same every time."
+            ],
+            "sections": [
+              "pixelfx.",
+              "what's in it.",
+              "use one.",
+              "acting.",
+              "the skill.",
+              "make your own.",
+              "publish it on patch.",
+              "how it works.",
+              "license."
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12089
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "miuuyy/Octopus-SI-OS",
+          "owner": "miuuyy",
+          "name": "Octopus-SI-OS",
+          "url": "https://github.com/miuuyy/Octopus-SI-OS",
+          "homepage": "octopus-os.si",
+          "description": "A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.",
+          "language": "Rust",
+          "topics": [
+            "agent-framework",
+            "agentic-os",
+            "ai-agents",
+            "chatgpt",
+            "codex",
+            "computer-use",
+            "llm",
+            "macos"
+          ],
+          "stars": 958,
+          "forks": 109,
+          "open_issues": 2,
+          "starGain": null,
+          "heat": 106,
+          "heatBasis": "velocity",
+          "heatPercentile": 74,
+          "ageDays": 55,
+          "created_at": "2026-10-09T08:28:38Z",
+          "pushed_at": "2026-12-03T01:23:28Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 69.7,
+          "breakdown": {
+            "heat": 74,
+            "community": 56,
+            "activity": 59,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An experimental self-evolving agentic OS for long-horizon autonomy. Built on operating-system principles, where agents reshape their environment and steer the trajectory of their own work.\n\nOctopus is an operating system for persistent agent work. Goals, permissions, runs, tools, context, and external events are explicit, durable records rather than state held inside a model loop. A small Rust kernel forms grants, admits artifact movements, and records them in an append-only ledger. Providers, channels, sensors, and tool rooms attach through registry-owned interfaces.\n\nThe macOS client brings these together in Home, Projects, Agents, and Tasks. You can talk by text or voice and grant tools for files, browsers, desktop applications, and connected services. Home defaults to Gemini 4 Neon via Antigravity, while Codex backs initial sign-in, live voice, and dictation, and ChatGPT, Claude, Gemini, Vertex, and API-key providers attach the same way. Models and tools operate through declared contracts; neither is the runtime authority.",
+            "features": [
+              "Sign in with ChatGPT. It opens the browser. There is no terminal login.",
+              "Set a local password. It guards the client on this machine.",
+              "Start the system. The embedded terminal prepares a command ending in octopus up . Press Enter and wait for the ready state.",
+              "Pick a starting structure. Projects, names, Home provider and model (defaulting to Antigravity with Gemini 4 Neon), and capabilities. Select",
+              "Say something in Home. A reply proves the connection. A task that uses its tools proves that task's setup.",
+              "Interface - a typed port identified by its registry folder. Providers, channels, sensors, tool rooms, and workers are all interfaces; their ",
+              "Artifact - the only thing that crosses a boundary: a message, a diff, a tool call, a memory.",
+              "Run - a durable execution record that parks and wakes on arriving artifacts. Data, not a process."
+            ],
+            "sections": [
+              "What you get",
+              "Get started",
+              "How it works",
+              "Extend it",
+              "Standalone examples",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14846
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Oldcircle/geo-sleuth",
+          "owner": "Oldcircle",
+          "name": "geo-sleuth",
+          "url": "https://github.com/Oldcircle/geo-sleuth",
+          "homepage": "",
+          "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "computer-vision",
+            "cursor",
+            "gemini-cli",
+            "geoguessr"
+          ],
+          "stars": 8091,
+          "forks": 970,
+          "open_issues": 24,
+          "starGain": 66,
+          "heat": 66,
+          "heatBasis": "snapshot",
+          "heatPercentile": 66,
+          "ageDays": 76,
+          "created_at": "2026-09-18T08:51:34Z",
+          "pushed_at": "2026-12-02T10:45:00Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 69,
+          "breakdown": {
+            "heat": 66,
+            "community": 75,
+            "activity": 62,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An agent skill that finds where a photo was taken — and shows its work.\n\nWorks with …and any other agent that reads SKILL.md and runs shell commands.\n\nNo text. No plates. No landmarks. One bridge, one mountain. Located to within 2 m.",
+            "features": [
+              "One photo, one sentence. Give your agent a photo and say find where this photo was taken . You get back the camera position, the direction i",
+              "It works when there is nothing to read. No sign, no plate, no landmark: OpenStreetMap geometry, elevation data, satellite tiles and street v",
+              "Geometry instead of guesswork. Pier spacing becomes a distance ruler, shadows become a bearing, a ridge line becomes a fingerprint that elev",
+              "Every claim points at a file. A conclusion has to name the command that ran in the session and the file it produced. Population and fame are",
+              "Scripts rank, the model judges. Twenty single-purpose scripts search, score and sort; the model only picks among the top few.",
+              "One skill, every agent. A standard Agent Skill — SKILL.md plus plain Python scripts — so the same folder runs in Claude Code, Codex, Cursor,",
+              "Answers carry an error radius. Coordinates ± radius, the camera heading, an evidence image and a graded confidence.",
+              "What this record is : the table is the first time this method solved the photo (Claude Opus 5.0), not a blind re-run; its steps were later w"
+            ],
+            "sections": [
+              "🧭 geo-sleuth",
+              "Quick start",
+              "Why geo-sleuth",
+              "Cases",
+              "1. A rice paddy and a viaduct",
+              "2. A desert skyline, one degree off",
+              "3. A cherry tree on a Vancouver street",
+              "Installation",
+              "DeepSeek Harness",
+              "Manual installation",
+              "How it works",
+              "Toolbox",
+              "Benchmarks",
+              "Requirements and setup"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 36072
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "micromatch/picomatch",
+          "owner": "micromatch",
+          "name": "picomatch",
+          "url": "https://github.com/micromatch/picomatch",
+          "homepage": "https://github.com/micromatch",
+          "description": "Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, imba, ava, docusaurus, fast-glob, globby, chokidar, anymatch, cloudflare/miniflare, pts, and more than 5 million projects! Please follow picomatch's author: https://github.com/jonschlinkert",
+          "language": "JavaScript",
+          "topics": [
+            "fast-glob",
+            "fdir",
+            "find",
+            "glob",
+            "glob-pattern",
+            "globber",
+            "match",
+            "matcher"
+          ],
+          "stars": 1353,
+          "forks": 209,
+          "open_issues": 99,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "trending",
+          "heatPercentile": 50,
+          "ageDays": 2950,
+          "created_at": "2018-11-05T12:06:49Z",
+          "pushed_at": "2026-12-02T06:24:15Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 61,
+          "breakdown": {
+            "heat": 50,
+            "community": 59,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Blazing fast and accurate glob matcher written in JavaScript. No dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.\n\nLightweight - No dependencies Minimal - Tiny API surface. Main export is a function that takes a glob pattern and returns a matcher function. Fast - Loads in about 2ms (that's several times faster than a single frame of a HD movie at 60fps) Performant - Use the returned matcher function to speed up repeat matching (like when watching files) Accurate matching - Using wildcards ( and ? ), globstars ( ) for nested directories, advanced globbing with extglobs, braces, and POSIX brackets, and support for escaping special characters with \\ or quotes. Well tested - Thousands of unit tests\n\n- Install - Usage - API picomatch .test .matchBase .isMatch .parse .scan .compileRe .makeRe .toRegex - Options Picomatch options Scan Options Options Examples - Globbing features Basic globbing Advanced globbing Braces Matching special characters as literals - Library Comparisons - Benchmarks - Philosophies - About Author License",
+            "features": [
+              "Lightweight - No dependencies",
+              "Minimal - Tiny API surface. Main export is a function that takes a glob pattern and returns a matcher function.",
+              "Fast - Loads in about 2ms (that's several times faster than a single frame of a HD movie at 60fps)",
+              "Performant - Use the returned matcher function to speed up repeat matching (like when watching files)",
+              "Accurate matching - Using wildcards ( and ? ), globstars ( ) for nested directories, advanced globbing with extglobs, braces, and POSIX brac",
+              "Well tested - Thousands of unit tests",
+              "Install",
+              "Usage"
+            ],
+            "sections": [
+              "Why picomatch?",
+              "Table of Contents",
+              "Install",
+              "Usage",
+              "API",
+              "picomatch",
+              ".test",
+              ".matchBase",
+              ".isMatch",
+              ".parse",
+              ".scan",
+              ".compileRe",
+              ".makeRe",
+              ".toRegex"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 28254
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "JibsouX/firefox-proton-anti-nova-theme",
+          "owner": "JibsouX",
+          "name": "firefox-proton-anti-nova-theme",
+          "url": "https://github.com/JibsouX/firefox-proton-anti-nova-theme",
+          "homepage": "firefox, userchrome, usercontent, proton, firefox-nova, firefox-theme, css",
+          "description": "Restore Firefox's classic Proton UI and icons on Firefox Nova builds using userChrome.css and userContent.css.",
+          "language": "CSS",
+          "topics": [
+            "css",
+            "firefox",
+            "firefox-css",
+            "firefox-customization",
+            "nova",
+            "proton",
+            "userchrome",
+            "userchrome-css"
+          ],
+          "stars": 99,
+          "forks": 5,
+          "open_issues": 2,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "snapshot",
+          "heatPercentile": 50,
+          "ageDays": 13,
+          "created_at": "2026-11-20T12:27:40Z",
+          "pushed_at": "2026-12-02T14:40:58Z",
+          "license": "",
+          "rating": 2.5,
+          "composite": 51.3,
+          "breakdown": {
+            "heat": 50,
+            "community": 34,
+            "activity": 66,
+            "maturity": 70
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A faithful CSS theme and icon pack that restores Firefox's classic Proton interface and iconography on modern Firefox builds where the Nova redesign is enabled by default.\n\nMozilla's Nova redesign introduces pill-shaped buttons, wider corner radii, violet accent tints, translucent backgrounds, and redesigned icons across Firefox. As the browser.nova.enabled preference is phased out and Nova becomes mandatory, Firefox Proton Anti-Nova Theme provides a clean, self-contained way to keep the familiar Proton look and feel.\n\nWhat it does: - Restores the classic Proton visual language across the entire browser interface ( userChrome.css ). - Replaces Nova's icons with the original Proton vector icons ( proton-icons.css + icons/ ). - Brings internal Firefox pages back in line with Proton's clean styling ( userContent.css ). - Works purely through Firefox's built-in user stylesheets—no browser binaries or internal archives need to be modified.",
+            "features": [
+              "Restores the classic Proton visual language across the entire browser interface ( userChrome.css ).",
+              "Replaces Nova's icons with the original Proton vector icons ( proton-icons.css + icons/ ).",
+              "Brings internal Firefox pages back in line with Proton's clean styling ( userContent.css ).",
+              "Works purely through Firefox's built-in user stylesheets—no browser binaries or internal archives need to be modified.",
+              "Full Theme Support: Works seamlessly with Light Mode, Dark Mode, System Auto, and Private Browsing windows.",
+              "Classic Proton Colors: Replaces Nova's violet tints and pastel gradients with Proton's neutral surfaces and signature blue/cyan accents.",
+              "Balanced Proportions: Reverts Nova's heavily rounded pill shapes and oversized popups back to Proton's tighter, more restrained corners, and",
+              "UI Densities & Platforms: Designed and tested primarily on macOS, with support for Windows, Linux, and Normal, Compact, and Touch densities."
+            ],
+            "sections": [
+              "Firefox Proton Anti-Nova Theme",
+              "About This Project",
+              "Preview",
+              "What's Covered",
+              "Design System & Themes",
+              "Tabs, Tab Groups & Containers",
+              "Address Bar & Search",
+              "Complete Proton Icon Pack",
+              "Menus, Chrome & Internal Pages",
+              "Installation",
+              "Updating & Uninstalling",
+              "Notes & License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5176
+          },
+          "guard": {
+            "score": 1,
+            "signals": [
+              "noLicense"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "mangoleaf/ferrofin",
+          "owner": "mangoleaf",
+          "name": "ferrofin",
+          "url": "https://github.com/mangoleaf/ferrofin",
+          "homepage": "https://github.com/mangoleaf/ferrofin#readme",
+          "description": "A drop-in Rust implementation of the Jellyfin media server. Same API, same clients, one binary, sandboxed plugins.",
+          "language": "Rust",
+          "topics": [
+            "docker",
+            "emby-server",
+            "ffmpeg",
+            "helm-chart",
+            "home-media",
+            "home-media-library-streaming",
+            "jellyfin",
+            "jellyfin-alternative"
+          ],
+          "stars": 109,
+          "forks": 9,
+          "open_issues": 11,
+          "starGain": 2,
+          "heat": 2,
+          "heatBasis": "snapshot",
+          "heatPercentile": 57,
+          "ageDays": 112,
+          "created_at": "2026-08-12T19:31:32Z",
+          "pushed_at": "2026-11-29T17:45:27Z",
+          "license": "GPL-3.0",
+          "rating": 2.5,
+          "composite": 54.1,
+          "breakdown": {
+            "heat": 57,
+            "community": 36,
+            "activity": 41,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 31,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A drop-in Rust implementation of the Jellyfin media server.\n\nFerrofin speaks the same HTTP API as Jellyfin, so existing Jellyfin clients (the web UI and native TV/mobile apps such as Swiftfin, Findroid, and Wolphin) connect to it unchanged . A client only ever sees an HTTP endpoint; it cannot tell the server is Rust. Point Ferrofin at an existing Jellyfin database and it adopts it in place (one-way: back up first).\n\nFerrofin is an independent project. It is not affiliated with or endorsed by the Jellyfin project. It exists because of the work of the Jellyfin team and contributors: the API it speaks, the clients that connect to it, and the server code it ports. Thank you.",
+            "features": [
+              "Want to try it? → Quickstart",
+              "Coming from Jellyfin? → Migrating from Jellyfin (read the",
+              "What actually works? → Feature status",
+              "Want to contribute? → CONTRIBUTING.md",
+              "Measured against Jellyfin, every release. Each release is measured against Jellyfin on the same",
+              "One binary, no runtime. A single ferrofin-server executable plus ffmpeg. No .NET",
+              "Drop-in compatible. Same API contract, same on-disk database format (pinned to",
+              "Plugins cannot own your server. Jellyfin loads plugins as full-trust .NET code inside"
+            ],
+            "sections": [
+              "Ferrofin",
+              "Why Ferrofin",
+              "About this project",
+              "Quickstart",
+              "First start: the passwordless admin",
+              "open http://localhost:8096/web, or point a native Jellyfin c",
+              "Migrating from Jellyfin",
+              "Items whose files are gone (10.11 databases)",
+              "Results",
+              "Speed and memory against Jellyfin",
+              "Adopting an existing Jellyfin database",
+              "Answering like Jellyfin",
+              "Release over release",
+              "Plugins: the primary deliberate divergence"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 24676
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "sidequery/duckflight-extension",
+          "owner": "sidequery",
+          "name": "duckflight-extension",
+          "url": "https://github.com/sidequery/duckflight-extension",
+          "homepage": "",
+          "description": "An Arrow Flight, Postgres wire protocol, Arrow over HTTP & Quack protocol server for DuckDB as an extension",
+          "language": "Python",
+          "topics": [
+            "arrow-flight",
+            "arrow-flight-sql",
+            "duckdb",
+            "duckdb-extension",
+            "postgres-protocol"
+          ],
+          "stars": 51,
+          "forks": 0,
+          "open_issues": 0,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "snapshot",
+          "heatPercentile": 78,
+          "ageDays": 94,
+          "created_at": "2026-08-30T22:12:14Z",
+          "pushed_at": "2026-12-02T23:18:43Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 60.8,
+          "breakdown": {
+            "heat": 78,
+            "community": 25,
+            "activity": 54,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 73,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "DuckFlight is a DuckDB extension that turns the database you already have open into a server. Load it, start a listener, and query the same live database from psql , PostgreSQL drivers and BI tools, Arrow Flight SQL (ADBC) clients, another DuckDB, or plain HTTP. There is no second service to run and no data to export or copy: every client reads and writes the database that loaded the extension.\n\nThis takes about five minutes and stays on your own machine. You need DuckDB 2.0 on Linux or macOS and DuckFlight 0.2.0 or later. DuckDB Community Extensions still serves an older DuckFlight without user accounts, so install from the Sidequery repository until it catches up.\n\n1. Create an administrator. Listeners never run without authentication. Run duckdb and leave it open; the server lives inside this process. Load DuckFlight, create a table to query, and create the first user:",
+            "features": [],
+            "sections": [
+              "DuckFlight",
+              "Quickstart",
+              "Protocols",
+              "Compatibility",
+              "Documentation",
+              "Accounts",
+              "SQL API",
+              "Security",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7654
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "ashishsinha1602/schemagate",
+          "owner": "ashishsinha1602",
+          "name": "schemagate",
+          "url": "https://github.com/ashishsinha1602/schemagate",
+          "homepage": "https://ashishsinha1602.github.io/schemagate/",
+          "description": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
+          "language": "Python",
+          "topics": [
+            "access-control",
+            "ai-agents",
+            "data-engineering",
+            "database",
+            "gemini-cli-extension",
+            "langchain",
+            "llm",
+            "mcp"
+          ],
+          "stars": 129,
+          "forks": 4,
+          "open_issues": 6,
+          "starGain": 2,
+          "heat": 2,
+          "heatBasis": "snapshot",
+          "heatPercentile": 67,
+          "ageDays": 87,
+          "created_at": "2026-09-06T15:28:25Z",
+          "pushed_at": "2026-12-02T00:38:51Z",
+          "license": "Apache-2.0",
+          "rating": 3,
+          "composite": 60.8,
+          "breakdown": {
+            "heat": 67,
+            "community": 35,
+            "activity": 55,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 73,
+            "devops": 49,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Most text-to-SQL prompts carry the whole schema, and on a big database that is most of the prompt, on every question. schemagate sends the model only the tables the question needs: 91.1% fewer schema tokens (median) on databases with 50+ tables (benchmark). It filters by the caller's grants first, so restricted tables are absent from the prompt rather than ranked low. Works with LangChain, LlamaIndex, MCP, or any SQL agent, on Postgres, Oracle, MySQL, SQL Server and SQLite.\n\nMeasured, not drawn: python docs/media/make token gif.py rebuilds it from the seeded 1,201-object fixture, counting with tiktoken's cl100k base.\n\nOn LiveSQLBench-Large-v1: 2 on the Agent board at 40.21% (schemagate + Claude Code agent, Opus 5.5), reproduced by the BIRD team (leaderboard, run files).",
+            "features": [
+              "Connect. Paste a URL — postgres://… , postgresql://… , mysql://… ,",
+              "Catalogue. Settings → Model → pick a provider, paste a key, Save",
+              "Ask. Type a question in your own words. You get the objects that answer",
+              "Hints (rail → Hints): one object, in your words. \"MyConvo campaigns:",
+              "Glossary ( POST /api/glossary ): one word , everywhere. A term here is",
+              "Reflect the schema through SQLAlchemy. No vendor SQL anywhere.",
+              "Index names, columns, comments, hints, and view definitions. That last one",
+              "Retrieve with reciprocal-rank fusion over BM25 and vector similarity."
+            ],
+            "sections": [
+              "schemagate — fewer tokens for text-to-SQL, and only the tabl",
+              "And it answers",
+              "What it saves",
+              "The problem this solves",
+              "Install",
+              "Quick start",
+              "When a question picks the wrong table",
+              "Commands",
+              "demo and select",
+              "studio",
+              "describe",
+              "with a key",
+              "without one: write the prompt out, paste it into any chat, a",
+              "certify"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 81357
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Aashritha-2005/DeliveryPulse-Last-Mile-Logistics-Data-Platform",
+          "owner": "Aashritha-2005",
+          "name": "DeliveryPulse-Last-Mile-Logistics-Data-Platform",
+          "url": "https://github.com/Aashritha-2005/DeliveryPulse-Last-Mile-Logistics-Data-Platform",
+          "homepage": "",
+          "description": "Idempotent batch data pipeline for last-mile logistics: validation, PostgreSQL star schema, data-quality gates and analytics.",
+          "language": "Python",
+          "topics": [
+            "data-engineering",
+            "data-quality",
+            "docker",
+            "etl",
+            "kubernetes",
+            "postgresql",
+            "python",
+            "sql"
+          ],
+          "stars": 65,
+          "forks": 0,
+          "open_issues": 12,
+          "starGain": 2,
+          "heat": 2,
+          "heatBasis": "snapshot",
+          "heatPercentile": 67,
+          "ageDays": 52,
+          "created_at": "2026-10-12T03:17:20Z",
+          "pushed_at": "2026-11-30T12:47:46Z",
+          "license": "MIT",
+          "rating": 2.5,
+          "composite": 54.9,
+          "breakdown": {
+            "heat": 67,
+            "community": 27,
+            "activity": 47,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 60,
+            "devops": 49,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A local logistics data platform with PostgreSQL analytics, a transactional data-quality gate, and replay-safe batch loading. All data is synthetic.\n\nThe screenshot shows the confirmed 50,000-order dataset: 49,450 accepted orders over September 10–30, 2026. No demo video or GIF was made; this screenshot is the only visual artifact.\n\nHistorical runs on a MacBook Pro, Apple Silicon, 16 GiB RAM. The production dataset is seed-42 orders-50000 cfg-449e309b ; scale benchmarks use separate shards. These numbers are not predictions for the 5,000-order quick start.",
+            "features": [
+              "PostgreSQL for analytics: atomic batches,",
+              "Immutable raw input: content-derived identity and",
+              "Partition keys: distinguish batch ingestion dates from",
+              "When Spark pays off: the measured crossover and",
+              "MongoDB alongside SQL: flexible raw payloads, source-row identity",
+              "Local Kubernetes: restricted application pods, explicit",
+              "One-off AWS proof: Sydney, Free plan, short-lived credentials,",
+              "Dependency-age exceptions: security fixes"
+            ],
+            "sections": [
+              "DeliveryPulse",
+              "Results at a glance",
+              "Architecture",
+              "Tech stack",
+              "Quick start: isolated core demo",
+              "Key engineering decisions",
+              "Data quality",
+              "Benchmarks and verified extensions",
+              "Testing, CI and security",
+              "Limitations and next steps"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20465
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "DEEIX-AI/Winc",
+          "owner": "DEEIX-AI",
+          "name": "Winc",
+          "url": "https://github.com/DEEIX-AI/Winc",
+          "homepage": "https://winc.si",
+          "description": "Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+          "language": "Rust",
+          "topics": [
+            "editor",
+            "git",
+            "ide",
+            "rust",
+            "terminal"
+          ],
+          "stars": 1922,
+          "forks": 214,
+          "open_issues": 69,
+          "starGain": null,
+          "heat": 302.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 93,
+          "ageDays": 29,
+          "created_at": "2026-11-04T06:14:04Z",
+          "pushed_at": "2026-12-02T18:10:44Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 81.3,
+          "breakdown": {
+            "heat": 93,
+            "community": 62,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A lighter, faster, more comfortable desktop editor.\n\nwinc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.\n\nA blink takes 100–400 ms; Winc goes from a cold start to its first frame in 95 ms, ready in the wink of an eye.",
+            "features": [
+              "Individuals: monthly on Afdian, or once with WeChat Pay",
+              "Companies: open to sponsorship and partnerships; please say what you have in mind when you write",
+              "Infrastructure: CI runners, servers and other resources",
+              "Website: winc.si",
+              "Email: support@deeix.com",
+              "Telegram: t.me/deeix chat",
+              "QQ group: 260867503",
+              "X: @DEEIX AI"
+            ],
+            "sections": [
+              "Overview",
+              "Features",
+              "Platforms",
+              "Command Line",
+              "Building from Source",
+              "Development",
+              "Contributing",
+              "Sponsorship",
+              "Contact",
+              "Links",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10744
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "kailashsr38/ascii-magic-art",
+          "owner": "kailashsr38",
+          "name": "ascii-magic-art",
+          "url": "https://github.com/kailashsr38/ascii-magic-art",
+          "homepage": "https://www.ascii-magic.com/ascii",
+          "description": "734 animated ASCII art pieces for web pages, READMEs, wallpapers and terminals. Browse them in your terminal with npx ascii-magic-art and add one to your project in one prompt.",
+          "language": "JavaScript",
+          "topics": [
+            "animation",
+            "ascii",
+            "ascii-art",
+            "cli",
+            "generative-art",
+            "npx",
+            "readme",
+            "terminal"
+          ],
+          "stars": 533,
+          "forks": 25,
+          "open_issues": 2,
+          "starGain": 11,
+          "heat": 11,
+          "heatBasis": "snapshot",
+          "heatPercentile": 53,
+          "ageDays": 45,
+          "created_at": "2026-10-19T08:00:49Z",
+          "pushed_at": "2026-10-26T19:25:50Z",
+          "license": "MIT",
+          "rating": 2.5,
+          "composite": 48.6,
+          "breakdown": {
+            "heat": 53,
+            "community": 48,
+            "activity": 4,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "734 animated ASCII art pieces for web pages, READMEs, wallpapers and terminals. Scenes, interfaces, charts, diagrams, 3D shapes, loaders, games, dividers and more, in 24 categories. Browse the library · Docs · Make a README banner · Use cases\n\nBrowse all 734 pieces live in your terminal. Arrow keys move between pieces and categories, s changes the look (halftone dots, ASCII, binary, dither and more) and a redraws text and line art too. Press enter and a prompt for that piece, in that look, is copied to your clipboard: paste it into Claude Code, Cursor, Copilot or any coding agent and it adds the piece to your site. Or skip the browsing:\n\nnpx ascii-magic-art moonlit-sea npx ascii-magic-art --list npx ascii-magic-art matrix-rain --seconds=3 stop on its own, for shell startup npx ascii-magic-art sleeping-cat --frame print one still frame, for a MOTD",
+            "features": [],
+            "sections": [
+              "Add one to your project in one prompt",
+              "Play one in your terminal",
+              "Put one on a web page",
+              "Use a piece in your own code",
+              "Looks",
+              "Make a piece",
+              "Licence"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5107
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Fanqi89/dsh-craft-anything",
+          "owner": "Fanqi89",
+          "name": "dsh-craft-anything",
+          "url": "https://github.com/Fanqi89/dsh-craft-anything",
+          "homepage": "https://github.com/storytold/craft-anything",
+          "description": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
+          "language": "JavaScript",
+          "topics": [
+            "ai-tools",
+            "automation",
+            "cli",
+            "cli-runner",
+            "craft-anything",
+            "deepseek-harness",
+            "dsh-plugin",
+            "installer"
+          ],
+          "stars": 497,
+          "forks": 99,
+          "open_issues": 0,
+          "starGain": 10,
+          "heat": 10,
+          "heatBasis": "snapshot",
+          "heatPercentile": 51,
+          "ageDays": 27,
+          "created_at": "2026-11-06T05:05:10Z",
+          "pushed_at": "2026-11-23T05:08:52Z",
+          "license": "MIT",
+          "rating": 2.5,
+          "composite": 47.9,
+          "breakdown": {
+            "heat": 51,
+            "community": 51,
+            "activity": 1,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 85,
+            "ai": 49,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "把 Craft Anything（ArtCraft 的开源「看清任意软件怎么工作，再让 AI 帮你重做一个」引擎）接进 DeepSeek Harness (DSH) ： 本地 craft-anything-cli 的 MCP 工具以 mcp craft 出现在 DSH 里，另配状态页、命令运行器、安装器和 净室 / 深度模式切换 。\n\n截图（DSH 对话框左下角的模式开关、左侧栏入口、状态页）见仓库 Releases / 使用说明；界面文字与状态实时读取本机。v0.7.0–v0.7.2 的输入框开关与配色在真实界面里的验收（含像素采样与复原记录）见 docs/evidence/craft-v072-visual-acceptance.md。\n\n- DeepSeek Harness 桌面版 0.2.1-rc.2 或更新 （ package.json 的 engines.dsh 与 dsh.plugin.json 都声明 =0.2.1-rc.2 ；依赖它自带的 @deepseek-ai/dsh-mcp-client ）。 - Host 侧（MCP 桥、四个工具、HTTP 路由）自 0.2.1-rc.2 起可用； - 界面侧（左侧栏入口、状态页、对话框左下角模式开关）在 0.2.1-rc.5 上真机验证过；更老的 Harness 若没有对应槽位，这几块 自动不出现 ，其余功能不受影响； - 0.2.2-rc1 及以后：插件只用稳定 API（ ctx.tools.register 、 ctx.effect 、 ctx.inject(['webServer']) 、 slots.inject/register 、 window. ModuleLoader ），没有依赖已废弃的私有接口；API 若有变化会在 CHANGELOG 里注明并跟随发版。 - 不需要单独安装 Node ：MCP 启动器以 command: !!js process.execPath + ELECTRON RUN AS NODE=1 运行在 DSH 自带的 Node 上（Windows/macOS/Linux 一致）。若某个 DSH 构建关闭了 Electron 的 RunAsNode fuse，把该行的 command 改成 node 并确保 PATH 里有 Node（见「排障」）。 - 想用 rebuild 的话另需一个编码智能体（如 Claude Code）或 API Key；只做「研究/分析」不需要。 - craft install 支持 Windows（portable zip）、macOS（官方 universal CLI zip）、Linux（release tarball，best effort）；都带 SHA256 校验。",
+            "features": [
+              "DeepSeek Harness 桌面版 0.2.1-rc.2 或更新 （ package.json 的 engines.dsh 与 dsh.plugin.json 都声明 =0.2.1-rc.2 ；依赖它自带的 @deepseek-ai/dsh-mcp-client ）。",
+              "Host 侧（MCP 桥、四个工具、HTTP 路由）自 0.2.1-rc.2 起可用；",
+              "界面侧（左侧栏入口、状态页、对话框左下角模式开关）在 0.2.1-rc.5 上真机验证过；更老的 Harness 若没有对应槽位，这几块 自动不出现 ，其余功能不受影响；",
+              "0.2.2-rc1 及以后：插件只用稳定 API（ ctx.tools.register 、 ctx.effect 、 ctx.inject(['webServer']) 、 slots.inject/register 、 window. ModuleLoader ），没有依赖已",
+              "不需要单独安装 Node ：MCP 启动器以 command: !!js process.execPath + ELECTRON RUN AS NODE=1 运行在 DSH 自带的 Node 上（Windows/macOS/Linux 一致）。若某个 DSH 构建关闭了 Elec",
+              "想用 rebuild 的话另需一个编码智能体（如 Claude Code）或 API Key；只做「研究/分析」不需要。",
+              "craft install 支持 Windows（portable zip）、macOS（官方 universal CLI zip）、Linux（release tarball，best effort）；都带 SHA256 校验。",
+              "对话框左下角工具行的下拉开关： ● 净室模式 ▴ → 选「深度模式」；"
+            ],
+            "sections": [
+              "dsh-craft-anything",
+              "功能",
+              "安装",
+              "前置",
+              "版本与安装指定版本",
+              "从 GitHub 安装（推荐）",
+              "本地目录安装（开发/自用）",
+              "或者：dsh plugin --profile desktop add link:",
+              "使用",
+              "1) 研究一个目标（净室模式，默认）",
+              "2) 切换净室 / 深度",
+              "3) 让编码智能体重建",
+              "配置",
+              "输入框开关（v0.7.0，issue 3）"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17821
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "boykopovar/AnyPS5",
+          "owner": "boykopovar",
+          "name": "AnyPS5",
+          "url": "https://github.com/boykopovar/AnyPS5",
+          "homepage": "https://boykopovar.github.io/AnyPS5/",
+          "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+          "language": "C++",
+          "topics": [
+            "anyps5",
+            "dynamic-library",
+            "game-porting",
+            "ps5",
+            "ps5-tools",
+            "spir-v",
+            "vulkan"
+          ],
+          "stars": 63637,
+          "forks": 6215,
+          "open_issues": 2687,
+          "starGain": 130,
+          "heat": 130,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 121,
+          "created_at": "2026-08-03T21:30:25Z",
+          "pushed_at": "2026-12-03T01:37:58Z",
+          "license": "GPL-2.0",
+          "rating": 4.5,
+          "composite": 89.5,
+          "breakdown": {
+            "heat": 90,
+            "community": 91,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English Português (Brasil) Español Català Italiano 简体中文 Русский Bahasa Indonesia Polski 日本語 العربية Ελληνικά Türkçe עברית Deutsch\n\nTool for automatic executables porting to Linux and Windows.\n\nThe relinker-only build runs on macOS, including Apple silicon.",
+            "features": [],
+            "sections": [
+              "About",
+              "Status",
+              "Compatibility",
+              "Input mapping",
+              "Disclaimer",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3794
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "dsh-tauri/deepseek-harness-desktop",
+          "owner": "dsh-tauri",
+          "name": "deepseek-harness-desktop",
+          "url": "https://github.com/dsh-tauri/deepseek-harness-desktop",
+          "homepage": "https://dshtauri.mintlify.site",
+          "description": "DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.",
+          "language": "TypeScript",
+          "topics": [
+            "deepseek",
+            "deepseek-harness",
+            "desktop",
+            "dsh",
+            "dsh-desktop",
+            "dsh-plugin",
+            "tauri"
+          ],
+          "stars": 3802,
+          "forks": 249,
+          "open_issues": 30,
+          "starGain": null,
+          "heat": 285.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 111,
+          "created_at": "2026-08-14T02:36:29Z",
+          "pushed_at": "2026-12-03T01:18:19Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 95,
+            "community": 66,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "在桌面上运行 DeepSeek Harness —— 无需手动安装 Node.js、pnpm 或 Docker；普通安装首次启动可能需要联网初始化。\n\nDownload · English · Español · Русский · 한국어 · 文档 · 中文\n\n- 🪶 原生桌面 — Tauri 2(Electron Runtime) + React 19 + Hero 3，内嵌本地 Harness 界面。 - 📱 远程连接 — Android / iOS 移动端扫码连接电脑上的 DSH，支持局域网与 Cloudflare 公网隧道。 - 🔄 运行时管理 — 安装依赖、选择内核版本，并提供桌面端与内核更新入口。 - 🧩 插件管理 — 12 个内置插件；支持本地路径安装、内置插件停用、社区插件安装、升级、卸载与错误查看。 - 🗂️ 档案配置 — 分别管理插件与设置，支持一键迁移档案数据、备份、克隆； - 💽 数据目录 — 安装时（Windows）可选择数据存放位置；能在设置里整体迁移与回滚。 - ⌨️ 命令行集成 — 通过托管 shim 提供 dsh / pnpm 命令行工具，不是全局 npm 内核安装。 - 🐾 桌宠 — 由 dsh-pet-lite 预设插件提供，见下方「预设插件」。 - 🎨 个性化 — 8 种配色、本机界面缩放、终端模式，以及可调不透明度与可选磨砂模糊。",
+            "features": [
+              "🪶 原生桌面 — Tauri 2(Electron Runtime) + React 19 + Hero 3，内嵌本地 Harness 界面。",
+              "📱 远程连接 — Android / iOS 移动端扫码连接电脑上的 DSH，支持局域网与 Cloudflare 公网隧道。",
+              "🔄 运行时管理 — 安装依赖、选择内核版本，并提供桌面端与内核更新入口。",
+              "🧩 插件管理 — 12 个内置插件；支持本地路径安装、内置插件停用、社区插件安装、升级、卸载与错误查看。",
+              "🗂️ 档案配置 — 分别管理插件与设置，支持一键迁移档案数据、备份、克隆；",
+              "💽 数据目录 — 安装时（Windows）可选择数据存放位置；能在设置里整体迁移与回滚。",
+              "⌨️ 命令行集成 — 通过托管 shim 提供 dsh / pnpm 命令行工具，不是全局 npm 内核安装。",
+              "🐾 桌宠 — 由 dsh-pet-lite 预设插件提供，见下方「预设插件」。"
+            ],
+            "sections": [
+              "功能",
+              "内置插件",
+              "可选预设",
+              "快速开始",
+              "桌面代理",
+              "移动端支持",
+              "运行方式",
+              "交流",
+              "开发",
+              "说明",
+              "社区推荐",
+              "相关项目",
+              "Contributors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10567
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "thtbee/nectarlink",
+          "owner": "thtbee",
+          "name": "nectarlink",
+          "url": "https://github.com/thtbee/nectarlink",
+          "homepage": "",
+          "description": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.",
+          "language": "Rust",
+          "topics": [
+            "android",
+            "jetpack-compose",
+            "kde-connect-features",
+            "kotlin",
+            "linux",
+            "localsend",
+            "phone-link",
+            "qt"
+          ],
+          "stars": 8339,
+          "forks": 656,
+          "open_issues": 88,
+          "starGain": 222,
+          "heat": 222,
+          "heatBasis": "snapshot",
+          "heatPercentile": 94,
+          "ageDays": 59,
+          "created_at": "2026-10-04T21:12:31Z",
+          "pushed_at": "2026-12-03T01:19:48Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 82.9,
+          "breakdown": {
+            "heat": 94,
+            "community": 74,
+            "activity": 70,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Notifications, messages, calls, clipboard, files, photos, screen mirroring and phone apps in windows, between Android and Windows 10 (2004+), Windows 11 or Linux. Free and open source. Local-first, end-to-end encrypted, no account and no cloud.\n\nHi, I'm Bee, and yes, a bee built an app called NectarLink. I build cool stuff in the open on 𝕏 @thtbee , so come see what's next. Feedback, bugs or ideas? DM me directly, or come hang out in the Hive on Discord.\n\nNectarLink came out of my own frustration. I kept juggling Phone Link for notifications and messages, KDE Connect for the clipboard and LocalSend for files, and always wanted one app that did all of it. So I made one.",
+            "features": [
+              "Install NectarLink on your PC and on your phone.",
+              "On the PC, the setup walkthrough shows a QR code. Scan it with the phone",
+              "Allow what you want to share. Every feature has its own switch per device,",
+              "Optional: set up Wireless debugging once in the phone app for the",
+              "Notifications on the PC, with replies, actions, Live Updates (progress,",
+              "Messages : SMS and MMS conversations plus chats from RCS, WhatsApp,",
+              "Calls : see who's calling, answer, decline or hang up from the PC, call",
+              "Clipboard : copy on one device, paste on the other, with optional"
+            ],
+            "sections": [
+              "NectarLink",
+              "Why NectarLink",
+              "Download",
+              "On Linux",
+              "Get started",
+              "What it does",
+              "Platform support",
+              "Private by design",
+              "Screenshots",
+              "How it works",
+              "Repository layout",
+              "Building from source",
+              "Building the macOS app",
+              "With Nix"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 21174
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "LUC4N3X/Levyra-deepsound",
+          "owner": "LUC4N3X",
+          "name": "Levyra-deepsound",
+          "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+          "homepage": "https://levyra.dpdns.org",
+          "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+          "language": "Kotlin",
+          "topics": [
+            "ad-free-music",
+            "android",
+            "android-music-player",
+            "apple-music",
+            "audio-player",
+            "foss",
+            "jetpack-compose",
+            "jiosaavn"
+          ],
+          "stars": 2637,
+          "forks": 87,
+          "open_issues": 5,
+          "starGain": 190,
+          "heat": 190,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 157,
+          "created_at": "2026-06-28T19:00:45Z",
+          "pushed_at": "2026-12-03T01:42:57Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 80.2,
+          "breakdown": {
+            "heat": 93,
+            "community": 62,
+            "activity": 61,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A music player for Android, Windows and Linux that plays what you stream and what you already own.\n\nPlay streamed tracks and local files from one library, with offline downloads and synced lyrics. You don't need a Levyra account, and there are no ads or telemetry.\n\nI started Levyra because I wanted a music player I enjoy opening every day on my phone and my PC. It needed fast playback and layouts I could customize to my taste, without lock-in around my files or my listening data.",
+            "features": [
+              "Optional 320 kbps track matching and lossless FLAC streaming",
+              "Native playback with Media3 and ExoPlayer on Android and libVLC on Windows and Linux",
+              "Gapless playback, crossfade, AutoMix transitions, pitch and speed control and A-B section loop",
+              "10-band graphic and parametric EQ with AutoEQ headphone profiles and curve import or export",
+              "ReplayGain, per-output audio latency offset and beat-synced FFT visualizer",
+              "Google Cast, Xiaomi Mi Play output switching, sleep timer and Gentle Wake alarms",
+              "Local files and streamed tracks in the same playlists, favorites, history and Queue Spaces",
+              "Optional YouTube Music sign-in with personal mixes and two-way playlist sync"
+            ],
+            "sections": [
+              "Levyra",
+              "Why Levyra?",
+              "Interface & screenshots",
+              "Features",
+              "Playback & audio",
+              "Library & offline",
+              "Lyrics & discovery",
+              "Design & customization",
+              "System & integrations",
+              "Translations",
+              "Contributing",
+              "Author & credits",
+              "Open-source projects",
+              "Legal"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 23200
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "github/spec-kit",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-11-07",
+      "times": 1
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "Fission-AI/OpenSpec",
+      "category": "ai",
+      "lastPushed": "2026-11-06",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "bendlang/bend",
+      "category": "ai",
+      "lastPushed": "2026-11-23",
+      "times": 1
+    },
+    {
+      "full_name": "google-research/paper-orchestra",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "opensandbox-group/OpenSandbox",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "yile2020/fastapi-react-admin",
+      "category": "frontend",
+      "score": 3
+    }
+  ]
+}

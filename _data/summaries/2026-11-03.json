@@ -67,10 +67,6 @@
     "summary_zh": "自托管的 Jellyfin / Emby 仪表盘，把分散的状态收进一处：实时会话（谁在播、播的什么、直连还是转码）、观看历史与用户统计、最近入库、媒体库概览、请求与下载状态（可与 Sonarr/Radarr/Bazarr/Lidarr 联动）、日历与 webhook、备份。技术难点不在采集而在多源对齐——同一部剧在 Jellyfin 用 TMDB ID、在 Sonarr 用 tvdbId，需要做映射。108 天、135 星，单日零增量。",
     "highlight_zh": "自建媒体栈的合格补件，但 135 星零增量意味着它不会跟上游 API 走太远。"
   },
-  "AssassinCreator/steam-stash-value-report-card": {
-    "summary_zh": "在终端给 Steam 库存估价，再印成可发布的卡片：覆盖 CS2、Dota 2、TF2、Rust、社区道具及自定义 app，同时在 Steam 市场与第三方现金市场竞争定价。最值得记的是口径纪律——每个数字都带 venue 与 window（LOWEST 是当前最低挂单，AVG 是选定时窗真实成交均值），Steam 钱包余额与现金绝不静默混算，缺数据时逐级降级并在行内、汇总、页脚三处标注，未定价项绝不计为零。六种卡片形态，输出 PNG，单个 Windows 便携版、无需账号。",
-    "highlight_zh": "1 天 603 星——在一个充斥着臆造估值的品类里，「每个数字都标口径」本身就是差异化。"
-  },
   "mvschwarz/openrig": {
     "summary_zh": "harness 包住模型，rig 包住你的 harness：用一份 YAML 定义 agent 团队的角色与拓扑，一条命令启动，Claude Code 与 Codex 可同处一个 rig 内统一管理。面向 lead agent 下达业务目标，由它协调跨团队专家、汇总结果，并把需要人决策的事项单独呈报；团队工作与上下文保持在固定地址，会话之间可延续。作者是 Michael Schwarz，README 直言它是「个人 AI 文明实验」背后的系统。216 天、8,561 星、单日 +19，Apache-2.0。",
     "highlight_zh": "抽象层级选得准——不再造一个 agent，而是定义 agent 之间怎么组织，这层当前最缺。"
