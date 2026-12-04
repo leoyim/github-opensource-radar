@@ -1,0 +1,90 @@
+{
+  "TIGER-AI-Lab/WebsiteBench": {
+    "summary_zh": "给 agent 一个能浏览的生产级站点，要求它反向工程出外观与行为都接近的全栈版本。70 个网站、46,916 条隐藏测试用例，Apache-2.0，30 天 927 星、110 个未结 issue。",
+    "highlight_zh": "它的难点不在「能不能生成页面」，而在评分：把「看起来像」和「用起来像」拆成可自动执行的用例，且测试集隐藏，逼 agent 真去探索站点结构而不是套模板。110 个未结 issue 说明评分口径本身仍在被讨论——这恰好是基准类项目最该被追问的地方。"
+  },
+  "divagr18/qwenputer": {
+    "summary_zh": "把一个 32 位 RISC-V CPU 编译进 Qwen3.5-4B 的权重：11 层 transformer 前置，全部权重由编译器算出而非训练得到，用模型的 Gated DeltaNet 状态当内存。46 天 887 星。",
+    "highlight_zh": "关键设计是把 DeltaNet 的 running state 当 RAM——delta 规则能精确覆写单行，一行就是一个内存单元，CPU 的代码、数据、寄存器与 PC 都存在里面。它不是插件也不是沙箱，推理过程本身就是执行；4 个未结 issue 说明这条路仍在早期。"
+  },
+  "thesysdev/opendashboards": {
+    "summary_zh": "连上数据库与工具，用一句自然语言生成可交互仪表盘。MIT，27 天 541 星；连接凭证留在自己服务器，可用托管版也可自托管。",
+    "highlight_zh": "与「让模型写 SQL 再画图」不同，它把产物做成活的仪表盘：筛选、下钻、改单个图表都只重建那一张，其余不动。代价是绑定 OpenUI Dashboards API 这层抽象——换模型可以，换渲染层不行；适合数据分散在多个源、需要反复追同一个问题的团队。"
+  },
+  "VanGong1999/FDE": {
+    "summary_zh": "中文 FDE（前线部署工程师）知识库，覆盖从发现、方案设计、POC 到生产化与客户采用的完整路径，含面试题、系统设计与可复用交付模板；73 天 485 星。",
+    "highlight_zh": "价值不在「AI 知识合集」，而在把交付过程写成可复用工件：发现访谈、问题陈述、技术范围、POC 验收、周报、Go-Live 与决策备忘录都有模板。0 个未结 issue 说明它更接近单向输出的文档站，参与门槛在内容质量而非代码。"
+  },
+  "wrong-nebula/forma": {
+    "summary_zh": "用 Rust 重写无头 Blender 的建模部分：约 1.7 MB 原生 / 0.8 MB WASM 的单二进制，带 CLI、MCP server 与零 GPU 的四视图棚拍渲染。上线一天 5,264 星、423 fork、67 issue。",
+    "highlight_zh": "它替换的不是 Blender 全部，而是 agent 真正会用到的那个子集——网格布尔、倒角、抽壳、放样、螺纹，用声明式 Forma-Pipe 管道与语义选择器（top rim、outer rim）替掉易碎的顶点索引，布尔默认严格水密。一天 5,264 星说明「给 agent 一把不会崩的建模刀」确实是空缺。"
+  },
+  "goodnight000/api-anything": {
+    "summary_zh": "给没有 API 的网站现学一个：用无头浏览器看两个样例输入推出可复用读取操作，之后走普通 HTTP 调用，站点改版时自我修复。随包发布 114 个站点、323 个读取操作，68 天 4,219 星。",
+    "highlight_zh": "把抓取拆成 learn / call / repair 三段：能走 HTTP 就不开浏览器，被拦才回落到浏览器；答案不再匹配就用目录里的新操作或重学一遍。调用在本机执行、目录不做代理，cookie 只以引用形式出现——这是同类工具里少见的边界自觉。"
+  },
+  "Jakeschincariol/replica-skill": {
+    "summary_zh": "十一个 Claude 技能组成的「复刻应用」流水线：侦察、架构、设计系统、前端、后端、测试、差异评分、命名与品牌、落地页，最后一环读竞品差评改自己的产品。62 天 11,380 星。",
+    "highlight_zh": "值得看的不是「能抄」，而是把整个产品流程切成可分别调用的技能，每步都有明确产物：设计 token、Playwright 用例、与原品的差异分。风险同样明确——抄的是外观与流程，原品的商标、素材与用户数据不能跟着搬，这一点 README 只用「fine print」轻轻带过。"
+  },
+  "latent-spaces/brag": {
+    "summary_zh": "一条命令把刚做完的项目变成 20 秒发布视频：音乐、动效、分享文案一并生成，由 Hyperframes 渲染。170 天 23,299 星，仓库里的循环短片就是它自己做的。",
+    "highlight_zh": "它踩在一个很具体的痛点上——东西做完，最后一步「怎么讲出去」最耗人，也最容易拖到不了了之。实现上把视频当作可组合的时间轴工程而非录屏，所以能复用模板、批量出多版；另有单文件精简版给强模型用，适配不同上下文预算。"
+  },
+  "ZSeven-W/dsh-game-studio": {
+    "summary_zh": "在 DeepSeek Harness 侧栏里用一句话生成可玩小游戏，换 AI 美术，一键发到 Web、GitHub Pages、Cloudflare 或微信小游戏（<4 MB）。29 天 1,101 星。",
+    "highlight_zh": "工程上讲究的是边界：游戏跑在禁网的沙箱 iframe，导出文件不发网络请求，发布走本地已登录的 gh CLI 而不碰 token，API key 只从凭据读、不写进项目，分享链接只读且按时关闭。10 个模板首次请求即可玩，这个成功率在同量级生成类项目里少见。"
+  },
+  "peleda-app/favicons": {
+    "summary_zh": "任意站点的图标转成干净 SVG，自带明暗两套配色，一个 Rust 二进制即可自托管。无 key、无查询参数、CORS 全开，14 天 119 星。",
+    "highlight_zh": "解决的是「抓下来的 favicon 总是糊、尺寸不对、暗色下看不见」这类小麻烦：优先取站点所有者登记的 BIMI 邮件标志，再退到站点图标，位图矢量化，内联时 SVG 内部 id 全部唯一。每个图像在 seccomp 沙箱里解码，这是同类小工具里少见的处理。"
+  },
+  "shy3130/tick-stock-panel": {
+    "summary_zh": "自托管、零运维的 A 股量化工作台：自建策略、监控、回测三件事在一个界面里，数据源可自由接入，对外提供 Open API 与 MCP。169 天 8,636 星、2,122 fork。",
+    "highlight_zh": "自研 Tivelo 引擎把数据固定成版本快照（日 K 与复权因子），回测按 A 股 T+1、涨跌停与交易费用撮合——这是「结论能复跑」的前提。95 个未结 issue 多集中在数据源适配，说明这类工具的真实成本在数据而不在策略；README 首屏是赞助商位，取舍需要自行判断。"
+  },
+  "cullenwebber/wprs": {
+    "summary_zh": "用 Rust 重写 WordPress 7.1.4：单二进制、不带 PHP，覆盖 257 条 REST 路由与 77 个 XML-RPC 方法，内置 WP-CLI，可跑在 SQLite 上。19 天 234 星。",
+    "highlight_zh": "取舍很清楚——保后台、块编辑器、站点编辑器与主题兼容，换掉 PHP-FPM：一万篇文章、128 并发下 1,700+ 动态页/秒，峰值内存 64 MiB 对十个 PHP worker 的 686 MiB。风险同样直白：插件生态是 PHP 写的，能用的只有它自己重写的那批。"
+  },
+  "contrastdata/lakeserve": {
+    "summary_zh": "建在 Iceberg 上的实时分析库，兼容 Spark Connect，Rust 单二进制，可直接查询本地文件、S3 或 Glue 目录。开源次日 49 星。",
+    "highlight_zh": "关键选择是兼容谁：不自己发明 SQL 方言，而是实现 Spark Connect 协议让现成客户端直接连过来，表仍是标准 Iceberg，Spark 与 Trino 照样能读。这条路省掉了生态建设，但也意味着能力上限被上游协议约束；1 天 49 星，属刚开源、待验证阶段。"
+  },
+  "agenticfabriq/mnemiq": {
+    "summary_zh": "可调可测的 text-to-SQL 引擎：模型选择、schema 检索、语义增强、拒答阈值逐段开放，能用 MCP 接进 agent，也能在浏览器工作台里试。143 天 83 星。",
+    "highlight_zh": "主张是「别信通用榜单，在你的库上量」：语义层分三档（仅表列 / 加键与画像 / 加 LLM 提议的含义），拒答由验证器阈值控制，行列权限作用在查询树上而非结果上，所以越权数据根本不进候选。适合已有明确口径、要把准确率变成数字的团队。"
+  },
+  "microsoft/FreeHand": {
+    "summary_zh": "微软开源的 agent harness：约 200 词运行时说明、一个 bash 工具、让模型自己管上下文，并计量上下文、成本与时间。17 天 1,171 星。",
+    "highlight_zh": "论点是「把决策还给模型」——越强的模型越不需要框架替它编排，所以 harness 只留最小约束。官方基准称在五套测试、三个模型家族上分数最高且成本最低；同时明确承认弱模型上传统 harness 更好。这个自我限定比排名本身更值得信。"
+  },
+  "Henglie/Evihcra": {
+    "summary_zh": "反着来的压缩器：按给定比例生成「更大的标准压缩包」，普通解压软件仍能原样还原，用于研究编码开销、构造归档测试样本。6 天 369 星，C++ / Win32。",
+    "highlight_zh": "它把「低效」做成可调参数：DEFLATE 每字节一个块并用最宽动态表头，原始流可膨胀到约 28,950%，XZ 与 7z 各有对应模板，比例误差控制在 0.1 个百分点内。CLI 支持预估与 JSON 输出，便于脚本调用；docx/xlsx/pptx 可重编码内部 ZIP 而保持原格式可打开。"
+  },
+  "ethanplusai/codex-on-crack": {
+    "summary_zh": "在 Codex 里编排多个模型：规划、委派、交接宿主工具、跨工作区复核，把一次任务的过程与用量摊开可查。78 天 825 星。",
+    "highlight_zh": "它解决的是「多模型协作时人得在每个提示里重复解释 CLI 与订阅」：技能负责在你现有配置里找路、先与你确认计划、再带到底。可查性做得实——按阶段、模型交接、工具活动记录，还能导出离线回放，便于判断「结果好」还是「运气好」。"
+  },
+  "xbox/cli": {
+    "summary_zh": "微软 XBOX 的官方命令行：在终端、脚本或 agent 里管理游戏、沙盒、测试账号与 Playtest，对接 Partner Center 与 PlayFab。MIT，43 天 472 星。",
+    "highlight_zh": "价值在于把发布流程里那些只在门户里点得出来的操作变成可脚本化命令：列 seller、设上下文、建沙盒、批量测试账号、审阅 playtest。无需安装 .NET，四平台单文件发布，另有 homebrew tap 与 winget 包；仍是技术预览，只支持最新版本。"
+  },
+  "margbug01/MyDouyin": {
+    "summary_zh": "Go + MyGo 写的原生桌面客户端，一个窗口集成七个视频平台，不用 Electron、不用安卓模拟器，靠系统硬解播放。18 天 1,075 星、121 fork。",
+    "highlight_zh": "真正值得看的是性能账：改用 AVPlayerLayer 后 1080p 解码内存由约 180 MB 降到 65 MB；禁用系统媒体缓存，连刷不再往临时目录写 300 MB；切换模式即释放播放器，避免后台音频残留。这是一份「不用 WebView 也能做桌面播放器」的实录。"
+  },
+  "NihilDigit/piko": {
+    "summary_zh": "PikPak 的跨平台客户端，Compose Multiplatform 写就，覆盖 Android、iOS、Windows、macOS 与 Linux，面向大目录浏览与多任务整理。76 天 1,494 星。",
+    "highlight_zh": "重心不在播放而在「文件太多怎么办」：多标签、固定目录、本地文件夹挂载、跨目录查重、基于本地索引的全盘秒搜与空间分布图，还支持无损截取视频片段。AGPL-3.0 且内置 GPLv3 的 mpv 与 FFmpeg，许可证边界写得清楚。"
+  },
+  "margelo/nitro-ui": {
+    "summary_zh": "用 React 与 TypeScript 写真正的原生 iOS/Android 界面：同步渲染 UIKit 与 Android 视图，通过 Nitro 生成的类型化绑定调用 Swift/Kotlin。78 天 1,533 星。",
+    "highlight_zh": "与 React Native 的差别在渲染路径——不是把组件映射到原生控件再异步对齐，而是在主线程同步渲染真实原生视图，布局默认用 Lynx 的 Starlight、也可换 Yoga。362 个未结 issue 说明它早期但被大量试用，适合愿意跟着版本演进的人。"
+  },
+  "vulnix0x4/a-better-antivirus": {
+    "summary_zh": "免费开源的窃密软件探测器：在攻击者会翻的位置放假密码、钱包与 Discord token，有程序打开就冻结，通常 0.1 秒内。17 天 601 星。",
+    "highlight_zh": "思路是「绊线」而非杀毒：不拦执行，只在有人碰诱饵时抓现行——先按路径与签名快速判定，冻结进程树，再验代码签名，合法程序就解冻并记一笔，同时留下命令行、父进程、哈希与连接。可选 canarytoken，数据被带走时还能收到回执。"
+  }
+}

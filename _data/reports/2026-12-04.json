@@ -1,0 +1,1980 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T09:52:37.710+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-03",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 910,
+    "unclassified": 70,
+    "selected": 22,
+    "suppressedByHistory": 393,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 1,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "TIGER-AI-Lab/WebsiteBench",
+          "owner": "TIGER-AI-Lab",
+          "name": "WebsiteBench",
+          "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+          "homepage": "https://website-bench.com/",
+          "description": "Can AI agents rebuild websites through browser exploration?",
+          "language": "Python",
+          "topics": [
+            "agent-evaluation",
+            "ai",
+            "ai-agents",
+            "benchmark",
+            "benchmarking",
+            "browser-automation",
+            "browser-use",
+            "full-stack"
+          ],
+          "stars": 927,
+          "forks": 57,
+          "open_issues": 110,
+          "starGain": null,
+          "heat": 144,
+          "heatBasis": "velocity",
+          "heatPercentile": 87,
+          "ageDays": 30,
+          "created_at": "2026-11-04T12:58:50Z",
+          "pushed_at": "2026-11-17T08:54:35Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 67.4,
+          "breakdown": {
+            "heat": 87,
+            "community": 54,
+            "activity": 15,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 43,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Quickstart · Tasks · Run in the cloud · Docs · PyPI · Citation\n\nGiven a production-level website they can explore through a browser, agents must reverse-engineer a full-stack version that matches its appearance and behavior as closely as possible.\n\n70 websites and 46,916 hidden test cases, on Harbor Hub and Hugging Face. See the task list.",
+            "features": [],
+            "sections": [
+              "Tasks",
+              "Running the benchmark",
+              "Scoring",
+              "Citation",
+              "License",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3579
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "divagr18/qwenputer",
+          "owner": "divagr18",
+          "name": "qwenputer",
+          "url": "https://github.com/divagr18/qwenputer",
+          "homepage": "",
+          "description": "A computer, compiled into the weights of a language model. An exact CPU inside Qwen3.5-4B, with Gated DeltaNet state as RAM.",
+          "language": "Python",
+          "topics": [
+            "compiled-weights",
+            "gated-deltanet",
+            "interpretability",
+            "llm",
+            "qwen",
+            "transformers"
+          ],
+          "stars": 887,
+          "forks": 122,
+          "open_issues": 4,
+          "starGain": null,
+          "heat": 108.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 82,
+          "ageDays": 46,
+          "created_at": "2026-10-19T11:48:10Z",
+          "pushed_at": "2026-11-29T10:25:26Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 65.7,
+          "breakdown": {
+            "heat": 82,
+            "community": 55,
+            "activity": 30,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Qwenputer model: Hugging Face · ModelScope Filesystem model: Hugging Face · ModelScope NPU model: Hugging Face · ModelScope QwenFX, a coding agent inside the model: GitHub · Hugging Face · ModelScope QwenPU, the vector unit: GitHub · Hugging Face\n\nQwenputer is a new kind of experimental model: Qwen3.5-4B with a 32-bit RISC-V CPU compiled and inserted directly into its weights. It isn't a plugin, a tool or a sandbox. The CPU is 11 transformer layers in front of Qwen's own, and none of their weights are learned: a compiler computes every one.\n\nIt uses the model's own Gated DeltaNet state as RAM. Qwen3.5's DeltaNet layers carry a running state that the delta rule can overwrite one row at a time, exactly, so each row works as a memory cell. The CPU keeps its code, data, registers and program counter there.",
+            "features": [
+              "VDOT multiplies 8 int8 activations by the next 8 int4 weights and adds the sum to a register.",
+              "SMAQA adds four signed byte products to a register, as in the RISC-V P extension.",
+              "The weight memory holds 261,120 int4 weights in DeltaNet heads, loaded from the program.",
+              "the tools and system prompts that work best",
+              "the generation settings shipped in generation config.json",
+              "the optional decoder settings our benchmarks used ( fp and tc in BatchDecoder ), which make"
+            ],
+            "sections": [
+              "Benchmarks",
+              "Quickstart",
+              "Gated DeltaNet as RAM",
+              "QwenFX: a coding agent inside the model (experimental)",
+              "In-weights NPU (experimental)",
+              "In-weight filesystem (experimental)",
+              "Version 1 (CHIP-8)",
+              "Benchmarks",
+              "How it works",
+              "Is there really no tool call?",
+              "Quickstart",
+              "Citing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 18289
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "thesysdev/opendashboards",
+          "owner": "thesysdev",
+          "name": "opendashboards",
+          "url": "https://github.com/thesysdev/opendashboards",
+          "homepage": "https://opendashboards.com",
+          "description": "Open Source Claude Dashboards",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "analytics",
+            "claude",
+            "dashboard",
+            "dashboards"
+          ],
+          "stars": 541,
+          "forks": 66,
+          "open_issues": 4,
+          "starGain": null,
+          "heat": 87.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 80,
+          "ageDays": 27,
+          "created_at": "2026-11-06T18:37:17Z",
+          "pushed_at": "2026-12-03T18:02:18Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 70.2,
+          "breakdown": {
+            "heat": 80,
+            "community": 51,
+            "activity": 59,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 49
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Connect your databases and tools, ask a question in plain words, and get a live, interactive dashboard that pulls from all of them. Filter it, drill down, and edit one chart without touching the rest.\n\nOpenDashboards is open source (MIT). It builds dashboards with the OpenUI Dashboards API, so you can use any model and host it anywhere: at opendashboards.com, or on your own servers.\n\nOne question, one dashboard, from every tool that has part of the answer.",
+            "features": [
+              "Your data, your servers. Connection credentials stay on your server, and queries run",
+              "Any model. Use any model the OpenUI Dashboards API supports, or bring your own OpenAI",
+              "Live and interactive. Dashboards stay connected to your data. Filter them and drill",
+              "Edit one chart. Ask for a change and only that chart is built again.",
+              "Open source. MIT licensed. Read it, fork it, run it.",
+              "Connect your databases and tools. Credentials are encrypted and stay on your server.",
+              "Ask a question. The Build agent explores your sources and plans the dashboard.",
+              "Get a dashboard. The OpenUI Dashboards API builds it, and it queries your sources live"
+            ],
+            "sections": [
+              "What is OpenDashboards",
+              "Product tour",
+              "Why OpenDashboards",
+              "Data sources",
+              "Quick start",
+              "Use the hosted version",
+              "Run it yourself",
+              "Deploy to production",
+              "How it works",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6046
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "VanGong1999/FDE",
+          "owner": "VanGong1999",
+          "name": "FDE",
+          "url": "https://github.com/VanGong1999/FDE",
+          "homepage": "https://vangong1999.github.io/FDE/",
+          "description": "中文 FDE（Forward Deployed Engineer）知识库：覆盖 AI 应用落地、RAG、Agent、LLM 系统设计、Palantir Ontology、MLOps、面试与可复用交付模板。｜收集FDE AI前线部署工程师相关全部内容｜从0到1｜ Ontology|AI Agent，Workflows，工作流 ,RAG,知识库，推理优化与部署，vllm与sglang，workflow,graph/loop/conext/prompt工程 ",
+          "language": "TypeScript",
+          "topics": [
+            "agentic-ai",
+            "ai-agents",
+            "ai-engineering",
+            "ai-system-design",
+            "applied-ai",
+            "enterprise-ai",
+            "fde",
+            "forward-deployed-engineering"
+          ],
+          "stars": 485,
+          "forks": 71,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 45.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 73,
+          "ageDays": 73,
+          "created_at": "2026-09-22T07:23:58Z",
+          "pushed_at": "2026-12-03T06:05:52Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 66.3,
+          "breakdown": {
+            "heat": 73,
+            "community": 50,
+            "activity": 50,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "中文 FDE（Forward Deployed Engineer，前线部署工程师） 学习与实战知识库。\n\n这里不只讲模型和 Demo，还覆盖一条 AI 项目从问题发现、方案设计、POC、生产化到客户采用的完整路径：\n\n如果你正在从后端/全栈转向 FDE、Applied AI、Solutions Engineer 或 AI Architect，这个仓库可以作为一套中文学习路线、交付手册和面试训练场。",
+            "features": [
+              "从角色到结果 ：讲清 FDE 与 SWE、SE、SA 的区别，以及如何把技术能力转成客户结果。",
+              "从 Demo 到生产 ：覆盖 Discover → Design → Deploy → Review、RAG、Agent、Eval、Guardrails、权限、可观测性和 Go-Live。",
+              "从知识到操练 ：包含面试题、Decomposition、系统设计、客户模拟、Take-home 和行为面训练。",
+              "从数据到决策 ：收录 Palantir Ontology 官方文档与 Ontology 系列，理解企业语义层、业务动作和决策闭环。",
+              "可直接复用 ：提供发现访谈、问题陈述、技术范围、POC 验收、周报、Go-Live 和决策备忘录模板。",
+              "导读与学习路径",
+              "FDE 角色认知",
+              "交付方法论"
+            ],
+            "sections": [
+              "FDE 知识库：把 AI 真正交付到业务现场",
+              "为什么值得收藏",
+              "先从这里开始",
+              "四周核心路径",
+              "内容地图",
+              "核心必读",
+              "技术与工程",
+              "面试、课程与专题",
+              "你可以直接拿走的模板",
+              "与其他知识库配合使用",
+              "本地阅读与站点开发",
+              "如何贡献",
+              "版权与引用",
+              "反馈与交流"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4421
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "wrong-nebula/forma",
+          "owner": "wrong-nebula",
+          "name": "forma",
+          "url": "https://github.com/wrong-nebula/forma",
+          "homepage": "",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+          "language": "Rust",
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "stars": 5264,
+          "forks": 423,
+          "open_issues": 67,
+          "starGain": null,
+          "heat": 1805.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 1,
+          "created_at": "2026-12-02T18:09:07Z",
+          "pushed_at": "2026-12-03T21:46:56Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 87.7,
+          "breakdown": {
+            "heat": 100,
+            "community": 70,
+            "activity": 87,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 63,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.\n\nForma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language ( Forma-Pipe ), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n- Declarative Forma-Pipe Language: Chain primitives and ops cleanly ( box bevel shell cut ) with semantic selectors ( vertical , top rim , bottom rim , outer rim , top , sides )—zero fragile integer vertex indices. - Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans with automatic batch chunking & fallback for multi-hole patterns, Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, pipe , loft ( segs 8..128), helical thread , sweep , text3d , and pattern linear / pattern radial . - Spatial Constraints, Queries & Deterministic Craftsmanship Lint: Relational placement ( on(base) , align(axis, min center max, val) ), BVH-accelerated 3D clearance(a, b) , 2D section(part, z) loop/area queries, Euler genus ( g ) diagnostics, and forma lint / --critique / MCP inspect({ lint: true }) (zero-ML-weight craftsmanship checks",
+            "features": [
+              "Declarative Forma-Pipe Language: Chain primitives and ops cleanly ( box bevel shell cut ) with semantic selectors ( vertical , top rim , bot",
+              "Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans ",
+              "Spatial Constraints, Queries & Deterministic Craftsmanship Lint: Relational placement ( on(base) , align(axis, min center max, val) ), BVH-a",
+              "Zero-GPU Rendering & Blueprints: Built-in 4-view ( quad ) or single-view ( front back right left top iso ) studio PNG renderer with branchle",
+              "Universal Import, Decimation & Export: Pure-Rust .glb (glTF 2.0 Y-up), .obj , and .stl importers ( load(\"item.glb\") ), topology-preserving Q",
+              "Optional Headless Server ( forma-server ): Separate opt-in HTTP/1.1 worker crate ( cargo build --release -p forma-server , compact static bi",
+              "LLM Agent Skill: SKILL.md",
+              "Machine-readable index: llms.txt"
+            ],
+            "sections": [
+              "Forma",
+              "Features",
+              "Quickstart",
+              "Option 1 — Zero-Install via npm (Cross-Platform WASM)",
+              "Option 2 — Build Native Rust Binary (~1.7–1.8 MB)",
+              "For AI Agents",
+              "MCP Server Setup ( forma-mcp / npx -p forma-3d forma-3d-mcp ",
+              "npm Package ( forma-3d )",
+              "Where Forma Runs (Edge, Cloud, Agent VMs & Air-Gapped Sandbo",
+              "Cloudflare Workers / Edge / Browsers",
+              "No-Network Sandboxes (ChatGPT VM & AWS Lambda Python)",
+              "Documentation",
+              "Benchmarks",
+              "1. Cross-Lab Results — 12 Models Across 9 Labs ( low reasoni"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 18375
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "goodnight000/api-anything",
+          "owner": "goodnight000",
+          "name": "api-anything",
+          "url": "https://github.com/goodnight000/api-anything",
+          "homepage": "",
+          "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-tools",
+            "ai-agents",
+            "api",
+            "browser-automation",
+            "claude-code",
+            "cli",
+            "codex",
+            "cursor"
+          ],
+          "stars": 4219,
+          "forks": 536,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 415.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 68,
+          "created_at": "2026-09-27T11:44:26Z",
+          "pushed_at": "2026-12-03T11:38:30Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78.3,
+          "breakdown": {
+            "heat": 94,
+            "community": 69,
+            "activity": 51,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 55,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Give your agent an API for websites that don't have one. Learn a read once from the site's own traffic. Call it as JSON from MCP, the CLI, or your code.\n\nQuick start · Example · Benchmarks · Integrations · Docs\n\nLook up a book rating, search for flights, or check who's talking about your project without driving a browser for each read. API Anything ships 114 sites and 323 read operations . It uses plain HTTP when it can, falls back to the browser when needed, and can repair an operation when a site changes. Calls run on your machine, not through the shared catalog.",
+            "features": [
+              "Learn. A headless browser loads the page for two example inputs. What changed becomes a",
+              "Call. Send the request with Node's fetch . If the site blocks that, fetch from inside a",
+              "Repair. When the answer stops fitting, try an updated operation from the catalog or re-learn",
+              "Give agents less to read. Select fields and cap output on calls, including MCP batches.",
+              "Watch for changes. Use --changes to report what's new, gone, or different, and",
+              "Calls run here , on your machine, network and sessions. The catalog never proxies your calls;",
+              "Sessions stay local. Operation specs reference cookies rather than containing their values.",
+              "Writes are off unless allowed, sent once, refused as duplicate if repeated, and reported"
+            ],
+            "sections": [
+              "Quick start",
+              "Who's talking about your project",
+              "Performance",
+              "The race",
+              "How it works",
+              "Use it anywhere",
+              "Teach it a new site",
+              "The shared catalog",
+              "Safety and what leaves your machine",
+              "What leaves your machine",
+              "Limits",
+              "Help build it",
+              "Docs",
+              "Who made this"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 13927
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Jakeschincariol/replica-skill",
+          "owner": "Jakeschincariol",
+          "name": "replica-skill",
+          "url": "https://github.com/Jakeschincariol/replica-skill",
+          "homepage": "https://opusjake.ai",
+          "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "agent-skills",
+            "app-clone",
+            "claude",
+            "claude-code",
+            "claude-skills",
+            "indie-hacker",
+            "reverse-engineering"
+          ],
+          "stars": 11380,
+          "forks": 2087,
+          "open_issues": 49,
+          "starGain": 158,
+          "heat": 158,
+          "heatBasis": "snapshot",
+          "heatPercentile": 81,
+          "ageDays": 62,
+          "created_at": "2026-10-03T12:07:49Z",
+          "pushed_at": "2026-10-03T12:07:53Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 70.4,
+          "breakdown": {
+            "heat": 81,
+            "community": 79,
+            "activity": 13,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Eleven Claude skills that clone any app. Free, MIT, no signup, no API key, nothing to connect.\n\nOne reverse-engineers the app you want to clone. One rebuilds it. One tests it for bugs. And one is the Entrepreneur: it reads what the app's users hate and fixes it in yours, so you have an app you can sell.\n\nIn between, the others plan the stack and the database, rebuild the design system, wire up auth and payments, score your clone against the original, give it a name and a brand of its own, write the landing page and the store listing, and put it live on your domain.",
+            "features": [
+              "/replica-recon with the app's URL. It reads the help center, the",
+              "/replica-architect picks Next.js, Postgres, Stripe and Resend, writes",
+              "/replica-design measures the screenshots into tokens: colour roles,",
+              "/replica-build builds the shell, then the booking flow, then every",
+              "/replica-backend adds sign up, Google Calendar through Google's own",
+              "/replica-test writes a test plan from the 7 flows, Playwright specs",
+              "/replica-diff scores it. Features 86, all must-haves done, booking",
+              "/replica-entrepreneur reads 140 real reviews across the App Store,"
+            ],
+            "sections": [
+              "The Replica skill",
+              "Install",
+              "The eleven",
+              "How to use it",
+              "The tools",
+              "Fine print",
+              "Files",
+              "Credit",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10061
+          },
+          "guard": {
+            "score": 2,
+            "signals": [
+              "singlePush"
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "latent-spaces/brag",
+          "owner": "latent-spaces",
+          "name": "brag",
+          "url": "https://github.com/latent-spaces/brag",
+          "homepage": "https://latent-spaces.github.io/brag/",
+          "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "claude-skills",
+            "hyperframes",
+            "launch-video",
+            "video-generation"
+          ],
+          "stars": 23299,
+          "forks": 1814,
+          "open_issues": 9,
+          "starGain": 122,
+          "heat": 122,
+          "heatBasis": "snapshot",
+          "heatPercentile": 77,
+          "ageDays": 170,
+          "created_at": "2026-06-16T19:36:36Z",
+          "pushed_at": "2026-11-15T17:07:46Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 68.7,
+          "breakdown": {
+            "heat": 77,
+            "community": 83,
+            "activity": 8,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "/brag is an agent skill that turns the project you created into a short, shareable launch video — music, motion, and share copy included. One command, powered by Hyperframes.\n\nThe looping video on the launch site was made by /brag on this very repo.\n\nletsbrag.app runs /brag for you. Paste your site's link and get a 20-second launch video with music, motion, and share copy. No setup, no subscription.",
+            "features": [
+              "An agent that supports Agent Skills — Claude Code, opencode, Codex CLI, or any agent with custom instructions (see \"Also works with\" above)",
+              "FFmpeg on PATH",
+              "Hyperframes CLI — npx hyperframes (check it with npx hyperframes doctor )",
+              "skills/brag/ — the skill, references, and bundled music + SFX",
+              "skills/brag-slim/ — /brag-slim , the single-file skill for Claude Opus 5.5, Sonnet 5.5 and Fable 5.2",
+              "examples/ — fake product sites used as a benchmark suite",
+              "docs/ — the launch site (GitHub Pages)",
+              "plugin.json — portable Agent Plugins manifest"
+            ],
+            "sections": [
+              "/brag",
+              "Rather not run it yourself? Use letsbrag.app",
+              "New: /brag-slim",
+              "Install /brag",
+              "Also works with",
+              "Use it",
+              "How it works",
+              "Requirements",
+              "What's in this repo",
+              "Credits",
+              "Contributing",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6609
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ZSeven-W/dsh-game-studio",
+          "owner": "ZSeven-W",
+          "name": "dsh-game-studio",
+          "url": "https://github.com/ZSeven-W/dsh-game-studio",
+          "homepage": "https://finiking.github.io/dsh-games/wall/",
+          "description": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.",
+          "language": "JavaScript",
+          "topics": [
+            "ai-agent",
+            "ai-game-generator",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "game",
+            "gamedev",
+            "github-pages"
+          ],
+          "stars": 1101,
+          "forks": 134,
+          "open_issues": 1,
+          "starGain": null,
+          "heat": 173.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 29,
+          "created_at": "2026-11-05T08:18:29Z",
+          "pushed_at": "2026-11-21T16:01:32Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 70.3,
+          "breakdown": {
+            "heat": 97,
+            "community": 57,
+            "activity": 2,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Describe a small game in one sentence — play it in the DeepSeek Harness sidebar or build it in Codex / Claude Code / Antigravity, swap in AI art, and ship to Web, GitHub Pages, or WeChat Mini Games (&lt; 4 MB). 15 agent tools &bull; DSH + Codex + Claude Code + Antigravity &bull; 2D and 3D voxel templates &bull; OpenAI or Codex art &bull; self-playing playtests &bull; WeChat Mini Game export &amp; CLI upload &bull; GitHub Pages\n\nEnglish &middot; 简体中文 &middot; 繁體中文 &middot; 日本語 &middot; 한국어 &middot; Français &middot; Español &middot; Deutsch &middot; Português &middot; Русский &middot; हिन्दी &middot; Türkçe &middot; ไทย &middot; Tiếng Việt &middot; Bahasa Indonesia\n\nPackage: @zseven-w/dsh-game-studio &middot; Current plugin release: 0.1.0-rc.6 &middot; Tested with DSH 0.2.1-rc.5 &amp; Codex / Claude Code MCP 🎮 Live Demo Game Wall (10 playable 2D &amp; 3D games) &middot; 📖 Multi-Host Setup (DSH / Codex / Claude / AGY)",
+            "features": [
+              "Collect-and-dodge games (the templates' home ground): 10 of 10 different requests were playable on the first try, median about 14 minutes pe",
+              "Other genres — match-3, box pushing, tower defense, basketball, platformer, rhythm, racing, card battle, farming, café management: all 10 ca",
+              "Games run in a sandboxed iframe with a content security policy that blocks network access; exported files make no network requests.",
+              "The only things sent off your machine are the prompts — and the reference picture, if you give one — to the image service you choose.",
+              "The share link is read-only, serves just that game's build, and closes after the time you set (30 minutes by default). Local links listen on",
+              "Publishing to GitHub Pages ( game studio publish ) uses your local signed-in gh CLI (the plugin never touches your GitHub token), uploads on",
+              "Online game sources run on the provider's own site inside a sandboxed iframe ( sandbox=\"allow-scripts\" ) without access to DSH or your works",
+              "API keys are read from DSH credentials or the environment and are never written into projects, logs or tool results."
+            ],
+            "sections": [
+              "Why DSH Game Studio",
+              "Games made with it",
+              "How well it works",
+              "Tools",
+              "Image services and spending",
+              "Security and privacy",
+              "Requirements",
+              "Install into DSH, Codex, Claude Code &amp; Antigravity",
+              "DeepSeek Harness (DSH — with Live Sidebar UI)",
+              "Codex / Claude Code / Antigravity / Grok CLI (Standalone MCP",
+              "Quick start",
+              "Configuration",
+              "Game project format",
+              "Development"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18228
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "peleda-app/favicons",
+          "owner": "peleda-app",
+          "name": "favicons",
+          "url": "https://github.com/peleda-app/favicons",
+          "homepage": "https://favicons.page",
+          "description": "Free, privacy-first favicon & logo API: any site's icon as a clean, sandboxed SVG with light/dark theme colours. One Rust binary, self-hostable.",
+          "language": "Rust",
+          "topics": [
+            "api",
+            "bimi",
+            "brand-logos",
+            "cloudflare",
+            "dark-mode",
+            "docker",
+            "email-client",
+            "favicon"
+          ],
+          "stars": 119,
+          "forks": 0,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 27.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 14,
+          "created_at": "2026-11-19T21:06:35Z",
+          "pushed_at": "2026-12-03T13:10:56Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 72.2,
+          "breakdown": {
+            "heat": 92,
+            "community": 31,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Any website's icon as a clean, safe SVG, with colours that fit every theme.\n\nTry it on favicons.page · Docs · API · Self-hosting · Security\n\nNo key, no query parameters, CORS open. Every response is an edge-to-edge SVG, and its headers carry the colours to put around it:",
+            "features": [
+              "Automatic light and dark. Leave the theme out, as in",
+              "Your own theme switch. If your app has a toggle of its own, pin a version",
+              "Any colour you like. /mono/{site} is a mask: tint it with your accent",
+              "Safe to inline. Ids and classes inside every SVG are unique to that icon,",
+              "Vector, always. Sites that ship SVG keep their exact shapes. Bitmaps are",
+              "Looks right on light and dark. Badge, text and mask colours for both",
+              "The real logo first. The owner's BIMI mail logo, then the site's own icons",
+              "Built to be attacked. Every image is decoded in a throw-away seccomp"
+            ],
+            "sections": [
+              "One URL per site",
+              "Follows your theme",
+              "From JavaScript",
+              "Why favicons",
+              "Compared with the usual favicon URLs",
+              "Self-hosted apps by name",
+              "On your dashboard",
+              "Self-host in one command",
+              "For agents and automations",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9301
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "shy3130/tick-stock-panel",
+          "owner": "shy3130",
+          "name": "tick-stock-panel",
+          "url": "https://github.com/shy3130/tick-stock-panel",
+          "homepage": "https://tsp.shy313.com",
+          "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+          "language": "Python",
+          "topics": [
+            "a-stock",
+            "ai-agent",
+            "aigc",
+            "aigc-detection",
+            "backtesting",
+            "daily",
+            "duckdb",
+            "fastapi"
+          ],
+          "stars": 8636,
+          "forks": 2122,
+          "open_issues": 95,
+          "starGain": 40,
+          "heat": 40,
+          "heatBasis": "snapshot",
+          "heatPercentile": 96,
+          "ageDays": 169,
+          "created_at": "2026-06-18T06:18:29Z",
+          "pushed_at": "2026-12-03T09:20:08Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.2,
+          "breakdown": {
+            "heat": 96,
+            "community": 77,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 60,
+            "devops": 41,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "感谢 Modelflare 赞助本项目！ 由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障。单笔充值 US$20 解锁 GPT 0.015x，US$50 解锁 Claude 0.1x。支持大陆正规商务合作。 专属链接注册&nbsp;→\n\n本项目由赞助商 RunningHub 提供支持 · 一个 API Key 直连 400+ 主流大模型 · 立即免费测试&nbsp;→\n\n合作伙伴 x6.ai · 一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中率保底 91%。 专用客户端一键下载登录，免配置。会员 US$5/月起，支持支付宝、Visa 和万事达卡。 专属链接注册，领 8 折、9 折优惠券&nbsp;→",
+            "features": [
+              "Tivelo Data 负责采集、校验和发布数据版本，可把日 K 与复权因子固定为快照，供策略复跑和归档研究使用。数据引擎",
+              "Tivelo Backtest 为工作台的日线、分钟策略和组合回测提供撮合与记账，按 A 股 T+1、涨跌停和交易费用等约束模拟成交。回测引擎",
+              "在「设置 → 数据源」选来源并检测能力。",
+              "在「数据」同步日 K 和指标。需要分钟策略时，同步对应的分钟历史。",
+              "创建或导入策略，先筛选，再选区间回测并保存候选。",
+              "把通过验证的规则用于监控或模拟盘。外部客户端通过「设置 → 开放接口」获取对应权限的 Token。",
+              "工作台助手。 用 ⌘K ／ Ctrl+K 打开，可取数、起草策略和运行回测。写入由确认设置控制。",
+              "Open API 与 MCP。 外部脚本和 AI 客户端可按权限访问行情、策略、扩展表与回测。"
+            ],
+            "sections": [
+              "Tick Stock Panel",
+              "赞助支持",
+              "为什么做 TSP",
+              "界面预览",
+              "核心功能",
+              "自由扩展",
+              "二次开发",
+              "自研 Tivelo 引擎",
+              "策略研究与盘中使用",
+              "快速开始",
+              "第一次使用",
+              "整体架构",
+              "数据与执行流程",
+              "计算内核与性能"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 13359
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "cullenwebber/wprs",
+          "owner": "cullenwebber",
+          "name": "wprs",
+          "url": "https://github.com/cullenwebber/wprs",
+          "homepage": "https://wprs.dev",
+          "description": "WPRS: a native Rust rewrite of WordPress 7.1.4. One binary, no PHP.",
+          "language": "Rust",
+          "topics": [
+            "cloudflare",
+            "cms",
+            "gutenberg",
+            "mysql",
+            "performance",
+            "postgresql",
+            "rust",
+            "sqlite"
+          ],
+          "stars": 234,
+          "forks": 18,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 47,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 19,
+          "created_at": "2026-11-15T13:31:16Z",
+          "pushed_at": "2026-12-04T00:49:31Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 77.8,
+          "breakdown": {
+            "heat": 98,
+            "community": 42,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "WPRS ( wprs ) is a native Rust rewrite of WordPress 7.1.4. One binary, no PHP or PHP-FPM.\n\n- WordPress core : wp-admin , Block Editor, Site Editor, Media Library, multisite, cron, feeds, sitemaps, WXR, and bundled themes (TT25, TT24, TT23, TT21). - APIs & CLI : all 257 REST routes, Application Passwords, 77 XML-RPC methods, and built-in WP-CLI ( wprs wp ). - Storage : MySQL, MariaDB, PostgreSQL/Neon, or embedded SQLite; media uploads to local disk, S3/R2, or Vercel Blob. - Built-in speed & plugins : in-memory DB and HTTP caches (auto-invalidated on writes), Brotli/Gzip, wprs-sdk , WPRS-CF (ACF-compatible fields), and WPRS Security (custom login URL, XML-RPC block, brute-force lockouts).\n\nApple M1 Pro (10 cores, 16 GiB RAM), 10,000 posts, 50,000 comments, MySQL 8.0, Twenty Twenty-Five, 10 workers each (PHP 8.3.20 with OPcache + JIT). At 128 concurrent requests, wprs sustains 1,700+ dynamic pages/sec or 120k+ cached pages/sec.",
+            "features": [
+              "WordPress core : wp-admin , Block Editor, Site Editor, Media Library, multisite, cron, feeds, sitemaps, WXR, and bundled themes (TT25, TT24,",
+              "APIs & CLI : all 257 REST routes, Application Passwords, 77 XML-RPC methods, and built-in WP-CLI ( wprs wp ).",
+              "Storage : MySQL, MariaDB, PostgreSQL/Neon, or embedded SQLite; media uploads to local disk, S3/R2, or Vercel Blob.",
+              "Built-in speed & plugins : in-memory DB and HTTP caches (auto-invalidated on writes), Brotli/Gzip, wprs-sdk , WPRS-CF (ACF-compatible fields",
+              "Uncached : fresh MySQL queries and rendering on every request.",
+              "In-memory DB cache : cached query results, fresh rendering on every request.",
+              "In-memory HTTP cache : pre-rendered Brotli responses in RAM, invalidated automatically on writes.",
+              "Memory and startup : 64.3 MiB peak RSS vs 686.1 MiB for 10 PHP workers (10.7x less RAM), 53 ms cold start."
+            ],
+            "sections": [
+              "About",
+              "Benchmarks",
+              "Get started",
+              "Cloudflare",
+              "Set secrets: R2 BUCKET, CLOUDFLARE ACCOUNT ID, R2 ACCESS KEY",
+              "Vercel",
+              "Linux VPS",
+              "Trade-offs",
+              "Configuration",
+              "Docs",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6657
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "contrastdata/lakeserve",
+          "owner": "contrastdata",
+          "name": "lakeserve",
+          "url": "https://github.com/contrastdata/lakeserve",
+          "homepage": "https://contrastdb.com/lakeserve",
+          "description": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
+          "language": "Rust",
+          "topics": [
+            "apache-iceberg",
+            "database",
+            "datafusion",
+            "iceberg",
+            "lakehouse",
+            "rust",
+            "spark-connect",
+            "sql"
+          ],
+          "stars": 49,
+          "forks": 1,
+          "open_issues": 4,
+          "starGain": null,
+          "heat": 16.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 89,
+          "ageDays": 1,
+          "created_at": "2026-12-03T06:19:36Z",
+          "pushed_at": "2026-12-04T01:44:06Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 73.1,
+          "breakdown": {
+            "heat": 89,
+            "community": 27,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Realtime analytics on Apache Iceberg, compatible with Apache Spark Connect. Written in Rust.\n\nBenchmarks · Quickstart · Documentation · Deploying · Continuous integration · Issues\n\nWe like building things for the data community, and Lakeserve is one of them. If it's useful to you, star the repo so more people find it. We post what we're working on at contrastdb.com , on X and on LinkedIn .",
+            "features": [
+              "Querying files: lakeserve local over files, standard input, URLs",
+              "Local database: what lakeserve start sets up, and running it in",
+              "Deploying: a coordinator and workers, with an NVMe",
+              "Catalogs and storage: AWS Glue, Iceberg REST and local catalogs on S3 or",
+              "Iceberg: tables are standard Parquet-based Iceberg tables that Spark, Trino",
+              "Spark Connect and the HTTP API: what clients can",
+              "SQL statements, functions and",
+              "Performance tuning, capacity and"
+            ],
+            "sections": [
+              "Overview",
+              "Benchmarks",
+              "Quickstart",
+              "Query files right away",
+              "Run a local database",
+              "Learn more",
+              "Run it on Contrast",
+              "Status",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7595
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "agenticfabriq/mnemiq",
+          "owner": "agenticfabriq",
+          "name": "mnemiq",
+          "url": "https://github.com/agenticfabriq/mnemiq",
+          "homepage": "https://www.agenticfabriq.com/mnemiq",
+          "description": "Open-source text-to-SQL engine you tune and measure on your own database",
+          "language": "Python",
+          "topics": [
+            "data-agents",
+            "database",
+            "databricks",
+            "duckdb",
+            "llm",
+            "mcp-server",
+            "natural-language-to-sql",
+            "nl2sql"
+          ],
+          "stars": 83,
+          "forks": 17,
+          "open_issues": 2,
+          "starGain": 1,
+          "heat": 1,
+          "heatBasis": "snapshot",
+          "heatPercentile": 59,
+          "ageDays": 143,
+          "created_at": "2026-07-14T04:10:38Z",
+          "pushed_at": "2026-12-04T01:38:09Z",
+          "license": "Apache-2.0",
+          "rating": 3,
+          "composite": 58,
+          "breakdown": {
+            "heat": 59,
+            "community": 36,
+            "activity": 59,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 73,
+            "devops": 41,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Text-to-SQL you can tune to your database. /NEM-ik/ — the \"m\" is silent, as in mnemonic.\n\nBy Agentic Fabriq (YC W26) — made with love, from MIT.\n\nAn open-source engine that answers natural-language questions over your database, built so that every stage between the question and the SQL is a setting you can read, change, and measure.",
+            "features": [
+              "Which model writes the SQL — hosted or local, one candidate or several.",
+              "How much schema context is retrieved , and how it is ranked.",
+              "How much semantic enrichment is built , and whether a human certifies it.",
+              "How aggressively the system refuses — the verifier and its threshold.",
+              "What the decider enforces , including row and column policy applied to the query tree rather",
+              "Tier 0 — tables and columns only.",
+              "Tier 1 — adds structural information: primary and foreign keys, profiling, value",
+              "Tier 2 — adds meaning an LLM proposes: table and column descriptions, grain, glossary terms,"
+            ],
+            "sections": [
+              "mnemiq",
+              "Why mnemiq exists",
+              "How it works",
+              "The pipeline is settings, not internals",
+              "The semantic layer has tiers",
+              "Measure it on your own database",
+              "Quickstart",
+              "Which LLM endpoints work",
+              "Use it from a browser (workbench)",
+              "Use it from an AI agent (MCP)",
+              "Sources",
+              "Deploying against Oracle",
+              "What's commercial",
+              "Known weaknesses"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 27026
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "microsoft/FreeHand",
+          "owner": "microsoft",
+          "name": "FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "homepage": "https://microsoft.github.io/FreeHand/",
+          "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+          "language": "Python",
+          "topics": [
+            "agent-harness",
+            "agentopt",
+            "ai-agents",
+            "cli",
+            "coding-agent",
+            "llm-agents",
+            "terminal-agent"
+          ],
+          "stars": 1171,
+          "forks": 98,
+          "open_issues": 34,
+          "starGain": null,
+          "heat": 248.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 17,
+          "created_at": "2026-11-17T09:07:41Z",
+          "pushed_at": "2026-12-03T21:42:48Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.7,
+          "breakdown": {
+            "heat": 94,
+            "community": 57,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 83,
+            "ai": 56,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An agent harness that leaves the decisions to the model.\n\nFreehand gives a frontier model a runtime description of about 200 words, one bash tool, and control over its own context. Against Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, on five benchmarks with three model families, it scored highest and cost least in every setting we ran, and it was fastest on average.\n\nUse it with a frontier model. Freehand leaves the decisions to the model, so it pays off when the model can make them well: with weaker models, traditional harnesses still do better (Results).",
+            "features": [
+              "[2026.12] 📄 Released the Freehand paper and open-sourced freehand-ai on PyPI.",
+              "Commands run as you, with your files, network, credentials and environment variables.",
+              "For code you do not trust, use a container or VM: docs/container.md.",
+              "Repository content is untrusted input. AGENTS.md and project skills load only in folders you have trusted.",
+              "No telemetry. Freehand talks only to the model service and MCP servers you configure (in the web and desktop"
+            ],
+            "sections": [
+              "Freehand",
+              "News",
+              "Install",
+              "or: uv tool install freehand-ai",
+              "Quick start",
+              "Terminal",
+              "Desktop app (beta)",
+              "The idea",
+              "Results",
+              "Models and providers",
+              "Security",
+              "Development",
+              "🧭 AgentOpt Series",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16097
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Henglie/Evihcra",
+          "owner": "Henglie",
+          "name": "Evihcra",
+          "url": "https://github.com/Henglie/Evihcra",
+          "homepage": "",
+          "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+          "language": "C++",
+          "topics": [
+            "7z",
+            "anti-compression",
+            "archiver",
+            "cli",
+            "compression",
+            "cpp",
+            "deflate",
+            "educational"
+          ],
+          "stars": 369,
+          "forks": 24,
+          "open_issues": 4,
+          "starGain": null,
+          "heat": 126.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 83,
+          "ageDays": 6,
+          "created_at": "2026-11-28T11:45:22Z",
+          "pushed_at": "2026-12-03T14:19:56Z",
+          "license": "Apache-2.0",
+          "rating": 3.5,
+          "composite": 71.5,
+          "breakdown": {
+            "heat": 83,
+            "community": 46,
+            "activity": 73,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 70,
+            "ai": 47,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- GitHub Releases：v0.1.2 - Windows x64 / x86 / ARM64、Linux x64 CLI、macOS Universal、Android 测试包；完整包均由 Evihcra 自己编码，前五包约 10 MiB 。Android 三架构 APK 本身超过 10 MiB，完整包约 24 MiB ；附 SHA256SUMS.txt 。构建状态见 Actions。 - 百度网盘下载：https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000 - 夸克网盘下载：https://pan.quark.cn/s/886145399d4d\n\n- 把文件或文件夹生成 比原始数据更大的压缩包 ，让普通解压软件（如：winrar、7z、360解压、winzip、好压、快压）正常还原原文件。 - 输入目标比例，例如 300% ，先预估产物大小和实际可达比例，再生成文件。 - 勾选“最大化”，让当前编码模板尽量发挥“低效率”：DEFLATE 每字节一个块、每块用 RFC 1951 允许的最宽动态表头，原始流约 28950% ；XZ 每字节一个带 SHA-256 校验的 Block，约 6200% ；7z LZMA2 每字节一个 LZMA 编码块，约 1200% 。 - 流式读写与加密，默认不设输入、输出大小或块数上限；大 ZIP 自动使用 ZIP64。 - 创建 ZIP、7z、gzip、zlib、XZ，以及目录用的 TAR 组合格式。 - 使用 ZIP AES-256、ZipCrypto 或 7z AES-256 保护内容。 - CLI 提供预估、生成、JSON 输出和严格误差容限，便于脚本与 AI 调用。 - docx / xlsx / pptx 可以重编码内部 ZIP，保留文档部件内容，继续以原文档格式打开。 - 界面和 CLI 支持中、日、韩、英、法、俄、阿、土八语言；阿拉伯语提供 RTL 布局。\n\n可以拿来研究编码开销、构造归档测试样本、做哈夫曼编码实验，也可以只是拖几个文件进去，看看它到底能膨胀成什么样。",
+            "features": [
+              "GitHub Releases：v0.1.2",
+              "Windows x64 / x86 / ARM64、Linux x64 CLI、macOS Universal、Android 测试包；完整包均由 Evihcra 自己编码，前五包约 10 MiB 。Android 三架构 APK 本身超过 10 MiB，完整包约 24 MiB ",
+              "百度网盘下载：https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000",
+              "夸克网盘下载：https://pan.quark.cn/s/886145399d4d",
+              "把文件或文件夹生成 比原始数据更大的压缩包 ，让普通解压软件（如：winrar、7z、360解压、winzip、好压、快压）正常还原原文件。",
+              "输入目标比例，例如 300% ，先预估产物大小和实际可达比例，再生成文件。",
+              "勾选“最大化”，让当前编码模板尽量发挥“低效率”：DEFLATE 每字节一个块、每块用 RFC 1951 允许的最宽动态表头，原始流约 28950% ；XZ 每字节一个带 SHA-256 校验的 Block，约 6200% ；7z LZMA2 每字节一个 LZMA 编码块，约 1",
+              "流式读写与加密，默认不设输入、输出大小或块数上限；大 ZIP 自动使用 ZIP64。"
+            ],
+            "sections": [
+              "📥 下载",
+              "✨ 它能做什么",
+              "🚀 怎么用",
+              "📐 300% 是多大？",
+              "📦 支持的格式",
+              "Bloatli 等级",
+              "🖼️ 界面预览",
+              "🛠️ 运行与构建",
+              "⌨️ 命令行",
+              "只预估，不创建文件",
+              "生成归档",
+              "比例误差最多 0.1 个百分点",
+              "7z 加密，密码交互输入",
+              "在当前编码模板内最大化"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8763
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "ethanplusai/codex-on-crack",
+          "owner": "ethanplusai",
+          "name": "codex-on-crack",
+          "url": "https://github.com/ethanplusai/codex-on-crack",
+          "homepage": "",
+          "description": "Coordinate your models from Codex. Plan, delegate, use host tools, and review work across workspaces. Formerly Astra Flash Orchestrator.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-orchestration",
+            "ai-agents",
+            "codex",
+            "codex-skills",
+            "deepseek",
+            "developer-tools"
+          ],
+          "stars": 825,
+          "forks": 81,
+          "open_issues": 5,
+          "starGain": null,
+          "heat": 75.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 74,
+          "ageDays": 78,
+          "created_at": "2026-09-17T05:42:31Z",
+          "pushed_at": "2026-10-03T16:11:18Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 57.4,
+          "breakdown": {
+            "heat": 74,
+            "community": 54,
+            "activity": 6,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Previously Astra Flash Orchestrator . The original Astra + Flash workflow grew into a package for planning, delegation, tool handoffs, and reviewing work across your configured models. Upgrading from the original? Start here.\n\nYou describe the work. The skills find the supported route in your setup, agree on the plan with you, and carry the assignment through implementation and review. You don't have to explain the CLI or your subscription in every prompt.\n\n15-second illustrated walkthrough with a recreated Codex interface and synthetic project data. The workflow is condensed; this is not a live build recording.",
+            "features": [
+              "Follow phases, agents, model handoffs, and recorded tool activity.",
+              "Inspect per-run timing and available input, output, and cache counters.",
+              "Answer visual questions and leave feedback while the conversation continues.",
+              "Keep decisions tied to the screenshot revision you actually reviewed.",
+              "Record registered sources and export an offline replay for later inspection."
+            ],
+            "sections": [
+              "Codex on Crack",
+              "One conversation, different models",
+              "See what is happening",
+              "Install",
+              "What changed from Astra Flash Orchestrator?",
+              "Judge the result, then the usage",
+              "Before you use it"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 6592
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "xbox/cli",
+          "owner": "xbox",
+          "name": "cli",
+          "url": "https://github.com/xbox/cli",
+          "homepage": "https://go.xbox/cli/docs",
+          "description": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
+          "language": "C#",
+          "topics": [
+            "cli",
+            "game-development",
+            "gamedev",
+            "partner-center",
+            "playfab",
+            "winget",
+            "xbox"
+          ],
+          "stars": 472,
+          "forks": 27,
+          "open_issues": 1,
+          "starGain": null,
+          "heat": 59.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 68,
+          "ageDays": 43,
+          "created_at": "2026-10-21T18:05:35Z",
+          "pushed_at": "2026-12-02T07:44:25Z",
+          "license": "MIT",
+          "rating": 3,
+          "composite": 62.7,
+          "breakdown": {
+            "heat": 68,
+            "community": 48,
+            "activity": 45,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.\n\ncurl -fsSL https://raw.githubusercontent.com/xbox/cli/main/install.sh sh\n\nNo .NET installation is required. To install from an archive instead, see Installation.",
+            "features": [],
+            "sections": [
+              "Quickstart",
+              "What you can do",
+              "Documentation",
+              "AI agents",
+              "Support and security",
+              "Contributing",
+              "Data collection",
+              "Trademarks",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4890
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "margbug01/MyDouyin",
+          "owner": "margbug01",
+          "name": "MyDouyin",
+          "url": "https://github.com/margbug01/MyDouyin",
+          "homepage": "https://mydouyin.pages.dev/",
+          "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+          "language": "Go",
+          "topics": [
+            "apple-silicon",
+            "avfoundation",
+            "cross-platform",
+            "danmaku",
+            "desktop-app",
+            "douyin",
+            "douyin-client",
+            "douyin-desktop"
+          ],
+          "stars": 1075,
+          "forks": 121,
+          "open_issues": 18,
+          "starGain": 455,
+          "heat": 455,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 18,
+          "created_at": "2026-11-15T15:51:05Z",
+          "pushed_at": "2026-12-04T01:49:07Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.7,
+          "breakdown": {
+            "heat": 99,
+            "community": 57,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 15,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;\n\nMyDouyin 是基于 Go 与 MyGo 构建的轻量原生桌面软件，在一个窗口内集成 抖音（MyDouyin） 、 红果短剧（MyHongguo） 、 TikTok（MyTikTok） 、 哔哩哔哩（MyBili） 、 YouTube（MyYouTube） 、 人人视频（MyRenren） 与 TVBox 影视（MyTV） 七种模式，原生支持 macOS（Apple Silicon / Intel） 与 Windows 10/11（x64） 。无需 Electron、无需安卓模拟器、无需额外安装 FFmpeg、Node/Deno 或 yt-dlp，打开即可通过系统硬件解码观看六大平台内容，以及你自己添加的 TVBox 订阅、OpenList / WebDAV 网盘与直播源。国内平台直连，海外平台走代理，互不干扰。\n\n下载最新版 · 产品定义 · 对比传统方案 · 抖音 · 红果短剧 · TikTok · 哔哩哔哩 · YouTube · 人人视频 · TVBox 影视 · 性能实测 · 安装指南 · 常见问题",
+            "features": [
+              "七种模式共用「极净瓷白」浅色主题与「纯黑黑洞」深色主题，各自保留独立品牌图标、强调色与顶栏标题，macOS 与 Windows 顶栏品牌位置统一对齐。",
+              "左侧悬浮栏顶部提供跨平台 历史 入口，统一汇总七种模式的本地观看记录（ hub.json ）并支持一键切回对应模式续播；任意模式搜索下拉均共享「最近搜索」（支持单条删除或清空）与「在所有来源中搜索」。",
+              "顶栏右上角提供全局 窗口置顶 图钉按钮（七种模式通用），开启后以当前模式强调色高亮；置顶仅在当前会话生效，网页全屏下也可按 ⌘⇧T （macOS） / Ctrl+Shift+T （Windows/Linux）随时切换。",
+              "网页全屏时支持缩窄窗口：当窗口收窄到不足以并排显示侧栏时，评论、选集与相关推荐自动转为右侧浮层不挤压画面；抖音、红果与 B 站均提供「贴合视频 / 去黑边」按钮一键贴合视频比例。",
+              "切换模式时自动保存观看进度并释放退出模式的播放器，避免后台音频残留或双播放器占内存；各模式的账号会话与页面栈各自独立保留。",
+              "红果、TikTok、B 站、YouTube、人人视频与 MyTV 服务均采用懒初始化策略，仅在首次切入对应模式时才初始化，日常只用单一模式不会触发其他平台的网络请求。",
+              "macOS 1080p 解码内存约 65 MB ：改用 AVPlayerLayer 原生视频层后，系统解码进程 VTDecoderXPCService 物理内存由约 180 MB 降至约 65 MB。",
+              "macOS 刷视频零写盘 ：通过 AVURLAssetUsesNoPersistentCacheKey 禁用系统持久媒体磁盘缓存，消除此前连看 8 条视频向 $TMPDIR/MediaCache 写入约 300 MB 的问题。"
+            ],
+            "sections": [
+              "MyDouyin · MyHongguo · MyTikTok · MyBili · MyYouTube · MyRen",
+              "MyDouyin 七模式桌面客户端是什么",
+              "为什么用 MyDouyin 替代网页版、Electron 客户端或安卓模拟器",
+              "如何在七种模式之间一键切换",
+              "抖音模式（MyDouyin）：引力场、原生播放、直播与评论",
+              "红果短剧模式（MyHongguo）：电脑端免登录看免费短剧与漫剧",
+              "TikTok 模式（MyTikTok）：For You、多语言字幕翻译、直播与海外代理",
+              "哔哩哔哩模式（MyBili）：视频、番剧、分段弹幕、直播与扫码登录",
+              "YouTube 模式（MyYouTube）：纯 Go SABR 播放、中英双语字幕与一键授权",
+              "人人视频模式（MyRenren）：美剧韩剧电影、弹幕与原生续播",
+              "影视模式（MyTV）：TVBox 订阅、网盘、直播与投屏",
+              "实测性能与资源占用数据",
+              "如何在 macOS 与 Windows 上安装与更新",
+              "macOS（Apple Silicon / Intel）安装步骤"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 26304
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "NihilDigit/piko",
+          "owner": "NihilDigit",
+          "name": "piko",
+          "url": "https://github.com/NihilDigit/piko",
+          "homepage": "",
+          "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
+          "language": "Kotlin",
+          "topics": [
+            "android",
+            "cloud-storage",
+            "compose-multiplatform",
+            "ios",
+            "kotlin-multiplatform",
+            "linux",
+            "macos",
+            "material3"
+          ],
+          "stars": 1494,
+          "forks": 68,
+          "open_issues": 20,
+          "starGain": 232,
+          "heat": 232,
+          "heatBasis": "snapshot",
+          "heatPercentile": 94,
+          "ageDays": 76,
+          "created_at": "2026-09-18T17:14:07Z",
+          "pushed_at": "2026-12-03T02:31:44Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 76.7,
+          "breakdown": {
+            "heat": 94,
+            "community": 57,
+            "activity": 58,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "优雅、易用、高性能的 PikPak 客户端 支持 Android、Windows、macOS、Linux、iOS 与 iPadOS\n\n面向大目录浏览与多任务整理，在桌面端与移动端均保持一致的流畅体验，支持多标签、固定目录与本地文件夹挂载。\n\n支持无损截取视频片段、批量规范重命名、跨目录查重与归档释放空间，并基于本地索引提供全盘秒搜与空间分布图。",
+            "features": [
+              "欢迎提交 Issue 与 PR；小的 Bug 修复、崩溃排查与文档补充可以直接提交 PR。",
+              "新增较大功能或调整架构前请先提交 Issue ，说明使用场景与拟定方案，确认方向后再实现。",
+              "使用 LLM 辅助编写代码时，须充分理解新增逻辑，并在真机上完成验证 。",
+              "提交 PR 前须签署贡献者协议，源码构建与提交流程详见 CONTRIBUTING.md。",
+              "源码以 AGPL-3.0-or-later 许可证开源；Android 安装包内置以 GPLv3 构建的 mpv 与 FFmpeg。",
+              "PikPak 接口与部分设计思路参考了 52funny/pikpakcli、digbug82/PikPak Enhancement Master 与 tonyflux/pkp 等优秀的社区开源项目。",
+              "感谢 open-ani 社区的 Animeko 与 MediaMP：Piko 的桌面端播放基于 MediaMP，KMP 媒体应用与开源工程实践也得益于在 Animeko 社区中的协作经历。"
+            ],
+            "sections": [
+              "工作区",
+              "浏览方式",
+              "链接解析与压缩包",
+              "文件处理",
+              "自定义",
+              "传输、账号与同步",
+              "安装",
+              "贡献",
+              "许可与致谢",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 6733
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "margelo/nitro-ui",
+          "owner": "margelo",
+          "name": "nitro-ui",
+          "url": "https://github.com/margelo/nitro-ui",
+          "homepage": "https://nitro-ui.com",
+          "description": "Build native iOS and Android apps with React and TypeScript.",
+          "language": "TypeScript",
+          "topics": [
+            "android",
+            "ios",
+            "mobile",
+            "native",
+            "nitro",
+            "react",
+            "ui",
+            "web"
+          ],
+          "stars": 1533,
+          "forks": 50,
+          "open_issues": 362,
+          "starGain": 180,
+          "heat": 180,
+          "heatBasis": "snapshot",
+          "heatPercentile": 92,
+          "ageDays": 78,
+          "created_at": "2026-09-16T18:33:39Z",
+          "pushed_at": "2026-12-03T23:20:44Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.8,
+          "breakdown": {
+            "heat": 92,
+            "community": 57,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 70,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "NitroUI builds native iOS and Android apps with React and TypeScript.\n\n- 📱 Renders real UIKit and Android views, synchronously on the main thread - 🔌 Calls Swift and Kotlin through typed bindings that Nitro generates from your TypeScript spec - 📐 Lays out with Lynx Starlight by default, or Yoga - 🧱 Pre-compiles core packages to Static Hermes Units/FFI\n\nexport function App() { return ( Field notes A notebook for your next walk. ) }",
+            "features": [
+              "📱 Renders real UIKit and Android views, synchronously on the main thread",
+              "🔌 Calls Swift and Kotlin through typed bindings that Nitro generates from your TypeScript spec",
+              "📐 Lays out with Lynx Starlight by default, or Yoga",
+              "🧱 Pre-compiles core packages to Static Hermes Units/FFI"
+            ],
+            "sections": [
+              "Example",
+              "Quick start",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2316
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "vulnix0x4/a-better-antivirus",
+          "owner": "vulnix0x4",
+          "name": "a-better-antivirus",
+          "url": "https://github.com/vulnix0x4/a-better-antivirus",
+          "homepage": "https://abetterantivirus.com",
+          "description": "Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus.",
+          "language": "Go",
+          "topics": [
+            "antimalware",
+            "antivirus",
+            "blue-team",
+            "canary-files",
+            "canary-tokens",
+            "crypto-wallet",
+            "deception",
+            "decoy-files"
+          ],
+          "stars": 601,
+          "forks": 31,
+          "open_issues": 8,
+          "starGain": null,
+          "heat": 126.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 88,
+          "ageDays": 17,
+          "created_at": "2026-11-17T03:19:34Z",
+          "pushed_at": "2026-12-04T01:22:18Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 76.6,
+          "breakdown": {
+            "heat": 88,
+            "community": 50,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 12,
+            "ai": 15,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "ABA is a free, open-source infostealer detector for Windows, macOS and Linux. It plants fake passwords, crypto wallets, Discord tokens and browser logins where stealers look, and freezes any program that opens one. Use it alongside Windows Defender.\n\nA real Discord token stealer with Windows Defender off. It went for a fake Discord token and was frozen 158 ms later. Watch the full video with sound (46 s)\n\nDespite the name, keep Windows Defender on. Antivirus tries to stop malware from running; ABA is the tripwire for when something gets past it, and that's the part antivirus is bad at. (How ABA compares)",
+            "features": [
+              "Fake files where file grabbers look: a password list on the Desktop, in Documents and in your home folder, a wallet recovery phrase, 2FA bac",
+              "Fake app data for apps you don't use: Opera, Vivaldi, Yandex and Brave browser profiles (real SQLite databases with saved logins and cookies",
+              "A fake profile inside the browsers you do use: a Profile 23 (or similar) folder next to your real profiles in Chrome, Edge and Brave, with s",
+              "Canary tokens (optional): the fake AWS keys and a link in passwords.txt are real canarytokens.org tokens. If an infostealer gets your data a",
+              "instant verdict from path/name ───┤ unsigned + Temp/AppData/Downloads? script host?",
+              "freeze the process tree ──────────┤ (already frozen on the instant path)",
+              "verify the code signature ────────┤ signed legit app? → unfreeze, just note it",
+              "collect forensics while frozen ───┤ command line, parents, hash, connections"
+            ],
+            "sections": [
+              "A Better Antivirus",
+              "Install",
+              "Installer (Windows 10/11, 64-bit)",
+              "PowerShell",
+              "Support ABA",
+              "Why this works",
+              "How it works",
+              "Everyday use",
+              "When it's one of your apps",
+              "After a catch: did it take your real data?",
+              "Clipboard bait (Windows)",
+              "Miner trap (Windows)",
+              "Fake password window (macOS)",
+              "Discord put back (Windows, macOS, Linux)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 68277
+          },
+          "guard": {
+            "score": 1.5,
+            "signals": [
+              "batchCluster"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "github/spec-kit",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-11-07",
+      "times": 1
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "category": "ai",
+      "lastPushed": "2026-11-20",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "modelflare-ai/AnyModelBot",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Fission-AI/OpenSpec",
+      "category": "ai",
+      "lastPushed": "2026-11-06",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "deeplethe/utopia",
+      "category": "ai",
+      "lastPushed": "2026-11-23",
+      "times": 1
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "ingridha894-ship-it/codex-cloud-ide-billing-guard",
+      "category": "backend",
+      "score": 3
+    }
+  ]
+}
