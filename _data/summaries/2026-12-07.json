@@ -1,0 +1,90 @@
+{
+  "Niko1221/Strata": {
+    "summary_zh": "把本地大模型做成「装完就能用」的桌面应用：Windows / Linux / Mac 各一个安装包，首次启动按显卡自动下载引擎，终端里 `strata launch` 也能起。覆盖 NVIDIA RTX 20–50、AMD RX 7000/9000（6000 系实验性）、Intel Arc 与 Apple Silicon。73 天 53,986 星、6,216 fork、2,406 个未结 issue，MIT。",
+    "highlight_zh": "它的取舍在「按显存分包」而不是「按参数量吹牛」：Qwen4-35B-A3B 被切成 Compact 11.49 GB（12 GiB 卡）/ Balanced 22.64 GB（24 GiB）/ Ultra 28.08 GB（32 GiB），官方口径是最低 6 GiB 显卡或 16 GiB 内存的 Mac 就能起步；Hy4-Flash 则按系统内存分成 SQ-64/96/128 三档。配合 docs 里的 AMD_HIP、INTEL_ARC、NVFP4 分册，这是少见的把「你手上的机器」当第一约束的推理客户端。2,406 个未结 issue 是同一枚硬币的另一面：硬件组合越多，支持面越难收敛。"
+  },
+  "ggml-org/llama.cpp": {
+    "summary_zh": "C/C++ 本地推理的事实标准，README 已标到 v1.0.0：一条 `llama-server` 就能起 OpenAI 兼容接口，Docker、预编译二进制、GBNF 语法约束与 TTS 模型都在主仓里维护。137,949 星、26,739 fork、2,895 个未结 issue，MIT，项目已 1,367 天。",
+    "highlight_zh": "它的价值不在「又一个推理框架」，而在「成为下游的公共底座」：本期多项本地推理客户端（Strata、omlx）最终都要落到 ggml 的算子与 GGUF 格式上。1.0.0 是个信号——API 与量化格式进入稳定期，围绕它的工具链可以按长期契约来写，而不是跟着每周的破坏性改动跑。"
+  },
+  "jundot/omlx": {
+    "summary_zh": "面向 Apple Silicon 的推理服务端：连续批处理加 SSD 分层缓存，从 macOS 菜单栏管理模型加载与卸载。24,768 星、2,425 fork、509 个未结 issue，Apache-2.0，296 天。",
+    "highlight_zh": "缓存设计值得单独看：热层放内存、冷层以 safetensors 落盘，命中前缀的下一次请求直接复用，显存吃紧时按 LRU 逐出，还支持手动 pin 常用模型。它把「本地推理」当成一个有状态的长期服务来经营，而不是一次性进程——这也是它敢做 OpenAI 兼容接口与 MCP 接入的前提。代价是 SSD 写入放大与首次装载延迟，README 用 benchmarks 章节明说了这一点。"
+  },
+  "openclaw/openclaw": {
+    "summary_zh": "把个人助理做成「一个网关 + 多端接入」：Gateway 是本地控制面，负责会话、工具、事件与渠道连接；Control UI、CLI、TUI 都是它的客户端，消息侧覆盖 WhatsApp、Telegram、Slack、Discord、Signal、iMessage、Teams 等 20 多个渠道。395,743 星、83,101 fork、9,548 个未结 issue，MIT，378 天。",
+    "highlight_zh": "它最值得读的不是功能表，而是治理与信任模型：由独立 501(c)(3) 基金会托管，明确没有付费版与托管服务；架构上把「可信网关 / 不可信执行」分开，策略用代码而非提示词约束；更新检查与遥测默认开启但给出关闭开关与披露清单。对一个要长期驻留在你机器上、还能代你发消息的 agent 来说，这种「先把边界写清楚」的做法比多接十个渠道更重要。"
+  },
+  "Infisical/infisical": {
+    "summary_zh": "开源的口令与证书基础设施：密钥管理、版本回滚（PITR）、自动轮换、动态凭证、证书签发、KMS、特权访问管理，以及专门给 AI agent 用的 Agent Vault。32,605 星、2,795 fork、911 个未结 issue，1,584 天。",
+    "highlight_zh": "它把「agent 要拿凭证干活」当成一等需求：Agent Vault 让 agent 在不接触明文的前提下换取短期凭证，配合动态凭证的 TTL 与轮换策略，把「给 agent 一把长期钥匙」换成「给一段有限时间的授权」。许可证不是标准 SPDX（NOASSERTION），商用前需要单独核对条款——这类基础设施的许可边界往往比功能更影响落地。"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "summary_zh": "给编码 agent 的「片头风格库」：99 种风格，每种是一段风格提示词加一部完全用代码渲染出来的示范短片，不依赖视频模型。72 天 26,364 星、3,507 fork，今日 +1,392 为本期最高。",
+    "highlight_zh": "它把「审美」拆成可复用的输入：风格按画面形态分成 15 类，附中英双语图库，选一条风格、给出故事，agent 直接产出成片代码；也允许改一条风格或从空白开始，生成自己的风格并留存。仓库 216 MB 基本都是示范片与素材，issue 只有 2 个——这类内容型项目的反馈主要发生在图库与作品侧，而不是缺陷跟踪里。"
+  },
+  "qybaihe/bla": {
+    "summary_zh": "站在防守方的「反 AI 逆向」工具：一条 `bla harden .` 依次做审计、加固、校验，覆盖 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite、GGUF/Safetensors 与 Android DEX。43 天 8,393 星、1,001 fork，MIT。",
+    "highlight_zh": "它的思路是把逆向 agent 的「预算」当攻击面：针对 `primitive-candidates > 256`、ASAR > 16 MiB、WABT 上限这类默认阈值布置穷举图与诱饵，官方口径是 16 个基准目标上 105.6×–4,817.7× 的 token 放大。README 自己写了限制——调用方可以调高预算，所以一次重试可能就绕过去，且不提供白盒密码学意义上的保密。把它当「抬高成本」而不是「保证安全」，判断才站得住。"
+  },
+  "cheaper-inference/OmniRoute": {
+    "summary_zh": "把几十家模型服务的免费额度收进一个 OpenAI 兼容端点：412 家供应商、59 家有免费额度、278 个免费模型，按配额做路由与回退，附带缓存、提示词压缩与本地加密的密钥。92,639 星、14,611 fork、1,147 个未结 issue，MIT。",
+    "highlight_zh": "真正有用的是「组合策略」这一层：auto 自动拼一条候选链，expiry-first 优先消耗快过期的配额，账号可按 Preferred / Normal / Reserve / Excluded 分级，失败时落到兄弟账号。它解决的是「免费额度零散且随时变动」这一现实问题。风险同样来自这里——各家条款随时会改，路由的合法性取决于每一家的 ToS，README 也把「免费额度由供应商控制」写在显眼位置。"
+  },
+  "thesysdev/openui": {
+    "summary_zh": "给「模型生成界面」定一套交换格式：OpenUI Lang 是流式友好的紧凑语言，官方称比 JSON 少约 67% token；核心与框架无关，React、Vue、Svelte、Angular 各有运行时，React 另带组件库与聊天界面。19,360 星、今日 +1,056、735 天，MIT。",
+    "highlight_zh": "它押的是「协议而不是组件」：从你允许的组件库反向生成给模型的指令，模型输出按 token 流式解析成 UI，再落到具体框架渲染。这样换框架不用换协议，换模型也不用重写提示。A2UI 协议的接入说明它想做的是跨实现的公共层——成不成取决于有没有第二家愿意按这套格式输出，而不取决于它自己的渲染器写得多好。"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "summary_zh": "把「设计判断」写成技能：80 种 UI 风格（51 种在用）、194 套行业配色、194 条按行业分类的推理规则，按项目需求生成一套完整设计系统。159,947 星、16,832 fork、仅 90 个未结 issue，MIT，372 天。",
+    "highlight_zh": "它的组织方式是「先定风格优先级，再定配色与字体情绪，最后给反模式」——比如给银行业务明确禁用「AI 紫粉渐变」。这类规则库的价值不在覆盖率，而在把「好不好看」变成可复述的判断链。需要留意两点：README 明确区分免费版与付费版，且首页交叉推广了作者的另外几个项目；大规模星标下的实际使用深度，只能靠你自己的产出验证。"
+  },
+  "ArnasDon/wacrm": {
+    "summary_zh": "可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售管道、群发、无代码自动化，自带 AI 回复（用你自己的 OpenAI 或 Anthropic 密钥）。3,597 星、7,465 fork、38 个未结 issue，MIT，234 天。",
+    "highlight_zh": "fork 数是星标的两倍，这在模板类项目里是产品设计的结果而非异常：README 的安装第一步就是「先 fork」，因为部署路径就是「复制一份、改成你的品牌、自己托管」。真正的成本不在代码而在 Meta 的 Business API 审核与模板审批，README 把它写在群发功能的第一行。部署推荐位指向 Hostinger 并带推广链接，属于作者变现，不影响技术判断但值得知道。"
+  },
+  "LadybirdBrowser/ladybird": {
+    "summary_zh": "从零写起的独立浏览器：自研 LibWeb 渲染引擎、LibJS、LibWasm、LibCrypto/LibTLS、LibHTTP、LibGfx、LibUnicode、LibMedia，多进程架构分 UI 进程、渲染进程与网络/解码/合成/媒体辅助进程。70,784 星、3,421 fork、809 个未结 issue，BSD-2-Clause，921 天。",
+    "highlight_zh": "它的意义是「不用 Chromium、不用 Gecko 也能把现代 Web 跑起来」这条路仍然有人走：每多一个独立引擎，Web 标准就多一份不被单一实现解释的权力。代价同样清楚——引擎类项目的进度以年计，README 只有 2.5 KB，因为它不需要营销，需要的是把规范一条条实现出来。"
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "summary_zh": "在已 root 的 Android 手机（或 Linux）上跑完整 Linux 发行版：像 LXC 一样用命名空间起容器，每个容器自己的 init 当 PID 1，约 450 KB 的静态二进制完成全部工作。3,480 星、437 fork、9 个未结 issue，GPL-3.0，291 天。",
+    "highlight_zh": "它反复强调「不是 chroot、不是 PRoot、不是虚拟机」：没有指令翻译，程序按原生速度跑，systemd/OpenRC 都能起，容器里还能再跑 Docker 与 Podman。网络给了 NAT、网关与 macvlan 三种模式，一个开关就能把真实 /dev 交给容器。前置条件是 root（KernelSU 一类），这条门槛决定了它服务的是折腾党而不是普通用户。"
+  },
+  "open-telemetry/opentelemetry-collector": {
+    "summary_zh": "厂商中立的遥测管道：以 agent 或 collector 两种形态部署，统一接收、处理、导出 traces / metrics / logs，OTLP 是它的原生协议。7,839 星、2,392 fork、709 个未结 issue，Apache-2.0，已 2,768 天。",
+    "highlight_zh": "它的稳定性分级（stability levels）比功能更值得引用：哪些信号、哪些组件可以放心上生产，官方给了明确标签，而不是让用户在 issue 里考古。对自建可观测性的团队来说，Collector 是「换后端不换埋点」的那层解耦——这也是它七年仍在榜上的原因：它解决的是接口所有权问题，不是某个具体功能。"
+  },
+  "arcships/dim": {
+    "summary_zh": "把 agent 运行时做成「事件驱动的分支时间线 + 全插件化」：一次会话里的每个分支按顺序把事实写进 Timeline，订阅方据此行动并回写结果，重启后能恢复到某个事件点而不重放动作。680 星、52 fork、164 个未结 issue，MIT，55 天。",
+    "highlight_zh": "它敢让 agent 给自己写工具：在 Rust alpha 里，Dim 可以当场写一个 TypeScript 插件，加载后立刻在下一次模型请求里调用，坏了就在同一会话里改并热重载。配套的是克制的权限模型——`--permission read-only` 只允许读，项目自带的插件与钩子默认关闭，等你本地确认才生效。55 天的项目谈生态还早，但「分支 + 可回放」这套原语值得关注。"
+  },
+  "traefik/traefik": {
+    "summary_zh": "云原生反向代理与负载均衡：从 Docker、Kubernetes、Consul、Etcd 自动发现配置，无需重启即可生效，内置 Let's Encrypt 证书、熔断重试、WebSocket/HTTP2/gRPC 与 Prometheus 等指标导出。66,013 星、6,349 fork、1,051 个未结 issue，MIT，已 4,102 天。",
+    "highlight_zh": "今日只 +33 星，仍入选是因为它的「无需重启」在 2015 年就是设计前提，而不是后来补的特性——这决定了它的配置模型是围绕「声明式路由 + 中间件链」长出来的。十年后回头看，这套抽象仍是多数 ingress 方案的参照物；对自建集群的人，它依旧是「先跑通再换」的那一个。"
+  },
+  "feigeCode/navop": {
+    "summary_zh": "把数据库客户端、SSH/SFTP、终端、远程桌面与 AI 塞进一个原生窗口：Rust 2024 写 UI 与全部驱动，GPUI 做 GPU 渲染，没有 WebView 也没有 Electron，一个自包含二进制。2,334 星、255 fork、53 个未结 issue，150 天。",
+    "highlight_zh": "支持面铺得很开：MySQL/PostgreSQL/MariaDB/SQLite/DuckDB/SQL Server/Oracle/ClickHouse/TDengine，另有达梦、金仓、GBase、OceanBase、openGauss 等国产库通过扩展驱动接入；终端、端口转发、RDP/VNC、串口也在同一进程里。WASM 组件扩展可以热加载驱动与渲染器。README 首屏有赞助商的 API 中转推广（带返利），属作者变现，与功能无关。"
+  },
+  "Alishahryar1/free-claude-code": {
+    "summary_zh": "一个本地网关，把 12 种编码 harness（Claude Code、Codex、OpenCode、Cline、Aider 等）接到 61 家供应商：同时提供 Anthropic Messages、OpenAI Chat/Responses、Gemini 四种 API 方言，官方口径 1.3B+ 免费 token/月。77,805 星、12,148 fork、464 个未结 issue，312 天。",
+    "highlight_zh": "它解决的是「工具与模型被绑死」：换模型不用换客户端，换客户端也不用重配密钥，保留原生流式、工具调用与交错思考。可靠性细节做得比同类扎实——重试、限流、并发、模型与多密钥回退都可配，还用 RTK 与 Headroom 做 token 压缩。边界要自己看清：免费额度由各家控制且随时变动，项目自称遵循各家条款并在被禁时移除集成，但实际可用性取决于你选的那家。"
+  },
+  "larpcity/larp": {
+    "summary_zh": "把 Xbox Series 游戏搬到 Windows 的 D3D12 兼容层：社区增强分支，保留原作者原始版本（commit 1c2a608），仓库不含任何游戏文件、代码或素材。上线 2 天 5,961 星、1,091 fork、八百余个未结 issue，GPL-3.0。",
+    "highlight_zh": "八百多个 issue 两天内涌入，说明它踩中了真实需求，也说明这类工具的失败面很宽：README 把自诊断放在第五节，按显存分档（8–12 GB 走 series-s、16 GB+ 走 series-x），还专门给了「着色器堆只设一次」的步骤与日志打包命令。它要求你自己持有游戏，靠 FULL/UPDATE 两种 zip 分发运行时——这也是它必须开源、必须能被审阅的原因。"
+  },
+  "Minireel/HGhub": {
+    "summary_zh": "插件化的媒体播放器：应用只做浏览、搜索、播放与片库，内容源靠导入 JavaScript 插件（文件、代码或订阅网址），支持 HLS、线路与清晰度切换、续播与追更。13,382 星、9,601 fork、19 个未结 issue，33 天。",
+    "highlight_zh": "它的边界写得很明确：不内置内容源、不分发第三方插件、不提供官方源列表，首次使用必须自备插件。技术上有两点可看——插件失败时回滚到上一可用版本，以及把「点播/直播/信息流/图文」都收进同一套插件契约。fork 数是星标的七成，与其说是热度，不如说是「装一份在自己机器上」的使用方式所致。"
+  },
+  "mxhm11cr/WSM": {
+    "summary_zh": "给 Windows 做一个「macOS 子系统」：后台跑虚拟化的 macOS 运行时，把每个 Mac 应用以独立窗口呈现，接进任务栏、开始菜单、剪贴板与文件拖放。5 天 4,485 星、285 fork、34 个未结 issue，Apache-2.0。",
+    "highlight_zh": "实现路线是「真虚拟化 + 应用级流式」而不是指令翻译：x64 走 WHPX 硬件加速，ARM64 落到 QEMU TCG 软件模拟（明显更慢），图形靠虚拟 GPU 暴露 Metal。0.2.6 开发侧测量的口径是约 60 fps 的应用窗口、约 30 ms 输入到出画，自带 38 个系统应用，Xcode 与 iOS 模拟器都能跑。作者自己标了「仍在开发中、兼容性因机而异」，这句话比任何演示视频都更有参考价值。"
+  },
+  "GopeedLab/gopeed": {
+    "summary_zh": "跨平台下载器：HTTP/HTTPS、FTP、HLS、BitTorrent、磁力、ed2k 全收，Flutter 原生界面，Desktop/Mobile/Web 与 Docker、QNAP 都有分发包。29,032 星、1,902 fork、381 个未结 issue，GPL-3.0，已 2,787 天。",
+    "highlight_zh": "它的工程重心在协议而不是界面：DHT 发现、uTP 传输、Web Seeds、选择性下载、tracker 管理、做种比率与时长限制，HLS 按需合并分片。命令行工具与浏览器扩展让它能当其他工具的下载后端。七年还在维护，说明「下载」这件事的长尾协议远比想象中多。"
+  }
+}

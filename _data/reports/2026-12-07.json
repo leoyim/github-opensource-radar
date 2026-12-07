@@ -1,0 +1,1952 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T09:40:47.762+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-04",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 881,
+    "unclassified": 64,
+    "selected": 22,
+    "suppressedByHistory": 296,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Niko1221/Strata",
+          "owner": "Niko1221",
+          "name": "Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "homepage": "",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "topics": [],
+          "stars": 53986,
+          "forks": 6216,
+          "open_issues": 2406,
+          "starGain": 1170,
+          "heat": 1170,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 73,
+          "created_at": "2026-09-24T16:40:20Z",
+          "pushed_at": "2026-12-05T21:13:44Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.3,
+          "breakdown": {
+            "heat": 98,
+            "community": 90,
+            "activity": 72,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Models · Install · Hardware · Tools · Help · Support\n\nFree, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed.\n\nWe recommend ISTA-DASLab first , then Unsloth and other providers, where a compatible model fits.",
+            "features": [],
+            "sections": [
+              "Models",
+              "Install",
+              "Desktop app",
+              "Terminal app",
+              "Hardware",
+              "Tools",
+              "Help",
+              "Sponsors of Strata",
+              "Support Strata",
+              "Loyal supporters"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14824
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "ggml-org/llama.cpp",
+          "owner": "ggml-org",
+          "name": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "homepage": "https://llama.app",
+          "description": "LLM inference in C/C++",
+          "language": "C++",
+          "topics": [
+            "ggml"
+          ],
+          "stars": 137949,
+          "forks": 26739,
+          "open_issues": 2895,
+          "starGain": 416,
+          "heat": 416,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 1367,
+          "created_at": "2023-03-10T18:58:00Z",
+          "pushed_at": "2026-12-06T23:52:31Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.6,
+          "breakdown": {
+            "heat": 92,
+            "community": 98,
+            "activity": 79,
+            "maturity": 79
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API\n\nThe main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud.\n\nThe llama.cpp project is built on top of the ggml library.",
+            "features": [
+              "Visit https://llama.app and follow the instructions",
+              "Run with Docker - see our Docker documentation",
+              "Download pre-built binaries from the releases page",
+              "cli",
+              "completion",
+              "server",
+              "Text-to-speech (TTS) models",
+              "GBNF grammars"
+            ],
+            "sections": [
+              "llama.cpp",
+              "Description",
+              "Quick start",
+              "curl",
+              "powershell",
+              "Download and run a model directly from Hugging Face",
+              "Launch OpenAI-compatible API server",
+              "Documentation",
+              "Contributing",
+              "Acknowledgements"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6240
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "jundot/omlx",
+          "owner": "jundot",
+          "name": "omlx",
+          "url": "https://github.com/jundot/omlx",
+          "homepage": "https://omlx.ai",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "topics": [
+            "apple-silicon",
+            "inference-server",
+            "llm",
+            "macos",
+            "mlx",
+            "openai-api"
+          ],
+          "stars": 24768,
+          "forks": 2425,
+          "open_issues": 509,
+          "starGain": 306,
+          "heat": 306,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 296,
+          "created_at": "2026-02-13T14:13:27Z",
+          "pushed_at": "2026-12-06T16:06:56Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.1,
+          "breakdown": {
+            "heat": 89,
+            "community": 84,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 43,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai\n\nDownload the .dmg from Releases, drag to Applications, done. The app includes in-app auto-update, so future upgrades are just one click. The macOS app also installs a lightweight ~/.omlx/bin/omlx CLI shim so terminal commands and Apple Shortcuts can control the app-managed server.\n\nbrew tap jundot/omlx https://github.com/jundot/omlx brew install jundot/omlx/omlx --with-custom-kernel With native custom kernels (needs full Xcode)",
+            "features": [
+              "Service log : $(brew --prefix)/var/log/omlx.log (stdout/stderr)",
+              "Server log : ~/.omlx/logs/server.log (structured application log)",
+              "Hot tier (RAM) : Frequently accessed blocks stay in memory for fast access.",
+              "Cold tier (SSD) : When the hot cache fills up, blocks are offloaded to SSD in safetensors format. On the next request with a matching prefix",
+              "LRU eviction : Least-recently-used models are evicted automatically when memory runs low.",
+              "Manual load/unload : Interactive status badges in the admin panel let you load or unload models on demand.",
+              "Model pinning : Pin frequently used models to keep them always loaded.",
+              "Per-model TTL : Set an idle timeout per model to auto-unload after a period of inactivity."
+            ],
+            "sections": [
+              "Install",
+              "macOS App",
+              "Homebrew",
+              "No full Xcode? brew install jundot/omlx/omlx installs withou",
+              "Upgrade to the latest version",
+              "Run as a background service (auto-restarts on crash)",
+              "Optional: MCP (Model Context Protocol) support, then restart",
+              "From Source",
+              "No full Xcode? make install-no-kernels installs without the ",
+              "Quickstart",
+              "macOS App",
+              "CLI",
+              "Managed background server (macOS app or Homebrew install)",
+              "Foreground server attached to this terminal"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 29078
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "openclaw/openclaw",
+          "owner": "openclaw",
+          "name": "openclaw",
+          "url": "https://github.com/openclaw/openclaw",
+          "homepage": "https://openclaw.ai",
+          "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "assistant",
+            "crustacean",
+            "molty",
+            "openclaw",
+            "own-your-data",
+            "personal"
+          ],
+          "stars": 395743,
+          "forks": 83101,
+          "open_issues": 9548,
+          "starGain": 103,
+          "heat": 103,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 378,
+          "created_at": "2025-11-24T10:16:47Z",
+          "pushed_at": "2026-12-07T01:40:09Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.6,
+          "breakdown": {
+            "heat": 76,
+            "community": 100,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference.\n\nYours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any diagnostics export you enable yourself. OpenClaw is stewarded by the OpenClaw Foundation, an independent 501(c)(3), and has no paid tier, hosted service, or token. The architecture case — trusted gateway, untrusted execution, policy enforced by code — is in Why OpenClaw.\n\nUpdate checks and telemetry. The daily update check is on by default. The Foundation's update service records version and platform details and derives approximate location from the request. Anonymous feature statistics are opt-in. Identifier-free installation counts and update outcomes can be reported without feature opt-in, but only when the receiver advertises support. Set update.checkOnStart: false to stop Gateway update telemetry and automatic updates. See what is sent and how to opt out.",
+            "features": [
+              "The Gateway is the local control plane for sessions, tools, events, and channel connections.",
+              "The Control UI, CLI, and TUI connect to the Gateway.",
+              "Channels bring the assistant to WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, and other messaging services.",
+              "Companion apps and nodes add voice, Canvas, camera, screen, and device-local actions on supported platforms."
+            ],
+            "sections": [
+              "OpenClaw 🦞 — Your assistant, on your devices, in your chats",
+              "Install",
+              "macOS / Linux / WSL2",
+              "Windows PowerShell",
+              "Quick start",
+              "How it fits together",
+              "Security",
+              "Documentation",
+              "Development",
+              "Governance",
+              "Community",
+              "Donors and sponsors",
+              "Contributors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 113547
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Infisical/infisical",
+          "owner": "Infisical",
+          "name": "infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "homepage": "https://infisical.com",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "topics": [
+            "acme",
+            "agents",
+            "ai-agents",
+            "certificate-management",
+            "devsecops",
+            "environment-variables",
+            "kubernetes",
+            "open-source"
+          ],
+          "stars": 32605,
+          "forks": 2795,
+          "open_issues": 911,
+          "starGain": 702,
+          "heat": 702,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 1584,
+          "created_at": "2022-08-05T13:50:00Z",
+          "pushed_at": "2026-12-06T20:14:25Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 87.1,
+          "breakdown": {
+            "heat": 89,
+            "community": 85,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF)\n\nInfisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.\n\nWe're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.",
+            "features": [
+              "Dashboard : Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface.",
+              "Secret Syncs : Sync secrets to platforms like GitHub, Vercel, AWS, and use tools like Terraform, Ansible, and more.",
+              "Secret versioning and Point-in-Time Recovery : Keep track of every secret and project state; roll back when needed.",
+              "Secret Rotation : Rotate secrets at regular intervals for services like PostgreSQL, MySQL, AWS IAM, and more.",
+              "Dynamic Secrets : Generate ephemeral secrets on-demand for services like PostgreSQL, MySQL, RabbitMQ, and more.",
+              "Secret Sharing : Share a secret with anyone through a link that expires after a set time or number of views.",
+              "Infisical Kubernetes Operator : Deliver secrets to your Kubernetes workloads and automatically reload deployments.",
+              "Infisical Agent : Inject secrets into applications without modifying any code logic."
+            ],
+            "sections": [
+              "Introduction",
+              "Features",
+              "Secrets Management",
+              "Secret Scanning",
+              "Certificate Management",
+              "Infisical Key Management System (KMS)",
+              "Privileged Access Management (PAM)",
+              "Agent Vault",
+              "General Platform",
+              "Getting started",
+              "Run Infisical locally",
+              "Scan and prevent secret leaks",
+              "Open-source vs. paid",
+              "Security"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 20190
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "lemomo-ai/lemo-opuscar",
+          "owner": "lemomo-ai",
+          "name": "lemo-opuscar",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar",
+          "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+          "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-short-film",
+            "ai-video",
+            "animation",
+            "canvas",
+            "claude",
+            "claude-code"
+          ],
+          "stars": 26364,
+          "forks": 3507,
+          "open_issues": 2,
+          "starGain": 1392,
+          "heat": 1392,
+          "heatBasis": "snapshot",
+          "heatPercentile": 97,
+          "ageDays": 72,
+          "created_at": "2026-09-26T10:10:41Z",
+          "pushed_at": "2026-11-26T09:48:06Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 77.5,
+          "breakdown": {
+            "heat": 97,
+            "community": 85,
+            "activity": 4,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code.\n\nOfficial repo: github.com/lemomo-ai/lemo-opuscar · by Lemomo (@lemomo ai)\n\n- 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes : one domino for every star, built in Blender from Python. Watch it ↓ - 2026-11-12 · 33 new styles : 99 now, in 15 categories sorted by what the picture looks like, and the gallery in English and Chinese, with a page for every style. Some demo films remade, bugs fixed, style prompts improved. See the styles ↓ - 2026-10-22 · Make a style your own: change a style or start blank, and keep it. See how ↓",
+            "features": [
+              "2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes : one domino for every star, built in Blender from Pyth",
+              "2026-11-12 · 33 new styles : 99 now, in 15 categories sorted by what the picture looks like, and the gallery in English and Chinese, with a ",
+              "2026-10-22 · Make a style your own: change a style or start blank, and keep it. See how ↓",
+              "Pick a style. Browse the gallery by what the picture looks like, or search for what you are making: explainers, launches, news, music videos",
+              "Watch its demo. Every style has a short film made in code, and a page with stills, what it suits and the STYLE.md your agent follows.",
+              "Ask your agent. Install the skill once, then say it in one sentence:",
+              "A film takes an agent about 30–60 minutes and a fair amount of tokens.",
+              "You need Node 20+, ffmpeg 7+ and Python 3.11+ (or uv); the agent installs the rest. Ubuntu 24.04 ships ffmpeg 6.1, which is too old: use a s"
+            ],
+            "sections": [
+              "Lemo-Opuscar",
+              "🆕 New",
+              "How it works",
+              "Install",
+              "Update or uninstall",
+              "What happens next",
+              "Before you start",
+              "Make a style your own",
+              "The styles",
+              "More films",
+              "🎬 Feature presentation: OPUSCAR 98",
+              "Thank you for every star",
+              "About",
+              "Licence"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 99798
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "qybaihe/bla",
+          "owner": "qybaihe",
+          "name": "bla",
+          "url": "https://github.com/qybaihe/bla",
+          "homepage": "https://bla.tools",
+          "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+          "language": "TypeScript",
+          "topics": [
+            "adversarial-ai",
+            "ai-security",
+            "android-security",
+            "binary-protection",
+            "claude-code",
+            "codex",
+            "cursor",
+            "electron-security"
+          ],
+          "stars": 8393,
+          "forks": 1001,
+          "open_issues": 2,
+          "starGain": 787,
+          "heat": 787,
+          "heatBasis": "snapshot",
+          "heatPercentile": 93,
+          "ageDays": 43,
+          "created_at": "2026-10-25T05:25:45Z",
+          "pushed_at": "2026-12-06T16:56:16Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.6,
+          "breakdown": {
+            "heat": 93,
+            "community": 75,
+            "activity": 56,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 55,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română\n\nThe open-source Counter-REA Blue Defense MCP & CLI that protects your own software releases against AI reverse-engineering agents ( morluto/rea , autonomous decompilers, and LLM recon pipelines) — benchmarked across 16 showcase benchmark targets.\n\n🌐 Official Website · 📖 Defense Guides · 📊 Live Benchmarks · 🎯 CrackMe Arena · 🏢 Enterprise · ⚖️ Disclaimer",
+            "features": [
+              "Per-project seed. Real harden runs persist a random seed in .blarc or the project config. The seed participates in generated output and the ",
+              "Hardening-refusing gates. bla lint reports packaging patterns that block applicable harden runs, including lane-independent checks, reversib",
+              "Lint-only findings. Plaintext-secret, integrity-coverage, and bind-scope checks return remediation guidance but do not all block bla harden ",
+              "Opt-in LLM directives. Aggressive in-band prompt decoys stay off unless you pass --llm-directives or set llmDirectives: true .",
+              "Opt-in manifests. --manifest emits an unsigned .bla-manifest.json . Add --sign-manifest --manifest-key for an Ed25519 signature, then verify",
+              "Defensive-use disclaimer",
+              "Installation and agent setup",
+              "CLI and 31-Tool MCP Catalog"
+            ],
+            "sections": [
+              "BLA: Blind LLM Agents",
+              "Poison → Exhaust → Hallucinate. Make Reverse Engineering Ban",
+              "🔴 Without BLA",
+              "🛡️ With BLA ( bla harden . )",
+              "⚡ Fixture-Checked by Design",
+              "Quick start",
+              "1. One-Command CLI Hardening",
+              "1. Preview the files BLA would process (writes nothing)",
+              "2. Write hardened files to a partial mirror in .bla-hardened",
+              "3. Ship it: replace recognized build output with the hardene",
+              "Undo: put the original build output back",
+              "2. Agent-Driven Closed-Loop Defense (MCP + Skill)",
+              "3. Build Bundler Plugin (Vite / Rollup / Webpack / esbuild)",
+              "Decide if BLA fits your release"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 37448
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "cheaper-inference/OmniRoute",
+          "owner": "cheaper-inference",
+          "name": "OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "homepage": "https://omniroute.online",
+          "description": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "language": "TypeScript",
+          "topics": [
+            "a2a",
+            "ai-agents",
+            "ai-gateway",
+            "anthropic",
+            "claude",
+            "claude-code",
+            "cline",
+            "codex"
+          ],
+          "stars": 92639,
+          "forks": 14611,
+          "open_issues": 1147,
+          "starGain": 221,
+          "heat": 221,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 297,
+          "created_at": "2026-02-13T12:38:31Z",
+          "pushed_at": "2026-12-07T01:37:05Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 74,
+            "community": 94,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "~11.7B\\ free tokens a month. 412 providers, 59 with free access. 278 distinct free models. One OpenAI-compatible endpoint.\n\nOmniRoute puts the free tiers of dozens of AI providers behind a single /v1 API, along with your paid keys and any custom OpenAI-compatible endpoint. It picks a route for each request and moves to the next provider when one hits its limit. It tracks every quota, so you know what is left, and prompt compression makes each quota last longer. Keys are encrypted on your machine. All of it is free and open source.\n\nomniroute.online · the free catalog today has 316 catalog rows with free access and 26 pools with a published quota",
+            "features": [
+              "Start with auto . Set the model in your OpenAI-compatible client. OmniRoute builds a virtual combo from connected providers and scores candi",
+              "Save a combo for more control. Choose a name, target list and strategy, then use that name as the model. The strategy sets which target goes",
+              "Account routing. Mark Auto combo accounts Preferred, Normal, Reserve or Excluded. Enable failover to a sibling account when the preferred on",
+              "New combo strategies. expiry-first prioritizes quota near expiry. jev uses System One to pick a target and its fallbacks. Auto-Combo",
+              "Combos by endpoint. Set separate targets and strategies for chat, search and fetch, embeddings, rerank, images, video, music, OCR and audio.",
+              "Agentic pipelines. Repeated tool rounds with unchanged results or consecutive failures return control to the planner. PR 19318",
+              "API key controls. Save reusable policies without secrets and set rolling five-hour spending limits per key. Key Templates · PR 18362",
+              "Provider sign-in. Use Sign in with ChatGPT for the public Responses API or sign in to Microsoft 365 Copilot with a work or school account. P"
+            ],
+            "sections": [
+              "OmniRoute — The Free AI Gateway",
+              "~11.7B\\ Free Tokens / Month Across Third-Party Free Tiers",
+              "Join the community",
+              "The Gateway Keeps Growing",
+              "Available",
+              "Install, connect a provider, then route through one endpoint",
+              "After connecting a provider, create your OmniRoute key in Da",
+              "The Promise",
+              "Why OmniRoute?",
+              "Supported by our Open Source Friends",
+              "Combos: the flagship",
+              "Zero-config: just use auto",
+              "Or build your own: 22 routing strategies",
+              "Resilience is built in: 3 independent layers"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 232640
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "thesysdev/openui",
+          "owner": "thesysdev",
+          "name": "openui",
+          "url": "https://github.com/thesysdev/openui",
+          "homepage": "https://www.openui.com",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "topics": [
+            "ag-ui",
+            "agent",
+            "agents",
+            "ai",
+            "generative-ui",
+            "javascript",
+            "langchain",
+            "llm"
+          ],
+          "stars": 19360,
+          "forks": 1428,
+          "open_issues": 232,
+          "starGain": 1056,
+          "heat": 1056,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 735,
+          "created_at": "2024-12-02T10:40:06Z",
+          "pushed_at": "2026-12-07T00:21:05Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 88.6,
+          "breakdown": {
+            "heat": 99,
+            "community": 81,
+            "activity": 72,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\"\n\nOpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.\n\nAt the center of OpenUI is OpenUI Lang : a compact, streaming-first language for model-generated UI. Instead of treating model output as only text, OpenUI lets you define components, generate prompt instructions from that component library, and render structured UI as the model streams.",
+            "features": [
+              "OpenUI Lang - A compact language for structured UI generation designed for streaming output.",
+              "Built-in component libraries - Charts, forms, tables, layouts, and more, ready to use or extend.",
+              "Prompt generation from your component library - Generate model instructions directly from the components you allow.",
+              "Streaming renderer - Parse and render model output progressively in React, Vue, Svelte, or Angular as tokens arrive.",
+              "Chat and app surfaces - Use the same foundation for assistants, copilots, and broader interactive product flows.",
+              "OpenUI Lang support - Start with structured UI generation built into the app flow.",
+              "Library-driven prompts - Generate instructions from your allowed component set.",
+              "Streaming support - Update the UI progressively as output arrives."
+            ],
+            "sections": [
+              "OpenUI - The Open Standard for Generative UI",
+              "What is OpenUI",
+              "Quick Start",
+              "How it works",
+              "Packages",
+              "React app with OpenUI rendering and prebuilt components",
+              "Framework-agnostic backend or Edge prompt generation",
+              "LangChain/LangGraph agent and server integration",
+              "Vue, Svelte, or Angular runtime",
+              "A2UI protocol with OpenUI Lang component payloads",
+              "Why OpenUI Lang",
+              "Token efficiency benchmarks",
+              "Documentation",
+              "Repository structure"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16631
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "owner": "nextlevelbuilder",
+          "name": "ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "homepage": "https://www.uupm.cc/",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "language": "Python",
+          "topics": [
+            "ai-skills",
+            "antigravity",
+            "claude",
+            "claude-code",
+            "codex",
+            "command-line",
+            "copilot",
+            "cursor-ai"
+          ],
+          "stars": 159947,
+          "forks": 16832,
+          "open_issues": 90,
+          "starGain": 606,
+          "heat": 606,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 372,
+          "created_at": "2025-11-30T11:36:31Z",
+          "pushed_at": "2026-12-06T13:04:29Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 92,
+          "breakdown": {
+            "heat": 97,
+            "community": 98,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🇦🇿 Azərbaycanca 🇸🇦 العربية 🇮🇩 Bahasa Indonesia 🇯🇵 日本語 🇰🇷 한국어 🇻🇳 Tiếng Việt 🇨🇳 简体中文 🇭🇰 繁體中文 🇺🇸 English 🇺🇦 Українська 🇫🇷 Français 🇮🇷 فارسی 🇹🇷 Türkçe\n\nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.\n\nIf you find this useful, consider supporting the project:",
+            "features": [
+              "Recommended Pattern - Landing page structure",
+              "Style Priority - Best matching UI styles",
+              "Color Mood - Industry-appropriate palettes",
+              "Typography Mood - Font personality matching",
+              "Key Effects - Animations and interactions",
+              "Anti-Patterns - What NOT to do (e.g., \"AI purple/pink gradients\" for banking)",
+              "80 Searchable UI Styles (51 active) - Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI, ",
+              "194 Color Palettes - Industry-specific palettes aligned 1:1 with the 194 product types"
+            ],
+            "sections": [
+              "UI UX Pro Max",
+              "What's New in v2.0",
+              "Intelligent Design System Generation",
+              "How Design System Generation Works",
+              "194 Industry-Specific Reasoning Rules",
+              "Features",
+              "Resilient Text and Compact UI",
+              "Style Taxonomy",
+              "💎 Basic vs. Premium Version Comparison",
+              "🟢 Basic Version (This Repository)",
+              "🟡 Premium Version",
+              "Installation",
+              "Using Claude Marketplace (Claude Code)",
+              "Using GitHub CLI"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 45111
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "ArnasDon/wacrm",
+          "owner": "ArnasDon",
+          "name": "wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "homepage": "https://wacrm.tech",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "topics": [
+            "crm",
+            "crm-template",
+            "mcp-server",
+            "nextjs",
+            "no-code",
+            "open-source-crm",
+            "sales-pipeline",
+            "self-hosted"
+          ],
+          "stars": 3597,
+          "forks": 7464,
+          "open_issues": 38,
+          "starGain": 357,
+          "heat": 357,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 234,
+          "created_at": "2026-04-16T14:04:40Z",
+          "pushed_at": "2026-12-04T13:25:11Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.5,
+          "breakdown": {
+            "heat": 93,
+            "community": 74,
+            "activity": 51,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website and docs: wacrm.tech · Docs · Compare with Kommo, Trengo, Chatwoot and others · Guides\n\nThis repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at wacrm.tech.\n\nDetailed, sourced head-to-heads, including where each competitor is the better pick: wacrm vs Kommo · vs Trengo · vs Chatwoot · vs respond.io · vs WATI · vs Interakt · best open-source WhatsApp CRMs",
+            "features": [
+              "Shared inbox on the official WhatsApp Business API — multiple",
+              "Contacts + tags + custom fields , CSV import, deduplication.",
+              "Sales pipelines (Kanban) with deals linked to conversations.",
+              "Broadcasts with Meta-approved templates, delivery + read",
+              "No-code automations — triggers on inbound messages, new",
+              "AI reply assistant — bring your own OpenAI or Anthropic key",
+              "Real-time dashboard — response times, daily volume, pipeline",
+              "Team accounts — invite teammates by link, role-based access"
+            ],
+            "sections": [
+              "wacrm — open-source WhatsApp CRM",
+              "How wacrm compares",
+              "What you get out of the box",
+              "Why fork this?",
+              "Quick start",
+              "Fork on GitHub first: https://github.com/ArnasDon/wacrm → Fo",
+              "🚀 Deploy on Hostinger (recommended)",
+              "Why Hostinger?",
+              "The 60-second version",
+              "Documentation",
+              "Stack",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10609
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "LadybirdBrowser/ladybird",
+          "owner": "LadybirdBrowser",
+          "name": "ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird",
+          "homepage": "https://ladybird.org",
+          "description": "Truly independent web browser",
+          "language": "Rust",
+          "topics": [
+            "browser",
+            "browser-engine"
+          ],
+          "stars": 70784,
+          "forks": 3421,
+          "open_issues": 809,
+          "starGain": 159,
+          "heat": 159,
+          "heatBasis": "trending",
+          "heatPercentile": 85,
+          "ageDays": 921,
+          "created_at": "2024-05-30T09:18:10Z",
+          "pushed_at": "2026-12-07T01:28:38Z",
+          "license": "BSD-2-Clause",
+          "rating": 4,
+          "composite": 84.5,
+          "breakdown": {
+            "heat": 85,
+            "community": 90,
+            "activity": 77,
+            "maturity": 83
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Ladybird is a truly independent web browser, using a novel engine based on web standards.\n\nWe aim to build a complete, usable browser for the modern web.\n\nLadybird uses a multi-process architecture with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media.",
+            "features": [
+              "LibWeb: Web rendering engine",
+              "LibJS: JavaScript engine",
+              "LibWasm: WebAssembly implementation",
+              "LibCrypto/LibTLS: Cryptography primitives and Transport Layer Security",
+              "LibHTTP: HTTP/1.1 client",
+              "LibGfx: 2D Graphics Library, Image Decoding and Rendering",
+              "LibUnicode: Unicode and locale support",
+              "LibMedia: Audio and video playback"
+            ],
+            "sections": [
+              "Ladybird",
+              "Features",
+              "How do I run this?",
+              "How do I read the documentation?",
+              "Get in touch and participate!",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2519
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ravindu644/Droidspaces-OSS",
+          "owner": "ravindu644",
+          "name": "Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "homepage": "https://www.droidspaces.org",
+          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "language": "Kotlin",
+          "topics": [
+            "android",
+            "containerization",
+            "docker",
+            "droidspaces",
+            "kernelsu",
+            "lxc",
+            "namespaces",
+            "rooting"
+          ],
+          "stars": 3480,
+          "forks": 437,
+          "open_issues": 9,
+          "starGain": 108,
+          "heat": 108,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 291,
+          "created_at": "2026-02-18T13:42:14Z",
+          "pushed_at": "2026-12-06T11:11:06Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.1,
+          "breakdown": {
+            "heat": 95,
+            "community": 67,
+            "activity": 59,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Droidspaces runs full Linux distributions as containers on a rooted Android phone or a Linux PC. Each container boots its own init system, whether systemd, OpenRC or any other, on the host's kernel.\n\nThere is no emulation and no virtual machine , so programs run at native speed. One static binary of about 450 KB does all of it, and the Android app drives that binary so you never need a terminal to get started.\n\n- A real Linux system, not a chroot, not PRoot, not a virtual machine. Ubuntu, Debian, Fedora, Arch, Alpine, NixOS, OpenWrt and more boot with their own init as PID 1. Services, timers, reboot from inside the container, all of it works. - Networking that works out of the box. NAT mode gives every container its own address and internet, with no setup. Gateway mode routes containers through a router container such as OpenWrt, and macvlan puts one straight on your wired LAN. - A desktop on your phone. Anland or Termux:X11 for the display, VirGL or Qualcomm's Turnip for the GPU, and PulseAudio for sound. The display, VirGL and sound servers start with the container. - Containers inside containers. Docker and Podman run inside a container, and Allow Sandboxing lets rootless Docker and Podman, Flatpak and bwrap build their own sandboxes too. - Hardware when you want it. One toggle gives a container the real /dev : GPU, USB and block devices. The same binary runs on Linux for x86 64, aarch64, armhf, x86 and riscv64. - Containers that stay up. On Android a container can start ",
+            "features": [
+              "A real Linux system, not a chroot, not PRoot, not a virtual machine. Ubuntu, Debian, Fedora, Arch, Alpine, NixOS, OpenWrt and more boot with",
+              "Networking that works out of the box. NAT mode gives every container its own address and internet, with no setup. Gateway mode routes contai",
+              "A desktop on your phone. Anland or Termux:X11 for the display, VirGL or Qualcomm's Turnip for the GPU, and PulseAudio for sound. The display",
+              "Containers inside containers. Docker and Podman run inside a container, and Allow Sandboxing lets rootless Docker and Podman, Flatpak and bw",
+              "Hardware when you want it. One toggle gives a container the real /dev : GPU, USB and block devices. The same binary runs on Linux for x86 64",
+              "Containers that stay up. On Android a container can start at boot, before you unlock the phone, and keeps running whether the app is open, c",
+              "A rooted device. KernelSU is recommended . Magisk and APatch work too.",
+              "A kernel built with the options Droidspaces needs. Most stock kernels lack them. See the kernel configuration guide, or pick a phone from th"
+            ],
+            "sections": [
+              "Droidspaces",
+              "Requirements",
+              "Get started",
+              "Screenshots",
+              "Documentation",
+              "Credits",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7817
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "open-telemetry/opentelemetry-collector",
+          "owner": "open-telemetry",
+          "name": "opentelemetry-collector",
+          "url": "https://github.com/open-telemetry/opentelemetry-collector",
+          "homepage": "https://opentelemetry.io",
+          "description": "OpenTelemetry Collector",
+          "language": "Go",
+          "topics": [
+            "metrics",
+            "monitoring",
+            "observability",
+            "open-telemetry",
+            "opentelemetry",
+            "telemetry"
+          ],
+          "stars": 7839,
+          "forks": 2392,
+          "open_issues": 709,
+          "starGain": null,
+          "heat": 100.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 2768,
+          "created_at": "2019-05-09T19:42:55Z",
+          "pushed_at": "2026-12-04T22:32:26Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.5,
+          "breakdown": {
+            "heat": 94,
+            "community": 77,
+            "activity": 63,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Getting Started &nbsp;&nbsp;&bull;&nbsp;&nbsp; Getting Involved &nbsp;&nbsp;&bull;&nbsp;&nbsp; Getting In Touch\n\nVision &nbsp;&nbsp;&bull;&nbsp;&nbsp; Configuration &nbsp;&nbsp;&bull;&nbsp;&nbsp; Monitoring &nbsp;&nbsp;&bull;&nbsp;&nbsp; Security &nbsp;&nbsp;&bull;&nbsp;&nbsp; Package\n\nThe OpenTelemetry Collector offers a vendor-agnostic implementation on how to receive, process and export telemetry data. In addition, it removes the need to run, operate and maintain multiple agents/collectors in order to support open-source telemetry data formats (e.g. Jaeger, Prometheus, etc.) to multiple open-source or commercial back-ends.",
+            "features": [
+              "Usable: Reasonable default configuration, supports popular protocols, runs and collects out of the box.",
+              "Performant: Highly stable and performant under varying loads and configurations.",
+              "Observable: An exemplar of an observable service.",
+              "Extensible: Customizable without touching the core code.",
+              "Unified: Single codebase, deployable as an agent or collector with support for traces, metrics and logs.",
+              "meet the humans behind the project",
+              "get an opinion about specific proposals",
+              "look for a sponsor for a proposed component after trying already via GitHub and Slack"
+            ],
+            "sections": [
+              "OpenTelemetry Collector",
+              "Community",
+              "Supported OTLP version",
+              "Stability levels",
+              "Compatibility",
+              "Verifying the images signatures",
+              "Contributing",
+              "Maintainers",
+              "Approvers",
+              "Triagers",
+              "Emeritus",
+              "Thanks to all of our contributors!"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 24523
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "arcships/dim",
+          "owner": "arcships",
+          "name": "dim",
+          "url": "https://github.com/arcships/dim",
+          "homepage": "https://dimagent.com",
+          "description": "An agent paradigm built on an event-driven timeline and a fully plugin-based runtime — it grows and iterates within the environment it runs in.",
+          "language": "Rust",
+          "topics": [
+            "agent",
+            "ai",
+            "aimux",
+            "cli",
+            "dim",
+            "go",
+            "harness",
+            "rust"
+          ],
+          "stars": 680,
+          "forks": 52,
+          "open_issues": 164,
+          "starGain": null,
+          "heat": 75.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 55,
+          "created_at": "2026-10-13T02:36:06Z",
+          "pushed_at": "2026-12-06T20:43:40Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 92,
+            "community": 52,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 42,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Dim is a paradigm for general-purpose agents that grow into the environments they inhabit.\n\nAn event-driven Timeline connects what an agent senses to what it does next. The runtime is built entirely from plugins. A plugin written in Rust, TypeScript or Python can give the agent a new way to act and the vocabulary to understand when to use it.\n\nIn the Rust alpha, you can ask Dim to write a TypeScript tool for itself in a session with permission to do so. Once the plugin loads, Dim can call the tool on its next model request, edit the implementation and reload it in the same session. Plugin authoring inside Dim",
+            "features": [
+              "Grow across languages. A Python plugin can provide a service that a TypeScript or Rust part calls by name. The service contract stays the sa",
+              "Let events drive behavior. Each branch commits facts to its Timeline in sequence. Subscribed parts act on those facts and record the outcome",
+              "Discover what the environment means. A plugin can introduce an action, describe when to use it, and register a guide entry for the signals i",
+              "Follow two leads as one agent. A child branch inherits the parent’s history through a specific event. From there each line builds and compac"
+            ],
+            "sections": [
+              "Dim",
+              "Install",
+              "How Dim adapts",
+              "Clients, tools and model protocols",
+              "API-key setup",
+              "Daily development",
+              "Workspace",
+              "Verify",
+              "Third-party components and licenses",
+              "💬 Join the Community"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 13822
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "traefik/traefik",
+          "owner": "traefik",
+          "name": "traefik",
+          "url": "https://github.com/traefik/traefik",
+          "homepage": "https://traefik.io",
+          "description": "The Cloud Native Application Proxy",
+          "language": "Go",
+          "topics": [
+            "consul",
+            "docker",
+            "gateway",
+            "gatewayapi",
+            "go",
+            "golang",
+            "ingress-nginx",
+            "kubernetes"
+          ],
+          "stars": 66013,
+          "forks": 6349,
+          "open_issues": 1051,
+          "starGain": 33,
+          "heat": 33,
+          "heatBasis": "trending",
+          "heatPercentile": 77,
+          "ageDays": 4102,
+          "created_at": "2015-09-13T19:04:02Z",
+          "pushed_at": "2026-12-06T08:28:06Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.3,
+          "breakdown": {
+            "heat": 77,
+            "community": 91,
+            "activity": 73,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Traefik (pronounced traffic ) is a modern HTTP reverse proxy and load balancer that makes deploying microservices easy. Traefik integrates with your existing infrastructure components (Docker, Swarm mode, Kubernetes, Consul, Etcd, Rancher v2, Amazon ECS, ...) and configures itself automatically and dynamically. Pointing Traefik at your orchestrator should be the only configuration step you need.\n\n. Overview . Features . Supported backends . Quickstart . Web UI . Documentation .\n\n. Support . Release cycle . Contributing . Maintainers . Credits .",
+            "features": [
+              "Continuously updates its configuration (No restarts!)",
+              "Supports multiple load balancing algorithms",
+              "Provides HTTPS to your microservices by leveraging Let's Encrypt (wildcard certificates support)",
+              "Circuit breakers, retry",
+              "See the magic through its clean web UI",
+              "WebSocket, HTTP/2, gRPC ready",
+              "Provides metrics (Rest, Prometheus, Datadog, Statsd, InfluxDB 2.X)",
+              "Keeps access logs (JSON, CLF)"
+            ],
+            "sections": [
+              "Overview",
+              "Features",
+              "Supported Backends",
+              "Quickstart",
+              "Web UI",
+              "Documentation",
+              "Support",
+              "Download",
+              "Introductory Videos",
+              "Maintainers",
+              "Contributing",
+              "Release Cycle",
+              "Mailing Lists",
+              "Credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7870
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "feigeCode/navop",
+          "owner": "feigeCode",
+          "name": "navop",
+          "url": "https://github.com/feigeCode/navop",
+          "homepage": "https://navop.dev",
+          "description": "Native desktop workspace for databases, servers, and AI — built with Rust and GPUI. No WebView, no Electron. MySQL, PostgreSQL, Redis, MongoDB, SSH/SFTP, terminals, remote desktop, and AI agents in one window. Focused Navop Shell and Navop Data editions available.",
+          "language": "Rust",
+          "topics": [
+            "ai-agents",
+            "clickhouse",
+            "database-client",
+            "desktop-app",
+            "duckdb",
+            "gpui",
+            "mongodb",
+            "mssql"
+          ],
+          "stars": 2334,
+          "forks": 255,
+          "open_issues": 53,
+          "starGain": 19,
+          "heat": 19,
+          "heatBasis": "snapshot",
+          "heatPercentile": 91,
+          "ageDays": 150,
+          "created_at": "2026-07-10T06:01:54Z",
+          "pushed_at": "2026-12-06T07:43:03Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 80.2,
+          "breakdown": {
+            "heat": 91,
+            "community": 63,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Navop A native desktop workspace for databases, servers, and AI — written in Rust, rendered with GPUI . Rust + GPUI · GPU-accelerated rendering · No WebView · No Electron\n\n中文 · Documentation · Download center · Rust + GPUI · Capabilities · Screenshots · Install · Latest Release · Contributing\n\nNavop × Infistar.cc Use one API key for Claude, GPT, Gemini, Grok, DeepSeek, and more in Navop’s SQL generation and AI chat. Save up to 99% off official pricing. All models come from official channels and can be verified. 200+ models from 16 brands, with 1,000+ redundant routes and automatic failover. Sign up through Navop’s link and get CNY 5 in trial credit",
+            "features": [
+              "One language end to end. Drivers, SSH transport, terminal emulation, and UI share one Rust workspace, so features compose without a browser ",
+              "GPU rendering instead of DOM layout. GPUI paints only what changed, keeping multi-pane terminals, wide tables, and charts smooth while sever",
+              "No WebView. Native text rendering, input methods, accessibility, window management, and shortcuts on every platform — in a smaller, self-con",
+              "Databases — MySQL, PostgreSQL, MariaDB, SQLite, DuckDB, SQL Server, Oracle, ClickHouse, TDengine; Dameng, KingbaseES, GBase, OceanBase, open",
+              "Redis, MongoDB, MQTT — key/value and document browsing plus MQTT pub/sub through an extension.",
+              "SSH and terminals — local and remote shells, split panes, quick commands, broadcast input, session recording, and searchable logs.",
+              "Files and remote access — SFTP/SCP/FTP/FTPS with remote editing, port forwarding, X11, RDP/VNC, Telnet, and serial.",
+              "AI and automation — SQL generation and analysis, charts, terminal help, ACP agents (Codex, Claude Code, OpenCode), Agent Hub, and Public MCP"
+            ],
+            "sections": [
+              "❤️ Sponsors",
+              "What Navop is",
+              "Built with Rust + GPUI",
+              "What Navop supports",
+              "Public MCP, Navop CLI, and Agent Skill",
+              "Screenshots",
+              "Install",
+              "Build from source",
+              "Linux dependencies",
+              "Run the application",
+              "Community and support",
+              "Star History",
+              "Credits",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 13064
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Alishahryar1/free-claude-code",
+          "owner": "Alishahryar1",
+          "name": "free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "homepage": "",
+          "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "language": "Python",
+          "topics": [],
+          "stars": 77805,
+          "forks": 12148,
+          "open_issues": 464,
+          "starGain": 736,
+          "heat": 736,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 312,
+          "created_at": "2026-01-28T19:02:30Z",
+          "pushed_at": "2026-12-07T01:16:16Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 87.8,
+          "breakdown": {
+            "heat": 96,
+            "community": 93,
+            "activity": 75,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 67,
+            "backend": 40,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Quick Start · Providers · Integrations · API · Phone · Manage\n\nIndependent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.\n\n- Route any supported harness to models from any supported provider. - 12 supported harnesses: Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, or VS Code Chat. - Preserved native streaming, tool use, and interleaved thinking for maximum performance. - For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. - Use any model through any of four APIs: Anthropic Messages ( /v1/messages ), OpenAI Chat Completions ( /v1/chat/completions ), OpenAI Responses ( /v1/responses ), or Gemini ( generateContent ). See Use The API Directly. - 61 supported providers, including free, paid, subscription, and local providers. - 1.3B+ free tokens per month. - FCC follows provider TOS and removes integrations if they stop being allowed. - Use through the terminal, desktop apps (Codex App, Claude Desktop, and DeepSeek Desktop), IDE extensions (VS Code and JetBrains), your phone (Discord and Telegram), or your browser through native Code sessions. - Voice notes supported for Discord and Telegram using local Whisper or NVIDIA NIM. - Up to 90% lower token usage using RTK and Headroom. - State-of-the-art reliability features so you can keep coding through provider outages: - Automatic retries. - Configurable rate limits. - Confi",
+            "features": [
+              "Route any supported harness to models from any supported provider.",
+              "12 supported harnesses: Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, or",
+              "Preserved native streaming, tool use, and interleaved thinking for maximum performance.",
+              "For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models.",
+              "Use any model through any of four APIs: Anthropic Messages ( /v1/messages ), OpenAI Chat Completions ( /v1/chat/completions ), OpenAI Respon",
+              "61 supported providers, including free, paid, subscription, and local providers.",
+              "1.3B+ free tokens per month.",
+              "FCC follows provider TOS and removes integrations if they stop being allowed."
+            ],
+            "sections": [
+              "Features",
+              "Quick Start",
+              "1. Install",
+              "2. Start FCC",
+              "3. Configure NVIDIA NIM",
+              "4. Run Your Coding Agent",
+              "Choose A Provider",
+              "LM Studio",
+              "llama.cpp",
+              "Ollama",
+              "Integrations",
+              "Use The API Directly",
+              "Use From Your Phone",
+              "Messaging commands"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 30648
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "larpcity/larp",
+          "owner": "larpcity",
+          "name": "larp",
+          "url": "https://github.com/larpcity/larp",
+          "homepage": "",
+          "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "language": "HLSL",
+          "topics": [],
+          "stars": 5961,
+          "forks": 1091,
+          "open_issues": 885,
+          "starGain": null,
+          "heat": 2044.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 2,
+          "created_at": "2026-12-05T11:09:19Z",
+          "pushed_at": "2026-12-07T01:37:26Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 88.3,
+          "breakdown": {
+            "heat": 100,
+            "community": 73,
+            "activity": 96,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A modified version of VIctory, a compatibility layer that runs an Xbox Series title natively on Windows from files the user supplies.\n\nThis repository contains no game files, code or assets. You need your own copy of the game. It is not affiliated with or endorsed by the game's developer or publisher.\n\nBoth the untouched original larp release ( 1c2a608 ) and our Community Enhanced Fork are preserved in this repository:",
+            "features": [
+              "Extract the FULL release zip (or, if updating, extract the UPDATE zip over your existing Larp\\ folder).",
+              "Run configure.cmd and select your unpacked game folder (containing game scarlett master.exe and .rpf files).",
+              "NVIDIA GPUs — Set Shader Heap once. In File Explorer, Shift-right-click the extracted folder containing configure.cmd and select Copy as pat",
+              "Laptops / CPUs with Integrated Graphics: Go to Windows Settings System Display Graphics , add Larp\\bin\\larp.exe , and set it to High Perform",
+              "Launch via series-s.cmd (recommended for 8–12 GB VRAM) or series-x.cmd (16 GB+ VRAM). Wait for the shader compilation counter at the top of ",
+              "v1.1.11 (Current Stable — Windows NVIDIA + Linux/Proton, Cache: NONE from v1.1.7 – v1.1.10 ):",
+              "Hot Drawn-Pipeline Residency ( drawn-pipelines.txt ): Records only the graphics pipelines actual draws use (zero hot-path lock contention, s",
+              "v1.1.11-amd (AMD Radeon [Pre-release Test]):"
+            ],
+            "sections": [
+              "larp (Community Enhanced Fork)",
+              "Documentation Hub",
+              "Original Stock Source vs. Enhanced Fork",
+              "5-Step Quick Start",
+              "Fast Self-Diagnosis (Most Common Issues)",
+              "Reporting Bugs ( larp zip-logs )",
+              "What's Added in This Fork (Up to v1.1.11 / v1.1.11-amd)",
+              "Recent Release Highlights",
+              "Core Built-in Features",
+              "Building from Source",
+              "Then copy target\\release\\larp.exe into your Larp\\bin\\ folder",
+              "Credits, Contributors & License",
+              "Upstream Foundations",
+              "Community Contributors & Maintainers"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 18072
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Minireel/HGhub",
+          "owner": "Minireel",
+          "name": "HGhub",
+          "url": "https://github.com/Minireel/HGhub",
+          "homepage": "https://minireel.github.io/HGhub/",
+          "description": "Plug-in media player",
+          "language": "Rust",
+          "topics": [
+            "android",
+            "drama",
+            "free",
+            "movie-web-app",
+            "reels",
+            "windows"
+          ],
+          "stars": 13382,
+          "forks": 9601,
+          "open_issues": 19,
+          "starGain": 506,
+          "heat": 506,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 33,
+          "created_at": "2026-11-03T14:04:27Z",
+          "pushed_at": "2026-12-06T11:46:06Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.3,
+          "breakdown": {
+            "heat": 95,
+            "community": 83,
+            "activity": 61,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "HGhub 将浏览、搜索、播放和个人片库放在同一个应用中。通过导入 JavaScript 插件，你可以接入不同内容来源，并使用统一的界面观看与管理内容。\n\n应用不内置内容源，不分发第三方插件，也不提供官方源列表。 首次使用需自行导入插件，无需注册 HGhub 账号；来源要求登录时，由对应插件提供登录入口。\n\n- 沉浸式播放 ：桌面与移动端界面，配合手势和播放控制，在面板中查看详情、选集与评论。 - 多来源浏览与搜索 ：推荐、分类筛选和聚合搜索，支持按来源查看结果，并保留本地搜索历史。 - 灵活的播放选择 ：支持 HLS 与普通视频，切换线路、清晰度和解析器，也可搜索其他来源继续观看。 - 自己的片库 ：管理本地收藏、观看历史与续播进度；支持追更，以及将插件提供的云端列表导入本地收藏。 - 按需扩展 ：通过文件、网址或插件列表导入内容源与解析器，检查更新，并在更新失败时恢复上一可用版本。 - 更多内容形式 ：除点播外，还可通过插件接入直播、信息流和图文内容。",
+            "features": [
+              "沉浸式播放 ：桌面与移动端界面，配合手势和播放控制，在面板中查看详情、选集与评论。",
+              "多来源浏览与搜索 ：推荐、分类筛选和聚合搜索，支持按来源查看结果，并保留本地搜索历史。",
+              "灵活的播放选择 ：支持 HLS 与普通视频，切换线路、清晰度和解析器，也可搜索其他来源继续观看。",
+              "自己的片库 ：管理本地收藏、观看历史与续播进度；支持追更，以及将插件提供的云端列表导入本地收藏。",
+              "按需扩展 ：通过文件、网址或插件列表导入内容源与解析器，检查更新，并在更新失败时恢复上一可用版本。",
+              "更多内容形式 ：除点播外，还可通过插件接入直播、信息流和图文内容。",
+              "打开 插件中心 → 导入与订阅 。移动端从“我的”进入插件中心。",
+              "选择插件文件、粘贴代码，或输入插件／列表网址；确认安装并启用。"
+            ],
+            "sections": [
+              "核心体验",
+              "开始使用",
+              "文档",
+              "参与、交流、贡献",
+              "许可证与非商业立场"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2316
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "mxhm11cr/WSM",
+          "owner": "mxhm11cr",
+          "name": "WSM",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "homepage": "",
+          "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+          "language": "C++",
+          "topics": [],
+          "stars": 4485,
+          "forks": 285,
+          "open_issues": 34,
+          "starGain": null,
+          "heat": 1538,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 5,
+          "created_at": "2026-12-02T08:36:55Z",
+          "pushed_at": "2026-12-06T18:15:46Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.9,
+          "breakdown": {
+            "heat": 99,
+            "community": 68,
+            "activity": 81,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 21,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "WSM brings macOS applications to your Windows desktop. Inspired by the convenience of WSL, it manages a virtualized macOS runtime in the background and presents supported apps in their own windows alongside your Windows applications.\n\nAfter setup, add an app through the WSM library or open a supported Mac installer from File Explorer. WSM integrates app windows with the Windows taskbar, offers Start menu and desktop shortcuts, and provides shared clipboard and Windows drive access. The runtime can pause when idle and resume when needed.\n\nPlease search existing issues before opening a new one. Add useful details and diagnostics to an existing report when it matches your problem, rather than posting duplicates or repeated requests for updates. This project is still at the beginning: we need time to investigate, test and improve it. Thank you for giving us room to work and helping with clear, respectful reports.",
+            "features": [
+              "Individual app windows — macOS applications appear alongside Windows applications, with their own taskbar icons.",
+              "Native-style sizing and menus — resize app windows from their edges; app scaling follows Windows display scaling, and the app's real File, E",
+              "Fullscreen apps — use the green window button, F11 or Alt+Enter; press Esc to return to the previous window size.",
+              "App library and installation — manage apps from WSM or open supported .dmg , .pkg , and .app files.",
+              "System Apps folder — 38 built-in macOS apps, including Finder, System Settings, Terminal, Activity Monitor, Console, Disk Utility, Calculato",
+              "Xcode workflows — automated first-launch component setup and license handling, including after Xcode updates.",
+              "iOS Simulator — run simulator devices alongside Windows applications, with a lighter device profile and regular support in 0.2.6.",
+              "Responsive streaming and input — approximately 60 fps app windows, lower key/click latency and preserved macOS animations in new installatio"
+            ],
+            "sections": [
+              "See it running",
+              "iOS Simulator on Windows",
+              "Xcode on Windows",
+              "GarageBand on Windows",
+              "Logic Pro — community screenshot",
+              "Safari on Windows",
+              "WSM App Library",
+              "Features",
+              "Getting started",
+              "Requirements",
+              "Xcode and iOS Simulator resources",
+              "Windows on ARM64",
+              "Installation",
+              "Screenshots"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 14892
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "GopeedLab/gopeed",
+          "owner": "GopeedLab",
+          "name": "gopeed",
+          "url": "https://github.com/GopeedLab/gopeed",
+          "homepage": "https://gopeed.com",
+          "description": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+          "language": "Go",
+          "topics": [
+            "android",
+            "bittorrent",
+            "cross-platform",
+            "download-manger",
+            "downloader",
+            "downloadmanager",
+            "ed2k",
+            "flutter"
+          ],
+          "stars": 29032,
+          "forks": 1902,
+          "open_issues": 381,
+          "starGain": 128,
+          "heat": 128,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 2787,
+          "created_at": "2019-04-21T07:23:32Z",
+          "pushed_at": "2026-12-07T00:15:32Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.3,
+          "breakdown": {
+            "heat": 80,
+            "community": 84,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 15,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Gopeed is a modern, high-speed download manager for desktop, mobile, and the web. It’s free and open source, with support for HTTP, FTP, HLS, BitTorrent files, magnet links, and ed2k .\n\n- ⚡ High-speed downloads — combine concurrent tasks, multi-connection HTTP transfers, and peer-to-peer BitTorrent downloads to make the most of your bandwidth. - 🧲 Multiple protocols — download via HTTP/HTTPS, FTP/FTPS/FTPES, HLS, BitTorrent, magnet links, and ed2k. FTP supports files and directories. HLS downloads merge on-demand .m3u8 segments into a single playable file. - 🌱 Full-featured BitTorrent — use DHT peer discovery, uTP transport, Web Seeds, selective file downloads, tracker management (including WebTorrent trackers), peer and piece statistics, and ratio- or time-based seeding limits. - 📋 Flexible task management — pause, resume, retry, run batch operations, search, filter by status, organize with categories, and recover tasks after a restart. - 🪶 Lightweight native experience — the main interface is rendered natively with Flutter. No Electron. No WebView shell. Enjoy a smaller footprint, lower overhead, and responsive performance. - 💻 Cross-platform — available for Windows, macOS, Linux, Android, iOS, and the web, with Docker and QNAP deployment options. - 🎨 Customizable appearance — follow your system theme or choose light or dark mode, with eight accent colors. - 📐 Responsive interface — task lists, navigation, settings, and detail views adapt to phones, tablets, and resi",
+            "features": [
+              "⚡ High-speed downloads — combine concurrent tasks, multi-connection HTTP transfers, and peer-to-peer BitTorrent downloads to make the most o",
+              "🧲 Multiple protocols — download via HTTP/HTTPS, FTP/FTPS/FTPES, HLS, BitTorrent, magnet links, and ed2k. FTP supports files and directories",
+              "🌱 Full-featured BitTorrent — use DHT peer discovery, uTP transport, Web Seeds, selective file downloads, tracker management (including WebT",
+              "📋 Flexible task management — pause, resume, retry, run batch operations, search, filter by status, organize with categories, and recover ta",
+              "🪶 Lightweight native experience — the main interface is rendered natively with Flutter. No Electron. No WebView shell. Enjoy a smaller foot",
+              "💻 Cross-platform — available for Windows, macOS, Linux, Android, iOS, and the web, with Docker and QNAP deployment options.",
+              "🎨 Customizable appearance — follow your system theme or choose light or dark mode, with eight accent colors.",
+              "📐 Responsive interface — task lists, navigation, settings, and detail views adapt to phones, tablets, and resizable desktop windows."
+            ],
+            "sections": [
+              "🚀 Introduction",
+              "✨ Features",
+              "🤖 AI Integration",
+              "⬇️ Download",
+              "🛠️ Command-line tool",
+              "🔌 Browser Extension",
+              "📱 WeChat Official Account",
+              "💝 Donate",
+              "👨‍💻 Development",
+              "🌍 Environment",
+              "📋 Clone",
+              "🤝 Contributing",
+              "🏗️ Build",
+              "❤️ Credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 11254
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "category": "ai",
+      "lastPushed": "2026-11-16",
+      "times": 1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "Folkbench/folkbench",
+      "category": "ai",
+      "lastPushed": "2026-11-24",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "KKKKhazix/AIHOT",
+      "category": "ai",
+      "lastPushed": "2026-11-10",
+      "times": 1
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 2
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "microsoft/TokenEconomizer",
+      "category": "ai",
+      "lastPushed": "2026-11-09",
+      "times": 1
+    },
+    {
+      "full_name": "sybil-solutions/inference-optimisation-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 1
+    },
+    {
+      "full_name": "Sandflow-ai/sand3d",
+      "category": "ai",
+      "lastPushed": "2026-11-13",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

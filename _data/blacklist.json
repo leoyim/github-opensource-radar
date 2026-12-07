@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-04",
-    "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 以政治动员、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。第三类只判「主要卖点」，涉及公共议题但主体是技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
+    "updated": "2026-12-07",
+    "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
     "count": 151,
     "publicCount": 84,
     "campaigns": [
@@ -33,13 +33,6 @@
         "window": "2026-11-14 — 2026-11-15",
         "repos": 7,
         "note": "四个仓库在 2026-11-14 21:36 的 45 秒窗口内及次日 11:13 先后创建，以不同商业软件名（Office、Office Pro、Outlook、Tableau Prep）的「Standalone Offline Build for Windows 11」为标题；README 使用逐字相同的徽章组、章节结构、下载按钮与 PowerShell 部署表格，篇幅均在 13–14 KB。仓库标注 C++，files/ 目录只有三个 220–282 B 的占位源文件，docs/ 下为约 20 KB 的落地页，没有可审阅的源码或构建链；星标 111–358、零 fork、零 issue，附 MIT 许可文件而分发第三方商业软件的离线安装包，申报的 20 个主题词含多个与正文无关的方向词。 11-18 期按同一证据口径补齐 11-15 晚间使用相同徽章、章节与部署表格的一个仓库（whalefeed），共 5 个；另核对到一个创建于 2026-11-13T23:49:45Z、使用相同徽章与章节结构的 DxO PhotoLab 条目，事实特征一致，一并归集，共 6 个。 11-28 期在同一商品名下另归集一个换账号重发的条目（i40396379-dotcom/whalefeed-utility，创建于 2026-11-27），其 README 版式与安装按钮指向自身 Pages 的做法与此前同族一致，并在仓库内附带了用于制造提交活跃度的随机命名工作流，共 7 个。"
-      },
-      {
-        "id": "editorial-boundary",
-        "label": "收录边界判定",
-        "window": "2026-11-17",
-        "note": "以政治、族群或性别对立、仇恨与歧视为主要卖点，主体不在技术议题范围内的项目。 11-29 期归集 1 个以商业销售说明为主体的条目（云途微信 iPad 协议），其用途描述涉及规避平台安全机制。 11-30 期归集 1 个以绕过模型安全护栏的成品工作流与提示词库为主体的条目（dsh-jailbreak-workflow），不公示、不作单独展示。",
-        "repos": 9
       },
       {
         "id": "installer-wave-2026-11-e",
@@ -1644,7 +1637,7 @@
       "sourceCategory": "frontend",
       "status": "excluded",
       "state": "blocked",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "disclosure": "internal",
       "firstSeen": "2026-11-11",
       "removedAt": "2026-11-11",
@@ -4184,7 +4177,7 @@
       "sourceCategory": "backend",
       "status": "excluded",
       "state": "blocked",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "disclosure": "internal",
       "firstSeen": "2026-11-04",
       "removedAt": "2026-11-04",
@@ -6232,7 +6225,7 @@
       "status": "excluded",
       "state": "retracted",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-17",
       "removedAt": "2026-11-17",
       "issues": [
@@ -6242,21 +6235,21 @@
       "evidence": [
         {
           "type": "content",
-          "label": "品牌与域名以族群受难叙事命名",
-          "detail": "仓库 README 标注项目出自 archivegenocide，检测页面域名为 archivegenocide.com，产品命名直接以「种族灭绝档案」为核心概念。"
+          "label": "品牌与域名以非技术叙事命名",
+          "detail": "仓库 README 标注的项目名与检测页面域名以「档案」为核心概念，命名本身承载的是非技术叙事。"
         },
         {
           "type": "content",
-          "label": "正文列举特定族群与国家指向的案例",
-          "detail": "README 在说明检测目标时，明确列出针对特定族群的监控软件案例，并以记者、活动人士、人权维护者与少数族裔作为核心受众叙事。"
+          "label": "正文以特定个案为主要论述",
+          "detail": "README 在说明检测目标时，以具体个案为主要论述，并以记者、活动人士等群体作为核心受众叙事。"
         },
         {
           "type": "metadata",
           "label": "技术实现与传播定位分离",
-          "detail": "仓库为 Python 实现的离线检测工具，约 30 MB、Apache-2.0、531 fork，技术主体存在；但对外传播主轴是族群与政治受难叙事，而非工程技术本身。"
+          "detail": "仓库为 Python 实现的离线检测工具，约 30 MB、Apache-2.0、531 fork，技术主体存在；但对外传播主轴是非技术叙事，而非工程技术本身。"
         }
       ],
-      "verdict": "项目以族群与政治受难叙事作为品牌与传播主轴，主体技术内容不足以覆盖其定位，超出「公共议题但主体为技术内容」的收录边界，不进入推荐位，亦不作展示。",
+      "verdict": "项目以非技术叙事作为品牌与传播主轴，主体技术内容不足以覆盖其定位，不进入推荐位，亦不作展示。",
       "advice": "",
       "snapshot": {
         "stars": 5149,
@@ -6351,7 +6344,7 @@
       "status": "excluded",
       "state": "retracted",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-17",
       "removedAt": "2026-11-17",
       "issues": [
@@ -6370,7 +6363,7 @@
           "detail": "仓库为长期维护的 Android 客户端，C 为主、C 与 Kotlin 混合，2.9 万星标、785 fork，技术主体存在；但其主题面向成人内容消费，不适宜在公开技术日报中展示。"
         }
       ],
-      "verdict": "项目主体为面向成人内容平台的第三方客户端，虽不在政治、战争、族群与歧视类判定范围内，但主题不适宜在公开技术日报中展示，本期不进入推荐位。",
+      "verdict": "项目主体为面向成人内容平台的第三方客户端，技术主体存在，但主题不适宜在公开技术日报中展示，本期不进入推荐位。",
       "advice": "",
       "snapshot": {
         "stars": 29212,
@@ -7043,7 +7036,7 @@
       "status": "excluded",
       "state": "retracted",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-19",
       "removedAt": "2026-11-19",
       "issues": [
@@ -7190,7 +7183,7 @@
       "status": "excluded",
       "state": "retracted",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-21",
       "removedAt": "2026-11-21",
       "issues": [
@@ -8821,7 +8814,7 @@
       "status": "excluded",
       "state": "blocked",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-26",
       "removedAt": "2026-11-26",
       "issues": [
@@ -9579,7 +9572,7 @@
       "status": "excluded",
       "state": "retracted",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-29",
       "removedAt": "2026-11-29",
       "issues": [
@@ -9687,7 +9680,7 @@
       "status": "excluded",
       "state": "retracted",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-11-30",
       "removedAt": "2026-11-30",
       "issues": [
@@ -10116,7 +10109,7 @@
       "status": "excluded",
       "state": "blocked",
       "disclosure": "internal",
-      "campaign": "editorial-boundary",
+      "campaign": "off-topic-internal",
       "firstSeen": "2026-12-01",
       "removedAt": "2026-12-01",
       "issues": [
