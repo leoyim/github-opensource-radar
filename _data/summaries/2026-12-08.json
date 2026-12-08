@@ -1,0 +1,90 @@
+{
+  "magnitudedev/magnitude": {
+    "summary_zh": "开源推理引擎，把模型权重摊到 GPU、内存与 SSD 三级上，让普通 Mac 与 PC 也能跑大模型。支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU，装完可一键接入 Pi、OpenCode、Hermes、Codex 等 agent。179 天 11,870 星、952 fork、69 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它的取舍是「按你的芯片编译内核」，而不是「按显存挑模型档」：内核针对具体硬件编译优化，KV 内存弹性伸缩、并发 agent 共享前缀缓存。代价写在它自己的 FAQ 里——首次运行要编译，SSD 参与权重流式读取会带来磨损与延迟波动。与同台的 ollama 相比，前者是运行时加模型仓库，它是把一台机器的内存层级榨干。"
+  },
+  "HKUDS/Game-Anything": {
+    "summary_zh": "把想学的主题变成可玩的浏览器游戏：给一个题目，agent 生成带规则的互动关卡，知识嵌在规则与胜负条件里而不是做成选择题。附 GameHub 供提交自造游戏，首发 16 款。2 天 2,496 星、241 fork、9 个未结 issue，MIT，出自港大数据智能实验室。",
+    "highlight_zh": "值得看的是知识载体换了：不做问答卡片，而是把概念写进规则，靠「做决定→看结果→重玩」形成反馈回路。2 天只有 9 个未结 issue，说明它刚发布、还没被大规模使用；16 款首发游戏覆盖的学科宽度，比单个游戏的完成度更能说明这套 harness 的边界在哪。"
+  },
+  "datawhalechina/hello-agents": {
+    "summary_zh": "Datawhale 的中文智能体教程《从零开始构建智能体》：从概念与经典范式讲到自研 HelloAgents 框架，覆盖上下文工程、Memory、协议、评估与 Agentic RL（SFT 到 GRPO），并落到旅行助手、赛博小镇两个综合项目。457 天 89,228 星、11,151 fork、195 个未结 issue，可在线阅读、可下 PDF。",
+    "highlight_zh": "它先把两类 agent 分开：Dify、Coze、n8n 那类流程驱动的软件工程，和以模型决策为核心的 AI Native 形态，教程只讲后者，并要求不用现成框架、从零手写一遍。这种「不给框架、给实现路径」的写法，价值高于再包一层 SDK；对应风险是教程与快速演进的协议生态之间有时间差，动手时以仓库代码版本为准。"
+  },
+  "ollama/ollama": {
+    "summary_zh": "本地跑开源权重的标准入口：一条命令拉起 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等模型，提供 CLI、REST API 与 Python/JS 客户端，也能直接接 Claude Code、OpenClaw、OpenCode、Codex、Copilot。1,260 天 189,529 星、19,462 fork、5,005 个未结 issue，MIT。",
+    "highlight_zh": "它的定位已经从「本地跑 Llama 的脚本」变成模型分发与 agent 接入的中间层：同一套 REST 接口同时服务本地权重与云端模型，真正的护城河是客户端生态而不是推理内核——内核仍是 llama.cpp 系算子。5,005 个未结 issue 是同一枚硬币的另一面：模型与硬件组合太散，问题收敛不下来。"
+  },
+  "morluto/rea": {
+    "summary_zh": "让编码 agent 逆向分析本机的应用、游戏与网页：调用 Hopper、Ghidra 等工具取证据，agent 读代码与调用位置，再解释某个功能怎么实现，或据此重建一份。附 CLI 与可复现的练习环境，README 给出恐龙游戏调速度、Notion 剪贴板链路、安卓登录码等七个案例。238 天 492,604 星、118,816 fork，MIT。",
+    "highlight_zh": "设计要点是把逆向做成可核查的证据链而不是一次性结论：agent 必须先定位到代码、指出它被用在哪、再给解释，人可以回查每一步。七个案例从 DOS 游戏弹幕环到 CTF flag 检查器，覆盖面比单一功能更能说明工具边界。它是本期星标体量最大的项目，判断对自身工作流的价值，建议先照 README 跑通一个案例再下结论。"
+  },
+  "wrong-nebula/sculta": {
+    "summary_zh": "用约 1.2–1.7 MB 的纯 Rust 二进制替掉 953 MB 的 headless Blender：为 agent 提供 B-rep 折面建模、布尔、CLI、WASM 与 MCP server，配一套声明式管道语言。5 天 12,829 星、1,030 fork、168 个未结 issue，GPL-3.0。",
+    "highlight_zh": "关键不是「小而快」，而是把 bpy 脚本换成声明式管道加语义选择器（vertical、top rim、outer rim），彻底绕开易碎的整数顶点索引；布尔默认强制流形（watertight），并内置零 GPU 的四视图 studio 渲染。5 天就积到 168 个未结 issue，说明几何边界情形还在密集踩坑，拿它做量产件要留验证余量。"
+  },
+  "alchaincyf/huashu-art-motion": {
+    "summary_zh": "Claude Code 与 Codex 的艺术动画 skill：35 种艺术风格、9 种解说语法，画面用代码画、配乐用脚本合成，产出无口播的解说短片。仓库含超级玛丽、博物馆奇妙夜、穿越名画三支成片与参数拆解。63 天 8,413 星、821 fork、2 个未结 issue，MIT。",
+    "highlight_zh": "它的自述把版权边界写清楚了：构图与叙事方法可学，原片画面与配乐转录一律不入库，字体只用 SIL OFL 1.1，参考频道以链接形式给出、仓库只留测量出来的参数。这套「只留参数、不留他人素材」的做法，比技能本身更值得借鉴——做生成式内容时，这是能落到文件里的合规姿态。"
+  },
+  "ruvnet/ruflo": {
+    "summary_zh": "面向多 agent 编排的 harness：swarm 协同、任务（mission）调度、自适应记忆、向量 RAG 与联邦，提供 CLI、MCP server 与桌面控制台；手机端可只读查看工作区状态，设备用配对码撤销。553 天 83,121 星、9,803 fork、590 个未结 issue，MIT。",
+    "highlight_zh": "它把「agent 能替你动手」拆成可回收的权限阶梯：默认只读，写操作要显式授权（write + ask），手机端只能看不能改，配对码按密码对待、可单设备吊销。这套默认值比功能列表更重要——多 agent 系统出问题，几乎都出在权限边界模糊，而不是能力不够。"
+  },
+  "react/react": {
+    "summary_zh": "React 本体：声明式 UI、组件化、一次学习多处书写三条主张没变，可渐进接入既有项目，也能用 Node 做服务端渲染、经 React Native 落到移动端。4,945 天 252,509 星、52,139 fork、1,727 个未结 issue，MIT。",
+    "highlight_zh": "收录它的理由不是新闻性，而是对照价值：本期前端只有三席，另外两席都以它为宿主——liquid-glass 把控件渲染下沉到 WebGL2，TanStack Router 把类型安全推到路由与 loader 层。看清这两条支线，才知道 React 这层抽象今天被推到了哪一步。"
+  },
+  "bilalgursen/liquid-glass": {
+    "summary_zh": "用 WebGL2 画的 React 玻璃控件：每个按钮、开关、滑块都是一枚实时折射的透镜，配弹簧物理，行为层复用 UI SDK。控件按动作命名（press、merge、travel、flow、drag、hold），一条 shadcn 命令即可装。39 天 2,569 星、137 fork、3 个未结 issue，MIT。",
+    "highlight_zh": "它把「玻璃质感」从静态滤镜变成有折射率的实体：光在控件边缘弯折，按下时有位移反馈，而不是叠一层 blur 糊过去。代价是每个控件都要吃 GPU，表单密集的页面会明显吃力——适合做单点强调，不适合铺满整屏。3 个未结 issue 配 39 天年龄，说明 API 面还窄，接入成本低。"
+  },
+  "TanStack/router": {
+    "summary_zh": "类型安全的客户端优先路由与全栈框架：路由、参数、loader 端到端推导，search params 走 schema 校验，内置缓存、预取与失效，支持嵌套布局、服务端函数，配 TanStack Start 做全文档 SSR 与流式渲染。2,885 天 15,494 星、1,970 fork、926 个未结 issue，MIT。",
+    "highlight_zh": "它的取舍是把检查前移到编译期：路由路径写错、参数漏传、search param 类型不符都在编辑器里报错，而不是运行时白屏。代价是构建期的类型推导开销；926 个未结 issue 反映的是生态碎片——Router 与 Start 的版本组合要挑着搭，别默认取最新。"
+  },
+  "storytold/photocraft": {
+    "summary_zh": "纯 Rust 从零重写的图片编辑器，目标对齐 Photoshop：图层、蒙版、调整图层、图层样式、文字、矢量、画笔与真实 PSD 读写，含 egui 界面、无头 CLI 与 MCP 驱动，可整体编到 WASM 在浏览器里跑。69 天 83,569 星、14,610 fork、7,422 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它给的是可核对的数字而不是宣传语：psd-tools 测试集 309 个文件里 307 个开-存往返渲染一致，另一组 170 个里 169 个一致；CPU 合成器作参考真值，wgpu 合成器与之逐像素对拍——这种口径只有真做过逐像素比对才写得出来。24 个 crate 在编译期强制分层，干净房间实现、不含任何专有代码与着色器。"
+  },
+  "avelino/awesome-go": {
+    "summary_zh": "Go 生态的清单型项目：按主题分门别类收框架、库与工具，靠社区 PR 维护，附官网、贡献指南与公开的经费口径。4,538 天 198,236 星、13,884 fork、100 个未结 issue，MIT。",
+    "highlight_zh": "它的价值不在「又一个 awesome」，而在 4,538 天后仍在维护、未结 issue 只有 100 个——清单类项目能做到这个比例，说明背后有稳定审稿流程在跑。选型时把它当索引用，具体条目仍要回仓库看提交与发布节奏；清单本身不构成质量背书。"
+  },
+  "hiddify/hiddify-app": {
+    "summary_zh": "基于 sing-box 的跨平台代理客户端：一套界面覆盖 Android（含 TV）、iOS、Windows、macOS、Linux，支持 VLESS、VMess、Trojan、Reality、Shadowsocks、Hysteria2、TUIC、WireGuard、SSH 等协议，兼容 sing-box、V2Ray、Clash Meta 各类订阅，附服务端用 HiddifyCli。1,297 天 34,872 星、3,321 fork、92 个未结 issue。",
+    "highlight_zh": "技术上值得看的是协议与订阅格式的归一化：同一份配置在五个系统上走同一条解析路径，自动测速选点、按应用分流、Android 侧支持连接共享。它与同类的差别在多端一致性与订阅兼容度，而不在自研协议——内核仍是 sing-box 与 Xray。许可标注为 NOASSERTION，二次分发前需自行核对条款。"
+  },
+  "simdjson/simdjson": {
+    "summary_zh": "用 SIMD 指令与微并行算法解析 JSON：官方口径比 RapidJSON 快 4 倍、比 nlohmann/json 快 25 倍，运行时按 CPU 自动选解析器，支持完整 JSON 与 UTF-8 校验、无损解析与 NDJSON。3,182 天 24,767 星、1,378 fork、126 个未结 issue，Apache-2.0。",
+    "highlight_zh": "具体数字比「快」有用：压缩 JSON 到 20 GB/s、UTF-8 校验 14–45 GB/s、NDJSON 6 GB/s，并列出 Meta Velox、Node.js 运行时、ClickHouse、Apache Doris、Milvus、StarRocks 的采用。它是那种不出现在应用层、却决定管道上限的组件——做数据管线时先量这一层，常比换引擎更划算。"
+  },
+  "MariaDB/server": {
+    "summary_zh": "MySQL 的社区分支，由原 MySQL 团队核心成员发起，保持线协议与语法兼容，同时长出自己的能力：原生 VECTOR 类型与 HNSW 近似最近邻（11.8 起，无需扩展）、多种可插拔存储引擎、Galera 同步多主、CTE 与窗口函数、时空与全文检索。4,590 天 8,731 星、2,261 fork、687 个未结 issue，GPL-2.0。",
+    "highlight_zh": "这一版把向量检索做进了关系库本体，而不是外挂扩展——对已有 MySQL 部署是最省事的迁移路径：同一份数据既能走 SQL 事务，也能做 ANN 查询。要注意的是 8,731 星配 687 个未结 issue，说明社区重心偏向基金会与企业侧的发布节奏，个人贡献者上手门槛不低。"
+  },
+  "ayghri/i-have-adhd": {
+    "summary_zh": "给编码 agent 的输出约束 skill：先说下一步动作、多步任务编号、每轮结尾给一个具体动作、压掉跑题、状态每轮重述、时间估算给到分钟。装到 Claude Code 等 agent 上即生效，README 有 14 种语言版本。208 天 65,303 星、3,846 fork、54 个未结 issue，MIT。",
+    "highlight_zh": "这是「用提示词固化交互契约」的样本：八条规则全部指向可观察的输出形态，而不是要求模型更聪明。3,846 fork 与 54 个未结 issue 说明很多人改过这份规则——这类 skill 的真实成本在长期调参，模型一换代，规则集合就要重测一遍。"
+  },
+  "yt-dlp/yt-dlp": {
+    "summary_zh": "命令行音视频下载器，支持数千个站点，是 youtube-dl 的活跃分支：格式筛选、字幕、SponsorBlock、后处理、插件机制与嵌入调用齐备。2,234 天 213,713 星、19,011 fork、2,747 个未结 issue，Unlicense。",
+    "highlight_zh": "它的长期价值在站点适配的维护强度：2,747 个未结 issue 里大半是站点改版导致的提取器失效，只能靠高频发布追平。当成依赖用时，要把版本更新纳入例行维护——锁定旧版本等于接受一批已知失效。这也是它星标最多、却最不适合「装一次不管」的那类项目。"
+  },
+  "vorssaint/vorssaint-utils": {
+    "summary_zh": "macOS 菜单栏工具箱，一个图标替代十几个付费小工具：按应用调音量与输出、系统监控（CPU/GPU/内存/温度/电池/功耗）、窗口切换与吸附、Dock 预览、剪贴板历史、文本片段、文件搁架、卸载器，可只装有用的模块。178 天 38,024 星、2,062 fork、2,019 个未结 issue，GPL-3.0。",
+    "highlight_zh": "卖点是按需安装单模块而非整套打包，配合无账号、无遥测、无订阅的声明，直指 Mac 工具类软件的订阅疲劳。2,019 个未结 issue 集中反映一件事：模块越多，系统版本与权限（辅助功能、输入监控）的组合越难覆盖。装之前先只用一两个模块观察稳定性，不要一次全开。"
+  },
+  "zortos293/XSEmu": {
+    "summary_zh": "Windows 上的 Xbox Series X|S（GDK）游戏启动器：自带核心已停更，改为按需安装社区 runner，每个 runner 钉到具体 release 或 commit 并校验 SHA-256，支持着色器预缓存、存档迁移与自动更新，上游仓库不可达时从社区镜像取同一校验值。15 天 1,658 星、133 fork、65 个未结 issue，GPL-3.0。",
+    "highlight_zh": "工程纪律值得单独看：仓库不含游戏文件、主机固件与 SDK 头文件，明确不解密包、不绕过 DRM，runner 一律按 SHA-256 或 commit 钉死——把兼容层与内容分发在文件层面切开了。65 个未结 issue 配 15 天年龄，说明还在早期，实际跑通率取决于具体游戏的 GDK 版本。"
+  },
+  "dazacode/vilauncher": {
+    "summary_zh": "社区游戏项目的启动器，覆盖 Windows、macOS、Linux：从 VIPortLive 拉项目列表，用 Git 与 Cargo 下载并构建，再用你自己的游戏文件启动；也支持任意 Git 地址的 Rust 项目、预编译 ZIP 与本机已有构建。11 天 1,068 星、105 fork、23 个未结 issue，GPL-3.0。",
+    "highlight_zh": "它把「构建」当成一等公民：更新可回退一级、带磁盘空间管理、能按项目自己的已知问题清单做检查与修复、问题可一键开 issue，还有给开发者的 agent 接口。README 明确要求自备游戏文件，仓库只做编排与构建。23 个未结 issue 配 11 天年龄，属于刚起量、坑还没填完的阶段。"
+  },
+  "flectar/mail": {
+    "summary_zh": "原生邮件客户端，覆盖邮件、日历与联系人：Rust 加 Slint 重写界面层、用 Blitz 渲染 HTML。官方测量在 Linux 单 IMAP 账户（860 封）空载 60 秒后私有内存约 20 MB；Windows 7 个账户 6.9 万封未读时任务管理器显示 37.8 MiB（窗口在）、4.2 MiB（收进托盘）。96 天 3,083 星、250 fork、51 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "它把「快」拆成可复跑的口径：注明测的是私有内存、区间取两次运行、每个子进程都计入，并公开核对方法——这类声明比「比 Electron 快十倍」有说服力得多。HTML 渲染仍标为实验状态，复杂营销邮件可能走样，这是它与成熟客户端之间最后的差距。"
+  }
+}

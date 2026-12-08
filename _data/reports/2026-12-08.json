@@ -1,0 +1,1966 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T10:14:53.867+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-07",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 894,
+    "unclassified": 69,
+    "selected": 22,
+    "suppressedByHistory": 297,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "magnitudedev/magnitude",
+          "owner": "magnitudedev",
+          "name": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "homepage": "https://magnitude.dev",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 11870,
+          "forks": 952,
+          "open_issues": 69,
+          "starGain": 1026,
+          "heat": 1026,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 179,
+          "created_at": "2026-06-12T09:06:26Z",
+          "pushed_at": "2026-12-08T00:19:52Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.3,
+          "breakdown": {
+            "heat": 99,
+            "community": 77,
+            "activity": 68,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).\n\n⭐ Help us reach more developers and grow the Magnitude community. Star this repo!\n\n- macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm",
+            "features": [
+              "macOS: Apple silicon · Intel",
+              "Windows: x64",
+              "Linux x64: .deb · .rpm · .pkg.tar.zst",
+              "Linux ARM64: .deb · .rpm",
+              "Use your whole machine: streams experts from RAM and SSD, not just your GPU",
+              "Tuned to your chip: compiles and optimizes kernels per model on your exact hardware",
+              "Works out of the box: configures itself for your machine, no flags or manual tuning",
+              "Built for concurrent agents: flexing KV memory and shared prefix caches"
+            ],
+            "sections": [
+              "Get started",
+              "Why Magnitude?",
+              "How it runs on everyday hardware",
+              "FAQ",
+              "How does it run models bigger than my memory?",
+              "Why is it faster than other local engines?",
+              "What hardware do I need?",
+              "Which models can I run?",
+              "Which agents work with it?",
+              "Will streaming wear out my SSD or slow down my computer?",
+              "Is it free and private?"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6693
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "HKUDS/Game-Anything",
+          "owner": "HKUDS",
+          "name": "Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "homepage": "https://agx.cool",
+          "description": "Game-Anything: Play Games. Learn Anything",
+          "language": "JavaScript",
+          "topics": [
+            "agentic-ai",
+            "ai-agents",
+            "browser-games",
+            "edtech",
+            "game-based-learning",
+            "game-development",
+            "game-generation",
+            "llm"
+          ],
+          "stars": 2496,
+          "forks": 241,
+          "open_issues": 9,
+          "starGain": null,
+          "heat": 855.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 2,
+          "created_at": "2026-12-06T05:12:35Z",
+          "pushed_at": "2026-12-07T16:57:24Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.1,
+          "breakdown": {
+            "heat": 98,
+            "community": 64,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Turn anything you want to learn into an interactive game—with AI.\n\nLearn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice\n\nLearn through play, and apply your knowledge in realistic interactive game environments.",
+            "features": [
+              "🎮 Learn through decisions: Apply concepts directly instead of memorizing them.",
+              "⚡ Get immediate feedback: See how each choice affects the outcome.",
+              "🔁 Improve through replay: Experiment, adapt, and try different strategies.",
+              "🧠 No passive quizzes: The knowledge is embedded in the rules of the game.",
+              "2026-12-08 🎮 Start, pause and play again in every new game — Games made with ga init now open on a ready screen that states the goal and th",
+              "2026-12-07 🌠 First community contribution, one install for every coding agent, and ga mod — Space games built on the Bold Comic style pack ",
+              "2026-12-06 🚀 Initial release — the ga harness, agent API and 16 launch games on GameHub.",
+              "Learn: pick a topic"
+            ],
+            "sections": [
+              "Learn by Playing",
+              "What You Can Learn with Game-Anything",
+              "📰 News",
+              "How Game-Anything Works",
+              "AGX: Online Agent-Native Gaming for Learning",
+              "In AGX, you can:",
+              "Through gameplay, you will learn:",
+              "AGX also provides hands-on exposure to practical AI methods,",
+              "GameHub: Build a Game. Submit a PR. Share It with Everyone",
+              "Games Already on GameHub",
+              "Make Your Own Game",
+              "Quick Start",
+              "Install from Source",
+              "Install into Your Coding Workspace"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 37669
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "datawhalechina/hello-agents",
+          "owner": "datawhalechina",
+          "name": "hello-agents",
+          "url": "https://github.com/datawhalechina/hello-agents",
+          "homepage": "https://hello-agents.datawhale.cc",
+          "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "llm",
+            "rag",
+            "tutorial"
+          ],
+          "stars": 89228,
+          "forks": 11151,
+          "open_issues": 195,
+          "starGain": 309,
+          "heat": 309,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 457,
+          "created_at": "2025-09-07T09:50:24Z",
+          "pushed_at": "2026-12-07T04:14:19Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 86.2,
+          "breakdown": {
+            "heat": 89,
+            "community": 94,
+            "activity": 66,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Hello-Agents 🤖 《从零开始构建智能体》 从基础理论到实际应用，全面掌握智能体系统的设计与实现\n\n&emsp;&emsp;如果说 2024 年是\"百模大战\"的元年，那么 2025 年无疑开启了\"Agent 元年\"。技术的焦点正从训练更大的基础模型，转向构建更聪明的智能体应用。然而，当前系统性、重实践的教程却极度匮乏。为此，我们发起了 Hello-Agents 项目，希望能为社区提供一本从零开始、理论与实战并重的智能体系统构建指南。\n\n&emsp;&emsp;Hello-Agents 是 Datawhale 社区的 系统性智能体学习教程 。如今 Agent 构建主要分为两派，一派是 Dify，Coze，n8n 这类软件工程类 Agent，其本质是流程驱动的软件开发，LLM 作为数据处理的后端；另一派则是 AI 原生的 Agent，即真正以 AI 驱动的 Agent。本教程旨在带领大家深入理解并构建后者——真正的 AI Native Agent。教程将带领你穿透框架表象，从智能体的核心原理出发，深入其核心架构，理解其经典范式，并最终亲手构建起属于自己的多智能体应用。我们相信，最好的学习方式就是动手实践。希望这本教程能成为你探索智能体世界的起点，能够从一名大语言模型的\"使用者\"，蜕变为一名智能体系统的\"构建者\"。",
+            "features": [
+              "📖 Datawhale 开源免费 完全免费学习本项目所有内容，与社区共同成长",
+              "🔍 理解核心原理 深入理解智能体的概念、历史与经典范式",
+              "🏗️ 亲手实现 掌握热门低代码平台和智能体代码框架的使用",
+              "🛠️ 自研框架 HelloAgents 基于 Openai 原生 API 从零构建一个自己的智能体框架",
+              "⚙️ 掌握高级技能 一步步实现上下文工程、Memory、协议、评估等系统性技术",
+              "🤝 模型训练 掌握 Agentic RL，从 SFT 到 GRPO 的全流程实战训练 LLM",
+              "🚀 驱动真实案例 实战开发智能旅行助手、赛博小镇等综合项目",
+              "📖 求职面试 学习智能体求职相关面试问题"
+            ],
+            "sections": [
+              "🎯 项目介绍",
+              "📚 快速开始",
+              "在线阅读",
+              "本地阅读",
+              "✨ 你将收获什么？",
+              "📖 内容导航",
+              "社区贡献精选 (Community Blog)",
+              "PDF 版本下载",
+              "💡 如何学习",
+              "下一步规划",
+              "🤝 如何贡献",
+              "🙏 致谢",
+              "核心贡献者",
+              "Extra-Chapter 贡献者"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14150
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "ollama/ollama",
+          "owner": "ollama",
+          "name": "ollama",
+          "url": "https://github.com/ollama/ollama",
+          "homepage": "https://ollama.com",
+          "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+          "language": "Go",
+          "topics": [
+            "deepseek",
+            "gemma",
+            "glm",
+            "go",
+            "golang",
+            "gpt-oss",
+            "llama",
+            "llm"
+          ],
+          "stars": 189529,
+          "forks": 19462,
+          "open_issues": 5005,
+          "starGain": 149,
+          "heat": 149,
+          "heatBasis": "trending",
+          "heatPercentile": 83,
+          "ageDays": 1260,
+          "created_at": "2023-06-26T19:39:32Z",
+          "pushed_at": "2026-12-08T02:00:45Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 88.4,
+          "breakdown": {
+            "heat": 83,
+            "community": 99,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Start building with open models. Access the latest releases locally or in the cloud with complete privacy.\n\nThe official Ollama Docker image ollama/ollama is available on Docker Hub.\n\nYou'll be prompted to run a model or connect Ollama to your existing agents or applications such as Claude Code , OpenClaw , OpenCode , Codex , Copilot , and more.",
+            "features": [
+              "ollama-python",
+              "ollama-js",
+              "Discord",
+              "𝕏 (Twitter)",
+              "Reddit",
+              "llama.cpp project founded by Georgi Gerganov.",
+              "CLI reference",
+              "REST API reference"
+            ],
+            "sections": [
+              "Ollama",
+              "Download",
+              "macOS",
+              "Windows",
+              "Linux",
+              "Docker",
+              "Libraries",
+              "Community",
+              "Get started",
+              "Coding",
+              "AI assistant",
+              "Chat with a model",
+              "REST API",
+              "Python"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 19431
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "morluto/rea",
+          "owner": "morluto",
+          "name": "rea",
+          "url": "https://github.com/morluto/rea",
+          "homepage": "https://rea.tools",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai",
+            "android",
+            "claude-code",
+            "cli",
+            "cpp",
+            "dsh-plugin",
+            "html"
+          ],
+          "stars": 492604,
+          "forks": 118816,
+          "open_issues": 1290,
+          "starGain": 1126,
+          "heat": 1126,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 238,
+          "created_at": "2026-04-14T00:51:32Z",
+          "pushed_at": "2026-12-08T02:17:07Z",
+          "license": "MIT",
+          "rating": 5,
+          "composite": 95.7,
+          "breakdown": {
+            "heat": 99,
+            "community": 100,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "See a feature you like. Understand how it works, down to the binary level.\n\nAsk your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project.\n\nEnglish · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български · हिन्दी · Nederlands · বাংলা",
+            "features": [
+              "You ask your agent about an app, a game or a website on your computer.",
+              "REA looks inside it for your agent, using tools such as Hopper, Ghidra",
+              "Your agent reads the evidence : the code, where it is used, and what is",
+              "Your agent uses what it learned to explain the feature, or to build and",
+              "A command-line tool. Run the same analysis from your terminal, for",
+              "Practice environments for agents. Build a local copy of a recorded web",
+              "Installation and setup: agent registration, provider configuration, updates and uninstall.",
+              "Readiness and troubleshooting: diagnose one agent or analysis engine."
+            ],
+            "sections": [
+              "REA: Reverse Engineer Anything",
+              "What REA does",
+              "Get started",
+              "Showcases",
+              "Dinosaur game: change how fast it runs",
+              "Notion: follow a copy from the page to the clipboard",
+              "Aegis: rebuild an Android app's login codes",
+              "DX-Ball: recover a game's sound panning",
+              "CTF: solve a flag checker",
+              "TH04: recover a DOS game's bullet rings",
+              "How REA works",
+              "What you can analyze",
+              "Also in the box",
+              "Questions"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 13683
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "wrong-nebula/sculta",
+          "owner": "wrong-nebula",
+          "name": "sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "homepage": "",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+          "language": "Rust",
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "stars": 12829,
+          "forks": 1030,
+          "open_issues": 168,
+          "starGain": null,
+          "heat": 4399.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 5,
+          "created_at": "2026-12-02T18:09:07Z",
+          "pushed_at": "2026-12-07T13:45:15Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 89.3,
+          "breakdown": {
+            "heat": 100,
+            "community": 78,
+            "activity": 85,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 63,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.\n\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language ( Sculta-Pipe ), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n- Declarative Sculta-Pipe Language: Chain primitives and ops cleanly ( box bevel shell cut ) with semantic selectors ( vertical , top rim , bottom rim , outer rim , top , sides )—zero fragile integer vertex indices. - Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans with automatic batch chunking & fallback for multi-hole patterns, Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, pipe , loft ( segs 8..128), helical thread , sweep , text3d , and pattern linear / pattern radial . - Spatial Constraints, Feature Queries & Deterministic Craftsmanship Lint: Relational placement ( on(base) , align(axis, min center max, val) ), BVH-accelerated 3D clearance(a, b) , 2D section(part, z) loop/area queries, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min / p01 / med wall thick",
+            "features": [
+              "Declarative Sculta-Pipe Language: Chain primitives and ops cleanly ( box bevel shell cut ) with semantic selectors ( vertical , top rim , bo",
+              "Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans ",
+              "Spatial Constraints, Feature Queries & Deterministic Craftsmanship Lint: Relational placement ( on(base) , align(axis, min center max, val) ",
+              "Zero-GPU Rendering & Blueprints: Built-in 4-view ( quad ) or single-view ( front back right left top iso ) studio PNG renderer with branchle",
+              "Universal Import, Decimation & Export: Pure-Rust .glb (glTF 2.0 Y-up), .obj , and .stl importers ( load(\"item.glb\") ), topology-preserving Q",
+              "Optional Headless Server ( sculta-server ): Separate opt-in HTTP/1.1 worker crate ( cargo build --release -p sculta-server , compact static ",
+              "Let your coding agent set Sculta up: paste into Claude Code, Codex, Cursor, or Antigravity:",
+              "Agent setup runbook: docs/agent-setup.md"
+            ],
+            "sections": [
+              "Sculta",
+              "Features",
+              "Quickstart",
+              "Option 1 — Zero-Install via npm (Cross-Platform WASM)",
+              "Option 2 — Build Native Rust Binary (~1.7–1.8 MB)",
+              "For AI Agents",
+              "Cross-engine goal planner",
+              "MCP Server Setup ( sculta-mcp / npx -p sculta-3d sculta-mcp ",
+              "npm Package ( sculta-3d )",
+              "Where Sculta Runs (Edge, Cloud, Agent VMs & Air-Gapped Sandb",
+              "Cloudflare Workers / Edge / Browsers",
+              "No-Network Sandboxes (ChatGPT VM & AWS Lambda Python)",
+              "Documentation",
+              "Benchmarks"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 20645
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "alchaincyf/huashu-art-motion",
+          "owner": "alchaincyf",
+          "name": "huashu-art-motion",
+          "url": "https://github.com/alchaincyf/huashu-art-motion",
+          "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
+          "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "animation",
+            "claude-code",
+            "claude-code-skills",
+            "claude-skills",
+            "codex",
+            "explainer-video",
+            "generative-art"
+          ],
+          "stars": 8413,
+          "forks": 821,
+          "open_issues": 2,
+          "starGain": null,
+          "heat": 862.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 63,
+          "created_at": "2026-10-06T04:49:37Z",
+          "pushed_at": "2026-12-08T00:27:02Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.9,
+          "breakdown": {
+            "heat": 98,
+            "community": 74,
+            "activity": 58,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- 2026-10：Open Design（nexu-io 出品的开源 AI 设计工作区）的 motion-design skill 把 huashu-art-motion 列为设计来源之一，并在 skills/huashu-art-motion 收录了一份适配版，保留了 MIT 许可和上游出处。很高兴这套艺术动画的做法被另一个开源项目用起来，谢谢 Open Design 团队。也欢迎更多项目使用、反馈和贡献。\n\n把自己做成像素主角，跑完一整关。砖块、水管、关卡运动与转场用代码完成，人物用生成帧合成；下面直接截自65秒成片。\n\nClaude Code 的像素吉祥物 Clawd 从保安电脑的终端里蹦出来，打着手电夜巡纽约大都会博物馆，再穿过中央公园去自然史博物馆，天亮前赶回来装成展品。98秒，16个场景，无口播，配乐也是代码合成的。",
+            "features": [
+              "2026-10：Open Design（nexu-io 出品的开源 AI 设计工作区）的 motion-design skill 把 huashu-art-motion 列为设计来源之一，并在 skills/huashu-art-motion 收录了一份适配版，保留了 MIT 许",
+              "Tak（@cherry mx reds） 的《Art History Speedrun》是这个 skill 的起点。16 个艺术时代的场景构图和「少女＋猫穿越」的设定沿用了原片的思路，画面全部用代码重新画，配乐脚本里是原创示例乐谱（只保留拆解方法，不保留对原曲的转录）；仓库里不含",
+              "解说语法卡里拆解过的频道和资料（Kurzgesagt、Vox、3Blue1Brown、RSA Animate、TheOdd1sOut 等）都在各张卡的「一手参考」里给了链接，仓库只记测量出来的参数，不含他们的画面。",
+              "字体都是 SIL OFL 1.1 开源字体，清单和版权见 scripts/engine/lib/fonts/LICENSES.md 。",
+              "语音与私人配置：按需配置、可跳过，旧koubo入口兼容。",
+              "图片工具接入：先生成计划，由Agent调用工具，再验收并收纳素材。",
+              "兼容性与验证范围：三家安装重装通过；Codex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。",
+              "维护、扩展与发布：公共默认与私人配置分离，升级不覆盖个人选择，发布检查覆盖实际待发Git对象。"
+            ],
+            "sections": [
+              "huashu-art-motion · 艺术动画",
+              "动态",
+              "动画样片",
+              "核心案例：花叔闯进超级玛丽",
+              "Clawd 博物馆奇妙夜",
+              "花叔穿越名画",
+              "看效果",
+              "能做什么",
+              "里面有什么",
+              "背后的故事",
+              "致谢",
+              "关于作者",
+              "许可证",
+              "English"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12824
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "ruvnet/ruflo",
+          "owner": "ruvnet",
+          "name": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "homepage": "https://cognitum.one/ruPro",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "language": "TypeScript",
+          "topics": [
+            "agent-memory",
+            "agent-orchestration",
+            "agentic-ai",
+            "agentic-workflow",
+            "ai-agents",
+            "autonomous-agents",
+            "claude",
+            "claude-code"
+          ],
+          "stars": 83121,
+          "forks": 9803,
+          "open_issues": 590,
+          "starGain": 135,
+          "heat": 135,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 553,
+          "created_at": "2025-06-02T21:24:20Z",
+          "pushed_at": "2026-12-07T18:12:37Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.6,
+          "breakdown": {
+            "heat": 80,
+            "community": 93,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp\n\nThen open Claude Code in the same folder and give it a real task, for example:\n\nUse a ruflo swarm to review this repo: find the riskiest module, write tests for it, and summarise what you changed.",
+            "features": [
+              "In Settings → Claude control , select write + ask .",
+              "Ask Claude, “Create a mission to add a dark mode toggle. Show me the mission and its status.”",
+              "Confirm the pending creation request. Check Missions for the goal and Overview for the action log. This verifies that the mission was create",
+              "Select Take back control , then ask Claude to take another console action. The console should refuse it until you restore access.",
+              "Read-only by default. A phone sees the shared workspaces and their status, and changes nothing.",
+              "With --full , it opens terminals and Claude, Codex and other agent tabs that run as you, with a chat view for Claude and Codex.",
+              "A pairing code is a password. Check ruflo phone devices and remove a phone with ruflo phone revoke ."
+            ],
+            "sections": [
+              "ruOS Desktop",
+              "Run your first task",
+              "CLI Install",
+              "One-line install (POSIX shells only — see Windows note below",
+              "Interactive setup wizard — runs identically on every platfor",
+              "Quick non-interactive init",
+              "npx ruflo@latest init",
+              "Or install globally",
+              "MCP Server",
+              "Add Ruflo as an MCP server in Claude Code",
+              "Mission Control",
+              "Install and open the console",
+              "Create a mission with Claude",
+              "Phone connector"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 37160
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "react/react",
+          "owner": "react",
+          "name": "react",
+          "url": "https://github.com/react/react",
+          "homepage": "https://react.dev",
+          "description": "The library for web and native user interfaces.",
+          "language": "JavaScript",
+          "topics": [
+            "declarative",
+            "frontend",
+            "javascript",
+            "library",
+            "react",
+            "ui"
+          ],
+          "stars": 252509,
+          "forks": 52139,
+          "open_issues": 1727,
+          "starGain": 82,
+          "heat": 82,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 4945,
+          "created_at": "2013-05-24T16:15:54Z",
+          "pushed_at": "2026-12-07T22:03:18Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 92.9,
+          "breakdown": {
+            "heat": 93,
+            "community": 100,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "React is a JavaScript library for building user interfaces.\n\nDeclarative: React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable, simpler to understand, and easier to debug. Component-Based: Build encapsulated components that manage their own state, then compose them to make complex UIs. Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep the state out of the DOM. Learn Once, Write Anywhere: We don't make assumptions about the rest of your technology stack, so you can develop new features in React without rewriting existing code. React can also render on the server using Node and power mobile apps using React Native.\n\nReact has been designed for gradual adoption from the start, and you can use as little or as much React as you need :",
+            "features": [
+              "Declarative: React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will effic",
+              "Component-Based: Build encapsulated components that manage their own state, then compose them to make complex UIs. Since component logic is ",
+              "Learn Once, Write Anywhere: We don't make assumptions about the rest of your technology stack, so you can develop new features in React with",
+              "Use Quick Start to get a taste of React.",
+              "Add React to an Existing Project to use as little or as much React as you need.",
+              "Create a New React App if you're looking for a powerful JavaScript toolchain.",
+              "Quick Start",
+              "Tutorial"
+            ],
+            "sections": [
+              "React &middot;",
+              "Installation",
+              "Documentation",
+              "Examples",
+              "Contributing",
+              "Code of Conduct",
+              "Contributing Guide",
+              "Good First Issues",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5296
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "bilalgursen/liquid-glass",
+          "owner": "bilalgursen",
+          "name": "liquid-glass",
+          "url": "https://github.com/bilalgursen/liquid-glass",
+          "homepage": "https://liquidglass.onemorethink.dev",
+          "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+          "language": "TypeScript",
+          "topics": [
+            "liquid-glass",
+            "react",
+            "ui-components",
+            "webgl"
+          ],
+          "stars": 2569,
+          "forks": 137,
+          "open_issues": 3,
+          "starGain": 806,
+          "heat": 806,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 39,
+          "created_at": "2026-10-29T23:55:02Z",
+          "pushed_at": "2026-12-07T22:06:49Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.6,
+          "breakdown": {
+            "heat": 99,
+            "community": 62,
+            "activity": 58,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Docs: https://liquidglass.onemorethink.dev · Türkçe · For AI: llms.txt\n\nGlass components for React, drawn in WebGL2, with behaviour from UI SDK. Each is named for the one thing it does: press , merge , travel , flow , drag , hold . Copy a file, get exactly what the demo shows. MIT.\n\nnpx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json",
+            "features": [],
+            "sections": [
+              "Liquid Glass UI",
+              "Install",
+              "The set",
+              "AI assistants",
+              "Develop",
+              "Sponsors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7279
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "TanStack/router",
+          "owner": "TanStack",
+          "name": "router",
+          "url": "https://github.com/TanStack/router",
+          "homepage": "https://tanstack.com/router",
+          "description": "🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).",
+          "language": "TypeScript",
+          "topics": [
+            "framework",
+            "fullstack",
+            "javascript",
+            "react",
+            "route",
+            "router",
+            "routing",
+            "rpc"
+          ],
+          "stars": 15494,
+          "forks": 1970,
+          "open_issues": 926,
+          "starGain": 25,
+          "heat": 25,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 2885,
+          "created_at": "2019-01-14T13:54:39Z",
+          "pushed_at": "2026-12-07T07:36:40Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.1,
+          "breakdown": {
+            "heat": 80,
+            "community": 80,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"https://tanstack.com/api/readme/router.png\" alt=\"TanStack Router\" /\n\nA modern router designed for type safety, data‑driven navigation, and seamless developer experience.\n\n- End‑to-end type safety (routes, params, loaders) - Schema‑driven search params with validation - Built‑in caching, prefetching & invalidation - Nested layouts, transitions & error boundaries",
+            "features": [
+              "End‑to-end type safety (routes, params, loaders)",
+              "Schema‑driven search params with validation",
+              "Built‑in caching, prefetching & invalidation",
+              "Nested layouts, transitions & error boundaries",
+              "Full‑document SSR & streaming",
+              "Server functions & end‑to‑end type safety",
+              "Deployment‑ready bundling & builds",
+              "All the power of TanStack Router, plus full‑stack features"
+            ],
+            "sections": [
+              "TanStack Router",
+              "Read the Router Docs →",
+              "TanStack Start",
+              "Read the Start Docs →",
+              "Become a Sponsor!",
+              "Get Involved",
+              "Partners",
+              "Explore the TanStack Ecosystem"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9311
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "storytold/photocraft",
+          "owner": "storytold",
+          "name": "photocraft",
+          "url": "https://github.com/storytold/photocraft",
+          "homepage": "https://getartcraft.com/apps/photocraft",
+          "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+          "language": "Rust",
+          "topics": [
+            "art",
+            "image-editing",
+            "image-editing-software",
+            "image-editor",
+            "images",
+            "photo-editing",
+            "rust"
+          ],
+          "stars": 83569,
+          "forks": 14610,
+          "open_issues": 7422,
+          "starGain": 221,
+          "heat": 221,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 69,
+          "created_at": "2026-09-30T13:37:48Z",
+          "pushed_at": "2026-12-08T01:44:37Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 94.4,
+          "breakdown": {
+            "heat": 99,
+            "community": 94,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust. Layers, masks, adjustment layers, layer styles, type, vectors, brushes and real PSD files, in a native app written entirely in Rust. Open source, offline, and yours.\n\nPhotoCraft on getartcraft.com · ArtCraft · All Crafting Apps\n\nA caption card with a drop shadow, live type, and Vibrance and Curves adjustment layers, with the Curves editor open. The Great Wave off Kanagawa , Katsushika Hokusai, c. 1831",
+            "features": [
+              "Faithful round trips: opening and re-saving a document renders the same for 307 of the 309 files in the psd-tools test set and 169 of 170 in",
+              "Pixels that match: a composite oracle compares our render with Photoshop's own merged image, covering gradient interpolation (Classic, Perce",
+              "Large documents: PSB, 16 and 32-bit files, and CMYK and Lab documents open natively.",
+              "Engine first: a pure-data document model and a command engine, with a thin egui UI on top. Layering is enforced at build time across 24 crat",
+              "Two compositors: a CPU compositor serves as the reference oracle, and a wgpu compositor puts the canvas on the GPU. They are tested against ",
+              "Copy-on-write tiles: 256² sparse tiles make undo cheap and huge canvases light, and effect maps are cached per layer state.",
+              "Runs in the browser: the whole engine and UI compile to WebAssembly.",
+              "Clean-room: implemented from public specs and observed behaviour only. No proprietary code, shaders or assets."
+            ],
+            "sections": [
+              "Features",
+              "Everything in the box",
+              "PSD without compromise",
+              "Built for agents",
+              "Headless: open, edit, save",
+              "Apply one action list to a folder of images",
+              "Every subcommand explains itself",
+              "Let an agent drive it over MCP (headless, or bridged to the ",
+              "Under the hood",
+              "Get started",
+              "... accepted, source=Notarized Developer ID",
+              "Community packages",
+              "Documentation",
+              "Security"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 36910
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "avelino/awesome-go",
+          "owner": "avelino",
+          "name": "awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "homepage": "https://awesome-go.com",
+          "description": "A curated list of awesome Go frameworks, libraries and software",
+          "language": "Go",
+          "topics": [
+            "awesome",
+            "awesome-list",
+            "go",
+            "golang",
+            "golang-library",
+            "hacktoberfest"
+          ],
+          "stars": 198236,
+          "forks": 13884,
+          "open_issues": 100,
+          "starGain": 219,
+          "heat": 219,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 4538,
+          "created_at": "2014-07-06T13:42:15Z",
+          "pushed_at": "2026-12-06T11:36:28Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 90.9,
+          "breakdown": {
+            "heat": 97,
+            "community": 98,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "We use the Golang Bridge community Slack for instant communication, follow the form here to join.\n\nAwesome Go has no monthly fee , but we have employees who work hard to keep it running. With money raised, we can repay the effort of each person involved! You can see how we calculate our billing and distribution as it is open to the entire community. Want to be a supporter of the project click here.\n\nPlease take a quick gander at the contribution guidelines first. Thanks to all contributors; you rock!",
+            "features": [
+              "Awesome Go",
+              "Contents",
+              "Actor Model",
+              "Artificial Intelligence",
+              "Audio and Music",
+              "Authentication and Authorization",
+              "Blockchain",
+              "Bot Building"
+            ],
+            "sections": [
+              "Awesome Go",
+              "Contents",
+              "Actor Model",
+              "Artificial Intelligence",
+              "Audio and Music",
+              "Authentication and Authorization",
+              "Blockchain",
+              "Bot Building",
+              "Build Automation",
+              "Command Line",
+              "Advanced Console UIs",
+              "Standard CLI",
+              "Configuration",
+              "Continuous Integration"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 435114
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "hiddify/hiddify-app",
+          "owner": "hiddify",
+          "name": "hiddify-app",
+          "url": "https://github.com/hiddify/hiddify-app",
+          "homepage": "https://hiddify.com",
+          "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+          "language": "Dart",
+          "topics": [
+            "clash",
+            "clashmeta",
+            "ech",
+            "hysteria",
+            "hysteria2",
+            "proxy",
+            "reality",
+            "shadowsocks"
+          ],
+          "stars": 34872,
+          "forks": 3321,
+          "open_issues": 92,
+          "starGain": 38,
+          "heat": 38,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 1297,
+          "created_at": "2023-05-21T11:30:14Z",
+          "pushed_at": "2026-12-07T15:01:07Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.6,
+          "breakdown": {
+            "heat": 89,
+            "community": 86,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "فارسی 🇮🇷 / Русский 🇷🇺 / 简体中文 🇨🇳 / 日本語 🇯🇵 / Português-BR 🇧🇷\n\nThe Hiddify app is a free, open-source and ad-free proxy and VPN client for Android, iOS, Windows, macOS and Linux . It is built on sing-box and works with almost every protocol and subscription format, so you can use it with any proxy panel, including Hiddify Manager.\n\n- ✈️ One app on every device: Android (phones and Android TV), iOS, Windows, macOS and Linux. - 🎁 Free profiles: connect without a server of your own with the built-in free WARP and Psiphon profiles. - 🟡 Many protocols: VLESS, VMess, Trojan, Reality, Shadowsocks, Hysteria2, TUIC, WireGuard, SSH, AnyTLS and more, with the latest Xray-core and sing-box features such as VLESS encryption. - 🔗 Every subscription format: sing-box, V2Ray (Base64 or plain links), Clash and Clash Meta, with automatic subscription updates. - 🔍 Automatic server choice: the app tests every server and picks the fastest one; you can also choose a server yourself. - 🛡 Extra security and proxy unblocker options for countries with strong filtering, with ready rules for Iran, China, Russia and other regions. - 🔀 VPN or proxy mode, per-app routing on Android, and connection sharing with other devices on your network. - 📊 Profile details: remaining days and data for each subscription. - 🌍 30 languages, dark and light themes. - 💻 HiddifyCli for servers and computers without a desktop. - ⭐ Open source, secure and community driven, available on the official stores.",
+            "features": [
+              "✈️ One app on every device: Android (phones and Android TV), iOS, Windows, macOS and Linux.",
+              "🎁 Free profiles: connect without a server of your own with the built-in free WARP and Psiphon profiles.",
+              "🟡 Many protocols: VLESS, VMess, Trojan, Reality, Shadowsocks, Hysteria2, TUIC, WireGuard, SSH, AnyTLS and more, with the latest Xray-core a",
+              "🔗 Every subscription format: sing-box, V2Ray (Base64 or plain links), Clash and Clash Meta, with automatic subscription updates.",
+              "🔍 Automatic server choice: the app tests every server and picks the fastest one; you can also choose a server yourself.",
+              "🛡 Extra security and proxy unblocker options for countries with strong filtering, with ready rules for Iran, China, Russia and other region",
+              "🔀 VPN or proxy mode, per-app routing on Android, and connection sharing with other devices on your network.",
+              "📊 Profile details: remaining days and data for each subscription."
+            ],
+            "sections": [
+              "What is the Hiddify app?",
+              "🚀 Main features",
+              "🛍️ Get it on the stores",
+              "📥 Direct download",
+              "⚙️ Installation and tutorials",
+              "🌎 Translations",
+              "✏️ Acknowledgements",
+              "🎯 Donation and support",
+              "👩‍🏫 Collaboration and contact"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16262
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "simdjson/simdjson",
+          "owner": "simdjson",
+          "name": "simdjson",
+          "url": "https://github.com/simdjson/simdjson",
+          "homepage": "https://simdjson.org",
+          "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+          "language": "C++",
+          "topics": [
+            "aarch64",
+            "arm64",
+            "avx2",
+            "avx512",
+            "c-plus-plus",
+            "clang",
+            "clang-cl",
+            "cpp11"
+          ],
+          "stars": 24767,
+          "forks": 1378,
+          "open_issues": 126,
+          "starGain": 19,
+          "heat": 19,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 3182,
+          "created_at": "2018-03-23T00:49:18Z",
+          "pushed_at": "2026-12-08T01:35:52Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 88.5,
+          "breakdown": {
+            "heat": 96,
+            "community": 82,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "simdjson : Parsing gigabytes of JSON per second ===============================================\n\nJSON is everywhere on the Internet. Servers spend a lot of time parsing it. We need a fresh approach. The simdjson library uses commonly available SIMD instructions and microparallel algorithms to parse JSON 4x faster than RapidJSON and 25x faster than JSON for Modern C++.\n\nFast: Over 4x faster than commonly used production-grade JSON parsers. Record Breaking Features: Minify JSON at up to 20 GB/s, validate UTF-8 at 14 to 45 GB/s, NDJSON at 6 GB/s. Easy: First-class, easy to use and carefully documented APIs. Strict: Full JSON and UTF-8 validation, lossless parsing. Performance with no compromises. Automatic: Selects a CPU-tailored parser at runtime. No configuration needed. Reliable: From memory allocation to error handling, simdjson's design avoids surprises. Peer Reviewed: Our research appears in venues like VLDB Journal, Software: Practice and Experience.",
+            "features": [
+              "Fast: Over 4x faster than commonly used production-grade JSON parsers.",
+              "Record Breaking Features: Minify JSON at up to 20 GB/s, validate UTF-8 at 14 to 45 GB/s, NDJSON at 6 GB/s.",
+              "Easy: First-class, easy to use and carefully documented APIs.",
+              "Strict: Full JSON and UTF-8 validation, lossless parsing. Performance with no compromises.",
+              "Automatic: Selects a CPU-tailored parser at runtime. No configuration needed.",
+              "Reliable: From memory allocation to error handling, simdjson's design avoids surprises.",
+              "Peer Reviewed: Our research appears in venues like VLDB Journal, Software: Practice and Experience.",
+              "Real-world usage"
+            ],
+            "sections": [],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17298
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "MariaDB/server",
+          "owner": "MariaDB",
+          "name": "server",
+          "url": "https://github.com/MariaDB/server",
+          "homepage": "https://mariadb.org",
+          "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
+          "language": "C++",
+          "topics": [
+            "amazon-web-services",
+            "database",
+            "fulltext-search",
+            "galera",
+            "geographical-information-system",
+            "innodb",
+            "json",
+            "mariadb"
+          ],
+          "stars": 8731,
+          "forks": 2261,
+          "open_issues": 687,
+          "starGain": 13,
+          "heat": 13,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 4590,
+          "created_at": "2014-05-15T10:58:50Z",
+          "pushed_at": "2026-12-08T01:42:14Z",
+          "license": "GPL-2.0",
+          "rating": 4.5,
+          "composite": 86.4,
+          "breakdown": {
+            "heat": 92,
+            "community": 77,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "MariaDB Server is one of the most widely deployed open source relational databases. It is built by a global community of contributors together with the MariaDB Foundation and MariaDB plc, and it powers workloads from small applications to large-scale production systems.\n\nMariaDB began as a fork of MySQL, led by the original MySQL developers, and it maintains a high degree of MySQL compatibility. It has since grown into a database with its own capabilities, including native vector search, multiple pluggable storage engines, synchronous clustering, and analytical features, while remaining a straightforward migration target for existing MySQL deployments.\n\nNative vector search . A built-in VECTOR data type with approximate nearest-neighbour indexing (HNSW), available since MariaDB 11.8 with no extension required. Pluggable storage engines . InnoDB (default for transactional workloads), Aria, MyRocks, ColumnStore for analytics, Spider for sharding, and S3 for archival, among others. Replication and clustering . Asynchronous, semi-synchronous, and parallel replication with global transaction IDs, plus Galera synchronous multi-primary clustering. Advanced SQL . Common table expressions and recursive CTEs, window functions, system-versioned (temporal) tables, sequences, and a broad set of JSON functions. MySQL and Oracle compatibility . Wire-protocol and syntax compatibility with MySQL, plus an Oracle SQL mode supporting PL/SQL-style stored routines. Spatial and full-text search . G",
+            "features": [
+              "Native vector search . A built-in VECTOR data type with approximate",
+              "Pluggable storage engines . InnoDB (default for transactional workloads),",
+              "Replication and clustering . Asynchronous, semi-synchronous, and",
+              "Advanced SQL . Common table expressions and recursive CTEs, window",
+              "MySQL and Oracle compatibility . Wire-protocol and syntax compatibility",
+              "Spatial and full-text search . GIS data types and functions, and built-in",
+              "Security . Role-based access control, pluggable authentication (ed25519,",
+              "Project home, community, and getting involved"
+            ],
+            "sections": [
+              "MariaDB Server",
+              "Key features",
+              "Documentation",
+              "Releases",
+              "Installing",
+              "Building from source",
+              "Contributing",
+              "Getting help",
+              "Licensing",
+              "About MariaDB Foundation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4323
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ayghri/i-have-adhd",
+          "owner": "ayghri",
+          "name": "i-have-adhd",
+          "url": "https://github.com/ayghri/i-have-adhd",
+          "homepage": "",
+          "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+          "language": "Python",
+          "topics": [
+            "adhd",
+            "claude-",
+            "claude-code-plugin",
+            "claude-skills",
+            "developer-tools",
+            "productivity"
+          ],
+          "stars": 65303,
+          "forks": 3846,
+          "open_issues": 54,
+          "starGain": 337,
+          "heat": 337,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 208,
+          "created_at": "2026-05-13T20:42:06Z",
+          "pushed_at": "2026-12-06T05:07:25Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.1,
+          "breakdown": {
+            "heat": 98,
+            "community": 90,
+            "activity": 56,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 83,
+            "ai": 56,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🇬🇧 · 🇨🇳 · 🇪🇸 · 🇸🇦 · 🇫🇷 · 🇧🇷 · 🇮🇩 · 🇩🇪 · 🇯🇵 · 🇮🇷 · 🇹🇷 · 🇻🇳 · 🇰🇷 · 🇹🇭 · 🇲🇲\n\nInstall the i-have-adhd skill/plugin from https://github.com/ayghri/i-have-adhd, refer to the repo's AGENTS.md for instructions.\n\nA skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\"",
+            "features": [
+              "Lead with the next action.",
+              "Number multi-step tasks.",
+              "End with one concrete next step.",
+              "Suppress tangents.",
+              "Restate state every turn.",
+              "Specific time estimates (minutes, not \"a bit\").",
+              "Make wins visible.",
+              "Matter-of-fact errors."
+            ],
+            "sections": [
+              "Install",
+              "What it does",
+              "What changes",
+              "Before",
+              "After",
+              "The rules",
+              "Tune it",
+              "Credits",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4430
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "yt-dlp/yt-dlp",
+          "owner": "yt-dlp",
+          "name": "yt-dlp",
+          "url": "https://github.com/yt-dlp/yt-dlp",
+          "homepage": "https://discord.gg/H5MNcFW63r",
+          "description": "A feature-rich command-line audio/video downloader",
+          "language": "Python",
+          "topics": [
+            "cli",
+            "downloader",
+            "python",
+            "sponsorblock",
+            "youtube-dl",
+            "youtube-downloader",
+            "yt-dlp"
+          ],
+          "stars": 213713,
+          "forks": 19011,
+          "open_issues": 2747,
+          "starGain": 259,
+          "heat": 259,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 2234,
+          "created_at": "2020-10-26T04:22:55Z",
+          "pushed_at": "2026-12-06T23:03:52Z",
+          "license": "Unlicense",
+          "rating": 4.5,
+          "composite": 92.6,
+          "breakdown": {
+            "heat": 95,
+            "community": 99,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "yt-dlp is a feature-rich command-line audio/video downloader with support for thousands of sites. The project is a fork of youtube-dl based on the now inactive youtube-dlc.\n\nINSTALLATION Detailed instructions Release Files Update Dependencies Compile USAGE AND OPTIONS General Options Network Options Geo-restriction Video Selection Download Options Filesystem Options Thumbnail Options Internet Shortcut Options Verbosity and Simulation Options Workarounds Video Format Options Subtitle Options Authentication Options Post-processing Options SponsorBlock Options Extractor Options Preset Aliases CONFIGURATION Configuration file encoding Authentication with netrc Notes about environment variables OUTPUT TEMPLATE Output template examples FORMAT SELECTION Filtering Formats Sorting Formats Format Selection examples MODIFYING METADATA Modifying metadata examples EXTRACTOR ARGUMENTS PLUGINS Installing Plugins Developing Plugins EMBEDDING YT-DLP Embedding examples CHANGES FROM YOUTUBE-DL New features Differences in default behavior Deprecated options CONTRIBUTING Opening an Issue Developer Instructions WIKI FAQ\n\nYou can install yt-dlp using the binaries, pip or one using a third-party package manager. See the wiki for detailed instructions",
+            "features": [
+              "INSTALLATION",
+              "Detailed instructions",
+              "Release Files",
+              "Update",
+              "Dependencies",
+              "Compile",
+              "USAGE AND OPTIONS",
+              "General Options"
+            ],
+            "sections": [
+              "INSTALLATION",
+              "RELEASE FILES",
+              "UPDATE",
+              "To update to nightly from stable executable/binary:",
+              "To install nightly with pip:",
+              "DEPENDENCIES",
+              "Strongly recommended",
+              "Networking",
+              "Metadata",
+              "Misc",
+              "Deprecated",
+              "COMPILE",
+              "Standalone PyInstaller Builds",
+              "Platform-independent Binary (UNIX)"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 179478
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "vorssaint/vorssaint-utils",
+          "owner": "vorssaint",
+          "name": "vorssaint-utils",
+          "url": "https://github.com/vorssaint/vorssaint-utils",
+          "homepage": "https://vorssaint.com",
+          "description": "Free and open-source macOS menu bar toolkit.",
+          "language": "Swift",
+          "topics": [
+            "alt-tab",
+            "app-uninstaller",
+            "appkit",
+            "finder",
+            "free",
+            "keep-awake",
+            "mac-os",
+            "menu-bar"
+          ],
+          "stars": 38024,
+          "forks": 2062,
+          "open_issues": 2019,
+          "starGain": 200,
+          "heat": 200,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 178,
+          "created_at": "2026-06-12T15:25:43Z",
+          "pushed_at": "2026-12-06T03:06:57Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 87.2,
+          "breakdown": {
+            "heat": 93,
+            "community": 85,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "One menu bar icon doing the job of a dozen paid Mac apps. Install only what you use.\n\nWebsite · Install · Features · Privacy · Changelog · Contact · Discord\n\nPer app volume, a real system monitor, a better app switcher, window snapping, Dock previews, clipboard history, text snippets, a file shelf, an uninstaller. The utilities Mac users usually buy one by one, together behind a single menu bar icon, with no account, no telemetry and no subscription.",
+            "features": [
+              "Volume mixer. Set volume per app, boost quiet audio past 100%, and pin or reorder favorites. No audio driver required.",
+              "Per app output. Play music through speakers while a call uses your headset.",
+              "Output switcher. Switch audio outputs with a shortcut and lower the volume when headphones disconnect.",
+              "Microphone tools. Choose a preferred input and adjust its level on supported devices. One shortcut turns on Mic Mute, which tries to engage ",
+              "Music app blocker. Prevent unwanted Music launches after detected playback-button presses. Requires Accessibility.",
+              "System monitor. CPU, GPU, memory, temperatures, battery health and power use, with history graphs and a view of energy-hungry apps.",
+              "Fan Control (beta). Set manual fan speeds or temperature curves and monitor live RPM.",
+              "Menu bar readouts. Put your chosen readings, usage bars, battery time or fan speed directly in the menu bar."
+            ],
+            "sections": [
+              "Install only what you use",
+              "Everything it does",
+              "Sound",
+              "Know what your Mac is doing",
+              "Windows and the Dock",
+              "Keyboard and mouse",
+              "Clipboard, files and links",
+              "Everyday tools",
+              "Capture and create",
+              "App management",
+              "Energy and display",
+              "Install",
+              "Uninstall",
+              "Private by default"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18292
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "zortos293/XSEmu",
+          "owner": "zortos293",
+          "name": "XSEmu",
+          "url": "https://github.com/zortos293/XSEmu",
+          "homepage": "",
+          "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "language": "Rust",
+          "topics": [
+            "compatibility-layer",
+            "d3d12",
+            "dxil",
+            "emulator",
+            "gdk",
+            "hlsl",
+            "rdna2",
+            "rust"
+          ],
+          "stars": 1658,
+          "forks": 133,
+          "open_issues": 65,
+          "starGain": null,
+          "heat": 380.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 15,
+          "created_at": "2026-11-23T12:57:17Z",
+          "pushed_at": "2026-12-08T00:13:03Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.6,
+          "breakdown": {
+            "heat": 98,
+            "community": 60,
+            "activity": 78,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A Windows launcher for Xbox Series X S (GDK) games and the runners that play them.\n\nXSEmu Launcher is the desktop app. Add your game folders, browse your library, and pick which runner plays each game. The launcher installs community runners on request, each pinned to a release or commit and checked against its SHA-256, shows which ones offer a shader pre-cache, moves saves between them, and updates itself. When a runner's GitHub or Codeberg home is down, blocked or gone, the launcher fetches it from that project's copy on the community mirror instead, held to the same SHA-256 or commit.\n\nXSEmu Core was being rebuilt from scratch as a general Xbox Series → Windows translation layer; it is discontinued (see the notice above). No Core ships and every game runs with a runner. The earlier Cores (the XCL-based one in crates/ and the VIctory-NVIDIA import in core/ ) were removed on 2026-12-02; git history keeps them ( 987651c is the last commit with both).",
+            "features": [
+              "Download and extract XSEmuLauncher-windows.zip from",
+              "Open XSEmuLauncher/bin/XSEmuLauncher.exe .",
+              "Add a game folder. Quick Start recommends a runner for your GPU; install",
+              "This repository contains no game files, console firmware, SDK headers or",
+              "XSEmu does not decrypt packages and does not bypass DRM.",
+              "Runners run title code natively on your PC and are not a security sandbox. Run only titles and"
+            ],
+            "sections": [
+              "XSEmu",
+              "Get started",
+              "Status",
+              "Requirements",
+              "Build and test",
+              "Repository layout",
+              "Upstream and licence",
+              "Legal"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5144
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "dazacode/vilauncher",
+          "owner": "dazacode",
+          "name": "vilauncher",
+          "url": "https://github.com/dazacode/vilauncher",
+          "homepage": "https://fluxer.gg/U4KIVqnB",
+          "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "language": "Rust",
+          "topics": [
+            "game-tools",
+            "gta",
+            "launcher",
+            "rockstar",
+            "rockstar-games",
+            "rockstargames",
+            "rust",
+            "tauri"
+          ],
+          "stars": 1068,
+          "forks": 105,
+          "open_issues": 23,
+          "starGain": null,
+          "heat": 285,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 11,
+          "created_at": "2026-11-27T01:11:31Z",
+          "pushed_at": "2026-12-08T01:52:18Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 95,
+            "community": 56,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A launcher for community game projects, for Windows, macOS and Linux. It lists projects from VIPortLive, downloads and builds them with Git and Cargo, and starts them with your own copy of the game files .\n\nVILauncher is a fork of Mandyhub by Zettrox, redesigned and extended by the VIPortLive team. It has grown well past what Mandyhub did:\n\n- Its project library is not limited to VIctory builds. Any Rust project with a Git URL, any prebuilt ZIP, and any build already on your PC can be added and managed the same way. - It checks a project's own notes and reports for known problems, and can fix and verify many of them (see Features). - It has a one-level rollback for updates, a disk-space manager, a problem-report button that opens a GitHub issue, and an optional AI-agent interface for developers.",
+            "features": [
+              "Its project library is not limited to VIctory builds. Any Rust project with a Git URL, any prebuilt ZIP, and any build already on your PC ca",
+              "It checks a project's own notes and reports for known problems, and can fix and verify many of them (see Features).",
+              "It has a one-level rollback for updates, a disk-space manager, a problem-report button that opens a GitHub issue, and an optional AI-agent i",
+              "stays under GPL-3.0-or-later and comes with its source code,",
+              "keeps the copyright and license notices and credits Mandyhub and VILauncher's authors,",
+              "marks clearly what you changed.",
+              "Redesign. The selected build sits over official GTA VI art, with one main button, its status and details under it. The library folds to icon",
+              "Community benchmark. Numbers here are measured from the build's own output on players' PCs, not typed in. Players with a card like yours (Ov"
+            ],
+            "sections": [
+              "Where it came from",
+              "What you can and can't do with it",
+              "What's new in 2.0",
+              "Download",
+              "Antivirus flags",
+              "Linux",
+              "Features",
+              "Screenshots",
+              "Requirements",
+              "Data folders",
+              "Build from source",
+              "Check the build like CI",
+              "Agent tools",
+              "Developer mode and agents"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 19310
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "flectar/mail",
+          "owner": "flectar",
+          "name": "mail",
+          "url": "https://github.com/flectar/mail",
+          "homepage": "http://flectar.com/mail/",
+          "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+          "language": "Rust",
+          "topics": [
+            "android",
+            "caldav",
+            "calendar",
+            "contacts",
+            "cross-platform",
+            "desktop-app",
+            "email",
+            "email-client"
+          ],
+          "stars": 3083,
+          "forks": 250,
+          "open_issues": 51,
+          "starGain": 270,
+          "heat": 270,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 96,
+          "created_at": "2026-09-03T00:12:32Z",
+          "pushed_at": "2026-12-08T01:49:44Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 95,
+            "community": 65,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 21,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Flectar Mail English · Español · Deutsch · Français · Português (Brasil) · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. Website · Report an issue · Contribute\n\nFlectar Mail is a lightweight, native home for your email, calendars, and contacts. It is engineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client.\n\nMeasured on Linux with one IMAP account (860 messages), the inbox open and an HTML newsletter displayed, 60 seconds after launch, with the default CPU renderer. Each range covers two runs, and each percentage shows how much more memory an app uses than Flectar Mail, comparing the means of those runs. Every process an app starts is counted. Private memory is what Windows Task Manager lists as Memory . On Windows, with 7 real accounts and about 69,000 unread messages, Task Manager showed 37.8 MiB with the window open and 4.2 MiB once it was closed to the tray. See how we measure and how to check it yourself.",
+            "features": [
+              "Slint, the native UI toolkit that powers the Flectar",
+              "Blitz, the Rust HTML/CSS renderer from"
+            ],
+            "sections": [
+              "❓ Why Flectar Mail?",
+              "⚡ Performance",
+              "How it compares",
+              "✨ Features",
+              "Full and minimal workspaces",
+              "Tabs, conversations, and profiles",
+              "Color palettes",
+              "Frameless window",
+              "Calendar, contacts, and files",
+              "Made for smaller screens",
+              "🧪 Experimental HTML rendering",
+              "📥 Get Flectar Mail",
+              "🤝 Get involved",
+              "🫡 Acknowledgements"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20399
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "unslothai/unsloth",
+      "category": "ai",
+      "lastPushed": "2026-11-16",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "jundot/omlx",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "KKKKhazix/AIHOT",
+      "category": "ai",
+      "lastPushed": "2026-11-10",
+      "times": 1
+    },
+    {
+      "full_name": "homeassistant-ai/ha-mcp",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 2
+    },
+    {
+      "full_name": "sybil-solutions/inference-optimisation-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}
