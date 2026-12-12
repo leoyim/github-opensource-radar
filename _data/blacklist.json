@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-08",
+    "updated": "2026-12-12",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 151,
+    "count": 154,
     "publicCount": 84,
     "campaigns": [
       {
@@ -117,6 +117,13 @@
         "window": "2026-12-03",
         "repos": 2,
         "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。"
+      },
+      {
+        "id": "off-topic-internal",
+        "label": "收录边界（内部留痕）",
+        "window": "2026-12 —",
+        "repos": 13,
+        "note": "主体虽为技术项目，但主要卖点落在规避平台或模型的安全机制、账号矩阵运营等方向，不进入推荐位；此类判定仅内部留痕，不在站点公开展示。"
       }
     ]
   },
@@ -10471,6 +10478,171 @@
         "stars": 10798,
         "forks": 408,
         "license": "MIT"
+      }
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "ai",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "off-topic-internal",
+      "firstSeen": "2026-12-12",
+      "removedAt": "2026-12-12",
+      "issues": [
+        "2026-12-12"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目定位以「去审查」为核心卖点",
+          "detail": "仓库名与描述的第一句即「Your own uncensored AI」；topics 含 abliterated（去除拒绝倾向的模型改写手法），README 首段写明「no account, no limits, no refusals」，并把「uai test 会问 20 个主流助手常拒绝回答的无害问题」作为功能项。"
+        },
+        {
+          "type": "content",
+          "label": "提交记录直接描述为绕过模型拒绝行为",
+          "detail": "2026-12-10 的提交信息包含「uai jailbreak: remove refusals from an open model on your own computer」，随后一条为「Move uai jailbreak out of this repo: it gets its own repo」，说明该能力被作者视为与安装器并列的独立项目。"
+        },
+        {
+          "type": "metadata",
+          "label": "工程本身完整，不属于投放类仓库",
+          "detail": "单日 45 次提交，install.sh(15.9KB)/install.ps1(20.1KB) 均可审阅，安装链路走自身仓库与 astral.sh 官方源，未出现第三方下载域名；45 次提交作者唯一，另有 1 次 CI 机器人提交。故不按投放或刷星处置，仅按收录边界处理。"
+        }
+      ],
+      "verdict": "项目工程完整、安装链路可审阅，但其主要卖点是让本地模型不再拒答，属于绕过模型安全对齐的能力封装。基于公开事实与本项目的收录边界，本期不进入推荐位，也不作单独展示。",
+      "advice": "如需在本地评估模型能力，可优先使用模型厂商发布的原始权重与官方评测集；对语气与拒答行为的差异做对照时，建议在隔离环境中进行并记录可复现的提示词。",
+      "snapshot": {
+        "stars": 5123,
+        "forks": 500,
+        "open_issues": 38,
+        "license": "MIT",
+        "created_at": "2026-12-10T16:25:28Z",
+        "pushed_at": "2026-12-10T23:26:39Z",
+        "topics": [
+          "abliterated",
+          "cli",
+          "gguf",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "offline-ai",
+          "ollama"
+        ]
+      }
+    },
+    {
+      "full_name": "3441293738/creatorhub",
+      "owner": "3441293738",
+      "name": "creatorhub",
+      "url": "https://github.com/3441293738/creatorhub",
+      "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。",
+      "language": "Python",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "agent",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "off-topic-internal",
+      "firstSeen": "2026-12-12",
+      "removedAt": "2026-12-12",
+      "issues": [
+        "2026-12-12"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "自述能力包含多账号矩阵群发与指纹浏览器",
+          "detail": "README 与仓库描述写明「矩阵群发（支持指纹浏览器与 MCP）」，提交记录中含「接入 AdsPower 指纹浏览器并移除比特浏览器」——指纹浏览器用于在同一设备上并行登录多个平台账号。"
+        },
+        {
+          "type": "content",
+          "label": "提交记录出现规避平台风控的表述",
+          "detail": "2026-12-11 的提交信息为「修复全平台失效账号绕过风控与采集监控拦截问题并补齐前端状态提示」，把绕开平台风控与采集拦截作为缺陷修复目标；另有「账号健康收口」等账号池管理功能。"
+        },
+        {
+          "type": "metadata",
+          "label": "属持续维护的完整工程，非空壳仓库",
+          "detail": "334 次提交、10 个版本各附 4 个产物、CHANGELOG 103KB、config.example.yaml 17.5KB，含前端与桌面端目录；100 条事件中 Watch 44、Push 39、Fork 9，抽样 10 个星标账号建龄多在 2011—2023 年间，未见集中新号空仓。"
+        }
+      ],
+      "verdict": "项目工程完整、维护持续，但其核心场景是同一设备上多账号矩阵发布与平台风控规避。基于公开事实与本项目的收录边界，本期不进入推荐位，也不作单独展示。",
+      "advice": "多平台内容分发如需自动化，可优先使用各平台开放的内容管理接口与官方排期能力；同一主体运营多账号时，按平台规则完成主体认证比规避风控更稳定。",
+      "snapshot": {
+        "stars": 4958,
+        "forks": 1011,
+        "open_issues": 9,
+        "license": "NOASSERTION",
+        "created_at": "2026-07-03T08:43:10Z",
+        "pushed_at": "2026-12-12T02:42:17Z",
+        "topics": [
+          "ai-agent",
+          "ai-video",
+          "bilibili",
+          "content-monitoring",
+          "douyin",
+          "facebook",
+          "instagram",
+          "kuaishou"
+        ]
+      }
+    },
+    {
+      "full_name": "aquamarine5/ChaoxingSignFaker",
+      "owner": "aquamarine5",
+      "name": "ChaoxingSignFaker",
+      "url": "https://github.com/aquamarine5/ChaoxingSignFaker",
+      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能",
+      "language": "Kotlin",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "mobile",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "off-topic-internal",
+      "firstSeen": "2026-12-12",
+      "removedAt": "2026-12-12",
+      "issues": [
+        "2026-12-12"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "功能清单以伪造考勤为核心",
+          "detail": "仓库描述逐项列出「滑动验证码签到、签退、人脸识别功能、自定义位置签到、动态二维码签到、自选照片进行拍照签到」以及「给其他用户无限代签」，覆盖了课堂签到的全部校验环节。"
+        },
+        {
+          "type": "content",
+          "label": "「自选照片拍照签到」直接针对活体与本人校验",
+          "detail": "拍照签到本意是确认为本人到场，README 提供「自选照片」替代实时拍摄，等同于用静态图像冒充本人出勤；配合自定义位置签到，可在外地完成需要到场的签到。"
+        },
+        {
+          "type": "metadata",
+          "label": "属长期维护的完整客户端项目",
+          "detail": "Kotlin/Android 工程，641 天、1,767 星标、125 fork、37 未结 issue，AGPL-3.0；不是投放或刷量仓库，判定的依据是功能用途而非工程质量。"
+        }
+      ],
+      "verdict": "项目工程质量与维护状态均正常，但其功能集合的用途是代替本人完成课堂签到，包含用照片冒充实时人脸核验与异地代签。基于公开事实与本项目的收录边界，本期不进入推荐位，也不作单独展示。",
+      "advice": "如遇签到系统体验问题，可向学校教务或平台反馈；课堂考勤的技术改进方向是减少无效排队与网络故障，而不是在客户端伪造核验结果。",
+      "snapshot": {
+        "stars": 1767,
+        "forks": 125,
+        "open_issues": 37,
+        "license": "AGPL-3.0",
+        "created_at": null,
+        "pushed_at": null,
+        "topics": []
       }
     }
   ]

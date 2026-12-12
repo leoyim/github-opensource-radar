@@ -1,0 +1,86 @@
+{
+  "usemoss/moss": {
+    "summary_zh": "把检索放进推理调用内部，而不是在模型外面再套一层 RAG：一次请求完成「取回 + 生成」，提供 OpenAI 兼容 API 与 Python/TypeScript SDK，并给出以 pass^5（五次全过率）排序的自家榜单。433 天 4,577 星、1,769 fork、140 个未结 issue，BSD-2-Clause。",
+    "highlight_zh": "省掉的是一次串行往返，这对语音、浏览器 agent 这类首 token 敏感的场景比再调参更有效。注意它是托管服务：数据出本机、按 credits 计费，pass^5 也属自家口径，落地前应用自带 eval 在真实问题上跑一轮。"
+  },
+  "ahmedkhaleel2004/gitdiagram": {
+    "summary_zh": "把任意 GitHub 仓库变成可点击的架构图，并生成约一分钟的旁白视频：URL 里把 hub 换成 diagram 即可出图，组件可跳回对应文件，支持导出 PNG 与 Mermaid 源码。727 天 19,837 星、1,503 fork、58 个未结 issue，MIT。",
+    "highlight_zh": "价值在入口效率而非架构精度——图由模型生成，模块边界可能判断错，适合当导航而非文档。已提供 MCP server 与 .md 版本，agent 可直接读图；私有仓库需配 token，按最小权限发放。"
+  },
+  "can1357/oh-my-pi": {
+    "summary_zh": "把 IDE 的语言服务与调试器接进编码 agent：60+ 供应商、31 个内置工具、14 项 LSP 操作、28 项调试适配器操作，核心用 Rust 重写约 8 万行，自称 Pi 的 fork。346 天 41,013 星、4,844 fork、1,472 个未结 issue，MIT。",
+    "highlight_zh": "差异化在「验证手段」而不是「生成能力」——改完代码能自己查类型、下断点，才谈得上闭环。编辑用内容哈希锚定的 hashline 补丁应对并发改动；1,472 个未结 issue 说明迭代快、边界多，密钥与供应商配置也要集中管理。"
+  },
+  "langchain-ai/langgraph": {
+    "summary_zh": "面向长跑 agent 的低层编排框架：durable execution 让失败后从断点续跑，human-in-the-loop 允许执行中检查与改状态，长短记忆分层，配 LangSmith 做轨迹回放。1,220 天 46,208 星、8,027 fork、517 个未结 issue，MIT。",
+    "highlight_zh": "它解决的不是「agent 会不会想」，而是「跑到一半崩了怎么办」。低层意味着样板代码多、持久化后端要自己选；与 LangSmith 绑定最深，替换观测方案的成本需提前评估。"
+  },
+  "KKKKhazix/khazix-skills": {
+    "summary_zh": "中文 AI 博主「数字生命卡兹克」开源的 7 个 Agent Skill：agent-cast 让 Gemini/GPT/Codex 各自独立出方案或审改动，另有任务拆解、磁盘清理、AI 资讯查询、横纵分析与写作。250 天 23,503 星、2,481 fork、9 个未结 issue，MIT。",
+    "highlight_zh": "核心设计是上下文隔离——不给第二个模型看主助手的结论，才不会互相附和；仅需 Python 3.9+、零外部依赖，首次运行自动识别本机 15 种命令行工具。多模型并行会放大 token 成本，9 个 issue 也意味着遇到问题多半要自己改。"
+  },
+  "D4Vinci/Scrapling": {
+    "summary_zh": "把反爬、解析与并发爬取收进一个 Python 库：快速 HTTP 与隐身浏览器共用会话、处理 Cloudflare Turnstile、自适应元素追踪、并发 spider 带每域限速与暂停续爬，并提供 MCP server、Agent Skill 与 CLI。789 天 109,084 星、11,488 fork、仅 20 个未结 issue，BSD-3-Clause。",
+    "highlight_zh": "10.9 万星标只对应 20 个未结 issue，维护强度是它真正的资产。隐身与挑战处理会随目标站点策略变化，新站点仍需自行验证；大规模爬取的 robots 与合规边界由使用者承担。"
+  },
+  "ruvnet/RuView": {
+    "summary_zh": "用商用 WiFi 的信道状态做空间感知：隔墙检测人数与进出、非接触呼吸心率、动作与跌倒识别、RF 指纹识别房间，并从 CSI 估 17 个关键点，全部不依赖摄像头。553 天 107,067 星、13,937 fork、690 个未结 issue，MIT。",
+    "highlight_zh": "链路完整是最有价值的部分：ESP32 采集 → 本地训练与推理 → MQTT/HA-DISCO、HAP-1.1、Matter 桥接三大生态，并附确定性证明的复跑入口。体征精度需按房间与设备自行标定，隔墙感知也涉及他人隐私边界，部署位置要谨慎。"
+  },
+  "vercel-labs/json-render": {
+    "summary_zh": "生成式 UI 框架：模型输出受 catalog 约束的 JSON spec 而非代码，渲染器按你定义的组件与动作挂载，SpecStream 在模型仍在输出时渐进渲染，同一份 catalog 支持 React/Vue/Svelte/Solid/React Native。331 天 20,093 星、1,079 fork、113 个未结 issue，Apache-2.0。",
+    "highlight_zh": "用「目录 + JSON」替代「模型写代码」，把不确定性关进类型系统，且不调模型——提示词工程仍要自己做。属 Vercel Labs 实验线，API 可能变动；catalog 设计得好不好直接决定生成质量，建议先收窄到十几个组件。"
+  },
+  "tradingview/lightweight-charts": {
+    "summary_zh": "用 canvas 直绘的金融图表库，体积接近静态图却保留完整交互：v5 之后把「使用」与「写插件」拆成两份面向 AI 助手的技能文档，插件分自定义 series 与 primitive 两条路径。2,759 天 18,263 星、2,796 fork、118 个未结 issue，Apache-2.0。",
+    "highlight_zh": "十年老库仍在更新，靠的是把「小」守住。图表类型聚焦金融，通用可视化要另找库；2,759 天的历史意味着升级要读迁移说明，v5 的 API 约定与旧版差异不小。"
+  },
+  "SeleniumHQ/selenium": {
+    "summary_zh": "W3C WebDriver 规范的事实参考实现：一套协议对接所有主流浏览器，提供 Java/Python/Ruby/Rust/JS/.NET 绑定与 Grid 分布式执行，用 Bazel 构建。5,079 天 34,656 星、8,748 fork、215 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它的价值是「规范」而不是「好用」：当你要的不是更快而是十年后还能跑，选它是理性选择。样板代码比现代工具多，反爬场景下指纹特征明显，不适合高风险抓取。"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "summary_zh": "把旧 Echo 变成 Home Assistant 的本地语音卫星：保留 Amazon 的麦克风阵列处理与唤醒词引擎，用一个 C 守护进程 hassmic 以 ESPHome 设备身份接入 HA，替换掉 Alexa，多房间音乐走 Music Assistant。81 天 2,013 星、183 fork、104 个未结 issue，MIT。",
+    "highlight_zh": "思路克制：承认厂商拾音做得好，只把「大脑」换成本地，全程不出网。代价是硬件门槛——需 Linux 主机直连 USB 解锁（不能用 VM/WSL），且每个型号严格绑定固件版本，解锁有变砖风险。"
+  },
+  "HolyArrs/HolyArrs": {
+    "summary_zh": "把 sonarr/radarr/prowlarr/overseerr 那套多容器编排收成一个自托管应用：搜片名即入库，对接已有的 qBittorrent/Transmission/Deluge/rTorrent/aria2/SABnzbd/NZBGet 与 Plex/Jellyfin/Emby，compose 两分钟起。32 天 3,608 星、240 fork、258 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "它不重造下载器与媒体服务器，只把索引、订阅与库管理收进一个进程——这比再造一套 *arr 更现实。258 个未结 issue 说明 32 天的项目仍在补边界；媒体来源的版权责任在部署者，/config 必须备份。"
+  },
+  "temporalio/temporal": {
+    "summary_zh": "持久执行平台：Workflow 以可恢复方式运行，失败自动重试，状态由事件历史重建而非进程内存，支持定时/cron 与多语言 SDK，配套 dev server 与 Web UI。源自 Uber Cadence 的分支。2,613 天 25,021 星、2,212 fork、1,074 个未结 issue，MIT。",
+    "highlight_zh": "它的抽象是把「时间与失败」写进执行模型，而不是靠业务代码兜。运维面重，自建需要数据库与多服务；团队规模小时托管版更划算，学习曲线也陡。"
+  },
+  "ceph/ceph": {
+    "summary_zh": "一套代码同时提供对象、块与文件三种存储：RADOS 对象层之上是 RGW 对象网关、RBD 块设备与 CephFS 文件系统，纠删码与 CRUSH 负责数据分布。5,580 天 17,318 星、6,612 fork、2,558 个未结 issue，LGPL 2.1/3.0 与 BSD 混合许可。",
+    "highlight_zh": "它不是「轻量」的选择，但在「一套系统三种接口 + 水平扩展」上，二十年积累仍是护城河。评估重点应放在运维人力与故障域划分，而不是功能清单；小集群上纠删码未必划算。"
+  },
+  "duckdb/duckdb": {
+    "summary_zh": "进程内运行的分析型数据库，无需服务器与外部依赖：列式向量化执行、丰富 SQL（任意相关子查询、窗口函数、array/struct/map），可直接读写 Parquet/CSV/JSON 并查其他数据库，Python/R/Java/Rust/Go/Wasm 均有客户端。3,091 天 43,935 星、4,303 fork、1,062 个未结 issue，MIT。",
+    "highlight_zh": "它取消了「为了查一个文件而部署集群」这件事。边界同样清楚：单机、分析型、读多写少；多用户并发写不是它的场景，版本间 SQL 行为有细微变化，升级需回归。"
+  },
+  "apache/doris": {
+    "summary_zh": "实时分析与混合检索数据库，描述已明确转向「面向 AI agent」：在同一个 SQL 里完成结构化聚合与向量/全文检索，并可直接查询 Delta Lake/Hudi/Iceberg 湖仓表，配 Flink/Spark/Kafka 连接器。3,411 天 16,307 星、4,060 fork、1,669 个未结 issue，Apache-2.0。",
+    "highlight_zh": "把向量检索并进 OLAP 引擎，省掉的是两套系统之间的同步管道。是否值得取决于检索是否总伴随结构化过滤——纯语义检索场景另有更轻的选择；混合检索的召回质量需按业务标注集验证。"
+  },
+  "debezium/debezium": {
+    "summary_zh": "日志式变更数据捕获（CDC）：直接读数据库事务日志，输出统一的变更事件模型，只暴露已提交变更，并把变更历史写进可重放日志，支持多种数据库连接器与 Kafka Connect 集成。3,976 天 13,430 星、3,154 fork、165 个未结 issue，Apache-2.0。",
+    "highlight_zh": "CDC 的难点从来不是读日志，而是「快照与增量的衔接」和「schema 变更」，它把这两件事做成了默认行为。日志保留窗口决定可回溯范围，下游重复消费仍需自己做幂等。"
+  },
+  "githubnext/projections": {
+    "summary_zh": "GitHub Next 的实验项目：把代码库抽成确定性 JSON 表示，再对比两个 commit 或 PR 的抽取结果，从而「不读代码也看出改动动了哪块」；拆为 extractor / comparator / renderer 三段，可自定义模块依赖、服务架构、数据库 schema 等投影。28 天 1,109 星、28 fork、56 个未结 issue，MIT。",
+    "highlight_zh": "它把「架构评审」从口头讨论变成可 diff 的产物，方向比实现更值得关注。28 天的原型，插件生态与稳定度都在早期，自定义投影要写配置；现阶段适合内部试点，不适合当强制门禁。"
+  },
+  "serhii-londar/open-source-mac-os-apps": {
+    "summary_zh": "持续十年的 macOS 开源应用清单：按 Audio/Backup/Browser/Chat/Crypto/Database/Development 等分类并标注实现语言，单文件 README 超过 500KB，配套站点与 Telegram 频道。3,326 天 52,262 星、3,706 fork、52 个未结 issue，CC0-1.0。",
+    "highlight_zh": "它的价值是索引，不是推荐。当日 +350 星说明「找替代品」的需求稳定存在，但清单陈旧条目不少，星标数反映的是清单知名度而非单个应用质量——把每一条都回原仓库看维护状态再用。"
+  },
+  "xtool-org/xtool": {
+    "summary_zh": "跨平台的 Xcode 替代：用 SwiftPM 在 Linux、WSL 与 Windows 上构建并部署 iOS 应用，并以程序化方式与 Apple Developer Services 交互，提供 CLI 与库两种形态。755 天 17,534 星、1,189 fork、142 个未结 issue，MIT。",
+    "highlight_zh": "它把「必须有台 Mac」这个前提从流水线里拆掉了，价值在 CI 而不在日常开发。签名与真机部署仍是主要故障点，142 个未结 issue 说明边缘情况在收敛中；版本升级后要重跑一次签名链路。"
+  },
+  "sunbird-tools/sunbird": {
+    "summary_zh": "给 Discord 新的 Rust 原生客户端 Phoenix 装一层插件系统：内置插件以 Rust 编译为 WebAssembly，也支持安装 JS 插件，两者共用带类型声明的 API；覆盖 Android/iOS/Windows/Linux/macOS，桌面端不改动 Discord 文件，官方更新不会覆盖。20 天 1,326 星、213 fork、125 个未结 issue，EUPL-1.2。",
+    "highlight_zh": "用「不改文件」的方式绕开了 mod 与官方更新互相打架的老问题，技术路线干净。但 Phoenix 仍在早期访问，接口会变，125 个未结 issue 说明兼容性问题密集；客户端 mod 不受官方支持，账号风险自担。"
+  }
+}

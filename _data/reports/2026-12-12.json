@@ -1,0 +1,1878 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:35:56.200+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-11",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 881,
+    "unclassified": 71,
+    "selected": 21,
+    "suppressedByHistory": 265,
+    "sameDateExempt": 20,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true,
+    "categories": 7
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "usemoss/moss",
+          "owner": "usemoss",
+          "name": "moss",
+          "url": "https://github.com/usemoss/moss",
+          "homepage": "https://moss.dev",
+          "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "ai-infra",
+            "inference",
+            "llm",
+            "openai-compatible",
+            "real-time",
+            "voice-ai"
+          ],
+          "stars": 4577,
+          "forks": 1769,
+          "open_issues": 140,
+          "starGain": 547,
+          "heat": 547,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 433,
+          "created_at": "2025-10-04T22:36:49Z",
+          "pushed_at": "2026-12-11T02:21:49Z",
+          "license": "BSD-2-Clause",
+          "rating": 4,
+          "composite": 83.9,
+          "breakdown": {
+            "heat": 94,
+            "community": 72,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Low-latency LLM inference with built-in retrieval for real-time and long-running agents.\n\nGet project credentials · Run the quickstart · Benchmarks · Use an existing OpenAI client · Pricing\n\nSign up, then copy the project id and key from the API keys page. Calls are billed against the project's credits; see pricing.",
+            "features": [
+              "pass^5 is the share of tasks a model passes on all five attempts. The leaderboard ranks by it, and moss/fastlane-1 leads the next model by 1",
+              "pass@1 is the share of calls that pass, over five attempts at each of 180 tasks.",
+              "Latency is the median time to the first token of each model request. Tell-1's is the full round trip, because it does not stream through the",
+              "Start here: quickstart, grounded-answer, openai-migration",
+              "Agent frameworks: Vercel AI SDK, LangChain, OpenAI Agents SDK",
+              "Voice agents: LiveKit, Pipecat, Vapi, ElevenLabs, Retell",
+              "Browser tasks: browser-task runs an agent in a cloud browser through POST /v1/tasks",
+              "Evaluation: eval reports answer quality, latency and cost on your own questions"
+            ],
+            "sections": [
+              "Moss Inference",
+              "First response",
+              "Benchmarks",
+              "Ground it in your data",
+              "Recipes",
+              "Architecture",
+              "More in this repository",
+              "Contributing",
+              "Contributors",
+              "Community",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10265
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "ahmedkhaleel2004/gitdiagram",
+          "owner": "ahmedkhaleel2004",
+          "name": "gitdiagram",
+          "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+          "homepage": "https://gitdiagram.com",
+          "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "architecture-diagram",
+            "code",
+            "code-visualization",
+            "codebase-visualization",
+            "developer-tools",
+            "diagram-generator",
+            "gemini-cli-extension"
+          ],
+          "stars": 19837,
+          "forks": 1503,
+          "open_issues": 58,
+          "starGain": 111,
+          "heat": 111,
+          "heatBasis": "trending",
+          "heatPercentile": 81,
+          "ageDays": 727,
+          "created_at": "2024-12-15T10:32:03Z",
+          "pushed_at": "2026-12-12T03:29:17Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.1,
+          "breakdown": {
+            "heat": 81,
+            "community": 81,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 49,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Visualize any codebase: turn any public or private GitHub repository into an interactive architecture diagram, or watch it explained in a one-minute narrated video. AI agents can use it too, through the MCP server or the Markdown version of any diagram ( gitdiagram.com/owner/repo.md ).\n\nTry GitDiagram → · Or replace hub with diagram in any GitHub repository URL.\n\nGitDiagram can now turn a repository into a narrated video of about a minute. The video starts with what the project is for and what people do with it, then shows briefly how its main parts fit together and one decision under the hood.",
+            "features": [
+              "Watch the gallery → or add /video to any diagram URL, such as gitdiagram.com/owner/repo/video .",
+              "Download an MP4 in landscape or vertical (9:16), with captions burned in.",
+              "Making new videos is in early access. Anyone can watch videos that already exist.",
+              "Watch a repository explained in a narrated video, or press Video on any diagram page.",
+              "Explore the architecture with an AI-generated diagram and streamed explanation.",
+              "Jump to the code by clicking any component's linked file or directory.",
+              "Use private repositories with a GitHub token via Private Repos in the header.",
+              "Export diagrams as PNG or copy the Mermaid source."
+            ],
+            "sections": [
+              "New: explainer videos",
+              "Features",
+              "Use GitDiagram from AI agents",
+              "Claude Code: the plugin adds the MCP server and a /gitdiagra",
+              "...or just the MCP server",
+              "Codex",
+              "Gemini CLI",
+              "GitHub Copilot CLI",
+              "Run locally",
+              "Development"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5875
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "can1357/oh-my-pi",
+          "owner": "can1357",
+          "name": "oh-my-pi",
+          "url": "https://github.com/can1357/oh-my-pi",
+          "homepage": "https://omp.sh",
+          "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "ai-coding-agent",
+            "anthropic",
+            "bun",
+            "claude",
+            "cli",
+            "coding-assistant",
+            "llm"
+          ],
+          "stars": 41013,
+          "forks": 4844,
+          "open_issues": 1472,
+          "starGain": 86,
+          "heat": 86,
+          "heatBasis": "trending",
+          "heatPercentile": 78,
+          "ageDays": 346,
+          "created_at": "2025-12-31T14:01:28Z",
+          "pushed_at": "2026-12-12T01:21:27Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.1,
+          "breakdown": {
+            "heat": 78,
+            "community": 88,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 37,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Built by Stencil Labs · Fork of Pi by @mariozechner\n\nThe most capable agent surface that ships. Continuously tuned by real-world use — complete out of the box, open all the way down.\n\n60+ providers · 31 built-in tools · 14 lsp ops · 28 dap ops · ~80k lines of Rust core.",
+            "features": [
+              "read : summarized snippets · ideal defaults · selector hit rate",
+              "grep : fastest in the west",
+              "lsp : everything your IDE knows, the agent knows",
+              "prompts : adjusted relentlessly for each model",
+              "read — files, dirs, archives, SQLite, PDFs, notebooks, URLs, remote ssh:// paths, and internal :// schemes through one path.",
+              "write — create or overwrite a file, archive entry, or SQLite row.",
+              "edit — hashline patches with content-hash anchors and stale-anchor recovery.",
+              "ast edit — structural rewrites previewed before apply, via ast-grep."
+            ],
+            "sections": [
+              "Install",
+              "Run without installing",
+              "Or install into the active profile (Nix < 2.30: nix profile ",
+              "Uninstall",
+              "Shell completions",
+              "zsh — add to ~/.zshrc (or write the output into a file on yo",
+              "bash — add to ~/.bashrc",
+              "fish",
+              "Every tool, benchmaxxed .",
+              "The Pi you love , with batteries included .",
+              "01 · Code execution w/ tool-calling",
+              "02 · LSP wired into every write",
+              "03 · Drives a real debugger",
+              "04 · Time-traveling stream rules"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 48236
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "langchain-ai/langgraph",
+          "owner": "langchain-ai",
+          "name": "langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "homepage": "https://docs.langchain.com/oss/python/langgraph/",
+          "description": "Build resilient agents.",
+          "language": "Python",
+          "topics": [
+            "agents",
+            "ai",
+            "ai-agents",
+            "chatgpt",
+            "deepagents",
+            "enterprise",
+            "framework",
+            "gemini"
+          ],
+          "stars": 46208,
+          "forks": 8027,
+          "open_issues": 517,
+          "starGain": 81,
+          "heat": 81,
+          "heatBasis": "trending",
+          "heatPercentile": 78,
+          "ageDays": 1220,
+          "created_at": "2023-08-09T18:33:12Z",
+          "pushed_at": "2026-12-12T02:02:04Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.8,
+          "breakdown": {
+            "heat": 78,
+            "community": 90,
+            "activity": 75,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Low-level orchestration framework for building stateful agents.\n\nTrusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents.\n\nFor an equivalent JS/TS library, check out LangGraph.js and the JS docs.",
+            "features": [
+              "Durable execution — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where t",
+              "Human-in-the-loop — Seamlessly incorporate human oversight by inspecting and modifying agent state at any point during execution.",
+              "Comprehensive memory — Create truly stateful agents with both short-term working memory for ongoing reasoning and long-term persistent memor",
+              "Debugging with LangSmith — Gain deep visibility into complex agent behavior with visualization tools that trace execution paths, capture sta",
+              "Production-ready deployment — Deploy sophisticated agent systems confidently with scalable infrastructure designed to handle the unique chal",
+              "Deep Agents – Build agents that can plan, use subagents, and leverage file systems for complex tasks.",
+              "LangChain – Provides integrations and composable components to streamline LLM application development.",
+              "LangSmith – Helpful for agent evals and observability. Debug poor-performing LLM app runs, evaluate agent trajectories, gain visibility in p"
+            ],
+            "sections": [
+              "Why use LangGraph?",
+              "LangGraph ecosystem",
+              "Documentation",
+              "Additional resources",
+              "Acknowledgements"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6351
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "KKKKhazix/khazix-skills",
+          "owner": "KKKKhazix",
+          "name": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "homepage": "",
+          "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "codex",
+            "developer-tools",
+            "llm",
+            "skills"
+          ],
+          "stars": 23503,
+          "forks": 2481,
+          "open_issues": 9,
+          "starGain": 178,
+          "heat": 178,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 250,
+          "created_at": "2026-04-06T07:37:02Z",
+          "pushed_at": "2026-12-09T21:52:01Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 76.9,
+          "breakdown": {
+            "heat": 84,
+            "community": 83,
+            "activity": 48,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。\n\n帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/\n\n把 换成你想装的那个，比如 agent-cast 、 leader 、 neat-freak 。Agent 会自己 clone 到对应目录，不用你操心路径。",
+            "features": [
+              "“这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你",
+              "“让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做",
+              "“这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来",
+              "“让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理",
+              "“问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰",
+              "只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。",
+              "内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepS",
+              "默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。"
+            ],
+            "sections": [
+              "🧰 Khazix Skills",
+              "📋 目录",
+              "📦 安装方式",
+              "✨ Skills",
+              "🎭 agent-cast（多模型协作）",
+              "🧭 leader（领导）",
+              "💽 storage-analyzer（清理垃圾）",
+              "🔥 aihot（AI HOT 资讯查询）",
+              "🧹 neat-freak（洁癖）",
+              "🔭 hv-analysis（横纵分析法）",
+              "✍️ khazix-writer（卡兹克写作）",
+              "🌟 关于",
+              "维护与源头"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11911
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "D4Vinci/Scrapling",
+          "owner": "D4Vinci",
+          "name": "Scrapling",
+          "url": "https://github.com/D4Vinci/Scrapling",
+          "homepage": "https://scrapling.readthedocs.io/en/latest/",
+          "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "ai-scraping",
+            "automation",
+            "crawler",
+            "crawling",
+            "crawling-python",
+            "data",
+            "data-extraction"
+          ],
+          "stars": 109084,
+          "forks": 11488,
+          "open_issues": 20,
+          "starGain": 166,
+          "heat": 166,
+          "heatBasis": "trending",
+          "heatPercentile": 82,
+          "ageDays": 789,
+          "created_at": "2024-10-13T20:29:53Z",
+          "pushed_at": "2026-12-11T18:51:43Z",
+          "license": "BSD-3-Clause",
+          "rating": 4,
+          "composite": 83.8,
+          "breakdown": {
+            "heat": 82,
+            "community": 95,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Selection methods &middot; Fetchers &middot; Spiders &middot; Proxy Rotation &middot; CLI &middot; MCP\n\nScrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, and concurrent crawling into one library.\n\nScrape static pages, render JavaScript, interact with websites, and extract data from the API calls behind them. Build crawlers with reusable sessions, proxy rotation, automatic retries, pause/resume, and built-in data exports.",
+            "features": [
+              "Fetch & interact : Fast HTTP requests, stealth browsers, JavaScript rendering, Cloudflare Turnstile/Interstitial handling, persistent sessio",
+              "Parse & extract : CSS, XPath, text and regex search, adaptive element tracking, similar-element matching, and clean Markdown output.",
+              "Crawl & export : Concurrent spiders, proxy rotation, retries, AutoThrottle, pause/resume, streaming, ready-made templates, and JSON/JSONL/CS",
+              "Scrape with AI or from your terminal : An MCP server for AI agents to browse and extract data, an Agent Skill, CLI commands, and an interact",
+              "🕷️ Scrapy-like Spider API : Define spiders with start urls , async parse callbacks, and Request / Response objects.",
+              "⚡ Concurrent Crawling : Configurable concurrency limits, per-domain throttling, and download delays.",
+              "🔄 Multi-Session Support : Unified interface for HTTP requests and stealthy headless browsers in a single spider - route requests to differe",
+              "💾 Pause & Resume : Save pending requests and seen URLs with crawldir . Press Ctrl+C to stop gracefully and restart with the same directory."
+            ],
+            "sections": [
+              "What you can do with Scrapling",
+              "Platinum Sponsors",
+              "Sponsors",
+              "Key Features",
+              "Spiders - A Full Crawling Framework",
+              "Advanced Website Fetching with Session Support",
+              "Parsing and Data Extraction",
+              "AI Features",
+              "High-Performance & battle-tested Architecture",
+              "Developer/Web Scraper Friendly Experience",
+              "Installation",
+              "Path 1: Set up Scrapling through your AI agent",
+              "Path 2: Python library",
+              "Docker"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 37034
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ruvnet/RuView",
+          "owner": "ruvnet",
+          "name": "RuView",
+          "url": "https://github.com/ruvnet/RuView",
+          "homepage": "https://cognitum.one",
+          "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+          "language": "Rust",
+          "topics": [
+            "claude",
+            "claude-code",
+            "esp32",
+            "firmware",
+            "home-assistant",
+            "home-automation",
+            "iot",
+            "mcp"
+          ],
+          "stars": 107067,
+          "forks": 13937,
+          "open_issues": 690,
+          "starGain": 211,
+          "heat": 211,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 553,
+          "created_at": "2025-06-07T04:32:30Z",
+          "pushed_at": "2026-12-12T00:27:30Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 92.6,
+          "breakdown": {
+            "heat": 96,
+            "community": 95,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 14,
+            "ai": 35,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Start here Hardware Models AI toolkit Smart home Cognitum Seed\n\nTurn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics.\n\nWorks natively with the four major smart-home ecosystems: Home Assistant via the HA-DISCO MQTT publisher, Apple Home & HomePod as a discoverable HAP-1.1 bridge, Google Home + Amazon Alexa via the same HA bridge or a Matter endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room with zero custom skills.",
+            "features": [
+              "Presence and occupancy — detect people through walls, count them, track entries and exits",
+              "Vital signs — breathing rate and heart rate, contactless, while sleeping or sitting",
+              "Activity recognition — walking, sitting, gestures, falls — from temporal CSI patterns",
+              "Environment mapping — RF fingerprinting identifies rooms, detects moved furniture, spots new objects",
+              "Sleep quality — overnight monitoring with sleep stage classification and apnea screening",
+              "Camera-free pose — estimate 17 body keypoints from WiFi CSI",
+              "Built-in model workflow — record CSI, train models, load RVF files, and switch LoRA profiles",
+              "Local automation — HOMECORE provides state, history, automations, signed Wasm plugins, voice hooks, and HomeKit support"
+            ],
+            "sections": [
+              "π RuView",
+              "See through walls with WiFi",
+              "π RuView is a WiFi sensing platform that turns radio signals",
+              "Check the local setup and get source-cited guidance",
+              "Hardware: what is plugged in, live CSI from your nodes, a 60",
+              "Agents: MCP over stdio, or over HTTP for ChatGPT (token-prot",
+              "Claude Code: a live sensing pane (/ruview), shipped in the p",
+              "Run a read-only RuView agent through Codex",
+              "Check claims, replay the deterministic proof, search the rev",
+              "Built for low-power edge applications",
+              "Option 1: Docker (simulated data, no hardware needed)",
+              "Open http://localhost:3000",
+              "ESP32 nodes in Docker also need a UDP source guard (RUVIEW U",
+              "see docs/user-guide.md \"Receiving ESP32 frames in Docker\"."
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 76397
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "vercel-labs/json-render",
+          "owner": "vercel-labs",
+          "name": "json-render",
+          "url": "https://github.com/vercel-labs/json-render",
+          "homepage": "https://json-render.dev",
+          "description": "The Generative UI framework",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 20093,
+          "forks": 1079,
+          "open_issues": 113,
+          "starGain": 49,
+          "heat": 49,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 331,
+          "created_at": "2026-01-14T17:22:39Z",
+          "pushed_at": "2026-12-12T02:22:15Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.4,
+          "breakdown": {
+            "heat": 86,
+            "community": 81,
+            "activity": 70,
+            "maturity": 75
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "json-render is a framework for generative UI. AI generates interfaces from natural language, and json-render renders them from JSON specs constrained to a catalog of components and actions you define. The catalog keeps generated UI predictable and type-safe, with no arbitrary code execution.\n\njson-render does not call a model itself. Generate specs with any AI SDK and stream them into a renderer; SpecStream renders the UI progressively while the model is still responding. The same catalog works across React, Vue, Svelte, Solid, and React Native.\n\nInstall the core package with a renderer using npm:",
+            "features": [
+              "Introduction: what generative UI is and how json-render works.",
+              "Quick start: a complete app from catalog to streaming UI.",
+              "Catalog: define the components and actions AI can use.",
+              "Renderers: supported output targets and platform setup.",
+              "Streaming: render specs progressively as a model responds.",
+              "Data binding: connect props to state and wire actions.",
+              "Jev (experimental): compose specs with a decision model.",
+              "API reference: package APIs, starting with core."
+            ],
+            "sections": [
+              "json-render",
+              "Installation",
+              "Packages",
+              "Build a UI",
+              "Generate with AI",
+              "Use prebuilt components",
+              "Documentation",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10054
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "tradingview/lightweight-charts",
+          "owner": "tradingview",
+          "name": "lightweight-charts",
+          "url": "https://github.com/tradingview/lightweight-charts",
+          "homepage": "https://www.tradingview.com/lightweight-charts/",
+          "description": "Performant financial charts built with HTML5 canvas",
+          "language": "TypeScript",
+          "topics": [
+            "canvas",
+            "charting",
+            "charting-library",
+            "charts",
+            "finance",
+            "financial-charting-library",
+            "html5-charts",
+            "javascript"
+          ],
+          "stars": 18263,
+          "forks": 2796,
+          "open_issues": 118,
+          "starGain": 27,
+          "heat": 27,
+          "heatBasis": "trending",
+          "heatPercentile": 79,
+          "ageDays": 2759,
+          "created_at": "2019-05-24T14:41:49Z",
+          "pushed_at": "2026-12-11T09:21:14Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 79.9,
+          "breakdown": {
+            "heat": 79,
+            "community": 82,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "TradingView Lightweight Charts™ are one of the smallest and fastest financial HTML5 charts.\n\nThe Lightweight Charts™ library is the best choice for you if you want to display financial data as an interactive chart on your web page, or replace static image charts with interactive ones. It does this without affecting your web page's loading speed and performance. The size of the library is close to static images but if you have dozens of image charts on a web page then using this library can make the size of your web page smaller.\n\nThe library provides a rich set of charting capabilities out of the box, but you can also extend its functionality by building custom plugins. Browse the plugin catalog for ready-made plugins, or see the interactive plugin examples and plugin-examples/README.md to build your own.",
+            "features": [
+              "lightweight-charts is about using the library. It covers the v5 API conventions, the mental model, and common time, scale, marker, plugin, a",
+              "lightweight-charts-plugin-authoring is about writing a plugin. The skill helps choose between a custom series and a primitive, build on @tra"
+            ],
+            "sections": [
+              "Installing",
+              "es6 via npm",
+              "Latest master build",
+              "CDN",
+              "Build variants",
+              "AI coding assistants",
+              "Development",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8007
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "SeleniumHQ/selenium",
+          "owner": "SeleniumHQ",
+          "name": "selenium",
+          "url": "https://github.com/SeleniumHQ/selenium",
+          "homepage": "https://selenium.dev",
+          "description": "A browser automation framework and ecosystem.",
+          "language": "Java",
+          "topics": [
+            "dotnet",
+            "java",
+            "javascript",
+            "python",
+            "ruby",
+            "rust",
+            "selenium",
+            "webdriver"
+          ],
+          "stars": 34656,
+          "forks": 8748,
+          "open_issues": 215,
+          "starGain": 9,
+          "heat": 9,
+          "heatBasis": "trending",
+          "heatPercentile": 68,
+          "ageDays": 5079,
+          "created_at": "2013-01-14T21:40:56Z",
+          "pushed_at": "2026-12-12T00:51:41Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 77.7,
+          "breakdown": {
+            "heat": 68,
+            "community": 88,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 10,
+            "ai": 25,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Contributing • Installing • Building • Developing • Testing • Documenting • Releasing\n\nSelenium is an umbrella project encapsulating a variety of tools and libraries enabling web browser automation. Selenium specifically provides an infrastructure for the W3C WebDriver specification — a platform and language-neutral coding interface compatible with all major web browsers.\n\nThe project is made possible by volunteer contributors who've generously donated thousands of hours in code development and upkeep.",
+            "features": [
+              "Bazelisk, a Bazel wrapper that automatically downloads",
+              "Java JDK version 17 or greater (e.g., Java 17 Temurin)",
+              "Set JAVA HOME environment variable to location of Java executable (the JDK not the JRE)",
+              "To test this, try running the command javac . This command won't exist if you only have the JRE",
+              "Xcode including the command-line tools. Install the latest version using: xcode-select --install",
+              "Rosetta for Apple Silicon Macs. Add build --host platform=//:rosetta to the .bazelrc.local file. We are working",
+              "Open Powershell as an Administrator",
+              "Execute: Set-ExecutionPolicy Bypass -Scope Process -Force to allow running the script in the process"
+            ],
+            "sections": [
+              "Contributing",
+              "Installing",
+              "All Platforms",
+              "MacOS",
+              "Windows",
+              "Alternative Dev Environments",
+              "Using Worktrees",
+              "Building",
+              "Developing",
+              "Java",
+              "Python",
+              "Ruby",
+              "Rust",
+              "Testing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18445
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Gamer92000/echo-dot-assist",
+          "owner": "Gamer92000",
+          "name": "echo-dot-assist",
+          "url": "https://github.com/Gamer92000/echo-dot-assist",
+          "homepage": "",
+          "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+          "language": "C",
+          "topics": [
+            "assist",
+            "echo-dot",
+            "esphome-api",
+            "home-assistant",
+            "music-assistant",
+            "sendspin",
+            "voice-assistant"
+          ],
+          "stars": 2013,
+          "forks": 183,
+          "open_issues": 104,
+          "starGain": 65,
+          "heat": 65,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 81,
+          "created_at": "2026-09-21T22:04:22Z",
+          "pushed_at": "2026-12-11T11:24:51Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79.1,
+          "breakdown": {
+            "heat": 94,
+            "community": 62,
+            "activity": 66,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs hassmic , a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on.\n\nEach model needs exactly the firmware its page names ( donut : Fire OS 6574.1 only). A Dot 3 from 2019–2020 (C78MP8) or with a clock (36EBT3) is another model, and not supported. Every other Echo, and which are being worked on: all models; how to add one: devices/ . ✅ works, tried on one Echo of that model · 🧪 untested: builds and installs on paper, never run on a device · 🚧 works, but manual install only (no guided setup)",
+            "features": [
+              "A supported Echo, and a USB way into it (its page says what: a cable, or wires). The older",
+              "A Linux PC , running Linux on the machine itself (not macOS, not a VM or WSL: the unlock needs direct USB; a live",
+              "Home Assistant 2026.8 or later with a working Assist pipeline (speech to text, conversation agent, text to",
+              "Wi-Fi with a WPA2 password or none (no captive portal, no enterprise login) that reaches Home Assistant.",
+              "Stopped? Ctrl-C any time; the next run continues where it left off. When a step fails it shows why and offers to",
+              "Nothing to compile on a commit GitHub has built (every push to main and release ): the setup takes that build,",
+              "Already rooted on the right firmware? It offers a shortcut: no unlock, no wipe.",
+              "Windows : run scripts/setup.sh in Git Bash, with GitHub's build of a published commit. It takes an Echo"
+            ],
+            "sections": [
+              "echo-dot-assist",
+              "Supported Echos",
+              "What you get",
+              "On the Echo",
+              "Requirements",
+              "Install",
+              "Updating",
+              "When something is wrong",
+              "Undo it",
+              "Security",
+              "More",
+              "Licence"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 22959
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "HolyArrs/HolyArrs",
+          "owner": "HolyArrs",
+          "name": "HolyArrs",
+          "url": "https://github.com/HolyArrs/HolyArrs",
+          "homepage": "https://holyarrs.com",
+          "description": "One self-hosted app for your shows, movies and music.",
+          "language": "Go",
+          "topics": [
+            "docker",
+            "homelab",
+            "jellyfin",
+            "media-server",
+            "plex",
+            "self-hosted"
+          ],
+          "stars": 3608,
+          "forks": 240,
+          "open_issues": 258,
+          "starGain": 24,
+          "heat": 24,
+          "heatBasis": "snapshot",
+          "heatPercentile": 87,
+          "ageDays": 32,
+          "created_at": "2026-11-09T23:53:25Z",
+          "pushed_at": "2026-12-11T22:42:19Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 80.6,
+          "breakdown": {
+            "heat": 87,
+            "community": 66,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Save this as docker-compose.yml in a new folder on a local disk:\n\nname: holyarrs services: holyarrs: image: holyarrs/holyarrs:latest container name: holyarrs environment: - PUID=1000 - PGID=1000 - TZ=America/New York volumes: - /your/local/path:/config - /path/to/movies:/movies optional - /path/to/tv:/tv optional - /path/to/music:/music optional - /path/to/downloads:/downloads optional ports: - 6262:6262 restart: unless-stopped\n\nOpen http://your-server:6262 and make the owner account. A short setup walks you through folders, a downloader and a Source.",
+            "features": [
+              "TZ=America/New York",
+              "/your/local/path:/config",
+              "/path/to/movies:/movies optional",
+              "/path/to/tv:/tv optional",
+              "/path/to/music:/music optional",
+              "/path/to/downloads:/downloads optional",
+              "Downloaders: qBittorrent, Transmission, Deluge, rTorrent, aria2, SABnzbd, NZBGet",
+              "Media servers: Plex, Jellyfin, Emby"
+            ],
+            "sections": [
+              "🚀 Running in two minutes",
+              "💡 Why I built it",
+              "🎬 Ask for a title, and it shows up in your library",
+              "🤝 It works with what you already run",
+              "🚚 Bring your old setup with you",
+              "🧭 What it doesn't do yet",
+              "❓ Questions people ask first",
+              "📖 The manual",
+              "Supported architectures",
+              "Version tags",
+              "Usage",
+              "docker compose (recommended)",
+              "docker cli",
+              "Parameters"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25114
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "temporalio/temporal",
+          "owner": "temporalio",
+          "name": "temporal",
+          "url": "https://github.com/temporalio/temporal",
+          "homepage": "https://docs.temporal.io",
+          "description": "Temporal service",
+          "language": "Go",
+          "topics": [
+            "cronjob-scheduler",
+            "distributed-cron",
+            "distributed-systems",
+            "durable-execution",
+            "golang",
+            "microservice-framework",
+            "microservice-orchestration",
+            "microservices-architecture"
+          ],
+          "stars": 25021,
+          "forks": 2212,
+          "open_issues": 1074,
+          "starGain": 20,
+          "heat": 20,
+          "heatBasis": "trending",
+          "heatPercentile": 85,
+          "ageDays": 2613,
+          "created_at": "2019-10-16T22:15:35Z",
+          "pushed_at": "2026-12-12T02:51:29Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.9,
+          "breakdown": {
+            "heat": 85,
+            "community": 83,
+            "activity": 78,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Introduction &nbsp;&nbsp;&bull;&nbsp;&nbsp; Getting Started &nbsp;&nbsp;&bull;&nbsp;&nbsp; Contributing &nbsp;&nbsp;&bull;&nbsp;&nbsp; Temporal Docs &nbsp;&nbsp;&bull;&nbsp;&nbsp; Temporal 101\n\nTemporal is a durable execution platform that enables developers to build scalable applications without sacrificing productivity or reliability. The Temporal server executes units of application logic called Workflows in a resilient manner that automatically handles intermittent failures, and retries failed operations.\n\nTemporal is a mature technology that originated as a fork of Uber's Cadence. It is developed by Temporal Technologies, a startup by the creators of Cadence.",
+            "features": [
+              "work on or propose a new feature",
+              "learn about the Temporal Server architecture",
+              "learn how to build and run the Temporal Server locally",
+              "learn about Temporal Server testing tools and best practices",
+              "join the Temporal community forum and Slack"
+            ],
+            "sections": [
+              "Temporal—durable execution platform",
+              "Introduction",
+              "Getting Started",
+              "Download and Start Temporal Server Locally",
+              "Run the Samples",
+              "Use CLI",
+              "Use Temporal Web UI",
+              "Repository",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3886
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "ceph/ceph",
+          "owner": "ceph",
+          "name": "ceph",
+          "url": "https://github.com/ceph/ceph",
+          "homepage": "https://ceph.io",
+          "description": "Ceph is a distributed object, block, and file storage platform ",
+          "language": "C++",
+          "topics": [
+            "block-storage",
+            "cloud-storage",
+            "distributed-file-system",
+            "distributed-storage",
+            "erasure-coding",
+            "fuse",
+            "hdfs",
+            "high-performance"
+          ],
+          "stars": 17318,
+          "forks": 6612,
+          "open_issues": 2558,
+          "starGain": 10,
+          "heat": 10,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 5580,
+          "created_at": "2011-09-01T21:41:26Z",
+          "pushed_at": "2026-12-12T01:19:45Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 80.6,
+          "breakdown": {
+            "heat": 74,
+            "community": 84,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "See https://ceph.com/ for current information about Ceph.\n\nMost of Ceph is dual-licensed under the LGPL version 2.1 or 3.0. Some miscellaneous code is either public domain or licensed under a BSD-style license.\n\nThe Ceph documentation is licensed under Creative Commons Attribution Share Alike 3.0 (CC-BY-SA-3.0).",
+            "features": [
+              "Make sure that you are in the top-level ceph directory that",
+              "Run the do cmake.sh script:",
+              "Move into the build directory:",
+              "Use the ninja buildsystem to build the development environment:",
+              "Install the vstart cluster:",
+              "Use \"debug builds\" only when needed. Debugging builds are helpful for",
+              "Enable Selective Daemons when testing specific components. Don't start",
+              "Preserve Existing Data skip cluster reinitialization between tests by"
+            ],
+            "sections": [
+              "Ceph - a scalable distributed storage system",
+              "Status",
+              "Contributing Code",
+              "Checking out the source",
+              "Build Prerequisites",
+              "Building Ceph",
+              "Build Types",
+              "CMake Options",
+              "Tips and Tricks",
+              "Troubleshooting",
+              "Building a source tarball",
+              "Running a test cluster",
+              "Running unit tests",
+              "Building Ceph using Containers"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11588
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "duckdb/duckdb",
+          "owner": "duckdb",
+          "name": "duckdb",
+          "url": "https://github.com/duckdb/duckdb",
+          "homepage": "http://www.duckdb.org",
+          "description": "DuckDB is a high-performance analytical database system",
+          "language": "C++",
+          "topics": [
+            "analytics",
+            "database",
+            "embedded-database",
+            "olap",
+            "sql"
+          ],
+          "stars": 43935,
+          "forks": 4303,
+          "open_issues": 1062,
+          "starGain": 51,
+          "heat": 51,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 3091,
+          "created_at": "2018-06-26T15:04:45Z",
+          "pushed_at": "2026-12-11T21:38:36Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 92.3,
+          "breakdown": {
+            "heat": 99,
+            "community": 88,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "DuckDB is a high-performance analytical database system. It is designed to be fast, reliable, portable, and easy to use. DuckDB runs in-process inside your application, so there is no separate server to manage and no external dependencies. It can also read remote files, query other databases, and connect to other DuckDB instances when needed. It provides a rich SQL dialect with support far beyond basic SQL: arbitrary and nested correlated subqueries, window functions, collations, and complex types (arrays, structs, maps). Its friendly SQL extensions add syntax that makes queries shorter and easier to write.\n\nDuckDB is available as a standalone CLI application and has clients for Python, R, Java, Rust, Go, Wasm, and many more, with deep integrations with packages such as pandas.\n\nFor more information on using DuckDB, please refer to the DuckDB documentation.",
+            "features": [],
+            "sections": [
+              "DuckDB",
+              "Reads and writes any data",
+              "Connects to other databases",
+              "Extensible",
+              "Installation",
+              "SQL Reference",
+              "Development",
+              "Support"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5808
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "apache/doris",
+          "owner": "apache",
+          "name": "doris",
+          "url": "https://github.com/apache/doris",
+          "homepage": "https://doris.apache.org",
+          "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
+          "language": "Java",
+          "topics": [
+            "agent",
+            "ai",
+            "bigquery",
+            "database",
+            "delta-lake",
+            "hudi",
+            "iceberg",
+            "lakehouse"
+          ],
+          "stars": 16307,
+          "forks": 4060,
+          "open_issues": 1669,
+          "starGain": 7,
+          "heat": 7,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 3411,
+          "created_at": "2017-08-10T12:13:30Z",
+          "pushed_at": "2026-12-12T03:36:59Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87,
+          "breakdown": {
+            "heat": 89,
+            "community": 83,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 43,
+            "ai": 49,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "<!-- Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --\n\nEnglish • العربية • বাংলা • Deutsch • Español • فارسی • Français • हिन्दी • Bahasa Indonesia • Italiano • 日本語 • 한국어 • Polski • Português • Română • Русский • Slovenščina • ไทย • Türkçe • Українська • Tiếng Việt • 简体中文 • 繁體中文",
+            "features": [
+              "What is Apache Doris",
+              "Quick Start",
+              "Download",
+              "Installation",
+              "Compile from source",
+              "Doris Flink Connector",
+              "Doris Spark Connector",
+              "Doris Kafka Connector"
+            ],
+            "sections": [
+              "🌍 Read this in other language",
+              "Apache Doris",
+              "📈 Use Cases",
+              "🚀 Core Capabilities",
+              "🔌 Ecosystem",
+              "👣 Get Started",
+              "🧱 Architecture",
+              "📣 Project Updates",
+              "🧩 Components",
+              "👨‍👩‍👧‍👦 Users",
+              "🙌 Contributors",
+              "🌈 Community and Support",
+              "💬 Contact Us",
+              "🧰 Links"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9874
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "debezium/debezium",
+          "owner": "debezium",
+          "name": "debezium",
+          "url": "https://github.com/debezium/debezium",
+          "homepage": "https://debezium.io",
+          "description": "Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.",
+          "language": "Java",
+          "topics": [
+            "apache-kafka",
+            "cdc",
+            "change-data-capture",
+            "data-pipeline",
+            "database",
+            "debezium",
+            "event-streaming",
+            "hacktoberfest"
+          ],
+          "stars": 13430,
+          "forks": 3154,
+          "open_issues": 165,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "trending",
+          "heatPercentile": 85,
+          "ageDays": 3976,
+          "created_at": "2016-01-22T20:17:05Z",
+          "pushed_at": "2026-12-11T21:04:41Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 85,
+            "community": 81,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Copyright Debezium Authors. Licensed under the Apache License, Version 2.0. The Antlr grammars within the debezium-ddl-parser module are licensed under the MIT License.\n\nDebezium is an open source project that provides a low latency data streaming platform for change data capture (CDC). You set up and configure Debezium to monitor your databases, and then your applications consume events for each row-level change made to the database. Only committed changes are visible, so your application doesn't have to worry about transactions or changes that are rolled back. Debezium provides a single model of all change events, so your application does not have to worry about the intricacies of each kind of database management system. Additionally, since Debezium records the history of data changes in durable, replicated logs, your application can be stopped and restarted at any time, and it will be able to consume all of the events it missed while it was not running, ensuring that all events are processed correctly and completely.\n\nMonitoring databases and being notified when data changes has always been complicated. Relational database triggers can be useful, but are specific to each database and often limited to updating state within the same database (not communicating with external processes). Some databases offer APIs or frameworks for monitoring changes, but there is no standard so each database's approach is different and requires a lot of knowledged and specialized code. It stil",
+            "features": [
+              "Git 2.2.1 or later",
+              "JDK 21 or later, e.g. OpenJDK",
+              "Docker Engine or Docker Desktop 1.9 or later",
+              "Apache Maven 3.9.8 or later",
+              "You don't have to install, configure, and run specific versions of each external services on your local machine, or have access to them on y",
+              "We can test multiple versions of an external service. Each module can start whatever containers it needs, so different modules can easily us",
+              "Everyone can run complete builds locally. You don't have to rely upon a remote continuous integration server running the build in an environ",
+              "All builds are consistent. When multiple developers each build the same codebase, they should see exactly the same results -- as long as the"
+            ],
+            "sections": [
+              "Debezium",
+              "Basic architecture",
+              "Common use cases",
+              "Cache invalidation",
+              "Simplifying monolithic applications",
+              "Sharing databases",
+              "Data integration",
+              "CQRS",
+              "Building Debezium",
+              "Why Docker?",
+              "Configure your Docker environment",
+              "Building the code",
+              "Don't have Docker running locally for builds?",
+              "Building just the artifacts, without running tests, CheckSty"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17208
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "githubnext/projections",
+          "owner": "githubnext",
+          "name": "projections",
+          "url": "https://github.com/githubnext/projections",
+          "homepage": "https://gh.io/projections",
+          "description": "Review code changes (without reviewing code)",
+          "language": "Rust",
+          "topics": [
+            "architecture",
+            "code-review",
+            "code-visualization",
+            "developer-tools",
+            "diagrams",
+            "github-actions",
+            "vscode-extension"
+          ],
+          "stars": 1109,
+          "forks": 28,
+          "open_issues": 56,
+          "starGain": 119,
+          "heat": 119,
+          "heatBasis": "snapshot",
+          "heatPercentile": 85,
+          "ageDays": 28,
+          "created_at": "2026-11-14T00:28:16Z",
+          "pushed_at": "2026-12-12T03:29:44Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 75.9,
+          "breakdown": {
+            "heat": 85,
+            "community": 53,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "At this point, there's simply too much code to actually read it line-by-line... but that doesn't mean we shouldn't understand the systems we create and are responsible for. Projections is a prototype for creating repeatable, customizable representations of your codebase, for both points in time (e.g. commits) and changes (e.g. pull requests). You can use projections to illustrate module dependencies, service architectures, database schemas, security policies, tool output, and really anything you can imagine. Projections are deterministic by default, but can contain generative aspects when useful.\n\nTo get started, you can give your agent this prompt:\n\nSet up Projections by following https://github.com/githubnext/projections/blob/main/SETUP.md, configure/implement a few projections specifically for my codebase, and show them to me in the viewer.",
+            "features": [
+              "Extractor : Creates a static JSON representation of your system. Runs on",
+              "Comparator : Diffs two extractions to determine what changed and what",
+              "Renderer : Displays extractions and their comparisons. Implemented in"
+            ],
+            "sections": [
+              "Projections",
+              "The Mechanics",
+              "Built-ins",
+              "Public API",
+              "Pipelines",
+              "Security policy",
+              "Beyond changes",
+              "Status"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5574
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "serhii-londar/open-source-mac-os-apps",
+          "owner": "serhii-londar",
+          "name": "open-source-mac-os-apps",
+          "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+          "homepage": "https://serhii-londar.github.io/open-source-mac-os-apps/",
+          "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+          "language": "JavaScript",
+          "topics": [
+            "applications",
+            "apps",
+            "awesome",
+            "awesome-list",
+            "c",
+            "c-plus-plus",
+            "hacktoberfest",
+            "javascript"
+          ],
+          "stars": 52262,
+          "forks": 3706,
+          "open_issues": 52,
+          "starGain": 350,
+          "heat": 350,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 3326,
+          "created_at": "2017-11-03T02:35:33Z",
+          "pushed_at": "2026-12-11T06:26:27Z",
+          "license": "CC0-1.0",
+          "rating": 4.5,
+          "composite": 88.5,
+          "breakdown": {
+            "heat": 96,
+            "community": 88,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Awesome macOS Open Source Applications A curated list of open source applications for macOS\n\nAudio • Backup • Browser • Chat • Crypto • Database • Dev • Editors • Graphics • Productivity • Utilities\n\nList of awesome open source applications for macOS. This list contains a lot of native, and cross-platform apps. The main goal of this repository is to find free open source apps and start contributing. Feel free to contribute to the list, any suggestions are welcome!",
+            "features": [
+              "Audio",
+              "Backup",
+              "Blockchain",
+              "Browser",
+              "Chat",
+              "Cryptocurrency",
+              "Database",
+              "Development"
+            ],
+            "sections": [
+              "Support",
+              "📊 Statistics",
+              "Contents",
+              "Applications",
+              "🤖 AI (18)",
+              "🎵 Audio (133)",
+              "💾 Backup (12)",
+              "⛓️ Blockchain (1)",
+              "🌐 Browser (28)",
+              "💬 Chat (29)",
+              "💰 Cryptocurrency (3)",
+              "🗄️ Database (23)",
+              "👨‍💻 Development (160)",
+              "⬇️ Downloader (17)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 507081
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "xtool-org/xtool",
+          "owner": "xtool-org",
+          "name": "xtool",
+          "url": "https://github.com/xtool-org/xtool",
+          "homepage": "https://xtool.sh",
+          "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+          "language": "Swift",
+          "topics": [
+            "ios",
+            "linux",
+            "swift",
+            "swift-package-manager",
+            "windows",
+            "xcode"
+          ],
+          "stars": 17534,
+          "forks": 1189,
+          "open_issues": 142,
+          "starGain": 530,
+          "heat": 530,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 755,
+          "created_at": "2024-11-17T08:18:44Z",
+          "pushed_at": "2026-12-08T13:45:15Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.2,
+          "breakdown": {
+            "heat": 97,
+            "community": 80,
+            "activity": 48,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS.\n\nxtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards.\n\n✅ Interact with Apple Developer Services programmatically",
+            "features": [
+              "Follow the guide to install xtool",
+              "Installation (Linux/Windows)",
+              "Installation (macOS)",
+              "Create and run your first xtool-powered app by following the tutorial!"
+            ],
+            "sections": [
+              "xtool",
+              "Overview",
+              "Getting Started",
+              "Examples",
+              "Screenshot",
+              "Command line interface",
+              "Library"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 2541
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "sunbird-tools/sunbird",
+          "owner": "sunbird-tools",
+          "name": "sunbird",
+          "url": "https://github.com/sunbird-tools/sunbird",
+          "homepage": "https://sunbird.tools/",
+          "description": "Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)",
+          "language": "Rust",
+          "topics": [
+            "android",
+            "client-mod",
+            "discord",
+            "discord-client-mod",
+            "discord-mod",
+            "discord-plugins",
+            "ios",
+            "linux"
+          ],
+          "stars": 1326,
+          "forks": 213,
+          "open_issues": 125,
+          "starGain": null,
+          "heat": 257.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 20,
+          "created_at": "2026-11-22T11:37:21Z",
+          "pushed_at": "2026-12-12T00:27:07Z",
+          "license": "EUPL-1.2",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 94,
+            "community": 59,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A client modification and plugin platform for Discord Phoenix.\n\nSunbird is a client modification for Discord Phoenix, Discord's native Rust client. If you know Vencord or BetterDiscord, it is the same idea for Phoenix: plugins, quality-of-life changes, custom UI, and themes, managed from settings inside the client. Bundled plugins are Rust compiled to WebAssembly, and you can also install JavaScript plugins, both sandboxed behind a typed plugin API.\n\nSunbird runs on Android, iOS, Windows, Linux, and macOS. No root or Xposed is needed, and on desktop the mod never patches Discord's files, so a Discord update does not undo it.",
+            "features": [
+              "Android (9+, arm64 and armv7): the site builds a ready-to-install Sunbird APK in your browser, either as com.discord or side by side as com.",
+              "iOS: the site patches a decrypted Discord IPA in your browser, either one you select or the one it fetches from a third-party mirror and che",
+              "Windows 10 or newer (x86-64 and arm64): install Discord Phoenix first from the mirror the site links, and compare its SHA-256 with the one l",
+              "Linux (x86-64 and arm64): run the command below. It lists Discord Phoenix builds with the one Sunbird supports first, checks the download's ",
+              "macOS (Apple silicon and Intel): quit Discord Phoenix and Sunbird, then run the same command in Terminal with brotli or node installed. Pick",
+              "gateway : gateway events, and the message cache through stores",
+              "discord : Discord API requests made as you, and request and response interceptors",
+              "http : fetch to any host, and images and links from any host"
+            ],
+            "sections": [
+              "Sunbird",
+              "Install",
+              "Plugins",
+              "Writing a plugin",
+              "Plugin files",
+              "The API at a glance",
+              "Permissions",
+              "How it works",
+              "Building from source",
+              "Help and contributing",
+              "Contributors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 26500
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "pingdotgg/t3code",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "jamiepine/voicebox",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 2
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 1
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "kvcache-ai/Mooncake",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}
