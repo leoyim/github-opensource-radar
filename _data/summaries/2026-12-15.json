@@ -1,0 +1,90 @@
+{
+  "AlexsJones/llmfit": {
+    "summary_zh": "一条命令判断本机能跑哪些开源大模型：检测 CPU 核心、内存、独显/核显显存与统一内存，按参数量、上下文长度与量化格式（GGUF/AWQ/GPTQ/EXL2）估算内存占用和生成速度，给出适配评分；带 TUI、Web 面板与 REST API，支持多卡与 MoE。新增集群模式可对 Kubernetes、Ray 或 cluster.toml 中的 GPU 池排布 vLLM 副本，并支持把本机实测 tok/s 回传为 PR。302 天 40,772 星、2,935 fork、87 个未结 issue，MIT。",
+    "highlight_zh": "价值在「先算再下」：把显存与带宽换算成可执行的选型表，省掉反复下载试错。估算仍依赖模型参数与量化口径，实测数据要靠社区提交积累；README 明确说明了社区维护的 GUI 变体与主项目无关。"
+  },
+  "MervinPraison/PraisonAI": {
+    "summary_zh": "Python 多智能体框架，主打「AI 团队群里干活」：多个 agent 各自以独立 bot 身份在同一个 Telegram 群协作，可设定时任务、按预算封顶，或在本机离线运行。README 用五层栈拆解 Prompt、上下文、Harness、循环与预算/超时/死循环保护，并提供任务交接、评估与自动回滚的说明。1,000 天 10,474 星、1,891 fork、188 个未结 issue，MIT。",
+    "highlight_zh": "它把生产环境最常缺的「预算与退出条件」写成框架的一等公民，而不只是拼 prompt。接入群聊意味着 agent 拥有外部发消息权限，预算上限、工具白名单与人工确认环节要在上线前实测。"
+  },
+  "Anjok07/ultimatevocalremovergui": {
+    "summary_zh": "本地运行的 AI 人声分离工具（UVR）：把一首歌拆成 vocals、instrumental、drums、bass 等音轨，全程用本机显卡计算。UVR6 相对 UVR5 是重写版：新界面与主题、统一模型下载中心、BS-Roformer / Mel-Band Roformer / SCNet / Bandit / Apollo 等新架构、多模型按权重集成、14 个音频工具与命令行版本。2,338 天 27,915 星、2,157 fork、1,621 个未结 issue，许可证字段未识别。",
+    "highlight_zh": "十年老项目的第六代重写，卖点是模型与工程整合而非单一算法。安装包体积很大（数 GB 分卷）且显卡兼容列表长，老显卡与低显存机器需要先确认支持范围；issue 存量高，遇到问题先查已有讨论。"
+  },
+  "openai/openai-cookbook": {
+    "summary_zh": "OpenAI 官方示例与指南合集：以 Jupyter Notebook 与 Python 代码演示 API 的常见用法，覆盖对话、嵌入、图像、工具调用等主题，配套 cookbook.openai.com 站点。1,740 天 78,143 星、13,253 fork、423 个未结 issue，MIT，主体为 Jupyter Notebook。",
+    "highlight_zh": "权威性来自官方维护，适合当 API 用法的第一手对照；但示例按当期模型与接口编写，模型线更新很快，直接照搬旧 notebook 前先核对当前 SDK 版本与计费方式。"
+  },
+  "openfilm/openfilm": {
+    "summary_zh": "把任意编码 agent 变成视频 agent：agent 负责找素材、写分镜与剪辑，人可以在同一条时间线上逐点指认修改（移动、缩放、改字、调色、字幕与配音），双方看到同一份工程文件。提供桌面端与 agent 技能两种入口，内置插件机制扩展编辑器与外部服务。72 天 10,783 星、1,095 fork、12 个未结 issue，MIT，JavaScript。",
+    "highlight_zh": "路线是把「视频生成」做成可编辑的工程而不是一次性出片，人工修改与 agent 操作落在同一份数据上。桌面安装包每个版本在 390–510 MB，且依赖模型订阅或自有 agent 额度；跨平台导出与长视频渲染仍是主要耗时段。"
+  },
+  "doorlessai/stickman-video-director": {
+    "summary_zh": "面向 Claude Code、Codex 等编码 agent 的视频技能包：给 agent 一段脚本，按 20 多种预设画风（黑白经典、极简线稿、复古 TV、生存惊悚等）生成火柴人动画，含配音、字幕与音效流程；分「模型引擎」与「代码引擎」两种生成方式，并提供分镜审批与局部重做步骤。134 天 11,782 星、1,951 fork、1 个未结 issue，MIT，Python。",
+    "highlight_zh": "把短视频流水线拆成可审批的阶段卡点，适合批量做无露脸内容。README 推荐搭配 Google Flow 等外部平台才能接近样例效果，实际成片质量取决于所接模型与额度；仓库发布包体积较大（单版本 500 MB 以上）。"
+  },
+  "daijro/camoucat": {
+    "summary_zh": "基于 Firefox 的开源反检测浏览器（原 Camoufox）：面向网页抓取与 AI agent，启动器按配置生成设备与指纹画像，通过环境变量注入浏览器，让 Playwright 的每个上下文拥有独立身份；提供 Juggler 协议适配、指纹伪装（Canvas 等）、隐藏自动化特征与 addons 扩展。872 天 14,641 星、1,321 fork、107 个未结 issue，MPL-2.0，C。",
+    "highlight_zh": "它解决的是自动化访问被指纹识别拦截的问题，属于明确的灰区工具：README 大量篇幅为代理与商业服务推广，实际使用须评估目标站点条款与当地法律，不要用于绕过实名、风控或访问控制。"
+  },
+  "immich-app/immich": {
+    "summary_zh": "高性能自托管照片与视频管理方案：支持手机自动备份、时间线与相册、人脸与对象识别、地图、多用户共享与在线演示环境，通常被用作自建相册的替代。1,775 天 121,463 星、7,873 fork、643 个未结 issue，AGPL-3.0，TypeScript（含 Flutter 移动端）。",
+    "highlight_zh": "成熟度与社区规模都很大，适合想掌握原始相册数据的用户；部署涉及数据库、矢量检索与转码服务，资源开销与升级迁移需规划，AGPL-3.0 对二次分发有传染性要求。"
+  },
+  "chthollyphile/folia-major": {
+    "summary_zh": "以全屏沉浸式歌词动画为核心的在线与本地音乐播放器：支持本地文件、Navidrome、酷狗、QQ 音乐，桌面端还可接波点音乐、YouTube Music 与 Spotify，并可通过音源模组扩展平台（网易云由第三方模组提供）；支持智能歌词匹配、AI 生成配色主题与多种全屏动画，提供 Electron 桌面端与 Node.js Web 版，可一键部署到 Vercel。382 天 14,567 星、1,544 fork、162 个未结 issue，AGPL-3.0，TypeScript。",
+    "highlight_zh": "亮点在歌词动效与模组市场带来的扩展性，国产音乐平台接入是其现实吸引力。第三方音源与平台内容涉及版权与账号条款，公开部署或分发前需自行评估；桌面端基于 Electron，体积与内存占用高于原生播放器。"
+  },
+  "go-gitea/gitea": {
+    "summary_zh": "轻量自托管的一体化软件开发服务：自建 Git 托管、代码审查、issue 看板、Wiki、团队协作、包仓库与可复用 GitHub Actions 的 CI/CD，单个 Go 二进制可跨 Linux、macOS、Windows 与多种架构部署。3,696 天 59,635 星、7,509 fork、2,315 个未结 issue，MIT，Go。",
+    "highlight_zh": "强项是「装完就能用」的低运维成本，适合内网或小团队替代托管平台。复杂组织权限、大规模仓库与高可用仍需额外设计；issue 数量庞大，评估问题是否已修复要锁定版本与提交记录。"
+  },
+  "nvdriver/nvdriver": {
+    "summary_zh": "面向 NVIDIA 显卡的净室 Rust Linux 内核驱动：目标是在 Maxwell 到 Blackwell / Rubin 上替代官方闭源内核驱动，兼容未修改的 libcuda.so、NVML、nvidia-smi、PyTorch、Vulkan/OpenGL 与 Wayland/X11 显示输出；提供伴随模块与版本桥接，并在 Tesla V100 上验证了 HBM2 调频后带宽提升与 8 卡 NCCL、llama.cpp 基准。17 天 8,741 星、1,094 fork、346 个未结 issue，MIT，Rust。",
+    "highlight_zh": "技术野心与公开基准都很醒目，但这是 17 天的早期项目：文档中大量解锁项（HBM 超频、vGPU、矿卡计算）会超出官方规格并涉及保修与稳定性风险，只建议在可恢复的实验机上验证，不适合直接上生产。"
+  },
+  "KeygraphHQ/shannon": {
+    "summary_zh": "自主 AI 渗透测试 agent：阅读 Web 应用与 API 的源码识别攻击路径，再用浏览器自动化与命令行工具执行真实利用，只把有可复现 PoC 的漏洞写进报告，自带本地运行入口、CI/CD 集成（GitHub Actions）与多模型接入说明。444 天 54,092 星、6,632 fork、28 个未结 issue，AGPL-3.0，TypeScript。",
+    "highlight_zh": "「无利用不报告」降低误报，是把安全测试左移到每次构建的尝试。但渗透测试必须限定在自有或已获书面授权的目标上，agent 会真实发起攻击流量；商业版与社区版功能边界、模型费用需提前确认。"
+  },
+  "gotify/server": {
+    "summary_zh": "简洁的自托管消息推送服务：通过 REST API 发消息、WebSocket 实时收消息，支持用户/客户端/应用管理、插件与自带 Web 界面，并有独立 Android 客户端与 CLI 发送工具。3,255 天 16,426 星、920 fork、91 个未结 issue，许可证字段未识别，Go。",
+    "highlight_zh": "适合内网服务告警与个人设备通知，部署轻、协议简单。它只负责推送到自建 Web 端或官方 Android 应用，iOS 与公网可达性需要自行补网关或反向代理；长期维护由小团队承担，安全更新需及时跟进。"
+  },
+  "GeyserMC/Geyser": {
+    "summary_zh": "连接 Minecraft Java 版与基岩版的协议桥接代理：让基岩版客户端加入 Java 版服务器，通过数据包转换实现跨平台联机，支持较新版本、实体与部分 Java 特性，常见于 BungeeCord/Velocity 等代理链部署。2,716 天 6,009 星、994 fork、361 个未结 issue，MIT，Java。",
+    "highlight_zh": "项目成熟、社区活跃，是跨平台联机的常用方案。协议转换天然存在差异：部分 Java 特有机制与红石行为无法完全还原，且服务器反作弊可能对桥接流量敏感，正式服使用前应做兼容性测试。"
+  },
+  "cube-js/cube": {
+    "summary_zh": "开源语义层 Cube Core：用代码统一定义指标、维度、关联与访问规则，再通过 SQL、REST、GraphQL 接口提供给 BI 工具、自研应用与 AI agent；自带关系型缓存引擎以支撑亚秒级与高并发查询，支持 Snowflake、Databricks、BigQuery、Presto/Athena 与 Postgres 等数据源，定位为无界面的 headless 语义层。3,011 天 21,405 星、2,225 fork、1,420 个未结 issue，许可证字段未识别，Rust。",
+    "highlight_zh": "指标口径集中到代码里管理，避免每个下游各算一套；代价是要维护语义模型与缓存一致性，复杂查询仍取决于底层引擎。仓库有商业化云产品，自托管时需区分 Core 与托管版功能边界。"
+  },
+  "sqlc-dev/sqlc": {
+    "summary_zh": "把 SQL 编译成类型安全代码的生成器：开发者照常写 SQL 查询与 schema，运行 sqlc 生成带类型签名的接口，应用代码直接调用；支持 Go、Kotlin、Python 等语言与 PostgreSQL、MySQL、SQLite 等方言，提供在线演练场与多平台二进制。2,733 天 18,611 星、1,228 fork、768 个未结 issue，MIT，Go。",
+    "highlight_zh": "核心价值是让 SQL 保持第一等公民，同时把列类型与可空性带进编译期检查，减少 ORM 的隐式查询。生成代码需纳入版本管理与迁移流程，复杂动态查询仍要手写或借助扩展。"
+  },
+  "trinodb/trino": {
+    "summary_zh": "面向大数据分析的分布式 SQL 查询引擎（原 PrestoSQL）：通过连接器对接数据湖、关系库与消息系统，支持跨源联邦查询、ANSI SQL 与大规模并行执行，常用于交互式分析与 ETL。2,887 天 13,601 星、4,048 fork、2,881 个未结 issue，Apache-2.0，Java。",
+    "highlight_zh": "联邦查询与生态连接器是它区别于单一数据仓库的优势；部署需要协调节点、工作节点与连接器配置，内存与集群规划直接影响稳定性。版本迭代快，插件与连接器需匹配版本。"
+  },
+  "koush/scrypted": {
+    "summary_zh": "高性能家庭视频整合与自动化平台，兼作 NVR：把多品牌摄像头接入并低延迟转推到 HomeKit、Google Home、Alexa，支持智能检测与本地录像，提供插件 SDK 以扩展设备接入与自动化逻辑。1,942 天 6,245 星、463 fork、48 个未结 issue，许可证字段未识别，TypeScript。",
+    "highlight_zh": "强项是协议桥接与插件生态，适合混合品牌摄像头与多语音平台家庭。部署依赖常开的本地主机与大量插件，插件质量与权限由各自作者决定，重要摄像头应保留独立录像与账号方案。"
+  },
+  "LewisOrton/tailremote": {
+    "summary_zh": "主打极致轻量的远程桌面：宿主端仅约 0.5 MB（macOS、Windows、Omarchy/Linux），用纯 C 实现的 TailRTC 取代数 MB 的 libwebrtc，通过 WebRTC 以硬件 HEVC 最高 120fps 点对点传输，查看端只需任意浏览器；依托 Tailscale 或局域网直连，附 CLI 与面向 agent 的 SKILL.md。13 天 5,171 星、410 fork、31 个未结 issue，AGPL-3.0，C。",
+    "highlight_zh": "路线很克制：不做账号与云端中继，把体积和延迟压到最低。前提是已有 Tailscale 或局域网/VPN 可达，且宿主与浏览器需支持相应编解码；实测宣称来自作者自建基准，跨网络环境仍应自测。"
+  },
+  "Rover1218/PixelPerch": {
+    "summary_zh": "给 Windows 11 加一条顶部灵动岛与玻璃 Dock：显示时间与通知，点开可控制音乐、搜索、剪贴板历史、便签、提醒、日程、文件暂存架、天气、壁纸、任务管理与快捷开关，可选替换任务栏；单个约 2 MB 的 Rust 程序，本地存储、无账号无追踪，已上架 Microsoft Store。8 天 1,006 星、82 fork、12 个未结 issue，MIT，Rust。",
+    "highlight_zh": "定位清楚：把高频小工具收进一个轻量常驻界面，隐私与体积优先。安装包未购买代码签名证书，首次运行会出现 SmartScreen 提示；替换任务栏前应先确认系统更新与多显示器兼容。"
+  },
+  "infinitary-labs/infinitary-apps": {
+    "summary_zh": "本地优先的 AI 编码工作室桌面应用（macOS/Linux/Windows）：用户只与一个「first mate」对话，由它规划并把任务分给多个各自在独立工作副本中执行的 crewmate agent；结果以卡片形式回报（决策卡、变更证据、测试结果），默认合并前询问，可接入 Claude、Codex、Grok、Copilot、Kimi Code、OpenRouter、Bedrock 等订阅或密钥。25 天 1,310 星、246 fork、943 个未结 issue，MIT，TypeScript。",
+    "highlight_zh": "重点是编排层与「审阅卡片」的交互设计，模型与订阅仍由用户自带。项目处于 alpha 阶段、发布节奏极快（高频滚动的 alpha 版本与大量未关闭 PR），Windows 版为实验性，重要项目应先固定版本并做好代码备份。"
+  },
+  "Predidit/Kazumi": {
+    "summary_zh": "基于 Flutter 的番剧采集与在线观看客户端：用最多五行 XPath 选择器构建自定义规则，支持规则导入与分享、番剧目录/搜索/时间表、多视频源、弹幕、硬件加速、高刷适配、DLNA 投屏、外部播放器与 Anime4K 实时超分辨率；覆盖 Android、Windows、macOS、Linux、iOS（侧载）与 Web 版。950 天 46,134 星、1,615 fork、711 个未结 issue，GPL-3.0，Dart。",
+    "highlight_zh": "工程完成度高、跨端覆盖广，规则化采集把内容源交给使用者配置。第三方站点内容的版权与可用性由规则来源决定，应用本身不自带内容；公开分发或商用前应评估合规与平台条款。"
+  }
+}
