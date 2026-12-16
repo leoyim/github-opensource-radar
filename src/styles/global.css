@@ -116,7 +116,7 @@
      标题与展示字走宋体（报纸感），数据、编号、页码走系统等宽。 */
   --serif: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
   --sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "LXGW WenKai", "霞鹜文楷", Consolas, monospace;
 }
 
 /* ---------- 七套中国风配色：每组只声明色相与纸墨 ---------- */
@@ -858,6 +858,7 @@ summary {
 
 .ctrl-label {
   font-size: 0.7rem;
+  font-weight: 600;
   letter-spacing: 0.3em;
   color: var(--ink-3);
   white-space: nowrap;
@@ -3632,6 +3633,7 @@ a.read:hover .read-n {
   background: transparent;
   font-family: var(--mono);
   font-size: 10.5px;
+  font-weight: 600;
   letter-spacing: 0.04em;
 }
 .controls .chip:hover {
