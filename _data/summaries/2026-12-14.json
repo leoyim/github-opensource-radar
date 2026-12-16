@@ -1,0 +1,86 @@
+{
+  "tashfeenahmed/freellmapi": {
+    "summary_zh": "把 87 家免费额度聚合成一个 OpenAI 兼容的 /v1 端点：1,313 个免费模型端点、736 个模型族，路由器按请求挑一个可用模型，遇限流自动切下一家，并按 key 记账以卡在各家免费额度内，密钥加密存储。236 天 65,282 星、9,768 fork、54 个未结 issue，MIT。",
+    "highlight_zh": "价值在「额度编排」而不是模型本身：上游的免费条款、速率与可用性都在自己手里变，聚合层必须持续跟。README 明确写「仅限个人试验」，接进生产链路前先确认各家的服务条款与数据边界。"
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+    "summary_zh": "一份 100+ 个可直接运行的 agent、技能与 RAG 应用清单：agent skills、编码 agent 插件、独立应用、语音、生成式 UI、自动驾驶游戏、MCP 等分栏，Apache-2.0 允许直接改成自家产品。959 天 147,999 星、21,863 fork、44 个未结 issue。",
+    "highlight_zh": "它把「从零搭一个 agent 应用」变成「挑一个模板改」；代价是各模板成熟度不一，多为单文件 demo，上线前要自己补鉴权、限流与评测。fork 数约为星标的 15%，说明确实有人拿去二次开发。"
+  },
+  "VectifyAI/PageIndex": {
+    "summary_zh": "不走向量检索：先把文档做成层级目录（文档树），再让模型按目录推理定位到页，答案是带行级引用的页码。配套 Page Search（先找页再送 LLM，宣称省 97% token）、Page Extract（按 JSON Schema 抽字段，标准档 $0.03/页）、Page Split/Outline/Classify 三个 API，并称已从产品中去掉 OCR。622 天 41,238 星、3,534 fork、201 个未结 issue，MIT。",
+    "highlight_zh": "「相似不等于相关」这个判断对长专业文档成立，但目录质量决定上限——扫描件、多栏排版、无结构 PDF 仍需先验证。省 token 与榜单都是自家口径，落地前用自家文档集跑一遍再定。"
+  },
+  "JustVugg/colibri": {
+    "summary_zh": "把 MoE 按热/温/冷分层：当前 token 用到的专家放显存，其余留内存，再往下的从 NVMe 按需读。纯 C，每个模型族一个文件，13 个引擎覆盖 GLM-5.2/5.3、Kimi K3、DeepSeek V4 Flash/4.1 Flash、Qwen3.8-Flash-Next、OLMoE 等，也能直接读已发布的 GGUF；无 GPU 可跑，有卡走 Vulkan 或 CUDA。166 天 56,258 星、6,815 fork、240 个未结 issue，Apache-2.0。",
+    "highlight_zh": "核心取舍是「显存换磁盘带宽」：模型越大、专家越稀疏越划算，但首 token 取决于 NVMe 随机读，机械盘别试。README 给出内存两档阈值（低于第一档直接不启动），装之前先量可用内存。"
+  },
+  "warpdotdev/open-factory-spec": {
+    "summary_zh": "把「软件工厂」写成可版本化的声明式规范：蓝图描述工作如何在 agent、人与系统之间流转，workers/skills 定义职责与可复用 playbook，automations/webhooks 定义触发，governance/runners 约束仓库、沙箱、网络策略与密钥，evaluation 定义生产中的计分方式。仓库只含 SPEC.md 与 schemas，MIT，5 天 1,246 星、81 fork。",
+    "highlight_zh": "现在能拿走的是「结构」而不是「实现」——规范本身不含执行器，落地要自己接 runner。价值在于把散落在各人机器上的 agent 配置收进版本控制；团队规模小时收益不明显。"
+  },
+  "CopilotKit/OpenBot": {
+    "summary_zh": "一个自托管的「AI 同事」工作台：模型可选 OpenAI/Claude/Gemini 或自托管的 OpenAI 兼容端点，agent 通过 AG-UI 接入、工具通过 MCP 接入；企业侧做了公司登录、角色、工具权限、审批与审计，并给出 Kubernetes helm chart。119 天 15,715 星、2,238 fork、371 个未结 issue，MIT。",
+    "highlight_zh": "差异点在治理层而不是聊天界面：审批、权限、审计是它相对自建 demo 的主要增量。README 提到部分部署与对接由厂商工程师协助，说明复杂场景仍需支持；自托管前先算清模型调用成本归属。"
+  },
+  "weave-os/router": {
+    "summary_zh": "按请求挑模型的代理：Anthropic、OpenAI、Gemini 三家协议都通，前面挂编码工具或自家应用，后面按 HMM 分类策略从已启用模型里选一个，支持流式、工具调用与视觉。可自托管带自己的 key，也可用官方托管；宣称 <50ms 选路、成本降 40–70%。230 天 6,451 星、475 fork、495 个未结 issue，Go + Apache-2.0。",
+    "highlight_zh": "换一个 base_url 就能试，迁移成本低是它最大的优点；但「选对模型」依赖分类器对任务类型的判断，长尾任务容易被降到便宜模型。建议先抽样比对路由前后的质量差，再决定是否全局切换。"
+  },
+  "bookorbit/bookorbit": {
+    "summary_zh": "自托管书库加阅读器：电子书（EPUB/KEPUB/MOBI/AZW3/FB2）、PDF/DjVu、漫画（CBZ/CBR/CB7）、有声书（M4B/MP3）统一入库，进度与标注在 Kobo、KOReader、Web 与原生移动端之间双向同步；能把一本 EPUB 与其有声书合成「读听同步」，并提供会过滤剧透的回顾。219 天 7,891 星、592 fork、741 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "真正稀缺的是「四端同步」本身——多数自托管书库只解决存储。代价是 AGPL-3.0，且参与方多（Kobo 插件 + KOReader 插件 + 原生 App），任一端版本落后都会出现进度冲突，升级要整链路一起动。"
+  },
+  "spin311/epic-free-games-claim": {
+    "summary_zh": "浏览器扩展，按计划（启动时、每 1/6/12 小时、或每天固定时刻）去 Epic、Steam、GOG、IndieGala、Prime Gaming 领当期免费游戏，含 IndieGala 转盘奖项的自动激活与 Prime 兑换码在多商店的核销；提供「只列不领」模式，Chrome/Firefox 双端、11 种语言。533 天 1,546 星、79 fork、25 个未结 issue，GPL-3.0。",
+    "highlight_zh": "「只列不领」是这个项目最该先开的开关——自动领取等于把账号会话交给扩展按计划操作，条款风险与误领都在自己身上。Android 上只能跑 Firefox，iOS 无版本。"
+  },
+  "abhinavxd/libredesk": {
+    "summary_zh": "单二进制自托管客服台：邮件、网站实时聊天与 WhatsApp（Meta Cloud API）收在一个共享收件箱，带团队、标签、自定义状态、暂存与搜索，另有可搜索的多语言帮助中心；AI 做两件事——用知识库回答实时聊天并在需要时转人工，以及给坐席起草回复与会话摘要。946 天 4,225 星、540 fork、147 个未结 issue，Go + AGPL-3.0。",
+    "highlight_zh": "「一个二进制 + 一个 compose 文件」是它对 Zendesk、Intercom 的实际优势，运维面比多容器方案小。注意 AGPL：对外提供服务时的源码义务要提前确认；WhatsApp 通道依赖 Meta 的账号与计费。"
+  },
+  "igor-alexandrov/tabletist": {
+    "summary_zh": "用 Rust + egui 写的原生数据库客户端：PostgreSQL、MySQL/MariaDB、SQLite、BigQuery、Redis，以及把 CSV/TSV/Parquet/JSON/Excel 文件夹通过内置 DuckDB 当表打开，可用一条 SQL 把文件 join 到线上库；连接可设只读、密码进系统钥匙串、表格编辑走网格。README 直接给出启动时间、首屏内存、同量数据内存与包体积的对比。75 天 303 星、23 fork、16 个未结 issue，MIT。",
+    "highlight_zh": "它把「启动快、占内存少、包小」量化成几组可复核的数字，这在同类 GUI 客户端里少见，也方便按自己的机器验证。303 星说明采用面还小，边缘语法与大数据量下的稳定性需要自测。"
+  },
+  "horizon-rust/horizon": {
+    "summary_zh": "用 Rust 从零重写的 Minecraft Java 版：原版生存/创造/硬核、原版地形与红石，存档可直接打开，能连原版服务器与 LAN，另有自己的 mod 系统与光影；可跑 1,024 chunk 视距、HDR、手柄，并带独立服务端（主打低内存与近即时启动）。71 天 12,194 星、2,398 fork、1,804 个未结 issue，多属功能请求与兼容性报告。",
+    "highlight_zh": "它不附带任何游戏文件，必须用你自己买的那份构建——这也是它能公开分发的前提。1,804 个未结 issue 说明兼容面仍宽，作为日常客户端前先在自己常用的 mod 组合上验一遍。"
+  },
+  "rokartur/rscode": {
+    "summary_zh": "把 VS Code 1.150.0 按部位重写成 Rust 原生应用：workbench、编辑器与服务层是 Rust + GPUI，扩展仍在 VS Code 自己的 extension host 里跑（宿主换 Bun），外观、快捷键、设置与扩展 API 与上游一致；仓库不是 fork，只存移植代码，构建时读取上游 release tag 的干净检出。19 天 4,918 星、277 fork、136 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它给的不是「更快」的口号，而是逐部件的覆盖率与基准页——这是判断移植完成度的唯一可靠依据。19 天的新仓，插件兼容与稳定性会反复；Windows 包未签名，首次运行触发 SmartScreen。"
+  },
+  "ferloom/Wireless-Device-Battery-Monitor": {
+    "summary_zh": "把 C++ 版 BatteryHub 用 Rust 重写成 Windows 任务栏小组件：罗技、雷蛇、赛睿、DualSense 等无线外设电量直接显示在托盘，宣称常驻内存 <1 MB、每分钟 CPU <0.5 秒；按用户安装不需管理员权限，可与原版共存，小组件可拖进通知区域。21 天 1,992 星、170 fork、148 个未结 issue，GPL-3.0。",
+    "highlight_zh": "卖点是把一件小事做到资源占用可忽略；仓库里安装、更新、降级、多语言、设备型号判定都在，适合当作「Rust 重写系统组件」的参考样本。安装包未签名，Smart App Control 下会被拦；148 个 issue 多是具体型号识别。"
+  },
+  "d2lang/d2": {
+    "summary_zh": "用文本画架构图的语言与编译器：写 D2 源码输出可版本化的图；官方维护 VS Code 扩展、Vim 插件、Obsidian 插件与 Astro/MkDocs/VitePress 集成，并提供 agent skill 让编码 agent 直接产出图。1,560 天 26,149 星、809 fork、308 个未结 issue，Go + MPL-2.0。",
+    "highlight_zh": "它的稳定价值在「图进版本库、评审可 diff」，而不是出图漂亮。当日仅 +23，属长期项目而非热点；新增的 agent skill 意味着这张图以后可由 agent 维护，但生成的 D2 仍要人过一遍布局。"
+  },
+  "openai/codex": {
+    "summary_zh": "OpenAI 的终端编码 agent，一条命令装好后在仓库里读代码、改文件、跑命令；同一套能力另有 IDE 扩展与桌面端入口，云端版本在 ChatGPT 内单独提供。610 天 138,279 星、21,889 fork 与 30,710 个未结 issue，是这个量级里 issue 最密的一档。",
+    "highlight_zh": "30,710 个未结 issue 本身就是信号：迭代快、使用面广，遇到问题大概率已有人报过，搜 issue 比读文档更快。它会直接改工作区文件，接入项目前先在独立分支与沙箱里跑。"
+  },
+  "anomalyco/blood": {
+    "summary_zh": "一个宣称「零 unsafe、带类型化效应（needs/fails）与值语义、自举编译器」的系统语言。目前仓库只有 README 与许可证：编译器与标准库源码「下周放出」，先上线的是五个用 Blood 重写的 CLI 替代品（bgrep/bfd/bdu/bjq/bawk，对应 rg/fd/du/jq/awk），经 Homebrew tap 或官方脚本分发。2 天 1,557 星、20 fork、9 个未结 issue，MIT。",
+    "highlight_zh": "现阶段可核验的只有 README 的功能声明与基准数字，源码尚未公开——把它当「待观察的语言项目」而非可依赖的工具链。安装走预编译二进制，评估阶段只在隔离环境跑，等源码放出再看实现。"
+  },
+  "termux/termux-app": {
+    "summary_zh": "Android 上的终端与 Linux 环境本体（界面与终端模拟），包管理在另一个仓库；不需要 root，装在用户空间，经 F-Droid/GitHub/Play 实验分支分发，插件分 API、Boot、Float 等。4,070 天 66,976 星、8,703 fork、662 个未结 issue。",
+    "highlight_zh": "十一年仍在维护的原因很朴素：它是 Android 上最稳定的用户态 Linux 入口，很多移动端工具链的 CI 与教程都以它为前提。优先装 F-Droid 版（Play 版受平台政策限制、更新滞后）；apt/pkg 报「repository under maintenance」多为镜像同步问题。"
+  },
+  "skuza-oss/vodka": {
+    "summary_zh": "larp 的独立 Windows x64 分支：把 Xbox Series 版游戏在 PC 上以 D3D12 跑起来，重点放在帧率、显存稳定性与一键安装（GUI 启动器、DLSS/FSR 开关、原生键鼠与超宽屏），着色器用手写或转译的 HLSL 替换。仓库与发布包不含任何游戏文件，需自备副本。7 天 8,240 星、833 fork、1,359 个未结 issue，GPL-3.0。",
+    "highlight_zh": "7 天 1,359 个 issue 说明它正处在「能跑但不稳」的阶段，按游戏名查 issue 比读 README 有用。NVIDIA RTX 是实测配置，RDNA 2 及以上标注实验性；使用前提是自有游戏副本，README 写得很明确。"
+  },
+  "mrnote-ai/MRNote": {
+    "summary_zh": "把笔记、白板、数据库视图、日历与「真 Office 文件编辑」放进一个工作区：画布上能同时摆页面、Word/Excel/PPT 窗口与手绘元素，表格支持属性、看板/日历/时间线视图与表单；协作走 CRDT；另提供 MCP server 让 Claude、ChatGPT、Cursor、Codex 直接改 Office 文件。由 MR Office（其开源编辑器 5,000+ 星）演进而来。12 天 2,780 星、251 fork，当日 +851，AGPL-3.0。",
+    "highlight_zh": "真正难的不是界面而是「打开/保存就是真的 docx/xlsx/pptx」，这也是它沿用 MR Office 编辑器而非自研的原因；AGPL 下二次分发要看清义务。12 天 0 个 issue 更像尚未积累反馈，而不是没有问题。"
+  },
+  "Genymobile/scrcpy": {
+    "summary_zh": "把 Android 设备画面与声音投到电脑并用键鼠反向控制，USB 或 TCP/IP 连接，不需要 root、不在设备上留任何东西；原生实现，30–120fps、1080p 以上、35–70ms 延迟、约 1 秒出首帧。3,309 天 157,374 星、14,409 fork、2,956 个未结 issue，C + Apache-2.0，当前 v5.1。",
+    "highlight_zh": "它是这类工具的事实标准，README 第一句就在提醒「别从名字里带 scrcpy 的随机网站下载发布包」——仿冒分发一直是它的主要风险面。v5.1 起音频与相机链路已内置，遇到兼容问题先看版本与设备编码器能力。"
+  }
+}

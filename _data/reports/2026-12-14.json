@@ -1,0 +1,1857 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:38:07.426+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-12",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 894,
+    "unclassified": 73,
+    "selected": 21,
+    "suppressedByHistory": 242,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 1,
+    "regenerated": true,
+    "categories": 7
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "tashfeenahmed/freellmapi",
+          "owner": "tashfeenahmed",
+          "name": "freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "homepage": "https://freellmapi.co",
+          "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 65282,
+          "forks": 9768,
+          "open_issues": 54,
+          "starGain": 366,
+          "heat": 366,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 236,
+          "created_at": "2026-04-21T13:38:59Z",
+          "pushed_at": "2026-12-11T23:14:14Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.4,
+          "breakdown": {
+            "heat": 90,
+            "community": 92,
+            "activity": 54,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. One OpenAI-compatible endpoint.\n\nAggregate free tiers from dozens of providers, plus custom OpenAI-compatible chat, embedding, image, and audio endpoints, behind a single /v1 API. Keys are stored encrypted. A router picks the best available model for each request, falls over to the next provider when one is rate-limited, and tracks per-key usage so you stay under every free-tier cap.\n\nfreellmapi.co · browse the full catalog: 736 model families, 1,313 free endpoints",
+            "features": [
+              "Why this exists",
+              "Supported providers",
+              "Compatible CLIs & coding agents",
+              "How it compares",
+              "Features",
+              "Quick start",
+              "Desktop app",
+              "Works with OpenAI-compatible clients"
+            ],
+            "sections": [
+              "FreeLLMAPI",
+              "Contents",
+              "Why this exists",
+              "Supported providers",
+              "Compatible CLIs & coding agents",
+              "How it compares",
+              "Features",
+              "Quick start",
+              "Desktop app",
+              "Works with OpenAI-compatible clients",
+              "Languages",
+              "Premium (live catalog)",
+              "Using the API",
+              "Screenshots"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 76335
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Shubhamsaboo/awesome-llm-apps",
+          "owner": "Shubhamsaboo",
+          "name": "awesome-llm-apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "homepage": "https://www.theunwindai.com",
+          "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+          "language": "Python",
+          "topics": [
+            "agents",
+            "llms",
+            "python",
+            "rag"
+          ],
+          "stars": 147999,
+          "forks": 21863,
+          "open_issues": 44,
+          "starGain": 259,
+          "heat": 259,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 959,
+          "created_at": "2024-04-29T05:30:25Z",
+          "pushed_at": "2026-12-11T20:29:35Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 84.7,
+          "breakdown": {
+            "heat": 86,
+            "community": 98,
+            "activity": 53,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0.\n\nClone it, ship it, sell it - 100% free and open-source\n\nWorks with Claude, Gemini, GPT, DeepSeek, Llama, Qwen and other open-source models.",
+            "features": [
+              "⚰️ Project Graveyard - Finds every side project you abandoned, tells you why each one died, and helps you finish the one worth going back to",
+              "👁️ First Reader - Simulates real readers going through your draft and reports where they lose interest, where they stop reading, and what t",
+              "🔭 Scope Creep Detector - Checks whether a diff grew beyond its stated intent and recommends what to keep, split, or justify",
+              "🏺 Commit Archaeologist - Reconstructs why a file or code region exists from its introducing commit, later edits, co-changes, and intent clu",
+              "🩺 Dependency Doctor - Checks a dependency manifest for standard-library pins, obsolete backports, unpinned entries, duplicate constraints, ",
+              "🧠 Advisor Orchestrator Worker - Meta Loop with Claude Fable 5.1 as advisor, GPT-6 Astra as orchestrator, and Gemini 3.8 Flash as worker",
+              "🎙️ Thinking Out Loud - Echoes a voice ramble back as a scannable brief, with the model's guesses quarantined and your reversals flagged",
+              "🧾 Notary - Makes your agent show a checkable receipt for every number it reports, so a stale or invented figure never reaches your summary"
+            ],
+            "sections": [
+              "Awesome LLM Apps",
+              "🚀 Run one now",
+              "📂 Browse all templates",
+              "🧩 Agent Skills",
+              "🔌 Coding Agent Plugins",
+              "🛠️ Standalone Apps & Tools",
+              "🌱 Starter AI Agents",
+              "🚀 Advanced AI Agents",
+              "🛰️ Always-on Agents",
+              "🤝 Multi-agent Teams",
+              "🗣️ Voice AI Agents",
+              "🖼️ Generative UI and Agentic Frontends",
+              "🎮 Autonomous Game-Playing Agents",
+              "♾️ MCP AI Agents"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25809
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "VectifyAI/PageIndex",
+          "owner": "VectifyAI",
+          "name": "PageIndex",
+          "url": "https://github.com/VectifyAI/PageIndex",
+          "homepage": "https://pageindex.ai",
+          "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+          "language": "Python",
+          "topics": [
+            "agentic-ai",
+            "agents",
+            "ai",
+            "ai-agents",
+            "context-engineering",
+            "information-retrieval",
+            "llm",
+            "rag"
+          ],
+          "stars": 41238,
+          "forks": 3534,
+          "open_issues": 201,
+          "starGain": 245,
+          "heat": 245,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 622,
+          "created_at": "2025-04-01T10:53:54Z",
+          "pushed_at": "2026-12-13T14:26:22Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.9,
+          "breakdown": {
+            "heat": 86,
+            "community": 87,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🌐 Website &nbsp; • &nbsp; ☁️ Cloud &nbsp; • &nbsp; 📖 Docs &nbsp; • &nbsp; 📝 Blog &nbsp; • &nbsp; ✉️ Contact &nbsp;\n\n- [Dec '26] Page Split API splits a bundled PDF into separate documents ( 1 on PoliTax-Split ); Page Outline API builds a document's outline; and Page Classify API classifies a document or each of its pages. - [Nov '26] 🔥 PageIndex Agent : vectorless, OCR-free, multimodal RAG for complex documents, with line-level citations for every answer. - [Nov '26] 🔥 Page Extract API : describe the fields you want in a JSON Schema and get them back from any PDF. 1 on ExtractBench , and its standard tier beats every other method at $0.03 a page. - [Nov '26] Do We Still Need OCR? : we removed OCR from every PageIndex product. Reading the original pages raised accuracy and lowered cost. - [Oct '26] Page Search API : find the pages that answer each question in about a second, and send your LLM only those. Cut 97% token cost on document question answering ; more accurate and faster than vector search (benchmark). - [Aug '26] PageIndex SDK : local and cloud modes — one client to index, retrieve, and chat on your machine (with your own LLM API key) or on PageIndex Cloud. - PageIndex App: a human-like document analysis agent for long professional documents.\n\nAre you frustrated with vector database retrieval accuracy for long and complex documents? Vector-based RAG retrieves by semantic similarity . But similarity ≠ relevance — what retrieval actually needs is relevance, and re",
+            "features": [
+              "[Dec '26] Page Split API splits a bundled PDF into separate documents ( 1 on PoliTax-Split ); Page Outline API builds a document's outline; ",
+              "[Nov '26] 🔥 PageIndex Agent : vectorless, OCR-free, multimodal RAG for complex documents, with line-level citations for every answer.",
+              "[Nov '26] 🔥 Page Extract API : describe the fields you want in a JSON Schema and get them back from any PDF. 1 on ExtractBench , and its st",
+              "[Nov '26] Do We Still Need OCR? : we removed OCR from every PageIndex product. Reading the original pages raised accuracy and lowered cost.",
+              "[Oct '26] Page Search API : find the pages that answer each question in about a second, and send your LLM only those. Cut 97% token cost on ",
+              "[Aug '26] PageIndex SDK : local and cloud modes — one client to index, retrieve, and chat on your machine (with your own LLM API key) or on ",
+              "PageIndex App: a human-like document analysis agent for long professional documents.",
+              "Index : generate a tree-structure index for each document"
+            ],
+            "sections": [
+              "PageIndex: Vectorless, Reasoning-based RAG",
+              "What is PageIndex?",
+              "TL;DR",
+              "Compare with Vector RAG",
+              "Quickstart",
+              "Model Recommendations",
+              "PageIndex Cloud",
+              "Citations you can see",
+              "Also on PageIndex Cloud",
+              "Ready to Try It?",
+              "Usage Guide",
+              "Step 1: Set up the client",
+              "Step 2: Index your documents",
+              "Step 3: Ask questions"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25395
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "JustVugg/colibri",
+          "owner": "JustVugg",
+          "name": "colibri",
+          "url": "https://github.com/JustVugg/colibri",
+          "homepage": "https://justvugg.github.io/colibri",
+          "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+          "language": "C",
+          "topics": [],
+          "stars": 56258,
+          "forks": 6815,
+          "open_issues": 240,
+          "starGain": 169,
+          "heat": 169,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 166,
+          "created_at": "2026-07-01T12:27:49Z",
+          "pushed_at": "2026-12-14T00:14:17Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81.8,
+          "breakdown": {
+            "heat": 80,
+            "community": 90,
+            "activity": 72,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website · Discord · English · 简体中文 · 繁體中文 · Italiano · 日本語 · Bahasa Indonesia · Português (Brasil) · Español · Français · Deutsch · Русский\n\nTiny engine, immense model. colibri runs very large open models on the machine you already have. A mixture-of-experts model of hundreds of billions of parameters uses only a small part of itself for each token, so colibri keeps that part in RAM and reads the rest, the experts, from the disk when the model asks for them. Pure C, one file per model family, no GPU required.\n\nThirteen engines run today. Ten are for language models: GLM-5.2/5.3 (which also runs Mistral-Large-4 ), GLM-5.3-Flash , Inkling , Kimi K3 (and K3.1 Pro), DeepSeek V4 Flash , DeepSeek V4.1 Flash , MiMo-V2.6 Flash (and Pro), Qwen3.8-Flash-Next (which also runs Qwen4-35B-A3B ), Qwen3.6 (which also runs Qwen3-Coder, the dense Qwen3.8-27B, Flint , Muse Spark Open and LFM3-VL ) and OLMoE . One draws pictures: Qwen-Image-2.1 . Two answer decisions: Laya and GLiNER2.5-Decide , with a third decision model, Clef , on the Qwen3.6 engine. The language models also run from the GGUF files already published, read as they are (GGUF), on the CPU, on any GPU through Vulkan and on NVIDIA cards through CUDA. Which one for my machine",
+            "features": [
+              "On this page click Code , then Download ZIP , and unzip it.",
+              "Double-click START-HERE.bat in the unzipped folder. If Python is",
+              "looks at your machine : RAM, free disk, CPU and GPUs;",
+              "recommends the model that runs best there : it measures your RAM's",
+              "gets the engine : it builds it for your machine when a compiler is there,",
+              "downloads the model with progress and resume: stop it whenever you like,",
+              "starts colibri and opens the chat in your browser, and prints the",
+              "RAM is two numbers: below the first the model does not start, from the"
+            ],
+            "sections": [
+              "Get started in one step",
+              "If something goes wrong",
+              "Let your AI assistant set it up",
+              "Or by hand",
+              "What colibri is, and why",
+              "Which model for my machine",
+              "GPUs",
+              "No GPU needed",
+              "Vulkan: any GPU",
+              "CUDA: NVIDIA cards",
+              "Apple Silicon",
+              "System One: a decision with a probability",
+              "The chat in the browser",
+              "The terminal UI"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 63799
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "warpdotdev/open-factory-spec",
+          "owner": "warpdotdev",
+          "name": "open-factory-spec",
+          "url": "https://github.com/warpdotdev/open-factory-spec",
+          "homepage": "",
+          "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+          "language": "",
+          "topics": [
+            "agentic-ai",
+            "ai-agents",
+            "coding-agents",
+            "developer-tools",
+            "factories-as-code",
+            "open-specification",
+            "software-factory"
+          ],
+          "stars": 1246,
+          "forks": 81,
+          "open_issues": 4,
+          "starGain": null,
+          "heat": 427.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 4,
+          "created_at": "2026-12-09T22:12:08Z",
+          "pushed_at": "2026-12-13T23:48:21Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 92,
+            "community": 57,
+            "activity": 77,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 40,
+            "ai": 95,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An open specification for defining software factories as code.\n\nThe Open Factory Spec is a declarative, version-controlled specification for describing the architecture and behavior of a software factory , independent of the infrastructure that runs it.\n\nA software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together.",
+            "features": [
+              "Blueprints: How work moves between agents, humans, and systems.",
+              "Workers & Skills: Agent responsibilities, instructions, reusable playbooks, and model or harness configurations.",
+              "Automations & Webhooks: Events, schedules, and integrations that initiate work automatically.",
+              "Governance & Runners: Repositories, execution sandboxes, network policies, cloud identity federation, and secret references.",
+              "Evaluation: How factory performance is scored in production and benchmarked across changes.",
+              "Prompts and skills alone are hard to coordinate and measure. Guiding a single agent with prompts and SKILL.md files works well in isolation.",
+              "Every team shouldn't have to invent its own ad-hoc config format. Grounding software factories in an explicit specification gives engineerin",
+              "Versioning: The factory should be tracked in version control. This allows the team to review changes to the factory, compare different confi"
+            ],
+            "sections": [
+              "Open Factory Spec",
+              "What is the Open Factory Spec?",
+              "Why software factories as code?",
+              "How does the Open Factory Spec work?",
+              "1. Workers, runners, and environments",
+              "2. Structuring the flow of work with Blueprints",
+              "3. Measuring and improving the factory",
+              "Core Components",
+              "Where can I use the Open Factory Spec?",
+              "Getting started",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14511
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "CopilotKit/OpenBot",
+          "owner": "CopilotKit",
+          "name": "OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "homepage": "https://open.bot",
+          "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+          "language": "TypeScript",
+          "topics": [
+            "ag-ui",
+            "agent-governance",
+            "ai-agents",
+            "browser-automation",
+            "copilotkit",
+            "generative-ui",
+            "mcp"
+          ],
+          "stars": 15715,
+          "forks": 2238,
+          "open_issues": 371,
+          "starGain": 283,
+          "heat": 283,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 119,
+          "created_at": "2026-08-17T00:44:59Z",
+          "pushed_at": "2026-12-14T01:37:07Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.8,
+          "breakdown": {
+            "heat": 87,
+            "community": 81,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A modular, self-hostable workspace for AI coworkers. Choose your models. Bring your agents. Own your infrastructure.\n\nopen.bot · Docs · Deploy on Kubernetes · Run from source\n\nNotarized .dmg for Apple silicon and Intel Macs · signed installer for Windows x64 · OpenBot Mobile for iPhone and Android · no terminal or developer tools needed · Release notes",
+            "features": [
+              "Choose your models. Use OpenAI, Claude, Gemini, or open models through an OpenAI-compatible endpoint, hosted by a provider or on your own in",
+              "Bring your agents. Run built-in Bots in the OpenBot server, or connect your existing agents through AG-UI from any agent execution platform.",
+              "Make it yours. Use the MIT-licensed template as-is, white-label it, or customize it deeply. AG-UI connects agents, MCP connects tools, and t",
+              "Govern work across your team. Company sign-in, roles, tool permissions, approvals, and audit apply across the workspace. Your agents use Ope",
+              "Get help deploying it. CopilotKit's engineers can work with your team to deploy OpenBot, connect your systems, and automate parts of specifi",
+              "Create openbot-values.yaml locally. Replace the placeholders with your license and model key. Keep this file out of source control.",
+              "Install the openbot-bundle chart published with the release.",
+              "Open your evaluation."
+            ],
+            "sections": [
+              "OpenBot",
+              "AI coworkers. Ready for the enterprise.",
+              "Getting started",
+              "On your laptop",
+              "For your team",
+              "Web, mobile, and chat",
+              "Your workspace. Your stack.",
+              "Built on CopilotKit and AG-UI",
+              "Architecture",
+              "Open source, local operation, and licensing",
+              "Deploy on Kubernetes",
+              "CopilotKit management, on by default",
+              "Run from source",
+              "Requirements"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 59210
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "weave-os/router",
+          "owner": "weave-os",
+          "name": "router",
+          "url": "https://github.com/weave-os/router",
+          "homepage": "https://weaveos.com/products/router",
+          "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+          "language": "Go",
+          "topics": [
+            "agentic-coding",
+            "ai-gateway",
+            "anthropic",
+            "claude-code",
+            "codex",
+            "model-router",
+            "openai-compatible"
+          ],
+          "stars": 6451,
+          "forks": 475,
+          "open_issues": 495,
+          "starGain": 244,
+          "heat": 244,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 230,
+          "created_at": "2026-04-27T17:56:27Z",
+          "pushed_at": "2026-12-14T00:14:26Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81.1,
+          "breakdown": {
+            "heat": 84,
+            "community": 71,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it yourself with your own provider keys. For the best experience, use the managed router hosted by Weave.\n\nThe router uses an HMM classifier policy to choose from enabled models. It supports streaming, tool calls, and vision.\n\nFor the hosted router, run the installer and follow the setup prompts:",
+            "features": [],
+            "sections": [
+              "Weave Router",
+              "Get started",
+              "FreeHand (bring your own harness)",
+              "Run it yourself",
+              "Self-hosted HMM",
+              "Architecture",
+              "API",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8627
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "bookorbit/bookorbit",
+          "owner": "bookorbit",
+          "name": "bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "homepage": "https://bookorbit.app",
+          "description": "BookOrbit: Your Reading Space",
+          "language": "TypeScript",
+          "topics": [
+            "audiobook-player",
+            "digital-library",
+            "docker",
+            "ebook-reader",
+            "library-management",
+            "metadata-management",
+            "nestjs",
+            "oidc-single-sign-on"
+          ],
+          "stars": 7891,
+          "forks": 592,
+          "open_issues": 741,
+          "starGain": 256,
+          "heat": 256,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 219,
+          "created_at": "2026-05-09T00:04:37Z",
+          "pushed_at": "2026-12-13T22:12:33Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 94,
+            "community": 73,
+            "activity": 76,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A self-hosted library and reading platform for ebooks, PDFs, audiobooks, and comics.\n\nOverview &bull; Live Demo &bull; iOS &amp; Apple Watch &bull; Features &bull; Quick Start &bull; Managed Hosting &bull; KOReader &bull; Docs\n\nBookOrbit organizes your books and lets you enjoy them anywhere: on iPhone, iPad, Apple Watch, Android, the web, Kobo, or KOReader. Your reading progress, highlights, and status stay synchronized, so you can start a chapter in one place and continue in another.",
+            "features": [
+              "Built-in Web Readers : Ebooks (EPUB, KEPUB, MOBI, AZW3, AZW, FB2), PDFs and DjVu, comics (CBZ, CBR, CB7), and audiobooks (M4B, MP3, M4A, OPU",
+              "Native iPhone, iPad, Apple Watch & Android Apps : Read, listen, download, upload, and synchronize with your BookOrbit server from native, of",
+              "Four-Way Sync (Kobo + KOReader + Web + Mobile Apps) : Progress and annotations flow bidirectionally between Kobo devices, KOReader, the Book",
+              "Read-Along Books : Turn an EPUB and its audiobook into one synchronized read-along, so you can listen on a walk and carry on reading from th",
+              "Spoiler-Free Reading Companion : Back in a long novel after a break? The mobile apps recap the story so far, remind you who a character is, ",
+              "KOReader Plugin : An on-device catalog browser with search, download, and status and rating management, alongside full progress and annotati",
+              "Annotations & Highlights : Highlights from the web reader, the mobile apps, KOReader, and Kobo merge into one searchable hub. Filter by colo",
+              "Hardcover, Readwise & StoryGraph Sync : Push status, progress, reading dates, and ratings to Hardcover on configurable triggers; status and "
+            ],
+            "sections": [
+              "📚 What is BookOrbit?",
+              "🚀 Live Demo",
+              "📱 BookOrbit for iPhone and Apple Watch",
+              "iPhone",
+              "Apple Watch",
+              "✨ Features",
+              "Reading Experience & Sync",
+              "Library Management",
+              "Platform & Delivery",
+              "🐳 Quick Start (Docker)",
+              "Storage requirements",
+              "☁️ Managed Hosting",
+              "📖 How I Actually Use BookOrbit",
+              "🔄 KOReader Plugin"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 22411
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "spin311/epic-free-games-claim",
+          "owner": "spin311",
+          "name": "epic-free-games-claim",
+          "url": "https://github.com/spin311/epic-free-games-claim",
+          "homepage": "",
+          "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+          "language": "TypeScript",
+          "topics": [
+            "auto-claim",
+            "browser-extension",
+            "chrome-extension",
+            "epic-games",
+            "epic-games-store",
+            "firefox-addon",
+            "free-games",
+            "giveaways"
+          ],
+          "stars": 1546,
+          "forks": 79,
+          "open_issues": 25,
+          "starGain": 374,
+          "heat": 374,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 533,
+          "created_at": "2025-06-28T15:26:55Z",
+          "pushed_at": "2026-12-13T18:26:50Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 79.2,
+          "breakdown": {
+            "heat": 97,
+            "community": 58,
+            "activity": 64,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A browser extension that claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. It checks the stores on a schedule and adds new free games to the accounts you are signed in to.\n\nOn a phone? On Android it runs in Firefox for Android: install it from the same Firefox Add-ons page (version 4.2.0 and later). There's no version for Chrome on Android or for iPhone.\n\n- Checks on browser start, every 1, 6 or 12 hours, or once a day at a set hour. Claim now runs a check immediately. - Epic Games Store: weekly free games, 100%-off sales, and free mobile games for Android and iOS (iOS in the EU only). - Steam: free-to-keep games, with an optional minimum review score. - GOG: giveaways. - IndieGala: freebies and the daily Wheel of Fortune. Steam keys won on the wheel are activated automatically. - Prime Gaming: claims offers and redeems the codes on Amazon Games, Epic Games, GOG, Microsoft Store or Legacy Games. Requires Amazon Prime. - Lists current and upcoming free games, filterable by store. - List-only mode: checks the stores and lists their free games without claiming any; claim the ones you want from their cards. - Keeps codes that could not be redeemed automatically in the popup, ready to copy. - Shows sign-in status for each store and explains store errors. Problems can be reported to GitHub from the popup. - Available in 11 languages.",
+            "features": [
+              "Checks on browser start, every 1, 6 or 12 hours, or once a day at a set hour. Claim now runs a check immediately.",
+              "Epic Games Store: weekly free games, 100%-off sales, and free mobile games for Android and iOS (iOS in the EU only).",
+              "Steam: free-to-keep games, with an optional minimum review score.",
+              "GOG: giveaways.",
+              "IndieGala: freebies and the daily Wheel of Fortune. Steam keys won on the wheel are activated automatically.",
+              "Prime Gaming: claims offers and redeems the codes on Amazon Games, Epic Games, GOG, Microsoft Store or Legacy Games. Requires Amazon Prime.",
+              "Lists current and upcoming free games, filterable by store.",
+              "List-only mode: checks the stores and lists their free games without claiming any; claim the ones you want from their cards."
+            ],
+            "sections": [
+              "Free Game Claimer",
+              "Features",
+              "Setup",
+              "What it can and can't access",
+              "Privacy",
+              "Compared to free-games-claimer",
+              "Support",
+              "Sponsors",
+              "Development",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9355
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "abhinavxd/libredesk",
+          "owner": "abhinavxd",
+          "name": "libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "homepage": "https://libredesk.io",
+          "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "language": "Go",
+          "topics": [
+            "ai-agent",
+            "chat-widget",
+            "customer-service",
+            "customer-success",
+            "customer-support",
+            "customer-support-automation",
+            "golang",
+            "helpcenter"
+          ],
+          "stars": 4225,
+          "forks": 540,
+          "open_issues": 147,
+          "starGain": 134,
+          "heat": 134,
+          "heatBasis": "trending",
+          "heatPercentile": 91,
+          "ageDays": 946,
+          "created_at": "2024-05-12T12:14:24Z",
+          "pushed_at": "2026-12-13T20:08:57Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 91,
+            "community": 69,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 25,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "alt=\"LibreDesk\" src=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk white.png?v=4\" width=\"250\"\n\nOpen source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.\n\nVisit libredesk.io for more info. Check out the live demo .",
+            "features": [
+              "Shared inbox: Handle email, live chat, and WhatsApp conversations in one place.",
+              "Live chat: Add a real-time chat widget to your website.",
+              "WhatsApp: Connect a number through the Meta Cloud API.",
+              "Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search.",
+              "Help center: Publish a searchable, multilingual knowledge base.",
+              "AI assistant: Answer live chat questions using your knowledge base and hand conversations to an agent when needed.",
+              "Agent copilot: Draft replies, summarize conversations, and find answers without leaving the inbox.",
+              "Automations: Tag, assign, and route conversations using rules you define."
+            ],
+            "sections": [
+              "Features",
+              "Inbox and channels",
+              "Help center and AI",
+              "Workflow and reporting",
+              "Administration and integrations",
+              "Installation",
+              "Railway (1-click deploy)",
+              "Docker",
+              "Download the compose file and sample config file in the curr",
+              "Copy the config.sample.toml to config.toml and edit it as ne",
+              "Run the services in the background.",
+              "Setting System user password.",
+              "Binary",
+              "Developers"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 4827
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "horizon-rust/horizon",
+          "owner": "horizon-rust",
+          "name": "horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "homepage": "https://playhorizon.dev",
+          "description": "Minecraft 26.3 rewritten in Rust.",
+          "language": "Rust",
+          "topics": [
+            "game-engine",
+            "gamedev",
+            "linux",
+            "minecraft",
+            "minecraft-java",
+            "reimplementation",
+            "rust",
+            "voxel"
+          ],
+          "stars": 12194,
+          "forks": 2398,
+          "open_issues": 1804,
+          "starGain": 87,
+          "heat": 87,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 71,
+          "created_at": "2026-10-03T17:08:48Z",
+          "pushed_at": "2026-12-14T01:39:06Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 86.4,
+          "breakdown": {
+            "heat": 92,
+            "community": 79,
+            "activity": 80,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers.\n\nYou need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources .\n\nAgainst Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page .",
+            "features": [
+              "Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open ",
+              "Multiplayer: play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can host a server too.",
+              "Mods: Horizon's own mod system, with mods like zoom and a minimap, and shader packs. Browse the catalogue or make a mod.",
+              "Beyond vanilla: terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights.",
+              "Dedicated server: Server software for high performance, low memory usage, and near instant startup. See the server benchmark.",
+              "Your own copy of Minecraft: Java Edition. Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3",
+              "Windows, macOS or Linux: Windows on x64 or ARM64, macOS 12 or later, Linux on x86-64."
+            ],
+            "sections": [],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6664
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "rokartur/rscode",
+          "owner": "rokartur",
+          "name": "rscode",
+          "url": "https://github.com/rokartur/rscode",
+          "homepage": "rscode.app",
+          "description": "Visual Studio Code, rebuilt in Rust",
+          "language": "Rust",
+          "topics": [],
+          "stars": 4918,
+          "forks": 277,
+          "open_issues": 136,
+          "starGain": null,
+          "heat": 983.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 19,
+          "created_at": "2026-11-25T10:08:13Z",
+          "pushed_at": "2026-12-13T22:52:31Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 85,
+          "breakdown": {
+            "heat": 100,
+            "community": 68,
+            "activity": 77,
+            "maturity": 75
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Download &nbsp;·&nbsp; Benchmark &nbsp;·&nbsp; Coverage &nbsp;·&nbsp; Translation &nbsp;·&nbsp; Build\n\nVS Code 1.150.0 rebuilt as a native app in Rust on GPUI. The workbench, editor and services are Rust; extensions run unchanged in VS Code's own extension host, on Bun. Same look, keyboard, mouse, settings and extension API, checked part by part against the upstream source. Not a fork: this repository holds the port only, and VS Code is a plain checkout of its release tag that the build reads and never edits.\n\nExtensions come from Open VSX, and more VS Code galleries can be added as stores.",
+            "features": [
+              "macOS: darwin-arm64 for Apple silicon, darwin-x64 for Intel. Signed, notarized, updates itself.",
+              "Linux: linux-x64 and linux-arm64 archives ( .tar.gz ) and AppImages ( .AppImage ), glibc 2.39 or newer: Ubuntu 24.04, Debian 13, with WebKit",
+              "Windows: win32-x64 and win32-arm64 user setups ( RSCodeUserSetup- - .exe ) and zips. Unsigned, so SmartScreen warns on the first run. The us",
+              "Nix: flake.nix packages the Linux archives and moves to each release once that release builds (update-flake.yml). Run it with nix run github"
+            ],
+            "sections": [
+              "Benchmark",
+              "Coverage",
+              "Translation",
+              "Cost",
+              "Download",
+              "Build",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10381
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "ferloom/Wireless-Device-Battery-Monitor",
+          "owner": "ferloom",
+          "name": "Wireless-Device-Battery-Monitor",
+          "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+          "homepage": "",
+          "description": "BatteryHub - Rewritten in Rust",
+          "language": "Rust",
+          "topics": [
+            "battery",
+            "dualsense",
+            "logitech",
+            "razer",
+            "rust",
+            "steelseries",
+            "taskbar",
+            "windows"
+          ],
+          "stars": 1992,
+          "forks": 170,
+          "open_issues": 148,
+          "starGain": null,
+          "heat": 369.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 21,
+          "created_at": "2026-11-22T16:20:58Z",
+          "pushed_at": "2026-12-13T15:26:31Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 81.2,
+          "breakdown": {
+            "heat": 98,
+            "community": 61,
+            "activity": 74,
+            "maturity": 70
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An ultra-lightweight Rust implementation of BatteryHub for Windows. Battery levels of your wireless mouse, headset, keyboard and controller, right on the taskbar, in under 1 MB of RAM and under half a second of CPU time a minute.\n\nDownload · Support the project · Problem with a new version? · Features · Using it · Your own language · Setup · Resource usage vs. the original · Taskbar compatibility · Supported devices · Unsupported devices · Testing · Building · Code signing policy · Privacy · Contributors · License\n\nGet BatteryHub-Taskbar-Setup-v2.9.exe (or the ARM64 one, see below) from the latest release , run it and click Install .",
+            "features": [
+              "No administrator rights needed (per-user install).",
+              "Which file? Normal PCs (Intel / AMD, x64): BatteryHub-Taskbar-Setup-v2.9.exe . Windows on ARM (Snapdragon and the like; Settings → System → ",
+              "Already installed? Use Check for updates... in the right-click menu, or run the new setup and click Update .",
+              "It does not interfere with the original C++ BatteryHub if you have that installed too.",
+              "Windows may show a SmartScreen warning because the file is not code-signed: More info → Run anyway .",
+              "Smart App Control (Windows 11) blocks unsigned programs it does not know yet and has no Run anyway . That is about the missing signature, no",
+              "From v1.6 on: right-click BatteryHub → Install another version... (or Other versions... in the setup window) lists every release from GitHub",
+              "By hand: open Releases , download the setup of an earlier version (e.g. BatteryHub-Taskbar-Setup-v1.5.exe ) and run it. It finds the newer v"
+            ],
+            "sections": [
+              "Contents",
+              "Download",
+              "Support the project",
+              "Problem with a new version? Downgrade and report it",
+              "Features",
+              "Using it",
+              "Translations: create your own language",
+              "Share your language",
+              "Setup: Install / Update / Uninstall",
+              "Resource usage vs. the original",
+              "Taskbar compatibility",
+              "Place the interactive widget inside the notification area (W",
+              "Supported devices",
+              "Unsupported devices"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 190500
+          },
+          "guard": {
+            "score": 3,
+            "signals": [
+              "nameRotation"
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "d2lang/d2",
+          "owner": "d2lang",
+          "name": "d2",
+          "url": "https://github.com/d2lang/d2",
+          "homepage": "https://d2lang.com",
+          "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+          "language": "Go",
+          "topics": [
+            "developer-tools",
+            "diagramming",
+            "diagrams",
+            "go",
+            "golang",
+            "software-architecture",
+            "text-to-diagram"
+          ],
+          "stars": 26149,
+          "forks": 809,
+          "open_issues": 308,
+          "starGain": 23,
+          "heat": 23,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 1560,
+          "created_at": "2022-09-05T23:12:27Z",
+          "pushed_at": "2026-12-13T21:09:06Z",
+          "license": "MPL-2.0",
+          "rating": 4,
+          "composite": 79.6,
+          "breakdown": {
+            "heat": 76,
+            "community": 81,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A modern diagram scripting language that turns text to diagrams.\n\nOrganizations around the world use D2 to power blog posts and docs both internally and externally. D2 is also integrated into many popular tools and services.\n\nOn x64 Windows, download the MSI installer from the latest release. The installation guide covers other platforms, package managers, and uninstalling.",
+            "features": [
+              "Agent skill — Install with npx skills add d2lang/d2 (for Claude Code, Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills clients). S",
+              "VS Code — Install d2lang, the official D2 extension. Source code",
+              "Vim extension : https://github.com/d2lang/d2-vim",
+              "Obsidian plugin : https://github.com/d2lang/d2-obsidian",
+              "Astro D2 — Render D2 code blocks in Astro or remark.",
+              "MkDocs D2 — Embed D2 diagrams in MkDocs pages.",
+              "d2-python — Build D2 source from typed Python. Includes a migration guide for py-d2.",
+              "VitePress D2 — Render D2 code blocks in VitePress."
+            ],
+            "sections": [
+              "Trusted by",
+              "Quickstart",
+              "D2 as a library",
+              "Comparison",
+              "Contributing",
+              "License",
+              "Related",
+              "Official plugins",
+              "Community integrations",
+              "Misc",
+              "FAQ"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10826
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "igor-alexandrov/tabletist",
+          "owner": "igor-alexandrov",
+          "name": "tabletist",
+          "url": "https://github.com/igor-alexandrov/tabletist",
+          "homepage": "https://igor.works/tabletist/",
+          "description": "A fast, native database client for PostgreSQL, MySQL and SQLite. Written in Rust with egui; runs on Linux, macOS and Windows.",
+          "language": "Rust",
+          "topics": [
+            "cross-platform",
+            "database",
+            "database-client",
+            "database-gui",
+            "desktop-app",
+            "egui",
+            "gui",
+            "hyprland"
+          ],
+          "stars": 303,
+          "forks": 23,
+          "open_issues": 16,
+          "starGain": 8,
+          "heat": 8,
+          "heatBasis": "snapshot",
+          "heatPercentile": 87,
+          "ageDays": 75,
+          "created_at": "2026-09-29T14:30:54Z",
+          "pushed_at": "2026-12-13T23:59:08Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 73.7,
+          "breakdown": {
+            "heat": 87,
+            "community": 44,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A fast, native database client for PostgreSQL , MySQL (and MariaDB ), SQLite , BigQuery and Redis , and for folders of CSV , Parquet , JSON and Excel files, which it opens as tables through DuckDB. Written in Rust with egui; runs on Linux (Omarchy and Hyprland first), macOS and Windows, in English, Português (Brasil) or Русский. BigQuery connections sign in with a service-account key file or Google Cloud's default credentials, and open read-only (browse, filter and run SELECTs; BigQuery has no transactions to edit rows with). Redis connections list a standalone server's keys, grouped by prefix, and show their values, read-only.\n\nThe guide and the reference are on the website: igor.works/tabletist .\n\n- Saved connections in a picker, in groups you name, each tagged with its environment (dev, staging, production) and when it was last used. Open more than one and each is a chip in the window's header: click one to switch. A second database of one connection opens in a window of its own (Cmd/Ctrl+Enter in the database menu). - Files connections: a folder, or a list, of data files, read by DuckDB inside the app. Each CSV, TSV, Parquet, JSON, NDJSON and Excel file is a table, and each .duckdb file is a schema holding its tables. Saved PostgreSQL, MySQL and SQLite connections can be attached read-only, so one query joins a file to their live tables. A CSV value that doesn't fit its column is named with its row and column, with three fixes: read the column as text, read the value as e",
+            "features": [
+              "Saved connections in a picker, in groups you name, each tagged with its",
+              "Files connections: a folder, or a list, of data files, read by DuckDB",
+              "Direct connections, TLS (libpq's sslmode values, with allow read as",
+              "Passwords live in the system keyring, or are asked for once per",
+              "A connection opens read-only when its \"Open read-only\" box says so, which",
+              "On a writable connection a table's values are edited in its grid: changes",
+              "A sidebar of recent objects and one schema's tables and views, folded into",
+              "Server-side sorting and paging, a filter bar with a raw WHERE option, exact"
+            ],
+            "sections": [
+              "What it does",
+              "Performance",
+              "Startup",
+              "Memory at the first screen",
+              "Memory with the same 100,000 rows loaded",
+              "Size",
+              "Install",
+              "Build from source",
+              "Omarchy",
+              "Development",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 14231
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "openai/codex",
+          "owner": "openai",
+          "name": "codex",
+          "url": "https://github.com/openai/codex",
+          "homepage": "",
+          "description": "Lightweight coding agent that runs in your terminal",
+          "language": "Rust",
+          "topics": [],
+          "stars": 138279,
+          "forks": 21889,
+          "open_issues": 30710,
+          "starGain": 155,
+          "heat": 155,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 610,
+          "created_at": "2025-04-13T05:37:54Z",
+          "pushed_at": "2026-12-14T01:01:12Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.7,
+          "breakdown": {
+            "heat": 87,
+            "community": 97,
+            "activity": 80,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 56,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE. If you want the desktop app experience, run codex app or visit the Codex App page . If you are looking for the cloud-based agent from OpenAI, Codex Web , go to chatgpt.com/codex .\n\nRun the following on Mac or Linux to install Codex CLI:\n\npowershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 iex\"",
+            "features": [
+              "Apple Silicon/arm64: codex-aarch64-apple-darwin.tar.gz",
+              "x86 64 (older Mac hardware): codex-x86 64-apple-darwin.tar.gz",
+              "x86 64: codex-x86 64-unknown-linux-musl.tar.gz",
+              "arm64: codex-aarch64-unknown-linux-musl.tar.gz",
+              "Codex Documentation",
+              "Contributing",
+              "Installing & building",
+              "Open source fund"
+            ],
+            "sections": [
+              "Quickstart",
+              "Installing and running Codex CLI",
+              "Install using npm",
+              "Install using Homebrew",
+              "Using Codex with your ChatGPT plan",
+              "Docs"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3334
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "anomalyco/blood",
+          "owner": "anomalyco",
+          "name": "blood",
+          "url": "https://github.com/anomalyco/blood",
+          "homepage": "https://blood-lang.org",
+          "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+          "language": "",
+          "topics": [
+            "algebraic-effects",
+            "blood",
+            "cli",
+            "compiler",
+            "programming-language",
+            "refinement-types",
+            "systems-programming"
+          ],
+          "stars": 1557,
+          "forks": 20,
+          "open_issues": 9,
+          "starGain": null,
+          "heat": 533.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 2,
+          "created_at": "2026-12-12T01:26:58Z",
+          "pushed_at": "2026-12-13T22:36:04Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.8,
+          "breakdown": {
+            "heat": 97,
+            "community": 55,
+            "activity": 81,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A safe systems programming language with zero unsafe , typed effects, ownership & value semantics, and a self-hosting compiler.\n\nWhile we finish the final compiler cleanup for open source, five pure-Blood, zero- unsafe CLI replacements are live today for macOS and Linux (and Windows on blood-lang.org):\n\nbrew install anomalyco/tap/bgrep anomalyco/tap/bfd anomalyco/tap/bdu anomalyco/tap/bjq anomalyco/tap/bawk",
+            "features": [
+              "Zero unsafe : The compiler, standard library, and every tool above are written in safe Blood with zero unsafe blocks.",
+              "Typed effects & capabilities ( needs / fails ): Functions declare the services they require ( Fs , Net , Tasks , Arena ) and the errors they",
+              "Value semantics & lexical ownership: Fast native binaries with predictable memory usage and no garbage collector.",
+              "Incremental, definition-addressed compiler: One store holds the program by definition so type-checking, ownership verification, and affected"
+            ],
+            "sections": [
+              "Blood",
+              "Try Blood today — live native CLI tools",
+              "Install all five with Homebrew (macOS arm64 & Linux)",
+              "Why Blood?",
+              "Feedback & Bug Reports",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2774
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "termux/termux-app",
+          "owner": "termux",
+          "name": "termux-app",
+          "url": "https://github.com/termux/termux-app",
+          "homepage": "https://f-droid.org/en/packages/com.termux",
+          "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+          "language": "Java",
+          "topics": [
+            "android",
+            "hacktoberfest",
+            "linux",
+            "terminal",
+            "termux"
+          ],
+          "stars": 66976,
+          "forks": 8703,
+          "open_issues": 662,
+          "starGain": 110,
+          "heat": 110,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 4070,
+          "created_at": "2015-10-23T09:42:46Z",
+          "pushed_at": "2026-12-11T13:05:10Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 74,
+            "community": 92,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 70,
+            "ai": 40,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Termux is an Android terminal application and Linux environment.\n\nNote that this repository is for the app itself (the user interface and the terminal emulation). For the packages installable inside the app, see termux/termux-packages.\n\nQuick how-to about Termux package management is available at Package Management. It also has info on how to fix repository is under maintenance or down errors when running apt or pkg commands.",
+            "features": [
+              "Termux App and Plugins",
+              "Installation",
+              "Uninstallation",
+              "Important Links",
+              "Debugging",
+              "For Maintainers and Contributors",
+              "Forking",
+              "Sponsors and Funders"
+            ],
+            "sections": [
+              "Termux application",
+              "Contents",
+              "Termux App and Plugins",
+              "Installation",
+              "F-Droid",
+              "GitHub",
+              "Google Play Store (Experimental branch)",
+              "Uninstallation",
+              "Important Links",
+              "Community",
+              "Wikis",
+              "Miscellaneous",
+              "Terminal",
+              "Terminal resources"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 25586
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "skuza-oss/vodka",
+          "owner": "skuza-oss",
+          "name": "vodka",
+          "url": "https://github.com/skuza-oss/vodka",
+          "homepage": "",
+          "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+          "language": "HLSL",
+          "topics": [],
+          "stars": 8240,
+          "forks": 833,
+          "open_issues": 1359,
+          "starGain": null,
+          "heat": 2785.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 7,
+          "created_at": "2026-12-06T21:12:44Z",
+          "pushed_at": "2026-12-14T01:22:46Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 87.8,
+          "breakdown": {
+            "heat": 99,
+            "community": 74,
+            "activity": 94,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "VODKA (by skuza ) is a high-performance standalone Windows x64 fork of larp , an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.\n\nThis repository and its release ZIP contain no original game files, game code, game assets, saves, caches, or proprietary SDK binaries. Supply your own copy of the Xbox Series title. The project is independent of the game's developer and publisher. The layer uses replacement HLSL written by hand or adapted from the layer's own shader translation output. See shaders/replace/README.md in the source tree.\n\n- Chat, help and news: VODKA on Fluxer - Support development: Ko-fi - Mirror (code and releases, used by the launcher when GitHub is down): git.gtahub.st/skuza/vodka",
+            "features": [
+              "Chat, help and news: VODKA on Fluxer",
+              "Support development: Ko-fi",
+              "Mirror (code and releases, used by the launcher when GitHub is down): git.gtahub.st/skuza/vodka",
+              "NVIDIA GeForce RTX is the tested Windows configuration. AMD Radeon RDNA 2 and newer support is experimental. Start with FSR and leave NVIDIA",
+              "Selected Radeon RX 7000 cards enable the car glass shader by default. RX 6000, RX 9000 and unrecognized Radeon devices skip it because some ",
+              "Windows 10 or 11 x64 and an x86-64-v3 CPU with AVX2. For experimental Linux support, see the Linux guide.",
+              "A Direct3D 12 GPU and driver with enhanced barriers, Shader Model 6.6, Resource Binding Tier 3 for direct descriptor indexing, and support f",
+              "On Windows, Microsoft Direct3D 12 Agility SDK 1.620.2 beside the executable. The downloader also offers DLSS, FidelityFX, Streamline, and SD"
+            ],
+            "sections": [
+              "VODKA",
+              "Community & support",
+              "Requirements",
+              "Quick start",
+              "GUI launcher",
+              "First-person camera",
+              "Linux launcher",
+              "Command line",
+              "Native DLSS Frame Generation on RTX 20/30/40/50 (Built-in MF",
+              "PC Setup",
+              "Mods",
+              "Ultrawide (built-in VI-Ultrawide)",
+              "Native PC Keyboard & Mouse Controls",
+              "Post-Processing & Screen Effects"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 31607
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "mrnote-ai/MRNote",
+          "owner": "mrnote-ai",
+          "name": "MRNote",
+          "url": "https://github.com/mrnote-ai/MRNote",
+          "homepage": "https://mr-note.com",
+          "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "app",
+            "crdt",
+            "docx",
+            "editor",
+            "electron",
+            "knowledge-base",
+            "markdown"
+          ],
+          "stars": 2780,
+          "forks": 251,
+          "open_issues": 0,
+          "starGain": 851,
+          "heat": 851,
+          "heatBasis": "snapshot",
+          "heatPercentile": 97,
+          "ageDays": 12,
+          "created_at": "2026-12-02T12:46:30Z",
+          "pushed_at": "2026-12-12T22:49:07Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 97,
+            "community": 64,
+            "activity": 59,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 12,
+            "ai": 21,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Write, Draw, Plan and Edit Office Files All at Once\n\nNotes and pictures Files as windows Edited together, live Diagrams and SmartArt\n\nMRNote is an all-in-one AI workspace, built on open-source editors, for the building blocks of real work: notes and wikis, an edgeless canvas, databases, a calendar, and documents, spreadsheets, presentations and PDFs that open and save as real Word, Excel and PowerPoint files. It is an alternative to Notion, Miro and Microsoft Office in one place. MRNote grew out of MR Office, whose open-source editors have 5,000+ stars on GitHub. MR Office is now part of MRNote : its editors, its desktop app and its developer platform continue here, and mroffice.ai moves to mr-note.com. This repository publishes the source of MRNote's editors and of its workspace front-end.",
+            "features": [
+              "Put pages, files and live editor windows on an infinite canvas next to ink, shapes, sticky notes and SmartArt. A Word document, a spreadshee",
+              "Documents, spreadsheets, presentations, PDF and code, built to open and save real Word, Excel and PowerPoint files the way Microsoft Office ",
+              "Tables with typed properties and table, board, calendar, timeline, gallery and list views, forms, relations and automations. Plans, events a",
+              "Select or circle what you mean and say what you want: the AI edits paragraphs, cells, formulas, shapes and slides in place, shows you the ch",
+              "Share a notebook and edit together: pages, canvas and office files, with live presence.",
+              "Embed the editors in your web app, or let Claude, ChatGPT, Cursor and Codex edit Office files through the MCP server. See below.",
+              "Embed the editors in your web app — your server signs a short-lived session token and your page opens the editor; it edits real .docx, .xlsx",
+              "Sign in with your users' accounts (OAuth 2.1) — PKCE, client ID metadata documents and dynamic registration. OAuth guide →"
+            ],
+            "sections": [
+              "MRNote",
+              "What is MRNote",
+              "Features",
+              "Let your AI agent edit Office files (MCP)",
+              "Claude Code",
+              "Codex",
+              "For developers",
+              "What this repository holds",
+              "Run the editors",
+              "Desktop app",
+              "How the pieces fit",
+              "License",
+              "More"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12155
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Genymobile/scrcpy",
+          "owner": "Genymobile",
+          "name": "scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "homepage": "",
+          "description": "Display and control your Android device",
+          "language": "C",
+          "topics": [
+            "android",
+            "c",
+            "camera",
+            "ffmpeg",
+            "libav",
+            "mirroring",
+            "recording",
+            "screen"
+          ],
+          "stars": 157374,
+          "forks": 14409,
+          "open_issues": 2956,
+          "starGain": 165,
+          "heat": 165,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 3309,
+          "created_at": "2017-11-21T18:00:27Z",
+          "pushed_at": "2026-12-11T23:53:58Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 84,
+            "community": 97,
+            "activity": 66,
+            "maturity": 70
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "source for the project. Do not download releases from random websites, even if their name contains scrcpy .\n\nThis application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux , Windows , and macOS .\n\n- lightness : native, displays only the device screen - performance : 30~120fps, depending on the device - quality : 1920×1080 or above - low latency : [35~70ms][lowlatency] - low startup time : ~1 second to display the first image - non-intrusiveness : nothing is left installed on the Android device - user benefits : no account, no ads, no internet required - freedom : free and open source software",
+            "features": [
+              "lightness : native, displays only the device screen",
+              "performance : 30~120fps, depending on the device",
+              "quality : 1920×1080 or above",
+              "low latency : [35~70ms][lowlatency]",
+              "low startup time : ~1 second to display the first image",
+              "non-intrusiveness : nothing is left installed on the Android device",
+              "user benefits : no account, no ads, no internet required",
+              "freedom : free and open source software"
+            ],
+            "sections": [
+              "scrcpy (v5.1)",
+              "Prerequisites",
+              "Get the app",
+              "Must-know tips",
+              "Usage examples",
+              "User documentation",
+              "Resources",
+              "Articles",
+              "Contact",
+              "Donate",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 8136
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "wuyoscar/AISafetyHot",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "kuafuai/andee",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "ferloom/Wireless-Device-Battery-Monitor",
+      "category": "backend",
+      "score": 3
+    }
+  ]
+}
