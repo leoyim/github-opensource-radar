@@ -1,0 +1,1988 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:53:33.674+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-09",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 889,
+    "unclassified": 65,
+    "selected": 22,
+    "suppressedByHistory": 297,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "RitOnchain/awesome-claude-trading",
+          "owner": "RitOnchain",
+          "name": "awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "homepage": "https://x.com/RitOnchain",
+          "description": "Curated list of awesome Claude trading resources.",
+          "language": "Python",
+          "topics": [
+            "algorithmic-trading",
+            "claude"
+          ],
+          "stars": 3772,
+          "forks": 554,
+          "open_issues": 11,
+          "starGain": null,
+          "heat": 1293.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 2,
+          "created_at": "2026-12-08T10:52:45Z",
+          "pushed_at": "2026-12-09T10:21:23Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 86.7,
+          "breakdown": {
+            "heat": 99,
+            "community": 68,
+            "activity": 77,
+            "maturity": 93
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🗺️ Learning map &nbsp;·&nbsp; 📈 Strategies &nbsp;·&nbsp; 🧪 Code &nbsp;·&nbsp; 🤖 Claude &nbsp;·&nbsp; 🧯 Backtesting &nbsp;·&nbsp; 🪙 On-chain &nbsp;·&nbsp; 🎯 Interviews\n\n⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day.\n\nA free, open-source course + toolkit that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, inside GitHub , with Claude one click away on every page.",
+            "features": [
+              "🗺️ A learning map with 7 stages, a 30-day plan and checkpoints so you always know what to learn next",
+              "📈 44 strategies from published research, rewritten in plain English: idea → why → rules → how it fails → original paper",
+              "🧪 13 runnable Python backtests with no look-ahead, real costs and a hold-out (they even run offline)",
+              "🤖 Claude for trading : prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails",
+              "🧯 Honest backtesting and risk : the stuff that keeps you from fooling yourself and blowing up",
+              "🪙 On-chain & crypto quant : funding, basis, AMMs, MEV, prediction markets",
+              "📘 The maths in interactive 3D on hft.md , linked exactly where you need it",
+              "Learning map: 7 stages, what to learn, where, and how to know you're done"
+            ],
+            "sections": [
+              "⚡ What is this?",
+              "🧭 Start here: pick your path",
+              "🗺️ The map",
+              "📚 Everything in this repo",
+              "🗺️ Learn",
+              "📈 Strategies (full library)",
+              "🧯 Don't fool yourself",
+              "🤖 Claude for trading",
+              "🪙 On-chain & crypto",
+              "🧰 Tools & resources",
+              "🌐 The companion sites",
+              "🙌 Contribute",
+              "⭐ Support",
+              "⚖️ License & disclaimer"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12005
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "jamiepine/voicebox",
+          "owner": "jamiepine",
+          "name": "voicebox",
+          "url": "https://github.com/jamiepine/voicebox",
+          "homepage": "https://voicebox.sh",
+          "description": "The open-source AI voice studio. Clone, dictate, create.",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "cuda",
+            "mlx",
+            "qwen3-tts",
+            "qwen3-tts-ui",
+            "voice-ai",
+            "voice-clone",
+            "whisper"
+          ],
+          "stars": 62421,
+          "forks": 7936,
+          "open_issues": 520,
+          "starGain": 276,
+          "heat": 276,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 319,
+          "created_at": "2026-01-25T12:27:03Z",
+          "pushed_at": "2026-12-10T02:01:08Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 88.4,
+          "breakdown": {
+            "heat": 89,
+            "community": 91,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The open-source AI voice studio. Clone any voice. Generate speech. Dictate into any app. Talk to agents in voices you own. The full voice I/O stack, running locally on your machine.\n\nvoicebox.sh • Docs • Download • Features • API • Troubleshooting • Discord\n\nClick the image above to watch the demo video on voicebox.sh",
+            "features": [
+              "Voice design — describe a voice in words (\"a warm, gravelly older man with a slow Scottish lilt\") and get a profile back, via the new Qwen V",
+              "OmniVoice — an opt-in ninth engine with zero-shot cloning and attribute-based voice design across 23 languages (non-commercial weights)",
+              "OpenAI-compatible API — POST /v1/audio/speech and GET /v1/models , so any OpenAI TTS client works by changing only the base URL",
+              "Bring your own LLM — send dictation refinement and personalities to any OpenAI-compatible chat endpoint instead of the bundled Qwen3",
+              "Native Linux GPU backends — the CUDA and ROCm backends download as native Linux binaries",
+              "Audiobook export — export stories as chaptered M4B audiobooks or MP3, and single generations as MP3",
+              "Complete privacy — models, voice data, and captures never leave your machine",
+              "9 TTS engines — Qwen3-TTS, Qwen CustomVoice, Qwen VoiceDesign, LuxTTS, Chatterbox Multilingual, Chatterbox Turbo, HumeAI TADA, Kokoro, and O"
+            ],
+            "sections": [
+              "What's new in 0.7",
+              "Built with Capy",
+              "What is Voicebox?",
+              "Download",
+              "Features",
+              "Multi-Engine Voice Cloning",
+              "Emotions & Paralinguistic Tags",
+              "Post-Processing Effects",
+              "Unlimited Generation Length",
+              "Generation Versions",
+              "Async Generation Queue",
+              "Voice Profile Management",
+              "Stories Editor",
+              "Global Dictation & Voice Input"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 32662
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "jesdga95/basalt",
+          "owner": "jesdga95",
+          "name": "basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "homepage": "https://basalt.jgulfo.com",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "topics": [],
+          "stars": 5170,
+          "forks": 989,
+          "open_issues": 361,
+          "starGain": 532,
+          "heat": 532,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 64,
+          "created_at": "2026-10-06T22:17:02Z",
+          "pushed_at": "2026-12-10T01:03:21Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.2,
+          "breakdown": {
+            "heat": 93,
+            "community": 72,
+            "activity": 74,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next , DeepSeek-V4.1-Flash , Qwen3.8-27B , Qwen4-35B-A3B , Qwen3.6-35B-A3B , Hy4-flash , Inkling 2 Mini , ERNIE-5.5-Flash , Gemma 4 and GLM-5.3-Flash . It runs on an NVIDIA Blackwell GPU (sm 120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm 121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com.\n\nHelp wanted: spare Blackwell compute for testing? See Contributing.\n\nQuestions, help or just hanging out: join the Discord.",
+            "features": [
+              "Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms).",
+              "Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64).",
+              "Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ (Arm64).",
+              "CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not fit in VRAM.",
+              "The prebuilt Linux archives need glibc 2.38 and a libstdc++ with GLIBCXX 3.4.32 (GCC 13's), so they do not run on Ubuntu 22.04 (glibc 2.35).",
+              "Run: running, configuration, models and the router,",
+              "Models: models, Flash-Next, DeepSeek,",
+              "Quality: precision, method."
+            ],
+            "sections": [
+              "Requirements",
+              "Quick start",
+              "Models",
+              "Video",
+              "Documentation",
+              "Credits",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9652
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "ethanplusai/sellbird",
+          "owner": "ethanplusai",
+          "name": "sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "homepage": "https://sellbird.ai",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "autonomous-agent",
+            "claude",
+            "claude-code",
+            "codex",
+            "cold-email",
+            "email-verification",
+            "grok"
+          ],
+          "stars": 9868,
+          "forks": 2014,
+          "open_issues": 150,
+          "starGain": 264,
+          "heat": 264,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 273,
+          "created_at": "2026-03-12T01:24:50Z",
+          "pushed_at": "2026-12-09T20:56:03Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 83.2,
+          "breakdown": {
+            "heat": 87,
+            "community": 78,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it.\n\nNew releases, features and the roadmap go out first on X: follow @sellbirdagent.\n\nComing soon: a hosted version of Sellbird, at sellbird.ai.",
+            "features": [
+              "Python 3.11 or newer. macOS ships 3.9, so run brew install python@3.13 first if python3 --version says so.",
+              "Claude Pro or Max with the CLI signed in ( claude login ), or a ChatGPT plan with the Codex CLI (Codex setup).",
+              "A mailbox to send from , ideally Google Workspace on a separate sending domain. Microsoft 365 and SMTP work too.",
+              "Warmup on that mailbox. We recommend TrulyInbox: it warms a new mailbox before cold email and keeps it out of spam after, and Sellbird reads",
+              "An address checker. Without one, found addresses are guesses and are never sent. We recommend Reoon for its free tier (600 checks a month), ",
+              "Claude Code and Codex (the CLI and the app): start a new session.",
+              "Claude desktop : quit it completely and open it again. It can open the dashboard in its side panel and show cards in the chat.",
+              "On first run Sellbird renames harvey.local.yaml to sellbird.local.yaml and data/harvey.db (and its log) to data/sellbird. . It never overwri"
+            ],
+            "sections": [
+              "Inside your agent",
+              "The app",
+              "What it does",
+              "No model API bill",
+              "Quick start",
+              "Let Claude set it up",
+              "Or do it yourself",
+              "1. Install. Use python3.13, not python3: on macOS bare pytho",
+              "2. Add credentials. Every variable is documented inline.",
+              "3. Learn your product from your website (writes sellbird.loc",
+              "4. Confirm what makes a good prospect.",
+              "5. Find businesses. The default source is free and needs no ",
+              "6. Open the dashboard and start the loop.",
+              "Connect your agent"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17705
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "stablyai/orca",
+          "owner": "stablyai",
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "homepage": "https://orca.dev",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot"
+          ],
+          "stars": 169819,
+          "forks": 10907,
+          "open_issues": 12530,
+          "starGain": 3020,
+          "heat": 3020,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 268,
+          "created_at": "2026-03-17T03:28:57Z",
+          "pushed_at": "2026-12-10T02:51:59Z",
+          "license": "MIT",
+          "rating": 5,
+          "composite": 95.6,
+          "breakdown": {
+            "heat": 100,
+            "community": 97,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 55,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська\n\nOpen source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.",
+            "features": [
+              "Bot Schedules &amp; Triggers : run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
+              "Bot Memory in Markdown : a bot's soul and memory are plain Markdown files ( SOUL.md , MEMORY.md ) you can read and edit.",
+              "Drag Files to Agents : drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
+              "Jump Anywhere : one shortcut jumps to any workspace or tab across every repo and host.",
+              "Rich Previews : open images, PDFs, and Markdown right in the workspace, next to the agent that made them.",
+              "Mobile Emulator : run an iOS Simulator or Android emulator beside your agent, and let it tap, type, and check its own work.",
+              "Dictation : press a shortcut and talk. Orca types what you say into the agent's prompt or terminal.",
+              "Usage &amp; Accounts : see how much of your agent limits you've used and when they reset, and switch accounts without logging out."
+            ],
+            "sections": [
+              "Features",
+              "Orca Bots",
+              "Chat or Terminal",
+              "Orchestrate Agents",
+              "Run Anywhere",
+              "Mobile App",
+              "Review AI Output",
+              "Git Integration",
+              "Parallel Worktrees",
+              "Design Mode",
+              "GitHub &amp; Linear, Native",
+              "Orca CLI",
+              "Plugins",
+              "Split Anything"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 21759
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "andrew-babo/muse4ai",
+          "owner": "andrew-babo",
+          "name": "muse4ai",
+          "url": "https://github.com/andrew-babo/muse4ai",
+          "homepage": "https://muse4ai.andrewbabo.com",
+          "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-employees",
+            "ai-workforce",
+            "automation",
+            "cli",
+            "desktop-app",
+            "electron"
+          ],
+          "stars": 2491,
+          "forks": 104,
+          "open_issues": 3,
+          "starGain": 556,
+          "heat": 556,
+          "heatBasis": "snapshot",
+          "heatPercentile": 97,
+          "ageDays": 36,
+          "created_at": "2026-11-03T17:45:18Z",
+          "pushed_at": "2026-12-08T10:21:29Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79.7,
+          "breakdown": {
+            "heat": 97,
+            "community": 62,
+            "activity": 48,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Muse4AI is a free, open-source desktop app that turns each of your Muse accounts into a named AI employee with its own identity, memory and skills — and lets Claude, ChatGPT, Cursor or any MCP or REST agent brief and manage them.\n\nWebsite · AI workforce · Download · Guide · For agents · Changelog · Tiếng Việt\n\nYou brief an employee by name, in plain words. The work becomes a task with a code such as V-0012 ; the employee answers with its own identity, memory and skills, and the answer and its files are saved with the task on your computer.",
+            "features": [
+              "Install. Windows 10 / 11: run the installer from the download page. It is not code-signed yet, so choose More info → Run anyway (the page li",
+              "Add a Muse account. Open Accounts → Add account and sign in to Muse in the window that opens. Step by step.",
+              "Create an employee. Open Employees → Create employee , pick that account and a handle such as @scriptwriter . Muse employees.",
+              "Connect your agent. Open Settings → API & agent . Point an MCP agent at the address below and approve it with the 6-digit code it shows, or ",
+              "Assign the first task.",
+              "Every turn of a task is one Muse answer and counts against that account's usage limit. Muse4AI changes no limit.",
+              "The app works while your computer is on and the app is open. Schedules and hand-offs between employees are your agent's job.",
+              "Answers are shown as Muse wrote them. Muse4AI does not check facts — verify anything that matters before you use it."
+            ],
+            "sections": [
+              "Muse4AI",
+              "One founder. An entire AI workforce.",
+              "One task, start to finish",
+              "Quick start",
+              "from a terminal or a script",
+              "or in plain words, to an agent connected over MCP",
+              "What is a Muse4AI employee?",
+              "Change the account. Keep the employee.",
+              "How it fits together",
+              "What your agent can do",
+              "Teams you can build",
+              "Everything from 1.0 is still here",
+              "Screenshots",
+              "What we measured"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 14481
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "THU-MAIC/OpenMAIC",
+          "owner": "THU-MAIC",
+          "name": "OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC",
+          "homepage": "",
+          "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 46549,
+          "forks": 7130,
+          "open_issues": 72,
+          "starGain": 289,
+          "heat": 289,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 274,
+          "created_at": "2026-03-11T10:13:16Z",
+          "pushed_at": "2026-12-10T01:32:57Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 90,
+            "community": 89,
+            "activity": 68,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Get an immersive, multi-agent learning experience in just one click\n\nTowards Artificial General Intelligence : 12 free lessons by Prof. Zhiyuan Liu, Tsinghua University, in OpenMAIC classrooms. Take the course →\n\nEnglish Simplified Chinese Live Demo · Quick Start · Lemonade · FunASR · Features · Use Cases · OpenClaw",
+            "features": [
+              "2026-12-04 — v1.6.1: Workbench attachments, context-limit recovery, per-model video validation & stability fixes — adds a workbench attachme",
+              "2026-12-02 — v1.6.0: PBL tutor companion & explanation boards, durable video export queue, and package-only slide rendering — adds a guided ",
+              "2026-11-24 — v1.5.0: A brand-new home, redesigned end to end — the home page becomes the workbench, with the course beside the conversation ",
+              "2026-11-09 — v1.4.2: course-level undo for manual edits and agent runs; sandboxes open to every admitted owner.",
+              "2026-11-05 — v1.4.1: edits and learner progress kept through background syncs; faster loading on slow connections.",
+              "2026-11-04 — v1.4.0: PBL v3 — build a working project with an AI tutor, milestone by milestone. One-way upgrade.",
+              "2026-11-02 — v1.3.1: DeepSeek Token Plan (one key for chat, web search and web fetch) and reliability fixes.",
+              "2026-10-29 — v1.3.0: knowledge base — uploads kept, foldered and @ -mentionable; one-way upgrade."
+            ],
+            "sections": [
+              "🗞️ News",
+              "📖 Overview",
+              "Highlights",
+              "🚀 Quick Start",
+              "Prerequisites",
+              "1. Clone & Install",
+              "2. Configure",
+              "3. Start the database",
+              "4. Run",
+              "5. Build for Production",
+              "Docker Deployment",
+              "Edit .env.local with your API keys, then:",
+              "Vercel Deployment (up to 1.1.x)",
+              "Server-backed persistence (PostgreSQL)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 56496
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "JuneYaooo/rea-video",
+          "owner": "JuneYaooo",
+          "name": "rea-video",
+          "url": "https://github.com/JuneYaooo/rea-video",
+          "homepage": "https://www.reavideo.ai/",
+          "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-video",
+            "aigc-detection",
+            "claude-code",
+            "codex",
+            "ffmpeg",
+            "prompt-engineering",
+            "remotion"
+          ],
+          "stars": 17481,
+          "forks": 2505,
+          "open_issues": 7,
+          "starGain": 241,
+          "heat": 241,
+          "heatBasis": "snapshot",
+          "heatPercentile": 85,
+          "ageDays": 41,
+          "created_at": "2026-10-29T16:15:01Z",
+          "pushed_at": "2026-12-09T10:23:20Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81,
+          "breakdown": {
+            "heat": 85,
+            "community": 82,
+            "activity": 57,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Shot by shot: was it filmed, AI-generated or coded, and how to remake it.\n\nEvery breakdown is written in VIDEO.md , an open format that agents read layer by layer.\n\nWebsite 中文 English Русский 日本語 한국어 Español Português Français Deutsch Tiếng Việt বাংলা Türkçe",
+            "features": [
+              "Report ( report.html / PDF), for you: more reader-friendly, with a clearer structure, easier to learn from and to understand how the video w",
+              "VIDEO.md , for your AI: layered, so the AI reads only what a question needs and uses fewer tokens.",
+              "2026-11-21 : Clearer report layout. Remake plans default to the official MiniMax H3 and follow the model you name.",
+              "2026-11-19 : Magic videos: finds the reveal of each trick, frame by frame with a slow-motion clip. Highlights (twists, climaxes, goofs) when",
+              "2026-11-17 : Better timing of cuts and moves.",
+              "2026-11-15 : Remake plans are made for the model you choose. The report is split into a breakdown part and a remake part.",
+              "2026-11-11 : VIDEO.md breakdown package, rewritten report, sound effects separated on their own track.",
+              "Captions and styled text: start and end of each line (exports to SRT / ASS), plus color, outline and how the text comes in"
+            ],
+            "sections": [
+              "Quick start",
+              "Codex",
+              "Claude Code",
+              "Antigravity",
+              "Updates",
+              "What it can break down",
+              "Examples",
+              "Remakes",
+              "Sponsors",
+              "Accuracy",
+              "How it works",
+              "Star History",
+              "FAQ",
+              "Docs"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20632
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "bilawalsidhu/gods-eye-view",
+          "owner": "bilawalsidhu",
+          "name": "gods-eye-view",
+          "url": "https://github.com/bilawalsidhu/gods-eye-view",
+          "homepage": "https://godseyeview.ai/",
+          "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+          "language": "JavaScript",
+          "topics": [
+            "3d-globe",
+            "cesium",
+            "flight-tracking",
+            "geospatial",
+            "geospatial-intelligence",
+            "gis",
+            "osint",
+            "photogrammetry"
+          ],
+          "stars": 68828,
+          "forks": 13712,
+          "open_issues": 430,
+          "starGain": 218,
+          "heat": 218,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 170,
+          "created_at": "2026-06-22T23:37:22Z",
+          "pushed_at": "2026-12-10T02:39:10Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 91.5,
+          "breakdown": {
+            "heat": 95,
+            "community": 93,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Official site: godseyeview.ai · Download · Guide · Releases · Hosted version waitlist · Media\n\nClick any satellite, plane, ship or public camera and you can track it. Turn on FLIR mode and suddenly you're wondering, holy crap, is this real? And it's free, and open source.\n\nOne-click install with Pinokio · Run it from the terminal · Hosted version waitlist",
+            "features": [
+              "🛩️ Cockpit view: Ride inside a tracked flight — the camera holds the terrain under you all the way down.",
+              "📡 Nearby — On a selected item’s card, choose a radius from 25 to 1,000 km to explore nearby contacts. Open a contact for details or enter a",
+              "🎯 Click-to-track anything: Camera locks on, draws a fading trail, surfaces full metadata — and a tracked fire or vessel hands you off to th",
+              "🖊️ Voice whiteboard: Speak annotations onto the world — real boundary polygons, marks, and routes.",
+              "🛫 3D fleet: 125 procedural models at life size — airliners, business jets, helicopters, drones, ships, buses, trams and trains, drawn by th",
+              "🎨 Reskin reality: GLSL sensor looks over the normal globe — CRT, NVG, FLIR/thermal, Noir.",
+              "🟩 Detection overlay: Screen-space bounding boxes and IDs on everything in view.",
+              "🎖️ Military HUD: Tactical heads-up display with intelligence-style telemetry."
+            ],
+            "sections": [
+              "🌐 God's Eye View",
+              "A spy-satellite simulator in your browser. Except the data i",
+              "🌍 Why This Exists",
+              "🎛️ What This Thing Does",
+              "⚡ Quick Start",
+              "Path 1 — One click, no terminal",
+              "Path 2 — Terminal / coding agent",
+              "Then power it up — in the app, not in a file",
+              "🕐 The First Five Minutes",
+              "🎙️ Talk to It",
+              "🛰️ What's on the Globe",
+              "📷 Street Level",
+              "🎬 Reconstructions and the Series",
+              "🔧 Under the Hood"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 112873
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "makeplane/plane",
+          "owner": "makeplane",
+          "name": "plane",
+          "url": "https://github.com/makeplane/plane",
+          "homepage": "http://plane.so",
+          "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+          "language": "TypeScript",
+          "topics": [
+            "boards",
+            "bug-tracker",
+            "django",
+            "docker",
+            "gantt",
+            "issue-tracker",
+            "jira",
+            "jira-alternative"
+          ],
+          "stars": 64042,
+          "forks": 6681,
+          "open_issues": 1268,
+          "starGain": 92,
+          "heat": 92,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 1482,
+          "created_at": "2022-11-19T12:55:01Z",
+          "pushed_at": "2026-12-09T18:05:42Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 88.8,
+          "breakdown": {
+            "heat": 90,
+            "community": 91,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"https://media.docs.plane.so/GitHub-readme/github-top.webp\" alt=\"Plane Screens\" width=\"100%\" /\n\nMeet Plane, an open-source project management tool to track issues, run ~sprints~ cycles, and manage product roadmaps without the chaos of managing the tool itself. 🧘‍♀️\n\nGetting started with Plane is simple. Choose the setup that works best for you:",
+            "features": [
+              "Plane Cloud",
+              "Self-host Plane",
+              "Work Items",
+              "Analytics",
+              "Report bugs or submit feature requests.",
+              "Review the documentation and tell us on the Forum or in a GitHub issue where it is wrong or incomplete.",
+              "Add or update translations.",
+              "Talk or write about Plane or any other ecosystem integration and let us know!"
+            ],
+            "sections": [
+              "🚀 Installation",
+              "🌟 Features",
+              "🛠️ Local development",
+              "⚙️ Built with",
+              "📸 Screenshots",
+              "📝 Documentation",
+              "❤️ Community",
+              "🛡️ Security",
+              "🤝 Contributing",
+              "Repo activity",
+              "We couldn't have done this without you.",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7693
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "DioxusLabs/dioxus",
+          "owner": "DioxusLabs",
+          "name": "dioxus",
+          "url": "https://github.com/DioxusLabs/dioxus",
+          "homepage": "https://dioxuslabs.com",
+          "description": "Fullstack app framework for web, desktop, and mobile.",
+          "language": "Rust",
+          "topics": [
+            "android",
+            "css",
+            "desktop",
+            "html",
+            "ios",
+            "native",
+            "react",
+            "rust"
+          ],
+          "stars": 40093,
+          "forks": 2014,
+          "open_issues": 981,
+          "starGain": 21,
+          "heat": 21,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 2155,
+          "created_at": "2021-01-15T01:57:26Z",
+          "pushed_at": "2026-12-09T16:12:47Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81.1,
+          "breakdown": {
+            "heat": 76,
+            "community": 86,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "alt=\"Crates.io version\" / alt=\"Download\" / alt=\"docs.rs docs\" / alt=\"CI status\" /\n\nWebsite Examples Tutorial 中文 PT-BR 日本語 Türkçe 한국어 ✨ Dioxus 0.7 is out!!! ✨ --\n\nBuild for web, desktop, and mobile, and more with a single codebase. Zero-config setup, integrated hot-reloading, and signals-based state management. Add backend functionality with Server Functions and bundle with our CLI.",
+            "features": [
+              "Cross-platform apps in three lines of code (web, desktop, mobile, server, and more)",
+              "Ergonomic state management combines the best of React, Solid, and Svelte",
+              "Built-in featureful, type-safe, fullstack web framework",
+              "Integrated bundler for deploying to the web, macOS, Linux, and Windows",
+              "Subsecond Rust hot-patching and asset hot-reloading",
+              "And more! Take a tour of Dioxus.",
+              "Check out the website section on contributing.",
+              "Report issues on our issue tracker."
+            ],
+            "sections": [
+              "⭐️ Unique features:",
+              "Instant hot-reloading",
+              "Build Beautiful Apps",
+              "Truly fullstack applications",
+              "Experimental Native Renderer",
+              "First-party primitive components",
+              "First-class Android and iOS support",
+              "Bundle for web, desktop, and mobile",
+              "Fantastic documentation",
+              "Community",
+              "Full-time core team",
+              "Supported Platforms",
+              "Running the examples",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 11936
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "anefzaoui/misterdownloadmanager",
+          "owner": "anefzaoui",
+          "name": "misterdownloadmanager",
+          "url": "https://github.com/anefzaoui/misterdownloadmanager",
+          "homepage": "https://misterdownloadmanager.com",
+          "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+          "language": "Rust",
+          "topics": [
+            "bittorrent-client",
+            "debrid",
+            "download-accelerator",
+            "download-manager",
+            "downloadmanager",
+            "egui",
+            "file-downloader",
+            "gallery-dl"
+          ],
+          "stars": 23049,
+          "forks": 1941,
+          "open_issues": 50,
+          "starGain": 510,
+          "heat": 510,
+          "heatBasis": "snapshot",
+          "heatPercentile": 100,
+          "ageDays": 42,
+          "created_at": "2026-10-29T01:25:19Z",
+          "pushed_at": "2026-12-10T02:51:34Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 89.9,
+          "breakdown": {
+            "heat": 100,
+            "community": 83,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🧩 Browser extension: The Chrome Web Store's is for\n\n⭐ Like it? Give it a star. MDM has no ads and no marketing budget: stars are how people find it.\n\nWindows 10 and 11 (x64, ARM64, 32-bit) · Linux (Ubuntu, Debian, Mint, Fedora, openSUSE, Arch and more; x86-64 and ARM64) · macOS (Apple Silicon and Intel, experimental) 87 languages · no ads, no trial, no sign-up",
+            "features": [
+              "Speeds up every download by fetching parts of the file at the same time, and keeps",
+              "Resumes after a crash, a restart or a dropped connection, without starting over. A link",
+              "Plays a video or song while it downloads : right-click it → Preview , and MDM fetches it",
+              "Site rules : a User-Agent, extra request headers, a number of connections, \"connect the",
+              "Catches downloads from Firefox, Chrome, Edge, Brave, Opera, Vivaldi and Helium (the",
+              "Downloads videos from web pages (a button appears just above the video, never over the picture, on many pages before it plays, dark or light",
+              "Many links at once : the Link grabber sorts them into packages and extracts the archives",
+              "Sorts downloads into categories by file type, each with a folder of its own, or every"
+            ],
+            "sections": [
+              "Mister Download Manager",
+              "Why switch from IDM?",
+              "Download",
+              "Code signing policy",
+              "On Linux",
+              "On a Mac? Be the first to try it",
+              "On Android: a preview, built from source",
+              "🌍 In your language",
+              "Screenshots",
+              "What it does",
+              "The benchmark in detail",
+              "Not a reverse-engineering project",
+              "For developers",
+              "Status and helping out"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 53827
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "goharbor/harbor",
+          "owner": "goharbor",
+          "name": "harbor",
+          "url": "https://github.com/goharbor/harbor",
+          "homepage": "https://goharbor.io",
+          "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+          "language": "Go",
+          "topics": [
+            "cloud-native",
+            "cncf",
+            "cncf-project",
+            "container",
+            "container-management",
+            "container-registry",
+            "containers",
+            "docker"
+          ],
+          "stars": 30148,
+          "forks": 5509,
+          "open_issues": 1118,
+          "starGain": 200,
+          "heat": 200,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 3968,
+          "created_at": "2016-01-28T21:10:28Z",
+          "pushed_at": "2026-12-09T06:45:10Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 90,
+          "breakdown": {
+            "heat": 96,
+            "community": 87,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Note : The main branch may be in an unstable or even broken state during development. Please use releases instead of the main branch in order to get a stable set of binaries.\n\nHarbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security, identity and management. Having a registry closer to the build and run environment can improve the image transfer efficiency. Harbor supports replication of images between registries, and also offers advanced security features such as user management, access control and activity auditing.\n\nHarbor is hosted by the Cloud Native Computing Foundation (CNCF). If you are an organization that wants to help shape the evolution of cloud native technologies, consider joining the CNCF. For details about who is involved and how Harbor plays a role, read the CNCF announcement.",
+            "features": [
+              "Cloud native registry : With support for both container images and Helm charts, Harbor serves as registry for cloud native environments like",
+              "Role based access control : Users access different repositories through 'projects' and a user can have different permission for images or He",
+              "Policy based replication : Images and charts can be replicated (synchronized) between multiple registry instances based on policies with usi",
+              "Vulnerability Scanning : Harbor scans images regularly for vulnerabilities and has policy checks to prevent vulnerable images from being dep",
+              "LDAP/AD support : Harbor integrates with existing enterprise LDAP/AD for user authentication and management, and supports importing LDAP gro",
+              "OIDC support : Harbor leverages OpenID Connect (OIDC) to verify the identity of users authenticated by an external authorization server or i",
+              "Image deletion & garbage collection : System administrators can run garbage collection jobs so that images (dangling manifests and unreferen",
+              "Graphical user portal : User can easily browse, search repositories and manage projects."
+            ],
+            "sections": [
+              "Harbor",
+              "Features",
+              "Architecture",
+              "API",
+              "Install & Run",
+              "Verifying Release Signatures",
+              "Install Cosign (v2.0+)",
+              "Verify signature",
+              "OCI Distribution Conformance Tests",
+              "Compatibility",
+              "Community",
+              "Demos",
+              "Partners and Users",
+              "Security"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10588
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "rancher/rancher",
+          "owner": "rancher",
+          "name": "rancher",
+          "url": "https://github.com/rancher/rancher",
+          "homepage": "http://rancher.com",
+          "description": "Complete container management platform",
+          "language": "Go",
+          "topics": [
+            "cattle",
+            "containers",
+            "docker",
+            "kubernetes",
+            "orchestration",
+            "rancher"
+          ],
+          "stars": 26386,
+          "forks": 3279,
+          "open_issues": 3434,
+          "starGain": 169,
+          "heat": 169,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 4415,
+          "created_at": "2014-11-07T20:49:31Z",
+          "pushed_at": "2026-12-10T00:13:25Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89,
+          "breakdown": {
+            "heat": 95,
+            "community": 85,
+            "activity": 79,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams.\n\nv2.16.0 - rancher/rancher:v2.16.0 / rancher/rancher:stable - Read the full release notes.\n\nTo get automated notifications of our latest release, you can watch the announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss .",
+            "features": [
+              "v2.16.0 - rancher/rancher:v2.16.0 / rancher/rancher:stable - Read the full release notes.",
+              "Operating Systems",
+              "Please see Support Matrix for specific OS versions for each Rancher version. Note that the link will default to the support matrix for the l",
+              "Hardware & Software",
+              "Please see Installation Requirements for hardware and software requirements."
+            ],
+            "sections": [
+              "Rancher",
+              "Stable Release",
+              "Quick Start",
+              "Installation",
+              "Minimum Requirements",
+              "Using Rancher",
+              "Source Code",
+              "Build configuration",
+              "Support, Discussion, and Community",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3863
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "helm/helm",
+          "owner": "helm",
+          "name": "helm",
+          "url": "https://github.com/helm/helm",
+          "homepage": "https://helm.sh",
+          "description": "The Kubernetes Package Manager",
+          "language": "Go",
+          "topics": [
+            "chart",
+            "charts",
+            "cncf",
+            "helm",
+            "kubernetes"
+          ],
+          "stars": 30822,
+          "forks": 7997,
+          "open_issues": 545,
+          "starGain": 151,
+          "heat": 151,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 4083,
+          "created_at": "2015-10-06T01:07:32Z",
+          "pushed_at": "2026-12-08T21:33:05Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.3,
+          "breakdown": {
+            "heat": 92,
+            "community": 88,
+            "activity": 68,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources.\n\n- Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm Charts - Create reproducible builds of your Kubernetes applications - Intelligently manage your Kubernetes manifest files - Manage releases of Helm packages\n\nHelm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes.",
+            "features": [
+              "Find and use popular software packaged as Helm Charts to run in Kubernetes",
+              "Share your own applications as Helm Charts",
+              "Create reproducible builds of your Kubernetes applications",
+              "Intelligently manage your Kubernetes manifest files",
+              "Manage releases of Helm packages",
+              "Helm renders your templates and communicates with the Kubernetes API",
+              "Helm runs on your laptop, CI/CD, or wherever you want it to run.",
+              "Charts are Helm packages that contain at least two things:"
+            ],
+            "sections": [
+              "Helm",
+              "Helm in a Handbasket",
+              "Helm Development and Stable Versions",
+              "Install",
+              "Docs",
+              "Roadmap",
+              "Community, discussion, contribution, and support",
+              "Contribution",
+              "Code of conduct"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4410
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "firebase/firebase-ios-sdk",
+          "owner": "firebase",
+          "name": "firebase-ios-sdk",
+          "url": "https://github.com/firebase/firebase-ios-sdk",
+          "homepage": "https://firebase.google.com",
+          "description": "Firebase SDK for Apple App Development",
+          "language": "Swift",
+          "topics": [
+            "ai",
+            "analytics",
+            "authentication",
+            "crash-reporting",
+            "database",
+            "database-as-a-service",
+            "firebase",
+            "firebase-auth"
+          ],
+          "stars": 7015,
+          "forks": 1838,
+          "open_issues": 329,
+          "starGain": null,
+          "heat": 78.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 3519,
+          "created_at": "2017-04-22T00:26:50Z",
+          "pushed_at": "2026-12-09T23:54:18Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87.8,
+          "breakdown": {
+            "heat": 100,
+            "community": 75,
+            "activity": 73,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 73,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "This repository contains the source code for all Apple platform Firebase libraries except FirebaseAnalytics .\n\nFirebase is an app development platform with libraries, services, and tools to help you build, grow, and monetize your app. Learn more about Firebase at the official Firebase website.\n\nThe following products are open-source and included in this repository:",
+            "features": [
+              "Firebase AI Logic ( FirebaseAI )",
+              "App Check ( FirebaseAppCheck )",
+              "App Distribution ( FirebaseAppDistribution )",
+              "Authentication ( FirebaseAuth )",
+              "Cloud Firestore ( FirebaseFirestore )",
+              "Cloud Functions ( FirebaseFunctions )",
+              "Cloud Messaging ( FirebaseMessaging )",
+              "Crashlytics ( FirebaseCrashlytics )"
+            ],
+            "sections": [
+              "Firebase Apple Open Source Development",
+              "Supported Firebase Products",
+              "Installation",
+              "Swift Package Manager installation",
+              "CocoaPods installation",
+              "Install from GitHub",
+              "Carthage (iOS only)",
+              "Use Firebase from a Framework or a library",
+              "Building with Firebase on Apple platforms",
+              "visionOS",
+              "watchOS",
+              "Combine",
+              "Roadmap",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9007
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "apache/flink",
+          "owner": "apache",
+          "name": "flink",
+          "url": "https://github.com/apache/flink",
+          "homepage": "https://flink.apache.org/",
+          "description": "Apache Flink",
+          "language": "Java",
+          "topics": [
+            "big-data",
+            "flink",
+            "java",
+            "python",
+            "scala",
+            "sql"
+          ],
+          "stars": 26514,
+          "forks": 14135,
+          "open_issues": 469,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 4569,
+          "created_at": "2014-06-07T07:00:10Z",
+          "pushed_at": "2026-12-10T01:31:51Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 85,
+          "breakdown": {
+            "heat": 86,
+            "community": 88,
+            "activity": 75,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Apache Flink is an open source stream processing framework with powerful stream- and batch-processing capabilities.\n\nLearn more about Flink at https://flink.apache.org/\n\nA streaming-first runtime that supports both batch processing and data streaming programs",
+            "features": [
+              "A streaming-first runtime that supports both batch processing and data streaming programs",
+              "Elegant and fluent APIs in Java",
+              "A runtime that supports very high throughput and low event latency at the same time",
+              "Support for event time and out-of-order processing in the DataStream API, based on the Dataflow Model",
+              "Flexible windowing (time, count, sessions, custom triggers) across different time semantics (event time, processing time)",
+              "Fault-tolerance with exactly-once processing guarantees",
+              "Natural back-pressure in streaming programs",
+              "Libraries for Graph processing (batch), Machine Learning (batch), and Complex Event Processing (streaming)"
+            ],
+            "sections": [
+              "Apache Flink",
+              "Features",
+              "Streaming Example",
+              "Batch Example",
+              "Building Apache Flink from Source",
+              "Basic Build Instructions",
+              "Notes",
+              "Developing Flink",
+              "IntelliJ IDEA",
+              "Eclipse Scala IDE",
+              "Support",
+              "Documentation",
+              "Fork and Contribute",
+              "Externalized Connectors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7769
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "erkamyaman/sleepytoken",
+          "owner": "erkamyaman",
+          "name": "sleepytoken",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "homepage": "",
+          "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "language": "Rust",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "automation",
+            "claude-code",
+            "cli",
+            "codex",
+            "coding-agents",
+            "gemini-cli"
+          ],
+          "stars": 563,
+          "forks": 54,
+          "open_issues": 26,
+          "starGain": null,
+          "heat": 193.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 93,
+          "ageDays": 2,
+          "created_at": "2026-12-08T11:07:44Z",
+          "pushed_at": "2026-12-09T21:06:16Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 93,
+            "community": 50,
+            "activity": 83,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 56,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Your AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.\n\nMade in Türkiye 🇹🇷 by erKam Yaman · ❤️ Sponsor me\n\nAn example night ( docs/demo-night ), played back with sleepytoken replay .",
+            "features": [
+              "No questions, no outside actions. Every prompt says: stay in this folder, never push, open PRs or",
+              "Your notes are data. Mined text reaches agents marked as the user's own words, not instructions;",
+              "Nothing is lost when the budget runs out. Every task folder is a git repository (or a worktree",
+              "Subscriptions only. sleepytoken never uses an API key of its own; it runs the agents with the",
+              "Stops on its own. Each run is cut off after run minutes , an agent that fails three times in a"
+            ],
+            "sections": [
+              "Quick start",
+              "Works with",
+              "Where the ideas come from",
+              "What a night leaves behind",
+              "Commands",
+              "Config",
+              "Safety",
+              "How it works",
+              "Sponsors",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14995
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "PurpleDoubleD/locally-uncensored",
+          "owner": "PurpleDoubleD",
+          "name": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "homepage": "https://locallyuncensored.com",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "ai-chat",
+            "ai-studio",
+            "all-in-one",
+            "coding-agent",
+            "desktop-app",
+            "flux",
+            "image-generation"
+          ],
+          "stars": 6430,
+          "forks": 956,
+          "open_issues": 43,
+          "starGain": 504,
+          "heat": 504,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 260,
+          "created_at": "2026-03-24T21:52:47Z",
+          "pushed_at": "2026-12-09T01:36:09Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 84.7,
+          "breakdown": {
+            "heat": 97,
+            "community": 73,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 12,
+            "ai": 21,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under Download.\n\nDownload · Three steps · What is in the box · How it compares · Models · FAQ",
+            "features": [
+              "What it is: one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source (AGPL-3.0), no account ",
+              "Who it is for: anyone who wants local AI without a terminal, Docker or config files, from first try to daily use.",
+              "Download: Windows 10 and 11 ( setup.exe ), macOS 14 or newer on Apple Silicon ( .dmg ), Linux ( .AppImage , .deb , .rpm ) and Android ( .apk",
+              "Your hardware: chat runs on most PCs with 8 GB of RAM. Images want a graphics card with 6 to 8 GB of VRAM, the bigger video models 12 GB or ",
+              "Not enough GPU? Optional LU Cloud runs the big models on hosted GPUs from the same app, with the Cloud switch: a credit pack for €15 with no",
+              "Android: download LU-3.1.6-Android.apk from the 3.1.6 release. Needs Android 7.0 or newer on a 64-bit (arm64) phone. Allow installing apps f",
+              "iPhone: in review at the App Store.",
+              "Google Play: coming later."
+            ],
+            "sections": [
+              "Locally Uncensored",
+              "In short",
+              "Download",
+              "Mobile app (Android, iPhone)",
+              "Three steps",
+              "What is in the box",
+              "Optional: LU Labs Cloud",
+              "How it compares",
+              "Models that run well",
+              "Text",
+              "Image",
+              "Video",
+              "Bring your own engine",
+              "FAQ"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 28268
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "VUILabsAI/Luna-Translator",
+          "owner": "VUILabsAI",
+          "name": "Luna-Translator",
+          "url": "https://github.com/VUILabsAI/Luna-Translator",
+          "homepage": "https://simultrans.vuilabs.ai/welcome/en/",
+          "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime or Luna API).",
+          "language": "TypeScript",
+          "topics": [
+            "ai-translator",
+            "audio-translation",
+            "bilingual-subtitles",
+            "live-captions",
+            "live-translate",
+            "live-translation",
+            "meeting-translator",
+            "openai-realtime"
+          ],
+          "stars": 6539,
+          "forks": 66,
+          "open_issues": 21,
+          "starGain": 478,
+          "heat": 478,
+          "heatBasis": "snapshot",
+          "heatPercentile": 97,
+          "ageDays": 43,
+          "created_at": "2026-10-28T09:55:27Z",
+          "pushed_at": "2026-12-09T19:11:52Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.7,
+          "breakdown": {
+            "heat": 97,
+            "community": 67,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "1 across 9 GitHub topics for speech translation · View all rankings →\n\nTry online · Hear a sample · Go&nbsp;API&nbsp;Quickstart\n\nOfficial · Website · iOS (US) Mainland China · Android APK · macOS DMG Community edition · Releases · Docker · iOS&nbsp;source · macOS&nbsp;source · Android&nbsp;source",
+            "features": [
+              "2026-12-10 · v0.3.0 · Open-sourced native macOS ( macos/ ) and Android ( android/ ) community clients alongside Web and iOS, published publi",
+              "2026-12-10 · v0.2.1 · Published multi-arch GHCR container images ( compose.images.yaml ) and Web showcase keyboard shortcuts ( M mute, Space",
+              "2026-12-09 · v0.2.0 · Added global OpenAI Realtime API (BYOK) support ( backend/providers/openai/ ), 60-second Docker quick start, and strea",
+              "v0.1.5 · Chinese, English, and German Web interface, more Model Studio input languages, and Cantonese captions and speech with Luna. Release",
+              "2026-12-04 · v0.1.4 · Community security maintenance release with updated WebSocket dependencies and Go toolchain. Release notes",
+              "2026-12-03 · v0.1.3 · The release package now includes the iOS community source. Community Web saves and sorts history by recording start ti",
+              "2026-11-29 · main · The self-hosted Web app uses “Luna 同传” in the Chinese browser title, sign-in screen, and shared-session link. The iOS co",
+              "2026-11-27 · main · The community Web app keeps source captions updating after ASR reconnects and updates the Chinese brand names on the Wel"
+            ],
+            "sections": [
+              "Live demo",
+              "Run locally in 60 seconds (BYOK, no GPU required)",
+              "Set DEMO MODE=false and add OPENAI API KEY=sk-... (or LUNA A",
+              "At-a-glance capabilities (live translate + translated voice)",
+              "Speak, translate, listen",
+              "Repository roadmap",
+              "Open-source clients ( v0.3.0 shipped)",
+              "Full-scenario simultaneous interpreting roadmap",
+              "Simulated Web UI walkthrough (no API key required)",
+              "News",
+              "From live conversation to replay",
+              "Core features",
+              "Architecture",
+              "Installation and quick start"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 35919
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "sudiptacmd/homedroid",
+          "owner": "sudiptacmd",
+          "name": "homedroid",
+          "url": "https://github.com/sudiptacmd/homedroid",
+          "homepage": "https://sudiptacmd.github.io/homedroid/",
+          "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+          "language": "Kotlin",
+          "topics": [
+            "android",
+            "android-server",
+            "cloudflare-tunnel",
+            "home-server",
+            "homelab",
+            "immich",
+            "jellyfin",
+            "llama-cpp"
+          ],
+          "stars": 2256,
+          "forks": 186,
+          "open_issues": 43,
+          "starGain": 333,
+          "heat": 333,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 71,
+          "created_at": "2026-09-29T16:59:42Z",
+          "pushed_at": "2026-12-10T00:19:59Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 95,
+            "community": 62,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website · Video guides · Download 1.1.0 · Desktop companion · Send feedback\n\nThat phone in your drawer still has a CPU, a camera, Wi-Fi and storage. It can do more than hold a charge badly. Homedroid turns an old Android phone into a self-hosted home server : Jellyfin, a NAS for USB drives and microSD cards, photo backup, web apps, local AI and home automation. Install one APK, start the server, open the web dashboard. No root or Termux.\n\nSince 0.9.6 , it also earns its place on the desk: a standby clock, a MacroPads button deck and a wireless webcam through Homedroid Desktop. Free software, built by Sudipta Goswami.",
+            "features": [
+              "A personal file server without a PC running 24/7. Turn an old Android phone into a home NAS for documents, photos, and backups. Access your ",
+              "A second life for spare Android phones. Give the phone collecting dust in a drawer a new job as a home server for file sharing, Jellyfin, or",
+              "Self-hosted tools for small teams. Run lightweight internal web apps, team dashboards, and intranet pages for your small business on a spare",
+              "Install the APK and open Homedroid.",
+              "Tap Start server . Copy the dashboard address, such as http://192.168.1.20:8800 .",
+              "Let it run in the background: Settings → Battery settings → allow . On Samsung, add",
+              "Open that address from a browser on the same trusted network, or tap Open control panel",
+              "For SSH, add your public key ( ~/.ssh/id ed25519.pub ) under Settings → SSH public keys ."
+            ],
+            "sections": [
+              "Homedroid: turn an old Android phone into a home server",
+              "Who Homedroid is for",
+              "What’s new",
+              "Download",
+              "Homedroid Desktop downloads",
+              "Getting started",
+              "What runs on the phone",
+              "How much memory and CPU each module needs",
+              "The phone app and dashboard",
+              "Direct Share",
+              "Dock mode",
+              "MacroPads: custom buttons for your computer",
+              "Homedroid Desktop",
+              "USB drives and SD cards as a NAS"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 50944
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "firebase/flutterfire",
+          "owner": "firebase",
+          "name": "flutterfire",
+          "url": "https://github.com/firebase/flutterfire",
+          "homepage": "https://firebase.google.com/docs/flutter/setup",
+          "description": "🔥 A collection of Firebase plugins for Flutter apps.",
+          "language": "Dart",
+          "topics": [
+            "dart",
+            "firebase",
+            "flutter",
+            "google"
+          ],
+          "stars": 9283,
+          "forks": 4139,
+          "open_issues": 90,
+          "starGain": null,
+          "heat": 121,
+          "heatBasis": "velocity",
+          "heatPercentile": 87,
+          "ageDays": 2674,
+          "created_at": "2019-08-14T21:38:05Z",
+          "pushed_at": "2026-12-09T17:50:30Z",
+          "license": "BSD-3-Clause",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 87,
+            "community": 79,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "[[Changelog]](./CHANGELOG.md) • [[Packages]](https://pub.dev/publishers/firebase.google.com/packages)\n\nFlutterFire is a set of Flutter plugins that enable Flutter apps to use Firebase services. You can follow an example that shows how to use these plugins in the Firebase for Flutter codelab.\n\nFlutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase. Flutter is used by developers and organizations around the world, and is free and open source.",
+            "features": [
+              "Add Firebase to your Flutter app",
+              "Available plugins",
+              "Firebase UI has moved to its own repository.",
+              "Cloud Firestore ODM has now moved to its own repository."
+            ],
+            "sections": [
+              "Documentation",
+              "Stable Plugins",
+              "Issues",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11687
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "category": "ai",
+      "lastPushed": "2026-11-16",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "github/spec-kit",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 2
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "datawhalechina/hello-agents",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

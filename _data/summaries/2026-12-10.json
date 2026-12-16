@@ -1,0 +1,90 @@
+{
+  "RitOnchain/awesome-claude-trading": {
+    "summary_zh": "把「夏普比率是什么」到「能跑起来的系统化交易」拆成课程加工具包：7 阶段学习地图与 30 天计划、44 条来自公开研究的策略（统一写成想法→理由→规则→失效条件→原始论文）、13 个可离线运行的 Python 回测（无未来函数、含真实成本与留出集），并给出 Claude Code 的提示词、MCP 与 skills 接入方式。仓库创建 2 天即 3,772 星、554 fork，许可证为自定义声明。",
+    "highlight_zh": "它的价值锚点是「讲清策略怎么失效」，而不是给信号；13 个回测能在离线下复跑，是这类交易内容里少见可验证的部分。代价是配套站点承担了引流职责，读的时候要分清教程与营销。"
+  },
+  "jamiepine/voicebox": {
+    "summary_zh": "本地语音工作台：9 个 TTS 引擎（Qwen3-TTS、Chatterbox、Kokoro、HumeAI TADA 等）、音色克隆与「用一句话描述声音」的设计式生成，23 语种零样本克隆；对外提供 OpenAI 兼容的 /v1/audio/speech 与 /v1/models，任何 OpenAI TTS 客户端改 base URL 即可接入。含全局听写、故事编辑器与 M4B 有声书导出，模型与录音不出本机。319 天 62,421 星、7,936 fork，MIT。",
+    "highlight_zh": "把「听写 + 合成 + 克隆」收进一个本地进程，再以 OpenAI 兼容层对外，等于让存量客户端零改造切换；「数据不出机器」是它相对云 TTS 最硬的差异点，也是它必须自己做引擎矩阵的原因。"
+  },
+  "jesdga95/basalt": {
+    "summary_zh": "面向 NVIDIA Blackwell 的本地推理引擎：把 MoE 放不进显存的专家层留在系统内存按需换入，可多卡扩展；覆盖 Linux x86-64 与 Windows x64（sm 120）、DGX Spark 与 RTX Spark 的集成 Blackwell（Arm64、sm 121）。对外同时提供 OpenAI 与 Anthropic 两套 API 协议。64 天 5,170 星、989 fork、361 个未结 issue，MIT。",
+    "highlight_zh": "它押的是「新架构一出、旧引擎跟不上」的时间差：sm 120/121 需要专门内核，而专家层卸载到内存让单卡也能跑大模型。代价是预编译包依赖 glibc 2.38，Ubuntu 22.04 直接跑不起来。"
+  },
+  "ethanplusai/sellbird": {
+    "summary_zh": "冷邮件外呼流水线，跑在自己已有的 Claude 或 ChatGPT 订阅上：找目标公司、定位决策人、校验邮箱地址、按人写开发信、发送并处理回信，默认所有外发需人工确认；本机运行，模型调用走已登录的 CLI，不产生独立 API 账单。273 天 9,868 星、2,014 fork、150 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "它把「模型账单」换成「订阅额度」做成本优势，代价是把可达性风险（送达率、域名信誉）留给使用者——README 推荐的信箱预热与地址校验均为第三方付费服务，选型时要连同这部分成本一起算。"
+  },
+  "stablyai/orca": {
+    "summary_zh": "把 bot 放进 agent IDE：以自带的 Claude Code 或 Codex 为执行器，可从 Slack、Linear、GitHub 或手机下指令，回来时拿到一个跑过测试的 PR；支持并行 worktree、远程服务器与 SSH 主机、iOS/Android 客户端、CLI 编排与 Design Mode 取元素样式。268 天 169,819 星、10,907 fork、12,530 个未结 issue，MIT，发布页每版 27 个资产。",
+    "highlight_zh": "入口从「打开 IDE」变成「在 Slack 里 @ 一个 bot」——把触发点挪到协作工具里，IDE 退成复核界面。这是本期最激进的一处产品判断，也解释了它为何需要自建 worktree 与桌面/移动客户端三套壳。"
+  },
+  "andrew-babo/muse4ai": {
+    "summary_zh": "把每个 Muse 账号包装成有名字、记忆与技能的「AI 员工」，再由 Claude、ChatGPT、Cursor 或任意 MCP/REST agent 按名字派活；任务带编号（如 V-0012），回答与产物随任务落盘在本机。提供 MCP 端点（127.0.0.1:47821）与 CLI，仓库含 1,243 个测试。36 天 2,491 星、104 fork、3 个未结 issue，MIT；作者声明与 Meta 无关。",
+    "highlight_zh": "它做的不是模型，而是「会话的持久化外壳」：把一次性对话变成有身份的常驻工位。代价写得很坦白——每一回合都消耗该账号额度，且不对事实做校验，安装包尚未签名。"
+  },
+  "THU-MAIC/OpenMAIC": {
+    "summary_zh": "清华 MAIC 实验室的多 agent 互动课堂：一次点击生成沉浸式课堂，含讲授、答疑、练习与项目式学习（PBL v3 按里程碑推进），可接 Lemonade、FunASR 等本地组件；内置刘知远老师 12 讲免费课程作为示例。274 天 46,549 星、7,130 fork、72 个未结 issue，MIT。",
+    "highlight_zh": "值得看的是教学结构而非生成效果：课程、工作台与 agent 运行被拆成三层，支持课程级撤销与学习者进度续传——这条「可回退的学习状态」是教学产品与聊天套壳的分界线。"
+  },
+  "JuneYaooo/rea-video": {
+    "summary_zh": "逐镜头拆解视频：判断每个镜头是实拍、AI 生成还是代码渲染，并给出复刻方案。输出两种形态——给人看的 HTML/PDF 报告，给 agent 读的分层 VIDEO.md（按问题只读所需层，省 token）。以 Claude Code/Codex 插件与 CLI 形式安装，依赖 ffmpeg 与 Python 3.10+，可选手接视觉模型提高判定准确度。41 天 17,481 星、2,505 fork，Apache-2.0。",
+    "highlight_zh": "「给 agent 的文档要分层」被它做成了格式标准：同一份拆解，人读报告、机器读 VIDEO.md，比把一份长文同时喂给两边更省也更准。作者另在 README 顶部声明未发行任何代币，属于对蹭名项目的预防性澄清。"
+  },
+  "bilawalsidhu/gods-eye-view": {
+    "summary_zh": "把公开信号融合到一个可交互的 3D 地球上：航班应答机、船舶信标、轨道根数、地震仪、气象雷达、Sentinel-2 影像与公共摄像头图层，多数免密钥可取；可点选目标追踪、进入驾驶舱视角、叠加 FLIR/NVG 等传感器风格，内置 MCP 服务让 agent 查询同一张图。170 天 68,828 星、13,712 fork、430 个未结 issue，许可标注 MIT（仓库识别为 NOASSERTION）。",
+    "highlight_zh": "真正的工程量在「图层各自独立、各自可替换」：交通与摄像头位姿被明确标注为估算值，把数据可信度写进产品界面。这种诚实标注比渲染效果更值得抄，也是它敢开放自定义图层的前提。"
+  },
+  "makeplane/plane": {
+    "summary_zh": "开源的项目管理平台，对标 Jira/Linear/Monday/ClickUp：issue 跟踪、周期（cycles）、路线图、文档与分类收件（triage），支持自托管（Docker）与云端两种形态，后端 Django。1,482 天 64,042 星、6,681 fork、1,268 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "它是「自托管替代 SaaS」这条线上少数把功能面做全的项目；AGPL 意味着二次分发需开源，选型时应先确认这条约束，再比较自托管的运维成本是否真的低于订阅费。"
+  },
+  "DioxusLabs/dioxus": {
+    "summary_zh": "一套代码同时编到 Web、桌面与移动端的 Rust 全栈框架：signals 状态管理、Server Functions 打通后端、内置打包器、亚秒级 Rust 热补丁与资源热重载；0.7 版新增实验性原生渲染器与一等的 Android/iOS 支持。2,155 天 40,093 星、2,014 fork、981 个未结 issue，Apache-2.0。",
+    "highlight_zh": "取舍很明确：用 Rust 换内存安全与「一份代码五端」，代价是生态厚度与编译时间。热补丁是它相对 Tauri/Electron 方案最实际的优势——改一行 UI 不必重编整包。"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "summary_zh": "纯 Rust 从零写的下载管理器（自述 clean-room，非逆向产物）：分段并发加速、断点续传、边下边播、站点规则（UA/请求头/连接数）、浏览器扩展接管下载、链接抓取与压缩包分拣、按类型归档。Windows/macOS/Linux 三端，87 种语言界面，无广告无账号。42 天 23,049 星、1,941 fork，GPL-3.0，发布页每版 12—26 个资产。",
+    "highlight_zh": "它与 IDM 类工具的差异不在功能表，而在分发结构：87 种语言的翻译贡献把 fork 推到 1,941，而 watch 仅 88——用户主体是下载者而非贡献者，这类仓库的 fork 数不能当代码活跃度读。"
+  },
+  "goharbor/harbor": {
+    "summary_zh": "CNCF 毕业的容器镜像仓库：在 Docker Distribution 之上加项目级 RBAC、基于策略的跨实例复制、镜像漏洞扫描与准入拦截、LDAP/AD 与 OIDC 认证、镜像签名与垃圾回收，同时支持容器镜像与 Helm Chart 两类 OCI 制品。3,968 天 30,148 星、5,509 fork、1,118 个未结 issue，Apache-2.0。",
+    "highlight_zh": "企业自建 registry 的默认答案，价值在「策略」而非「存储」：扫描结果能直接阻断拉取，等于把安全从一份报告变成一道闸门——这也是它比裸 distribution 多出来的全部意义。"
+  },
+  "rancher/rancher": {
+    "summary_zh": "面向生产环境的容器管理平台：统一纳管多云、多地的 Kubernetes 集群，提供集群生命周期管理、RBAC、多集群应用分发与内置可观测性，当前稳定版为 2.16.0。4,415 天 26,386 星、3,279 fork、3,434 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它的护城河是「集群数量」这个规模问题：单集群用 k8s 自带工具就够，几十个集群的权限、升级与漂移治理才需要它。3,434 个未结 issue 也说明覆盖面越宽，边界越难收。"
+  },
+  "helm/helm": {
+    "summary_zh": "Kubernetes 的包管理器：Chart 打包预配置资源，模板渲染加 values 覆盖，以 release 为单位安装、升级与回滚；本地、CI 或任意位置都能运行，相当于 k8s 的 apt/homebrew。4,083 天 30,822 星、7,997 fork、545 个未结 issue，Apache-2.0。",
+    "highlight_zh": "模板化的代价是「渲染后才看得见结果」，这也是 GitOps 工具普遍要在它之上再加一层 diff 的原因。7,997 fork 与 545 个未结 issue 的比例，说明它稳但改动面广，升级前必读 release note。"
+  },
+  "firebase/firebase-ios-sdk": {
+    "summary_zh": "Firebase 的 Apple 平台开源库集合（除 Analytics 外全部开源）：Auth、Firestore、Functions、Messaging、Crashlytics、App Check、App Distribution 与 Firebase AI Logic，支持 SPM/CocoaPods/Carthage 三种集成，覆盖 iOS/macOS/visionOS/watchOS。3,519 天 7,015 星、1,838 fork、329 个未结 issue，Apache-2.0。",
+    "highlight_zh": "星数低是因为「库」而非「产品」被收藏：多数使用者通过包管理器间接依赖，星标数不反映装机量。读这类基础设施仓库，别用星数当采用率，要看发布节奏与 issue 响应。"
+  },
+  "apache/flink": {
+    "summary_zh": "流批一体的分布式处理引擎：事件时间与乱序处理、灵活窗口（时间/计数/会话/自定义触发器）、exactly-once 容错、自然反压，提供 Java/Scala/Python/SQL 多语言 API，附图计算、机器学习与复杂事件处理库。4,569 天 26,514 星、14,135 fork、469 个未结 issue，Apache-2.0。",
+    "highlight_zh": "14,135 fork 对 26,514 星的比例说明它主要被「拿来改」而非「拿来收藏」：企业二次开发与连接器生态才是它的真实使用形态，这也是它 issue 数不高却版本分支众多的原因。"
+  },
+  "erkamyaman/sleepytoken": {
+    "summary_zh": "把订阅额度里用不完的部分变成夜间产出：读取笔记、TODO、issue 与既有 agent 会话，排序出「反复想起却没动手」的想法，逐个追问成 SPEC.md，再让 Claude/Codex/Gemini 等 agent 并行构建；一个撞上限就由下一个接管，每个任务目录都是 git 仓库，事后可 replay。2 天 563 星，MIT。",
+    "highlight_zh": "它处理的是一个真实浪费：订阅窗口到期即清零。设计的克制之处在于「不问问题、不外发、不推送、到点自停」——把自动化限制在自己的目录内，才敢让它整夜无人值守。"
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "summary_zh": "一体化本地 AI 工作台：对话、图像与视频生成、编码 agent 收在一个桌面应用里，免 Docker、免终端、免配置文件；Windows/Linux/macOS 与 Android 均有安装包，纯本地模式下模型与数据不出机器，可选自带引擎与云端算力补充。260 天 6,430 星、956 fork、43 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "它抢的是「第一次跑本地模型」那一步：把 Ollama 加 ComfyUI 那套组装流程压成一个安装包。代价是模型选择被收窄，进阶用户最终仍会回到分离式方案，它更像是入口而非终点。"
+  },
+  "VUILabsAI/Luna-Translator": {
+    "summary_zh": "实时语音同传：源语言字幕、译文与译音播报同时输出，Web/iOS/macOS/Android 四个客户端共用一个 Go 流式中继（/ws/translate），可接 OpenAI Realtime（BYOK）、Luna API 或阿里 Model Studio；macOS 端用 ScreenCaptureKit 直接抓系统音频，无需虚拟声卡。43 天 6,539 星、66 fork、21 个未结 issue，Apache-2.0。",
+    "highlight_zh": "四个客户端共用一条协议中继，是它能在 43 天内铺开三端的原因；BYOK 加无 GPU 部署，把「同传」从买服务变成接一个 key。README 里还专门澄清与同名 Galgame 文本工具无关。"
+  },
+  "sudiptacmd/homedroid": {
+    "summary_zh": "把闲置 Android 手机改成家用服务器：Jellyfin（含硬件转码）、USB 与 microSD 组成的 NAS、照片备份、Immich、qBittorrent、Home Assistant、n8n、Minecraft（Paper）等模块，一个 APK 起服务、网页仪表盘管理，无需 root 与 Termux；桌面伴随端另提供待机时钟、宏按键与无线摄像头。71 天 2,256 星、186 fork、43 个未结 issue，GPL-3.0。",
+    "highlight_zh": "它的门槛设计是「不需要 root」：用 Android 前台服务加内建运行时代替 Termux 方案，把「旧手机当服务器」从折腾变成装一个应用。1.1.0 还加了充电上限保护，说明作者在按长期运行设备的要求做。"
+  },
+  "firebase/flutterfire": {
+    "summary_zh": "Flutter 的 Firebase 插件集合：把 Auth、Firestore、Messaging、Crashlytics 等服务以 Dart 插件形式暴露，按包拆分发布到 pub.dev，随 Firebase 各产品版本联动，另有独立仓库承接 Firebase UI 与 Cloud Firestore ODM。2,674 天 9,283 星、4,139 fork、90 个未结 issue，BSD-3-Clause。",
+    "highlight_zh": "4,139 fork 对 9,283 星的比例，说明它被大量应用间接依赖。这类「粘合层」仓库的真正价值在版本矩阵——升级冲突往往出在插件与原生 SDK 的对齐上，而不是 API 用法。"
+  }
+}
