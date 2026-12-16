@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-12",
+    "updated": "2026-12-16",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 154,
+    "count": 156,
     "publicCount": 84,
     "campaigns": [
       {
@@ -122,7 +122,7 @@
         "id": "off-topic-internal",
         "label": "收录边界（内部留痕）",
         "window": "2026-12 —",
-        "repos": 13,
+        "repos": 14,
         "note": "主体虽为技术项目，但主要卖点落在规避平台或模型的安全机制、账号矩阵运营等方向，不进入推荐位；此类判定仅内部留痕，不在站点公开展示。"
       }
     ]
@@ -10643,6 +10643,117 @@
         "created_at": null,
         "pushed_at": null,
         "topics": []
+      }
+    },
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "mobile",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "off-topic-internal",
+      "firstSeen": "2026-12-14",
+      "removedAt": "2026-12-14",
+      "issues": [
+        "2026-12-14"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "仓库自述即以成人内容聚合为主体",
+          "detail": "README 首屏标题行标注「HentaiPark · 18+」与「18+ · Adult content」徽章，仓库描述为「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源」，主体功能围绕成人内容展开，不属于技术议题。"
+        },
+        {
+          "type": "content",
+          "label": "内容来源为第三方站点，客户端只做聚合",
+          "detail": "README 原文：「18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。」仓库自身不含内容，价值来自对第三方（含需付费或回复解锁的）资源站点的抓取与呈现。"
+        },
+        {
+          "type": "content",
+          "label": "功能包含对站点校验与解锁流程的自动处理",
+          "detail": "README 说明「可自动处理的生日验证只在本机已确认成年后填写固定日期 1999-12-31」，以及「部分游戏资源站需要回复解锁时，会先显示回复内容，经你确认后才发送」；同时提示「部分地区可能需要 VPN 或代理」。以下游站点的访问与解锁环节为功能前提。"
+        },
+        {
+          "type": "metadata",
+          "label": "工程实现完整，问题不在质量而在内容主体",
+          "detail": "仓库约 30 MB，TypeScript 主体含 Rust 与 Flutter 组件，主开发账号 240 次提交，另有 9 位贡献者；三个发布版本各 16—18 个资产、合计约 550 MB，覆盖 Android、iOS、Linux、Windows。工程质量与维护状态均正常，判定依据为内容主体。"
+        }
+      ],
+      "verdict": "这是一个实现完整的跨平台客户端，但其主体功能是聚合第三方站点的成人内容与资源，并把访问与解锁环节作为产品能力之一。基于本项目的收录边界，本期不进入推荐位，也不作单独展示。",
+      "advice": "技术层面的跨端聚合、订阅追更与离线下载实现值得单独研究；如需参考，建议改看同类的通用内容阅读器或 RSS 客户端实现，避免把站点校验绕过当作可复用的工程模式。",
+      "snapshot": {
+        "stars": 11799,
+        "forks": 1522,
+        "open_issues": 35,
+        "license": "AGPL-3.0",
+        "created_at": "2026-10-11T04:00:54Z",
+        "pushed_at": "2026-12-13T13:30:23Z",
+        "topics": []
+      }
+    },
+    {
+      "full_name": "nicolekorber70-collab/xyplorer-desktop-utility",
+      "owner": "nicolekorber70-collab",
+      "name": "xyplorer-desktop-utility",
+      "url": "https://github.com/nicolekorber70-collab/xyplorer-desktop-utility",
+      "description": "Drag files between dual-pane folders batch rename selections XYplorer.",
+      "language": "HTML",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "firstSeen": "2026-12-16",
+      "removedAt": "2026-12-16",
+      "issues": [
+        "2026-12-16"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "主题标注与正文不符",
+          "detail": "仓库标注了 automation、desktop、developer-tools 等 3 个技术主题词，正文中仅 1 个词有对应内容，主体并非该方向的工程实现"
+        },
+        {
+          "type": "metadata",
+          "label": "无源码主体",
+          "detail": "仓库语言为 HTML，没有可作为技术内容审阅的源码结构，也未给出构建步骤"
+        },
+        {
+          "type": "metadata",
+          "label": "无使用痕迹",
+          "detail": "231 星标、零 fork、零 issue，未见二次使用或反馈记录，且未声明开源许可证"
+        }
+      ],
+      "verdict": "仓库以 automation、desktop、developer-tools 等主题词标注自身，但正文与该方向无关，缺少可复用的工程内容，属主题堆砌式的引流页面，不进入推荐位。",
+      "advice": "",
+      "snapshot": {
+        "stars": 231,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "",
+        "created_at": "2026-12-11T09:28:28Z",
+        "pushed_at": "2026-12-15T20:38:50Z",
+        "topics": [
+          "automation",
+          "desktop",
+          "developer-tools",
+          "drag-files-into-xyplorer",
+          "filter-box",
+          "guide-xyplorer",
+          "install-xyplorer",
+          "open-source"
+        ]
       }
     }
   ]

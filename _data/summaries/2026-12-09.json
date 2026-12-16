@@ -1,0 +1,90 @@
+{
+  "BitterSecurity/Decepticon": {
+    "summary_zh": "自主化红队 agent，把渗透测试的执行过程收进一个可视工作区：终端、浏览器、Ghidra 反编译、BloodHound 资产图同屏，agent 每一步都能现场观察。提供 CLI、pip 库与 Claude Code / Codex 接入，原付费 Web 端已作为自托管 Docker 镜像免费放出。551 天 9,238 星、1,830 fork、25 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它把「证据留存」做成了产品的一部分：每个靶机有索引、攻击类别矩阵和 LangSmith 轨迹，还附与 Strix、PentestGPT、XBOW 商业版的横向对比。红队工具的价值不在模型多强，而在能否复现一条攻击链——这比多接几个漏洞库更接近实战。"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+    "summary_zh": "把 AI 工程拆成可执行课节的教材仓库：模型内部、检索管线、agent 运行时都要自己写一遍，再跑测试、看失败、留下评估结果。网页、AI 辅导、本地跑码三条学习路径，每节课要求交出命令、退出码与产物作为证据。265 天 82,425 星、14,895 fork，MIT。",
+    "highlight_zh": "值得看的是它对抗「看懂了」这件事的方式：不给可复制粘贴的成品，而是要求手打关键代码并提交证据文件。82k 星说明它被大量收藏，也说明完课率无法从星数推断——教材类仓库的星标从来不是使用量的代理指标。"
+  },
+  "vllm-project/vllm": {
+    "summary_zh": "高吞吐 LLM 推理与服务引擎：PagedAttention 管理 KV 内存、连续批处理与分块预填充、前缀缓存；量化覆盖 FP8、MXFP8/NVFP4、INT4 与 GPTQ、AWQ、GGUF；内核按 FlashAttention、FlashInfer、FlashMLA 分别优化。1,399 天 98,515 星、25,915 fork，Apache-2.0，源自伯克利 Sky Computing Lab。",
+    "highlight_zh": "它的位置不在「跑得快」，而在把新硬件的算力接进来：Blackwell、AMD、各家量化格式都排进同一套执行路径。12,180 个未结 issue 说明接入面有多宽，也说明维护成本已被摊到一个社区规模上——这是它与其他推理引擎最大的结构差异。"
+  },
+  "langbot-app/LangBot": {
+    "summary_zh": "多平台 IM 机器人开发平台：一套代码发到 Discord、Telegram、Slack、LINE、QQ、微信与企业微信、飞书、钉钉、KOOK，内置知识库 RAG、可视工作流画布与插件市场。控制台含限流、敏感词过滤与监控，并暴露 MCP 端点让 agent 反向管理机器人。1,463 天 20,105 星、1,892 fork，Apache-2.0。",
+    "highlight_zh": "它把渠道适配当一等公民：九个 IM 平台的差异被收敛成统一的消息与事件模型，工作流可由消息、命令、定时、平台事件或 webhook 触发。自带 MCP 端点是个有意思的反转——bot 平台不再只消费模型，也开始被 agent 当作工具编排。"
+  },
+  "jackwener/OpenCLI": {
+    "summary_zh": "把网站变成命令行的浏览器自动化工具，170+ 内置站点适配器（B 站、知乎、小红书、Reddit、HackerNews、X），通过 Chrome 扩展在已登录会话里操作，无需导出 Cookie。既可手敲命令，也可装成 skill 交给 Claude Code、Cursor 调用。269 天 32,794 星、3,296 fork、370 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它选的是「借用真实浏览器」而不是「复刻登录态」：扩展只做桥接，取数留在页面里，既不存密码也不碰 token。风险同样明确——页面结构一变适配器就失效，370 个未结 issue 多是这类维护债；README 首屏的赞助位则提示这条免费路线背后有基础设施成本。"
+  },
+  "Panniantong/Agent-Reach": {
+    "summary_zh": "给 agent 补取数能力的 CLI：一个命令读取并检索 X、Reddit、YouTube、GitHub、B 站、小红书、V2EX、雪球，可取字幕与播客转写，输出结构化数据。每个平台按「首选 + 备选」组织工具链，失败自动降级；需登录的站点跑独立浏览器，首次使用时复制该站 Cookie。288 天 118,777 星、10,757 fork、198 个未结 issue，MIT。",
+    "highlight_zh": "它解决的是公开搜索覆盖不到的那部分内容：要登录才能看的、藏在视频里的、中文平台的。把「每个平台一组有序工具」写进架构，等于承认任何单一取数路径都会失效。需要注意它把账号凭据复制到独立浏览器这一取舍，README 自己也建议换小号使用。"
+  },
+  "koala73/worldmonitor": {
+    "summary_zh": "把分散的公开信息汇成一张实时态势面板：新闻分类聚合、3D 地球与 WebGL 平面双地图引擎、31 个一级国家的稳定性指数、金融与大宗的行情雷达，同时提供 REST API 与 MCP server。可整体跑在本地 Ollama 上，无需外部密钥。334 天 91,695 星、14,336 fork、379 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "工程上值得看的是「同一份代码出多个站点变体」：world、tech、finance、commodity 由配置切换，而不是复制仓库。514 个 watcher 与数百条 PR 评审记录说明它有稳定的协作面；真正决定长期可用的是数据源，而数据源恰恰是最容易失效的部分。"
+  },
+  "rushiranpise/Shizuku-Next": {
+    "summary_zh": "Shizuku 的增强分支，让应用通过 ADB 或 root 调用系统 API：支持无线调试配对、USB、root 与三星 FOTA 等启动路径，带开机自启、看门狗重启与失败恢复。管理器可管应用权限、app ops、电池与网络访问，界面为 Material 3，保留原包名与 API 以兼容既有应用。73 天 3,403 星、120 fork，Apache-2.0。",
+    "highlight_zh": "它把「提权服务的可靠性」当成主功能：配对码自动读取、TCP 模式、断线重连、Android 11–16 的免 Wi-Fi 启动，都是原版长期被抱怨的点。fork 率仅 3.5%，说明使用者多、改的人少——这类工具的价值取决于兼容性而非功能数量。"
+  },
+  "TanStack/query": {
+    "summary_zh": "异步状态管理库，把服务端状态的获取、缓存、同步与失效收进一套 API，覆盖 React、Solid、Svelte、Vue 四个适配层。支持 REST、GraphQL 与 Promise 等任意协议，含分页与无限滚动、变更后失效、预取、取消与 Suspense。2,646 天 50,896 星、4,252 fork，MIT。",
+    "highlight_zh": "它的核心判断是「服务端状态不是客户端状态」：缓存键、陈旧时间、后台重取与失效策略才是主问题，所以它不碰全局 store 那套。十年下来这层抽象基本稳定，今天上榜更接近生态惯性；真正的变量在框架层，适配器得跟着渲染模型走。"
+  },
+  "prettier/prettier": {
+    "summary_zh": "有主见的代码格式化器：解析成 AST 后按统一规则重排，覆盖 JS/TS/Flow/JSX、CSS/SCSS/Less、HTML/Vue/Angular、GraphQL、Markdown、YAML。它几乎不提供风格选项，只保证同一份代码在任何机器上输出一致。3,661 天 52,694 星、5,120 fork、1,519 个未结 issue，MIT。",
+    "highlight_zh": "它的价值不在排版好看，而在把「格式」从评审里删掉：选项极少是刻意设计，减少的是团队争论而不是功能。1,519 个未结 issue 大多来自新语法支持，说明这个位置的护城河是解析器覆盖面，而不是规则本身。"
+  },
+  "rust-lang/rust": {
+    "summary_zh": "Rust 主仓库，包含编译器、标准库与文档。类型系统与所有权模型把内存与线程安全问题前移到编译期，配套 cargo、rustfmt、clippy 等工具链。6,019 天 122,585 星、16,662 fork、12,698 个未结 issue，Apache-2.0 / MIT 双许可，由 Rust 项目团队维护。",
+    "highlight_zh": "老仓库出现在日榜通常意味着有事件；今天涨星 52，量级不大，更像发布节奏带来的自然回流。12,698 个未结 issue 不是负担的证明，而是「语言提案必须公开讨论」这一治理方式的副产物——看 Rust 的动向，发布说明比星数有用。"
+  },
+  "prometheus/prometheus": {
+    "summary_zh": "CNCF 的监控系统与时序数据库：多维数据模型加 PromQL、HTTP 拉取采集、服务发现、规则告警；单机自治、不依赖分布式存储，支持分层与联邦。可执行文件、Docker 镜像与 Go 库三种用法俱全。5,128 天 68,414 星、11,154 fork，Apache-2.0。",
+    "highlight_zh": "它的架构选择至今没被推翻：拉模型而非推模型、单机自治而非集群共识，代价是水平扩展要靠联邦与远程写。1,207 个未结 issue 里相当一部分来自这两处边界；今天上榜是基础设施集中回流的一部分，而非有重大变更。"
+  },
+  "golang/go": {
+    "summary_zh": "Go 语言主仓库，含编译器、运行时、标准库与工具链，以简洁的并发模型（goroutine + channel）和快速编译著称。官方仓库在 go.googlesource.com，GitHub 仅是镜像。4,495 天 139,566 星、20,111 fork、10,068 个未结 issue，BSD-3-Clause。",
+    "highlight_zh": "GitHub 侧的星数只反映关注度，真正的开发在 Gerrit 上——这是理解 Go 治理的关键：提案走设计文档，评审走邮件式流程，issue 数量与活跃度并不成正比。看 Go 的变化应看发布说明与提案列表，而不是这里的提交流。"
+  },
+  "moby/moby": {
+    "summary_zh": "Docker 拆分出来的容器基础组件集合：构建工具、镜像仓库、编排与运行时以可组合的「积木」形式提供，API 稳定且可替换。模块化是明确原则，够用但不强绑，允许在其上拼出定制容器系统。5,072 天 72,383 星、19,331 fork，Apache-2.0。",
+    "highlight_zh": "它和 Docker 的关系常被误解：这里是上游组件库，商业产品在其上组装。19,331 个 fork 是这种定位的直接结果——发行版、云厂商与安全厂商都要各自改一层。小幅涨星更像例行同步，而不是方向调整。"
+  },
+  "ClickHouse/ClickHouse": {
+    "summary_zh": "列式实时分析数据库，面向大宽表聚合场景，支持 SQL、向量化执行与 MergeTree 系列引擎，单机即可跑出秒级聚合。提供 Linux、macOS、FreeBSD 安装包、Docker 镜像与托管云服务。3,842 天 51,476 星、9,399 fork、10,991 个未结 issue，Apache-2.0。",
+    "highlight_zh": "技术路线十年没变：把「按列读、按块算」做到极致，代价是点查与事务能力有限。10,991 个未结 issue 说明社区把各种边界都试过了；今天它与 AI 产生的大量日志、向量与分析需求撞在一起——分析型数据库正在被动承接这些数据量。"
+  },
+  "redis/redis": {
+    "summary_zh": "内存数据结构服务器，覆盖缓存、KV、JSON、向量检索与流处理，附客户端库与 redis-cli、Redis Insight 工具。6,471 天 78,058 星、24,996 fork，许可为 RSALv2/SSPLv1 与 AGPLv3 双授权（GitHub 识别为 NOASSERTION）。",
+    "highlight_zh": "它上榜的时点值得注意：许可变更后社区分叉出 Valkey，而 Redis 自己把向量检索与查询引擎并进主线，方向明显向 AI 数据面靠。24,996 个 fork 里相当一部分停在旧许可版本上——读它的生态要看 fork 分布，而不只是主仓星数。"
+  },
+  "grafana/grafana": {
+    "summary_zh": "可观测与数据可视化平台：把指标、日志、链路从 Prometheus、Loki、Elasticsearch、InfluxDB、Postgres 等数据源拉进同一张面板，支持动态变量、Explore 临时查询、统一告警与混合数据源。4,745 天 78,552 星、15,110 fork，AGPL-3.0。",
+    "highlight_zh": "护城河是「数据源插件 + 面板生态」，而不是查询能力——自己不存数据，只做展示与关联。AGPL-3.0 让它在商业托管上保持边界，也解释了为什么云厂商宁可自建前端也不直接分发。今天属于基础设施回流，没有版本级变化。"
+  },
+  "apache/superset": {
+    "summary_zh": "Apache 旗下的数据探索与可视化平台：无代码建图、SQL 编辑器、轻量语义层定义维度与指标，几乎支持所有 SQL 数据引擎，含地理可视化。文档按用户、管理员、开发者三套分开。4,158 天 75,848 星、18,696 fork，Apache-2.0。",
+    "highlight_zh": "它和 Grafana 的分工常被混为一谈：Superset 面向分析师做探索与自助报表，语义层是关键差异——把「指标怎么算」写进平台而不是写进每条 SQL。506 个未结 issue 相对克制，说明它的迭代更偏稳态维护而非快速扩张。"
+  },
+  "jqlang/jq": {
+    "summary_zh": "命令行 JSON 处理器，用类似 sed、awk 的表达式做切片、过滤、映射与变换，纯 C 实现、零运行时依赖，发布物即单文件可执行程序。5,256 天 36,713 星、2,277 fork、450 个未结 issue，MIT 风格许可（GitHub 识别为 NOASSERTION）。",
+    "highlight_zh": "它上榜的意义在于「工具的最小化仍在被奖励」：一个二十年前的管道工具，靠零依赖与单一职责活在每条 CI 脚本里。450 个未结 issue 多与边缘语法和跨平台构建有关，核心表达式语言几乎冻结——这本身就是成熟度的证据。"
+  },
+  "onevcat/Kingfisher": {
+    "summary_zh": "纯 Swift 的图片下载与缓存库，覆盖 iOS 与 macOS：异步下载、内存加磁盘多层缓存、可取消与自动复用、图片处理器与滤镜、预取与过渡动画，下载器与缓存可独立使用。4,264 天 24,419 星、2,780 fork，MIT，作者 onevcat。",
+    "highlight_zh": "它的生命力来自「只做一件事且做得久」：Swift 并发模型换了两代，它的 API 仍在跟着演进而不是推倒重写。没有当日涨星数据说明它不在趋势页上——这类老库上榜多来自搜索排序，读者更该关心它对 Swift 6 严格并发的适配进度。"
+  },
+  "DuarteSantos8/openGym": {
+    "summary_zh": "自托管的健身与自重训练记录应用：5,600+ 动作库带动态演示，四套起始计划，会话附肌群示意，支持超级组、递减组、计时动作与自定义动作。手机端可离线、passkey 登录、与电脑同步，一条 docker compose 起服务。143 天 26,065 星、3,574 fork、543 个未结 issue，AGPL-3.0。",
+    "highlight_zh": "它把「数据归自己」做成了产品逻辑：无账号、无订阅、无遥测，数据就是文件夹，可 fork 可迁移。543 个未结 issue 对 143 天的项目是重负，也说明它踩到了真实需求；最值得看的是同步实现——手机、浏览器与自建服务三端一致，是这类应用最难的一段。"
+  },
+  "atomsprout/vphone-windows": {
+    "summary_zh": "在 x86-64 Windows 上以窗口形式运行完整 iOS：QEMU 模拟 ARM64 设备，画面经 Metal 到 Vulkan 转译由宿主 GPU 渲染。含启动器、菜单栏、触控与键盘映射、音量与电池模拟，约一分钟到锁屏。3 天 1,297 星、139 fork，自有代码 MIT；不分发任何 Apple 文件，固件由用户侧从 Apple 下载。",
+    "highlight_zh": "三个源包（metal2vulkan、qemu-vphone、reims-vgpu）合计约 340 MB 随发布页公开，能否交出可编译的源码，比功能列表更能说明一个虚拟化项目到底走到了哪一步。它还明确划了边界：不内置 App Store、不签名 Apple ID、不绕过 FairPlay，也不预置手机镜像。"
+  }
+}

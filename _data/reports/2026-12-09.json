@@ -1,0 +1,1930 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T09:53:50.450+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-08",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 893,
+    "unclassified": 66,
+    "selected": 22,
+    "suppressedByHistory": 299,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "BitterSecurity/Decepticon",
+          "owner": "BitterSecurity",
+          "name": "Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "homepage": "https://decepticon.red",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "ai-penetration-testing",
+            "autonomous-exploit-testing",
+            "cybersecurity",
+            "generative-ai",
+            "hacking",
+            "langchain"
+          ],
+          "stars": 9238,
+          "forks": 1830,
+          "open_issues": 25,
+          "starGain": 714,
+          "heat": 714,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 551,
+          "created_at": "2025-06-06T12:55:02Z",
+          "pushed_at": "2026-12-08T18:41:25Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.2,
+          "breakdown": {
+            "heat": 97,
+            "community": 77,
+            "activity": 64,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.\n\nThe web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser.\n\nThese commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
+            "features": [
+              "Full per-challenge index, attack-class matrix, and LangSmith traces",
+              "Comparison vs other AI pentest agents (Strix, PentestGPT, MAPTA, Cyber-AutoAgent, XBOW commercial, …)"
+            ],
+            "sections": [
+              "Coming soon: Self-hosted web workspace",
+              "WEB DEMO",
+              "Install",
+              "Inside the interactive CLI",
+              "Use from Claude Code or Codex",
+              "Use as a library (pip)",
+              "💖 Support Decepticon",
+              "Benchmark",
+              "What is Decepticon?",
+              "Why Decepticon?",
+              "Architecture",
+              "Agents",
+              "Models & Providers",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17270
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "rohitg00/ai-engineering-from-scratch",
+          "owner": "rohitg00",
+          "name": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "homepage": "https://aiengineeringfromscratch.com",
+          "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "language": "Python",
+          "topics": [
+            "agents",
+            "ai",
+            "ai-agents",
+            "ai-engineering",
+            "computer-vision",
+            "course",
+            "deep-learning",
+            "dsh"
+          ],
+          "stars": 82425,
+          "forks": 14895,
+          "open_issues": 76,
+          "starGain": 219,
+          "heat": 219,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 265,
+          "created_at": "2026-03-18T18:38:02Z",
+          "pushed_at": "2026-12-08T10:31:44Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.4,
+          "breakdown": {
+            "heat": 87,
+            "community": 94,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 42,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results.\n\nStart learning · Choose a path · Try a lab · Build a project · Browse the curriculum\n\nFree, open source, MIT. Learn on the website, with a coding agent, or by running local code.",
+            "features": [
+              "01 · THE PROBLEM : An LLM returns text. It cannot act.",
+              "02 · BUILD IT : A ReAct loop in stdlib Python.",
+              "03 · USE IT : Where agent SDKs run the same loop.",
+              "04 · SHIP IT : skill-agent-loop.md, ready for your agent.",
+              "Read docs/en.md and explain the core idea in your own words.",
+              "Type and build the important code instead of treating the code block as decoration.",
+              "Run the lesson command from the repository root, the directory containing README.md and phases/ .",
+              "Keep evidence : the command, working directory, exit code, meaningful output, and the artifact you changed or produced."
+            ],
+            "sections": [
+              "Sponsors",
+              "Why build it from scratch",
+              "Learning paths",
+              "Gradient descent",
+              "Projects",
+              "Choose how to learn",
+              "On the website",
+              "With an AI tutor",
+              "The learning skills",
+              "Run local code",
+              "Use every lesson the same way",
+              "Choose a learning path",
+              "Prerequisites",
+              "Where to start"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 122950
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "vllm-project/vllm",
+          "owner": "vllm-project",
+          "name": "vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "homepage": "https://vllm.ai",
+          "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "language": "Python",
+          "topics": [
+            "amd",
+            "blackwell",
+            "cuda",
+            "deepseek",
+            "deepseek-v3",
+            "gpt",
+            "gpt-oss",
+            "inference"
+          ],
+          "stars": 98515,
+          "forks": 25915,
+          "open_issues": 12180,
+          "starGain": 100,
+          "heat": 100,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 1399,
+          "created_at": "2023-02-09T11:23:20Z",
+          "pushed_at": "2026-12-09T01:55:10Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.4,
+          "breakdown": {
+            "heat": 80,
+            "community": 96,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please visit vllm.ai/events to join us.\n\nvLLM is a fast and easy-to-use library for LLM inference and serving.\n\nOriginally developed in the Sky Computing Lab at UC Berkeley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors.",
+            "features": [
+              "State-of-the-art serving throughput",
+              "Efficient management of attention key and value memory with PagedAttention",
+              "Continuous batching of incoming requests, chunked prefill, prefix caching",
+              "Fast and flexible model execution with piecewise and full CUDA/HIP graphs",
+              "Quantization: FP8, MXFP8/MXFP4, NVFP4, INT8, INT4, GPTQ/AWQ, GGUF, compressed-tensors, ModelOpt, TorchAO, and more",
+              "Optimized attention kernels including FlashAttention, FlashInfer, TRTLLM-GEN, FlashMLA, and Triton",
+              "Optimized GEMM/MoE kernels for various precisions using CUTLASS, TRTLLM-GEN, CuTeDSL",
+              "Speculative decoding including n-gram, suffix, EAGLE, DFlash"
+            ],
+            "sections": [
+              "About",
+              "Getting Started",
+              "Contributing",
+              "Citation",
+              "Contact Us",
+              "Media Kit"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5790
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "langbot-app/LangBot",
+          "owner": "langbot-app",
+          "name": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "homepage": "https://space.langbot.app/cloud",
+          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "coze",
+            "deepseek",
+            "dify",
+            "dingtalk",
+            "discord",
+            "feishu",
+            "kook"
+          ],
+          "stars": 20105,
+          "forks": 1892,
+          "open_issues": 73,
+          "starGain": 282,
+          "heat": 282,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 1463,
+          "created_at": "2022-12-07T08:48:02Z",
+          "pushed_at": "2026-12-08T15:23:32Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 85,
+          "breakdown": {
+            "heat": 90,
+            "community": 82,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more.\n\nEnglish / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt\n\nWebsite ｜ Features ｜ Docs ｜ API ｜ Cloud ｜ Plugin Market ｜ Roadmap",
+            "features": [
+              "AI Conversations & Agents — Multi-turn dialogues, tool calling, multi-modal support, streaming output. Built-in RAG (knowledge base) with de",
+              "Workflows (Beta) — Arrange fixed steps on a visual canvas: start from a message, command, schedule, platform event or webhook, then classify",
+              "Universal IM Platform Support — One codebase for Discord, Telegram, Slack, LINE, QQ, WeChat, WeCom, Lark, DingTalk, KOOK.",
+              "Production-Ready — Access control, rate limiting, sensitive word filtering, comprehensive monitoring, and exception handling. Trusted by ent",
+              "Plugin Ecosystem — Hundreds of plugins, event-driven architecture, component extensions, and MCP protocol support.",
+              "Web Management Panel — Configure, manage, and monitor your bots through an intuitive browser interface. No YAML editing required.",
+              "Multi-Pipeline Architecture — Different bots for different scenarios, with comprehensive monitoring and exception handling.",
+              "MCP Server — LangBot exposes a built-in Model Context Protocol endpoint at /mcp , mirroring the HTTP API so an agent can manage bots, pipeli"
+            ],
+            "sections": [
+              "What is LangBot?",
+              "Key Capabilities",
+              "😎 Stay Updated",
+              "Quick Start",
+              "☁️ LangBot Cloud (Recommended)",
+              "One-Line Install (Recommended for Self-Hosting)",
+              "Docker Compose",
+              "One-Click Cloud Deploy",
+              "Supported Platforms",
+              "Supported LLMs & Integrations",
+              "Why LangBot?",
+              "Built for AI Agents 🤖",
+              "Community",
+              "Contributors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 13345
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "jackwener/OpenCLI",
+          "owner": "jackwener",
+          "name": "OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "homepage": "https://opencli.info/",
+          "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-browser",
+            "ai-agent",
+            "ai-agents",
+            "ai-tools",
+            "automation",
+            "browser-automation",
+            "browser-use",
+            "chrome-extension"
+          ],
+          "stars": 32794,
+          "forks": 3296,
+          "open_issues": 370,
+          "starGain": 575,
+          "heat": 575,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 269,
+          "created_at": "2026-03-14T22:10:23Z",
+          "pushed_at": "2026-12-08T06:47:40Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.1,
+          "breakdown": {
+            "heat": 96,
+            "community": 86,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.\n\nOpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: npm install -g @jackwener/opencli · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide.\n\nOpenCLI gives you one surface for three different kinds of automation:",
+            "features": [
+              "Use built-in adapters for sites like Bilibili, Zhihu, Xiaohongshu, Reddit, HackerNews, Twitter/X, and many more.",
+              "Let AI Agents operate any website — install the opencli-browser skill in your AI agent (Claude Code, Cursor, etc.), and it can navigate, cli",
+              "Write new adapters end-to-end with opencli browser + the opencli-adapter-author skill, which guides from first recon through field decoding,",
+              "Download the latest opencli-extension-v{version}.zip from the GitHub Releases page.",
+              "Unzip it, open chrome://extensions , and enable Developer mode .",
+              "Click Load unpacked and select the unzipped folder.",
+              "opencli list shows every registered command.",
+              "opencli runs a built-in or generated adapter."
+            ],
+            "sections": [
+              "OpenCLI",
+              "Agent command contract",
+              "Quick Start",
+              "1. Install OpenCLI",
+              "2. Install the Browser Bridge Extension",
+              "3. Verify the setup",
+              "4. Optional: name your Chrome profile",
+              "5. Run your first commands",
+              "For Humans",
+              "Extending OpenCLI",
+              "Close temporary browser tabs after use",
+              "Multi-step browser sessions stay open between calls; close e",
+              "For AI Agents",
+              "Install skills (also refreshes existing installs)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 24100
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Panniantong/Agent-Reach",
+          "owner": "Panniantong",
+          "name": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "homepage": "",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "topics": [
+            "agent-infrastructure",
+            "ai-agent",
+            "ai-search",
+            "automation",
+            "bilibili",
+            "claude-code",
+            "cli",
+            "cursor"
+          ],
+          "stars": 118777,
+          "forks": 10757,
+          "open_issues": 198,
+          "starGain": 748,
+          "heat": 748,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 288,
+          "created_at": "2026-02-24T02:10:24Z",
+          "pushed_at": "2026-12-04T13:06:06Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.7,
+          "breakdown": {
+            "heat": 97,
+            "community": 95,
+            "activity": 43,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 55,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Bright Data 亮数据 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB， 支持免费测试 。 BrowserAct 支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分， 立即免费试用 。 在腾讯云 Lighthouse 秒级部署 OpenClaw 全能助手，可通过对话丝滑接入 Agent Reach，给你的 OpenClaw 一键装上互联网能力。\n\nClaude Code、Codex、Hermes Agent、OpenClaw 这类 CLI Agent 自带搜索和网页读取，但下面这些它们基本够不着：\n\n- 要登录才能用的功能 ：在小红书搜笔记、在 X 查账号动态、读职位详情等。 - 视频里的内容 ：B站和 YouTube 的字幕，以及 YouTube 视频、小宇宙播客的语音转文字。 - 中文平台 ：B站、小红书、V2EX、雪球，通用搜索覆盖很差。 - 干净的结构化数据 ：雪球行情、V2EX 帖子和回复、GitHub 仓库和 issue，拿到的是整理好的内容。",
+            "features": [
+              "要登录才能用的功能 ：在小红书搜笔记、在 X 查账号动态、读职位详情等。",
+              "视频里的内容 ：B站和 YouTube 的字幕，以及 YouTube 视频、小宇宙播客的语音转文字。",
+              "中文平台 ：B站、小红书、V2EX、雪球，通用搜索覆盖很差。",
+              "干净的结构化数据 ：雪球行情、V2EX 帖子和回复、GitHub 仓库和 issue，拿到的是整理好的内容。",
+              "适用于哪些 Agent？ 一切 Agent 都能用。",
+              "会碰我的浏览器和账号吗？ 要登录的平台用 Agent Reach 自己的专用浏览器，在后台运行、不弹窗。第一次用某个网站时，会把你 Chrome 里这个网站的登录复制一份过去，原浏览器不变，不读密码库。复制过来的通常是主账号，建议换成小号，做法见下面的\"安全性\"。详见会话配置。",
+              "默认 ：装好就能用；不想要也可以去掉，以后更新不会再加回来。",
+              "可选 ：说一句\"帮我加上 XX\"就开启，需要的软件会自动装好。"
+            ],
+            "sections": [
+              "❤️赞助商",
+              "为什么需要 Agent Reach？",
+              "✅ 在你用之前，你可能想知道",
+              "支持的平台",
+              "快速上手",
+              "装好之后怎么管",
+              "设计理念",
+              "🔌 每个平台 = 首选 + 备选的有序工具列表",
+              "安全性",
+              "🗑️ 卸载",
+              "⭐ 为什么值得 Star",
+              "致谢",
+              "联系",
+              "业务合作 / 交流群"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9422
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "koala73/worldmonitor",
+          "owner": "koala73",
+          "name": "worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "homepage": "https://www.worldmonitor.app",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "ai",
+            "dashboard",
+            "gemini-cli-extension",
+            "geopolitics",
+            "mcp",
+            "mcp-server",
+            "monitoring"
+          ],
+          "stars": 91695,
+          "forks": 14336,
+          "open_issues": 379,
+          "starGain": 93,
+          "heat": 93,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 334,
+          "created_at": "2026-01-08T17:26:06Z",
+          "pushed_at": "2026-12-08T23:41:00Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 82.2,
+          "breakdown": {
+            "heat": 74,
+            "community": 94,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 55,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n\nThe World Monitor name and wordmark identify the official site at www.worldmonitor.app, so please don't present a fork as the official site.\n\nDocumentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing",
+            "features": [
+              "Curated news feeds across global and regional categories, AI-synthesized into briefs",
+              "Dual map engine — 3D globe (globe.gl) and WebGL flat map (deck.gl) with a shared map-layer catalog",
+              "Panel inventory — concrete panel implementations across specialized variants",
+              "Cross-stream correlation — military, economic, disaster, and escalation signal convergence",
+              "Country Instability Index (CII) — live CII v14 scores, bands, and approximate 24-hour movement for 31 Tier-1 countries",
+              "Finance radar — stock exchanges, commodities, crypto, and a market composite",
+              "Local AI — run everything with Ollama, no API keys required",
+              "Site variants from a single codebase (world, tech, finance, commodity, happy, energy)"
+            ],
+            "sections": [
+              "World Monitor",
+              "Ways to Use It",
+              "What It Does",
+              "Support Status",
+              "Quick Start",
+              "Tech Stack",
+              "Programmatic Access",
+              "Flight Data",
+              "Supported By",
+              "Data Sources",
+              "Contributing",
+              "License",
+              "Author",
+              "Contributors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16580
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "rushiranpise/Shizuku-Next",
+          "owner": "rushiranpise",
+          "name": "Shizuku-Next",
+          "url": "https://github.com/rushiranpise/Shizuku-Next",
+          "homepage": "https://rushiranpise.github.io/shizuku-modules/",
+          "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
+          "language": "Kotlin",
+          "topics": [
+            "noroot",
+            "root",
+            "shizuku",
+            "shizuku-adb",
+            "shizuku-android",
+            "shizuku-api",
+            "shizuku-app"
+          ],
+          "stars": 3403,
+          "forks": 120,
+          "open_issues": 16,
+          "starGain": 291,
+          "heat": 291,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 73,
+          "created_at": "2026-09-26T23:24:36Z",
+          "pushed_at": "2026-12-09T00:26:49Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 64,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An enhanced fork of Shizuku that lets apps use system APIs through ADB or root.\n\nShizuku-Next continues development of thedjchi's Shizuku fork, based on the original RikkaApps/Shizuku.\n\nIt keeps Shizuku's package name and API, so compatible apps continue to work.",
+            "features": [
+              "Start through wireless debugging, USB debugging, root, or the Samsung FOTA-agent system UID path where supported.",
+              "Automatically handles wireless-debugging pairing, including reading the pairing code on supported devices.",
+              "Optional start on boot, watchdog restarts, automatic recovery, and configurable restart timing.",
+              "TCP mode, USB-port recovery, and experimental startup without Wi-Fi on Android 11 to 16.",
+              "Optional mode to hide Developer options and ADB settings.",
+              "Clearer startup status, diagnostics, and failure logs.",
+              "Material 3 interface with Home, Apps, Modules, Labs, and Settings.",
+              "Manage Shizuku access, app permissions, app ops, battery settings, and app network access, with a fallback to the platform's own firewall AP"
+            ],
+            "sections": [
+              "Shizuku-Next",
+              "About",
+              "Download",
+              "Features",
+              "Starting and reliability",
+              "Manager tools",
+              "Firewall",
+              "Modules and compatibility",
+              "Requirements",
+              "Privacy",
+              "Translations",
+              "Support the project",
+              "Developer guide",
+              "API"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10284
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "TanStack/query",
+          "owner": "TanStack",
+          "name": "query",
+          "url": "https://github.com/TanStack/query",
+          "homepage": "https://tanstack.com/query",
+          "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+          "language": "TypeScript",
+          "topics": [
+            "async",
+            "cache",
+            "data",
+            "fetch",
+            "graphql",
+            "hooks",
+            "query",
+            "react"
+          ],
+          "stars": 50896,
+          "forks": 4252,
+          "open_issues": 150,
+          "starGain": 24,
+          "heat": 24,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 2646,
+          "created_at": "2019-09-10T19:23:58Z",
+          "pushed_at": "2026-12-09T01:49:32Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 80,
+            "community": 89,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"https://tanstack.com/api/readme/query.png\" alt=\"TanStack Query\" width=\"900\" /\n\nAn async state management library built to simplify fetching, caching, synchronizing, and updating server state.\n\n- Protocol‑agnostic fetching (REST, GraphQL, promises, etc.) - Caching, refetching, pagination & infinite scroll - Mutations, dependent queries & background updates - Prefetching, cancellation & React Suspense support",
+            "features": [
+              "Protocol‑agnostic fetching (REST, GraphQL, promises, etc.)",
+              "Caching, refetching, pagination & infinite scroll",
+              "Mutations, dependent queries & background updates",
+              "Prefetching, cancellation & React Suspense support",
+              "We welcome issues and pull requests!",
+              "Participate in GitHub discussions",
+              "Chat with the community on Discord",
+              "See CONTRIBUTING.md for setup instructions"
+            ],
+            "sections": [
+              "Become a Sponsor!",
+              "TanStack Query",
+              "Read the docs →",
+              "Get Involved",
+              "Partners",
+              "Explore the TanStack Ecosystem"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5043
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "prettier/prettier",
+          "owner": "prettier",
+          "name": "prettier",
+          "url": "https://github.com/prettier/prettier",
+          "homepage": "https://prettier.io",
+          "description": "Prettier is an opinionated code formatter.",
+          "language": "JavaScript",
+          "topics": [
+            "angular",
+            "ast",
+            "css",
+            "flow",
+            "formatter",
+            "graphql",
+            "html",
+            "javascript"
+          ],
+          "stars": 52694,
+          "forks": 5120,
+          "open_issues": 1519,
+          "starGain": 19,
+          "heat": 19,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 3661,
+          "created_at": "2016-11-29T17:13:37Z",
+          "pushed_at": "2026-12-08T12:25:12Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82,
+          "breakdown": {
+            "heat": 76,
+            "community": 89,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language?\n\nPrettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary.\n\nfoo(reallyLongArg(), omgSoManyParameters(), IShouldRefactorThis(), isThereSeriouslyAnotherOne());",
+            "features": [],
+            "sections": [
+              "Intro",
+              "Input",
+              "Output",
+              "Badge",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3383
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "rust-lang/rust",
+          "owner": "rust-lang",
+          "name": "rust",
+          "url": "https://github.com/rust-lang/rust",
+          "homepage": "https://www.rust-lang.org",
+          "description": "Empowering everyone to build reliable and efficient software.",
+          "language": "Rust",
+          "topics": [
+            "compiler",
+            "language",
+            "rust"
+          ],
+          "stars": 122585,
+          "forks": 16662,
+          "open_issues": 12698,
+          "starGain": 52,
+          "heat": 52,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 6019,
+          "created_at": "2010-06-16T20:39:03Z",
+          "pushed_at": "2026-12-08T23:15:58Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 92.6,
+          "breakdown": {
+            "heat": 94,
+            "community": 96,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-light.svg\" width=\"50%\"\n\n[Website][Rust] [Getting started] [Learn] [Documentation] [Contributing]\n\nThis is the main source code repository for [Rust]. It contains the compiler, standard library, and documentation.",
+            "features": [
+              "Performance: Fast and memory-efficient, suitable for critical services, embedded devices, and easily integrated with other languages.",
+              "Reliability: Our rich type system and ownership model ensure memory and thread safety, reducing bugs at compile-time.",
+              "Productivity: Comprehensive documentation, a compiler committed to providing great diagnostics, and advanced tooling including package manag"
+            ],
+            "sections": [
+              "Why Rust?",
+              "Quick Start",
+              "Installing from Source",
+              "Getting Help",
+              "Contributing",
+              "License",
+              "Trademark"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3304
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "prometheus/prometheus",
+          "owner": "prometheus",
+          "name": "prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "homepage": "https://prometheus.io/",
+          "description": "The Prometheus monitoring system and time series database.",
+          "language": "Go",
+          "topics": [
+            "alerting",
+            "graphing",
+            "hacktoberfest",
+            "metrics",
+            "monitoring",
+            "prometheus",
+            "time-series"
+          ],
+          "stars": 68414,
+          "forks": 11154,
+          "open_issues": 1207,
+          "starGain": 43,
+          "heat": 43,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 5128,
+          "created_at": "2012-11-24T11:14:12Z",
+          "pushed_at": "2026-12-08T21:25:09Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.4,
+          "breakdown": {
+            "heat": 90,
+            "community": 92,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from configured targets at given intervals, evaluates rule expressions, displays the results, and can trigger alerts when specified conditions are observed.\n\nThe features that distinguish Prometheus from other metrics and monitoring systems are:\n\nA multi-dimensional data model (time series defined by metric name and set of key/value dimensions) PromQL, a powerful and flexible query language to leverage this dimensionality No dependency on distributed storage; single server nodes are autonomous An HTTP pull model for time series collection Pushing time series is supported via an intermediary gateway for batch jobs Targets are discovered via service discovery or static configuration Multiple modes of graphing and dashboarding support Support for hierarchical and horizontal federation",
+            "features": [
+              "A multi-dimensional data model (time series defined by metric name and set of key/value dimensions)",
+              "PromQL, a powerful and flexible query language to leverage this dimensionality",
+              "No dependency on distributed storage; single server nodes are autonomous",
+              "An HTTP pull model for time series collection",
+              "Pushing time series is supported via an intermediary gateway for batch jobs",
+              "Targets are discovered via service discovery or static configuration",
+              "Multiple modes of graphing and dashboarding support",
+              "Support for hierarchical and horizontal federation"
+            ],
+            "sections": [
+              "Architecture overview",
+              "Install",
+              "Precompiled binaries",
+              "Docker images",
+              "Building from source",
+              "Service discovery plugins",
+              "Building the Docker image",
+              "Using Prometheus as a Go Library",
+              "Remote Write",
+              "Prometheus code base",
+              "React UI Development",
+              "More information",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9689
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "golang/go",
+          "owner": "golang",
+          "name": "go",
+          "url": "https://github.com/golang/go",
+          "homepage": "https://go.dev",
+          "description": "The Go programming language",
+          "language": "Go",
+          "topics": [
+            "go",
+            "golang",
+            "language",
+            "programming-language"
+          ],
+          "stars": 139566,
+          "forks": 20111,
+          "open_issues": 10068,
+          "starGain": 37,
+          "heat": 37,
+          "heatBasis": "trending",
+          "heatPercentile": 88,
+          "ageDays": 4495,
+          "created_at": "2014-08-19T04:33:40Z",
+          "pushed_at": "2026-12-09T01:53:20Z",
+          "license": "BSD-3-Clause",
+          "rating": 4.5,
+          "composite": 89.1,
+          "breakdown": {
+            "heat": 88,
+            "community": 97,
+            "activity": 80,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Go is an open source programming language that makes it easy to build simple, reliable, and efficient software.\n\nGopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4-by].\n\nOur canonical Git repository is located at https://go.googlesource.com/go. There is a mirror of the repository at https://github.com/golang/go.",
+            "features": [],
+            "sections": [
+              "The Go Programming Language",
+              "Download and Install",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1454
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "moby/moby",
+          "owner": "moby",
+          "name": "moby",
+          "url": "https://github.com/moby/moby",
+          "homepage": "https://mobyproject.org/",
+          "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+          "language": "Go",
+          "topics": [
+            "containers",
+            "docker",
+            "go",
+            "golang"
+          ],
+          "stars": 72383,
+          "forks": 19331,
+          "open_issues": 4001,
+          "starGain": 18,
+          "heat": 18,
+          "heatBasis": "trending",
+          "heatPercentile": 78,
+          "ageDays": 5072,
+          "created_at": "2013-01-18T18:10:57Z",
+          "pushed_at": "2026-12-08T23:09:26Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 84.9,
+          "breakdown": {
+            "heat": 78,
+            "community": 94,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Moby is an open-source project created by Docker to enable and accelerate software containerization.\n\nIt provides a \"Lego set\" of toolkit components, the framework for assembling them into custom container-based systems, and a place for all container enthusiasts and professionals to experiment and exchange ideas. Components include container build tools, a container registry, orchestration tools, a runtime and more, and these can be used as building blocks in conjunction with other tools and projects.\n\nMoby is an open project guided by strong principles, aiming to be modular, flexible and without too strong an opinion on user experience. It is open to the community to help set its direction.",
+            "features": [
+              "Modular: the project includes lots of components that have well-defined functions and APIs that work together.",
+              "Batteries included but swappable: Moby includes enough components to build fully featured container systems, but its modular architecture en",
+              "Usable security: Moby provides secure defaults without compromising usability.",
+              "Developer focused: The APIs are intended to be functional and useful to build powerful tools.",
+              "import \"github.com/docker/docker/client\"",
+              "import \"github.com/moby/moby/client\"",
+              "import \"github.com/docker/docker/api/types\"",
+              "import \"github.com/moby/moby/api/types\""
+            ],
+            "sections": [
+              "Principles",
+              "Audience",
+              "Relationship with Docker",
+              "Go modules",
+              "Release tags",
+              "Migrating from github.com/docker/docker"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5487
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ClickHouse/ClickHouse",
+          "owner": "ClickHouse",
+          "name": "ClickHouse",
+          "url": "https://github.com/ClickHouse/ClickHouse",
+          "homepage": "https://clickhouse.com",
+          "description": "ClickHouse® is a real-time analytics database management system",
+          "language": "C++",
+          "topics": [
+            "ai",
+            "analytics",
+            "big-data",
+            "clickhouse",
+            "cloud-native",
+            "cpp",
+            "database",
+            "dbms"
+          ],
+          "stars": 51476,
+          "forks": 9399,
+          "open_issues": 10991,
+          "starGain": 37,
+          "heat": 37,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 3842,
+          "created_at": "2016-06-02T08:28:18Z",
+          "pushed_at": "2026-12-09T01:52:44Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 93.1,
+          "breakdown": {
+            "heat": 98,
+            "community": 91,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 43,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "ClickHouse® is an open-source column-oriented database management system that allows generating analytical data reports in real-time.\n\nOr skip the install: try ClickHouse Cloud for free and start querying in minutes.\n\nOfficial website has a quick high-level overview of ClickHouse on the main page. ClickHouse Cloud ClickHouse as a service, built by the creators and maintainers. Tutorial shows how to set up and query a small ClickHouse cluster. Documentation provides more in-depth information. YouTube channel has a lot of content about ClickHouse in video format. Slack and Telegram allow chatting with ClickHouse users in real-time. Blog contains various ClickHouse-related articles, as well as announcements and reports about events. X and LinkedIn for short news. Code Browser (github.dev) with syntax highlighting, powered by github.dev. Contact us to discuss your use case with a ClickHouse expert.",
+            "features": [
+              "Official website has a quick high-level overview of ClickHouse on the main page.",
+              "ClickHouse Cloud ClickHouse as a service, built by the creators and maintainers.",
+              "Tutorial shows how to set up and query a small ClickHouse cluster.",
+              "Documentation provides more in-depth information.",
+              "YouTube channel has a lot of content about ClickHouse in video format.",
+              "Slack and Telegram allow chatting with ClickHouse users in real-time.",
+              "Blog contains various ClickHouse-related articles, as well as announcements and reports about events.",
+              "X and LinkedIn for short news."
+            ],
+            "sections": [
+              "How To Install (Linux, macOS, FreeBSD)",
+              "Useful Links",
+              "Monthly Release & Community Call",
+              "Upcoming Events",
+              "Recent Recordings",
+              "Interested in joining ClickHouse and making it your full-tim"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7082
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "redis/redis",
+          "owner": "redis",
+          "name": "redis",
+          "url": "https://github.com/redis/redis",
+          "homepage": "http://redis.io",
+          "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+          "language": "C",
+          "topics": [
+            "cache",
+            "caching",
+            "database",
+            "distributed-systems",
+            "in-memory",
+            "in-memory-database",
+            "json",
+            "key-value"
+          ],
+          "stars": 78058,
+          "forks": 24996,
+          "open_issues": 3193,
+          "starGain": 32,
+          "heat": 32,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 6471,
+          "created_at": "2009-03-21T22:32:25Z",
+          "pushed_at": "2026-12-08T15:34:58Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 92.4,
+          "breakdown": {
+            "heat": 95,
+            "community": 95,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 73,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "This document serves as both a quick start guide to Redis and a detailed resource for building it from source.\n\n- New to Redis? Start with What is Redis and Getting Started - Ready to build from source? Jump to Build Redis from Source - Want to contribute? See the Code contributions section and CONTRIBUTING.md - Looking for detailed documentation? Navigate to redis.io/docs\n\n- What is Redis? - Key use cases - Why choose Redis? - What is Redis Open Source? - Getting started - Redis starter projects - Using Redis with client libraries - Using Redis with redis-cli - Using Redis with Redis Insight - Redis data types, processing engines, and capabilities - Cloud hosted Redis - Community - Build Redis from source - Install dependencies and build - Building Redis - flags and general notes - Fixing build problems with dependencies or cached build options - Fixing problems building 32 bit binaries - Allocator - Monotonic clock - Verbose build - Running Redis with TLS - Code contributions - Redis Trademarks",
+            "features": [
+              "New to Redis? Start with What is Redis and Getting Started",
+              "Ready to build from source? Jump to Build Redis from Source",
+              "Want to contribute? See the Code contributions section",
+              "Looking for detailed documentation? Navigate to redis.io/docs",
+              "What is Redis?",
+              "Key use cases",
+              "Why choose Redis?",
+              "What is Redis Open Source?"
+            ],
+            "sections": [
+              "Table of contents",
+              "What is Redis?",
+              "Key use cases",
+              "Why choose Redis?",
+              "What is Redis Open Source?",
+              "Getting started",
+              "Redis starter projects",
+              "Using Redis with client libraries",
+              "Using Redis with redis-cli",
+              "Using Redis with Redis Insight",
+              "Redis data types, processing engines, and capabilities",
+              "Cloud hosted Redis",
+              "Community",
+              "Build Redis from source"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 31342
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "grafana/grafana",
+          "owner": "grafana",
+          "name": "grafana",
+          "url": "https://github.com/grafana/grafana",
+          "homepage": "https://grafana.com",
+          "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+          "language": "Go",
+          "topics": [
+            "alerting",
+            "analytics",
+            "business-intelligence",
+            "dashboard",
+            "data-visualization",
+            "elasticsearch",
+            "go",
+            "grafana"
+          ],
+          "stars": 78552,
+          "forks": 15110,
+          "open_issues": 3135,
+          "starGain": 25,
+          "heat": 25,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 4745,
+          "created_at": "2013-12-11T15:59:56Z",
+          "pushed_at": "2026-12-09T01:50:10Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 91.7,
+          "breakdown": {
+            "heat": 93,
+            "community": 94,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 49,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The open-source platform for monitoring and observability\n\nGrafana allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data-driven culture:\n\n- Visualizations: Fast and flexible client side graphs with a multitude of options. Panel plugins offer many different ways to visualize metrics and logs. - Dynamic Dashboards: Create dynamic & reusable dashboards with template variables that appear as dropdowns at the top of the dashboard. - Explore Metrics: Explore your data through ad-hoc queries and dynamic drilldown. Split view and compare different time ranges, queries and data sources side by side. - Explore Logs: Experience the magic of switching from metrics to logs with preserved label filters. Quickly search through all your logs or streaming them live. - Alerting: Visually define alert rules for your most important metrics. Grafana will continuously evaluate and send notifications to systems like Slack, PagerDuty, VictorOps, OpsGenie. - Mixed Data Sources: Mix different data sources in the same graph! You can specify a data source on a per-query basis. This works for even custom datasources.",
+            "features": [
+              "Visualizations: Fast and flexible client side graphs with a multitude of options. Panel plugins offer many different ways to visualize metri",
+              "Dynamic Dashboards: Create dynamic & reusable dashboards with template variables that appear as dropdowns at the top of the dashboard.",
+              "Explore Metrics: Explore your data through ad-hoc queries and dynamic drilldown. Split view and compare different time ranges, queries and d",
+              "Explore Logs: Experience the magic of switching from metrics to logs with preserved label filters. Quickly search through all your logs or s",
+              "Alerting: Visually define alert rules for your most important metrics. Grafana will continuously evaluate and send notifications to systems ",
+              "Mixed Data Sources: Mix different data sources in the same graph! You can specify a data source on a per-query basis. This works for even cu",
+              "Get Grafana",
+              "Installation guides"
+            ],
+            "sections": [
+              "Get started",
+              "Documentation",
+              "Contributing",
+              "Get involved",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3114
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "apache/superset",
+          "owner": "apache",
+          "name": "superset",
+          "url": "https://github.com/apache/superset",
+          "homepage": "https://superset.apache.org/",
+          "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+          "language": "Python",
+          "topics": [
+            "analytics",
+            "apache",
+            "apache-superset",
+            "asf",
+            "bi",
+            "business-analytics",
+            "business-intelligence",
+            "data-analysis"
+          ],
+          "stars": 75848,
+          "forks": 18696,
+          "open_issues": 506,
+          "starGain": 25,
+          "heat": 25,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 4158,
+          "created_at": "2015-07-21T18:55:34Z",
+          "pushed_at": "2026-12-09T01:53:50Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 91,
+          "breakdown": {
+            "heat": 93,
+            "community": 94,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 60,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "<!-- Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --\n\nwidth=\"600\" src=\"https://superset.apache.org/img/superset-logo-horiz-apache.svg\" alt=\"Superset logo (light)\" /",
+            "features": [
+              "User Guide — For analysts and business users. Explore data, build charts, create dashboards, and connect databases.",
+              "Administrator Guide — Install, configure, and operate Superset. Covers security, scaling, and database drivers.",
+              "Developer Guide — Contribute to Superset or build on its REST API and extension framework.",
+              "A no-code interface for building charts quickly",
+              "A powerful, web-based SQL Editor for advanced querying",
+              "A lightweight semantic layer for quickly defining custom dimensions and metrics",
+              "Out of the box support for nearly any SQL database or data engine",
+              "A wide array of beautiful visualizations to showcase your data, ranging from simple bar charts to geospatial visualizations"
+            ],
+            "sections": [
+              "Superset",
+              "Documentation",
+              "Why Superset?",
+              "Screenshots & Gifs",
+              "Supported Databases",
+              "Installation and Configuration",
+              "Get Involved",
+              "Contributor Guide",
+              "Resources"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 23859
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "jqlang/jq",
+          "owner": "jqlang",
+          "name": "jq",
+          "url": "https://github.com/jqlang/jq",
+          "homepage": "https://jqlang.org",
+          "description": "Command-line JSON processor",
+          "language": "C",
+          "topics": [
+            "jq"
+          ],
+          "stars": 36713,
+          "forks": 2277,
+          "open_issues": 450,
+          "starGain": 21,
+          "heat": 21,
+          "heatBasis": "trending",
+          "heatPercentile": 59,
+          "ageDays": 5256,
+          "created_at": "2012-07-18T19:57:25Z",
+          "pushed_at": "2026-12-08T12:55:16Z",
+          "license": "NOASSERTION",
+          "rating": 3.5,
+          "composite": 70.3,
+          "breakdown": {
+            "heat": 59,
+            "community": 85,
+            "activity": 72,
+            "maturity": 79
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "jq is a lightweight and flexible command-line JSON processor akin to sed , awk , grep , and friends for JSON data. It's written in portable C and has zero runtime dependencies, allowing you to easily slice, filter, map, and transform structured data.\n\n- Official Documentation : jqlang.org - Try jq Online : play.jqlang.org\n\nDownload the latest releases from the GitHub release page. The platform-specific assets are standalone executables, not archives. On macOS and Linux, rename the downloaded file to jq and make it executable with chmod +x jq .",
+            "features": [
+              "Official Documentation : jqlang.org",
+              "Try jq Online : play.jqlang.org",
+              "Questions & Help: Stack Overflow (jq tag)",
+              "Chat & Community: Join us on Discord",
+              "Wiki & Advanced Topics: Explore the Wiki"
+            ],
+            "sections": [
+              "jq",
+              "Documentation",
+              "Installation",
+              "Prebuilt Binaries",
+              "Docker Image",
+              "Building from source",
+              "Community & Support",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2684
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "onevcat/Kingfisher",
+          "owner": "onevcat",
+          "name": "Kingfisher",
+          "url": "https://github.com/onevcat/Kingfisher",
+          "homepage": "",
+          "description": "A lightweight, pure-Swift library for downloading and caching images from the web.",
+          "language": "Swift",
+          "topics": [
+            "cache",
+            "filters",
+            "image",
+            "image-processor",
+            "ios",
+            "kingfisher",
+            "macos",
+            "swift"
+          ],
+          "stars": 24419,
+          "forks": 2780,
+          "open_issues": 141,
+          "starGain": null,
+          "heat": 246.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 4264,
+          "created_at": "2015-04-06T14:26:21Z",
+          "pushed_at": "2026-12-08T13:16:11Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 94,
+            "community": 84,
+            "activity": 68,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Kingfisher is a powerful, pure-Swift library for downloading and caching images from the web. It provides you a chance to use a pure-Swift way to work with remote images in your next app.\n\n- [x] Asynchronous image downloading and caching. - [x] Loading image from either URLSession -based networking or local provided data. - [x] Useful image processors and filters provided. - [x] Multiple-layer hybrid cache for both memory and disk. - [x] Fine control on cache behavior. Customizable expiration date and size limit. - [x] Opt-in async cache probing in KingfisherManager to avoid blocking the caller thread on disk cache checks. - [x] Cancelable downloading and auto-reusing previous downloaded content to improve performance. - [x] Independent components. Use the downloader, caching system, and image processors separately as you need. - [x] Prefetching images and showing them from the cache to boost your app. - [x] Extensions for UIImageView , NSImageView , NSButton , UIButton , NSTextAttachment , WKInterfaceImage , TVMonogramView and CPListItem to directly set an image from a URL. - [x] Built-in transition animation when setting images. - [x] Customizable placeholder and indicator while loading images. - [x] Extensible image processing and image format easily. - [x] Low Data Mode support. - [x] SwiftUI support. - [x] Swift 6 & Swift Concurrency (strict mode) prepared. - [x] Load & cache for Live Photo.\n\nThe simplest use-case is setting an image to an image view with the UIImageView",
+            "features": [
+              "[x] Asynchronous image downloading and caching.",
+              "[x] Loading image from either URLSession -based networking or local provided data.",
+              "[x] Useful image processors and filters provided.",
+              "[x] Multiple-layer hybrid cache for both memory and disk.",
+              "[x] Fine control on cache behavior. Customizable expiration date and size limit.",
+              "[x] Opt-in async cache probing in KingfisherManager to avoid blocking the caller thread on disk cache checks.",
+              "[x] Cancelable downloading and auto-reusing previous downloaded content to improve performance.",
+              "[x] Independent components. Use the downloader, caching system, and image processors separately as you need."
+            ],
+            "sections": [
+              "Features",
+              "Kingfisher 101",
+              "A More Advanced Example",
+              "Method Chaining",
+              "Requirements",
+              "Current development branch",
+              "Kingfisher 8.0",
+              "Kingfisher 7.0",
+              "Installation",
+              "Documentation",
+              "Migrating",
+              "Other",
+              "Future of Kingfisher",
+              "Developments and Tests"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11531
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "DuarteSantos8/openGym",
+          "owner": "DuarteSantos8",
+          "name": "openGym",
+          "url": "https://github.com/DuarteSantos8/openGym",
+          "homepage": "https://opengym.ch",
+          "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+          "language": "JavaScript",
+          "topics": [
+            "apple-watch",
+            "bodyweight",
+            "docker",
+            "fitness",
+            "fitness-tracker",
+            "gym",
+            "health",
+            "ios"
+          ],
+          "stars": 26065,
+          "forks": 3574,
+          "open_issues": 543,
+          "starGain": 138,
+          "heat": 138,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 143,
+          "created_at": "2026-07-18T20:41:24Z",
+          "pushed_at": "2026-12-08T23:37:07Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 87.2,
+          "breakdown": {
+            "heat": 90,
+            "community": 85,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 70,
+            "backend": 15,
+            "devops": 12,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Most workout apps keep your data on their servers, push you towards a subscription, or vanish when the company does. openGym runs on your own box, keeps your data in a folder you control, and is yours to fork. It still behaves like a modern app: installable on the home screen, passkey sign-in, works offline, syncs between your phone and your laptop.\n\nNo account on someone else's server, no subscription, no ads, no telemetry. One docker compose up and it's running.\n\nThe in-browser demo is the real app with example data, if you want to try it before installing anything.",
+            "features": [
+              "A routine per weekday over a library of over 5,600 exercises with animated demos, searchable and",
+              "Four starter plans (Push/Pull/Legs, Upper/Lower, Full Body, 5×5) that load as ordinary,",
+              "Every session on the Plan page and today's on Home carries a tiny body map with the muscles it",
+              "Move a session to another day without touching the weekly plan. The week starts on Monday or",
+              "Or skip the weekdays altogether: a rotation (A, B, C, A, ...) where the next session is",
+              "Supersets, warm-up sets, drop sets and rest-pause, timed exercises (planks, hangs, carries),",
+              "Your own exercises, with your own photo, GIF or short video. Location data is stripped on the",
+              "Guided sessions: today's workout starts itself, weights are pre-filled from last time, a rest"
+            ],
+            "sections": [
+              "Why openGym",
+              "Features",
+              "Quick start",
+              "Phone app",
+              "How it works",
+              "How sync works",
+              "Your data",
+              "Documentation",
+              "Roadmap",
+              "Community",
+              "Where the code lives",
+              "How openGym is built",
+              "Sponsors",
+              "Support"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25738
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "atomsprout/vphone-windows",
+          "owner": "atomsprout",
+          "name": "vphone-windows",
+          "url": "https://github.com/atomsprout/vphone-windows",
+          "homepage": "https://atomsprout.com/vphone-windows/",
+          "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+          "language": "PowerShell",
+          "topics": [
+            "arm64",
+            "emulator",
+            "ios",
+            "iphone",
+            "metal",
+            "qemu",
+            "reverse-engineering",
+            "tcg"
+          ],
+          "stars": 1297,
+          "forks": 139,
+          "open_issues": 8,
+          "starGain": null,
+          "heat": 444.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 3,
+          "created_at": "2026-12-06T02:37:02Z",
+          "pushed_at": "2026-12-08T23:29:09Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 84.5,
+          "breakdown": {
+            "heat": 97,
+            "community": 58,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Site · Documentation · How it works · FAQ · Videos: iPhone Duo, iPhone 16\n\nRun a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU.\n\niPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site .",
+            "features": [
+              "Boots to the lock screen in about a minute; the launcher then sets the clock and unlocks.",
+              "Home screen, Settings, Safari (real web pages), Weather with live data, home-screen widgets,",
+              "Sound: iOS plays through a virtio sound device. It is quiet; the volume is not tuned yet.",
+              "Touch (tap, swipe, long press) with the mouse on the window, and keyboard input.",
+              "Battery level in the status bar, from an emulated battery that can be changed while running.",
+              "One window with an icon: a menu bar on top, the iPhone picture, and a status bar at the bottom.",
+              "Phone menu: Home (Ctrl+H), Lock / Wake (Ctrl+L), Volume up (Ctrl+Up), Volume down",
+              "View menu: Actual size, 75%, 50%, Fit to screen. The window can also be resized by"
+            ],
+            "sections": [
+              "vphone-windows",
+              "What it is",
+              "What works",
+              "Games and apps",
+              "Known limits",
+              "Controlling the phone from scripts",
+              "Getting it running",
+              "Install and first start",
+              "Build from source",
+              "Repository layout",
+              "Roadmap",
+              "Legal",
+              "Credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 24713
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "unslothai/unsloth",
+      "category": "ai",
+      "lastPushed": "2026-11-16",
+      "times": 1
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "category": "ai",
+      "lastPushed": "2026-11-11",
+      "times": 1
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "KKKKhazix/AIHOT",
+      "category": "ai",
+      "lastPushed": "2026-11-10",
+      "times": 1
+    },
+    {
+      "full_name": "spinabot/brigade",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "wuyoscar/AISafetyHot",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 2
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}
