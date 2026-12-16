@@ -1,0 +1,1949 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T09:34:32.656+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-10",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 885,
+    "unclassified": 69,
+    "selected": 22,
+    "suppressedByHistory": 279,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "XiaomingX/ai-money-maker-handbook",
+          "owner": "XiaomingX",
+          "name": "ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "homepage": "https://mp.jobleap4u.com/",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "language": "CSS",
+          "topics": [
+            "awesome",
+            "jobleap"
+          ],
+          "stars": 11032,
+          "forks": 1013,
+          "open_issues": 18,
+          "starGain": 1184,
+          "heat": 1184,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 759,
+          "created_at": "2024-11-12T09:39:58Z",
+          "pushed_at": "2026-12-10T11:23:24Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.4,
+          "breakdown": {
+            "heat": 98,
+            "community": 77,
+            "activity": 61,
+            "maturity": 93
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。\n\n- 做内容搞流量 ：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子 ：挖金子风险大，卖工具更容易。 - 不想花钱就花时间 ：通过时间不断试错找到赚钱的方法。 - 做资产而不是卖时间 ：积累可以持续收益的资产，而不是一次性卖时间。\n\n1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9. 定价权的艺术 —— 从成本加成到价值定价 10. 股权激励（ESOP）设计的陷阱与 “三个篮子” 理论 11. VIE 架构（可变利益实体）的红线与红利 12. 烧钱率（Burn Rate）与 “死亡谷” 的现金流规划 13. 网络效应与规模效应的区别 —— 为何有些 SaaS 无法指数增长 14. PLG（产品驱动增长）与 SLG（销售驱动增长）的组织基因差异 15. 留存率（Retention）—— 比拉新更重要的 “复利” 指标 16. GDPR 与 CCPA—— 出海合规的 “核按钮” 17. 创始人协议与动态股权分配（Dynamic Equity Split） 18. ODI（境外直接投资）备案与资金出境合规路径 19. 董事会的博弈——如何管理你的投资人 20. 反稀释条款与估值下调融资（Down Round）的生存指南 21. 全球支付通道对比——Stripe, PayPal与本地化钱包的费率陷阱 22. 知识产权（IP）布局 —— 商标、专利与开源协议的风险 23. 尽职调查（Due Diligence）清单 ——VC 到底在查什么？ 24. 逆向思考法——预演你的公司是如何倒闭的 25. 能力圈边界 —— 什么时候该转型，什么时候该坚持 26. 招聘中的 “护城河”—— 如何识别雇佣兵与传教士 27. 并购（M&A）与 IPO—— 退出的逻辑与时机选择 28. 品牌资产 —— 在算法推荐时代重构用户心智 29. 跨文化管理的熵增 —— 如何管理不同时区的团队 30. 复盘与决策日志 —— 如何避免认知偏差（Bias） 31. 长期贪婪 —— 建立基于诚信的商业声誉",
+            "features": [
+              "欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。",
+              "做内容搞流量 ：通过搞流量找到需要产品的用户，与别人合作促成交易。",
+              "卖铲子而非挖金子 ：挖金子风险大，卖工具更容易。",
+              "不想花钱就花时间 ：通过时间不断试错找到赚钱的方法。",
+              "做资产而不是卖时间 ：积累可以持续收益的资产，而不是一次性卖时间。",
+              "什么是 MAU 指标，什么是 ARR、PMF",
+              "可转债和可转换优先股区别",
+              "新型融资工具 SAFE 的定义和方案"
+            ],
+            "sections": [
+              "兼职赚钱方案博物馆",
+              "贡献方式",
+              "贡献方法",
+              "AI副业赚钱资讯合集",
+              "如何开始副业最稳妥",
+              "四条建议",
+              "一条策略",
+              "常用资源清单",
+              "写给 0-1 岁的初创公司合伙人 系列文章汇总",
+              "程序员的副业赚钱宝典 系列文章汇总",
+              "AI技术赚钱思路分享",
+              "技术赚钱的一些认知",
+              "已验证的技术赚钱方案",
+              "AI自媒体赚钱思路分享"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5331
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "NousResearch/hermes-agent",
+          "owner": "NousResearch",
+          "name": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "homepage": "https://hermesagent.com",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "ai-agent",
+            "ai-agents",
+            "anthropic",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "codex"
+          ],
+          "stars": 270250,
+          "forks": 61731,
+          "open_issues": 55295,
+          "starGain": 384,
+          "heat": 384,
+          "heatBasis": "trending",
+          "heatPercentile": 91,
+          "ageDays": 506,
+          "created_at": "2025-07-22T22:22:28Z",
+          "pushed_at": "2026-12-11T01:31:08Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 91.1,
+          "breakdown": {
+            "heat": 91,
+            "community": 100,
+            "activity": 80,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.\n\nUse any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in.\n\nA real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity. A closed learning loop Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho dialectic user modeling. Compatible with the agentskills.io open standard. Scheduled automations Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended. Delegates and parallelizes Spawn isolated subagents for parall",
+            "features": [
+              "Windows Defender: Run PowerShell as Admin → Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\hermes\\bin\"",
+              "Bitdefender: Add an exception in the Bitdefender console (Protection Antivirus Settings Manage Exceptions)",
+              "Whitelist the folder , not the file hash — Hermes updates uv and the hash changes every version",
+              "300+ models — pick any of them with /model",
+              "Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub. No ext",
+              "SOUL.md — persona file",
+              "Memories — MEMORY.md and USER.md entries",
+              "Skills — user-created skills → ~/.hermes/skills/openclaw-imports/"
+            ],
+            "sections": [
+              "Hermes Agent ☤",
+              "Quick Install",
+              "Linux, macOS, WSL2",
+              "Windows (native, PowerShell)",
+              "Troubleshooting",
+              "Install GitHub CLI if needed",
+              "Login to GitHub",
+              "Run verification",
+              "Getting Started",
+              "Skip the API-key collection — Nous Portal",
+              "CLI vs Messaging Quick Reference",
+              "Documentation",
+              "Migrating from OpenClaw or another agent",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17664
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "multica-ai/multica",
+          "owner": "multica-ai",
+          "name": "multica",
+          "url": "https://github.com/multica-ai/multica",
+          "homepage": "https://multica.ai",
+          "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+          "language": "Go",
+          "topics": [],
+          "stars": 60042,
+          "forks": 7882,
+          "open_issues": 2380,
+          "starGain": 190,
+          "heat": 190,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 331,
+          "created_at": "2026-01-13T17:59:46Z",
+          "pushed_at": "2026-12-11T01:09:47Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 84,
+            "community": 91,
+            "activity": 80,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Multica connects Antigravity, Claude Code, Codex, and the other coding agents your team already uses to one shared board. Assign issues, run recurring checks in the background, and review every diff together — on your own machines or in the cloud. Source-available, self-hostable, no vendor lock-in.\n\nWebsite · Docs · Quickstart · Download · Vision · Self-Hosting · Discord · X\n\nYou already run Antigravity, Claude Code, Codex, and other coding agents. Each one lives in its own terminal tab, forgets everything when the session ends, and leaves you re-explaining the same context for the fourth time today. The more agents you add, the more of your day goes to babysitting them.",
+            "features": [
+              "Several people share the same agents and need to control who can run each one, see what each",
+              "Your team mixes agent CLIs — Antigravity for some, Claude Code, Codex, or Cursor for others —",
+              "Agents should run on machines you control — laptops, build servers, VMs — with the tool",
+              "Work repeats — triage, audits, dependency bumps — and should run on a schedule or webhook.",
+              "You're one developer running a few agents side by side and want a diff viewer and terminal per",
+              "You want a single vendor's closed cloud agent with no shared team board or mix of coding tools.",
+              "Planning is the center of your process: Multica has projects, workflows, and Gantt views, but no",
+              "The agent CLIs you already use → Antigravity, Claude Code, Codex, Cursor, Copilot, OpenCode, and more."
+            ],
+            "sections": [
+              "What is Multica?",
+              "When to use Multica",
+              "Build the team.",
+              "Hand off the work.",
+              "Stay in the loop.",
+              "Make it yours.",
+              "Get started",
+              "Your first agent in five minutes",
+              "Supported agent CLIs (31)",
+              "Documentation",
+              "Architecture",
+              "Development",
+              "Why \"Multica\"?",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 20337
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "Imbad0202/academic-research-skills",
+          "owner": "Imbad0202",
+          "name": "academic-research-skills",
+          "url": "https://github.com/Imbad0202/academic-research-skills",
+          "homepage": "https://buymeacoffee.com/crucify020v",
+          "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+          "language": "Python",
+          "topics": [
+            "academic-pipeline",
+            "academic-writing",
+            "ai-research",
+            "claude",
+            "claude-code",
+            "literature-review",
+            "peer-review",
+            "prompt-engineering"
+          ],
+          "stars": 60385,
+          "forks": 4578,
+          "open_issues": 67,
+          "starGain": 145,
+          "heat": 145,
+          "heatBasis": "trending",
+          "heatPercentile": 82,
+          "ageDays": 288,
+          "created_at": "2026-02-26T06:31:01Z",
+          "pushed_at": "2026-12-10T15:13:08Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 83.2,
+          "breakdown": {
+            "heat": 82,
+            "community": 90,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A comprehensive suite of Claude Code skills for academic research, covering the full pipeline from research to publication.\n\nInstall in 30 seconds (Claude Code CLI / VS Code / JetBrains, v3.7.0+):\n\n/plugin marketplace add Imbad0202/academic-research-skills /plugin install academic-research-skills",
+            "features": [
+              "Claude Code (latest; plugin packaging requires recent versions)",
+              "ANTHROPIC API KEY exported, or set on first claude run",
+              "Optional: Pandoc for DOCX, tectonic for APA 7.0 PDF (Markdown output works without either). Papers containing CJK text also need a CJK font ",
+              "Optional (real Python): needed only for the write-scope guard and a few opt-in commands; the core skills are prompt-driven. Details, includi",
+              "Academic Writing Shouldn't Be a Solo Act — full pipeline walkthrough (English)",
+              "學術寫作不該是一個人的事：一套開源 AI 協作工具如何改變研究者的工作流 — 完整使用指南（繁體中文）",
+              "Deep Research — 13-agent research team with Socratic guided mode, PRISMA systematic review, intent detection, dialogue health monitoring, op",
+              "Academic Paper — 12-agent paper writing with Style Calibration, Writing Quality Check, LaTeX hardening, visualization, revision coaching, ci"
+            ],
+            "sections": [
+              "Academic Research Skills for Claude Code",
+              "Why human-in-the-loop, not full automation?",
+              "Architecture & pipeline",
+              "Quick install",
+              "Performance & cost",
+              "Guides & articles",
+              "Features at a glance",
+              "Showcase: real pipeline output",
+              "Companion: Experiment Agent",
+              "Usage",
+              "Quick Start",
+              "Start a full research pipeline",
+              "Start with Socratic guidance",
+              "Write a paper with guided planning"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 54935
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Graphify-Labs/graphify",
+          "owner": "Graphify-Labs",
+          "name": "graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "homepage": "graphify.com",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "antigravity",
+            "ast",
+            "claude-code",
+            "code-analysis",
+            "code-search",
+            "codex",
+            "cursor"
+          ],
+          "stars": 159548,
+          "forks": 15376,
+          "open_issues": 1937,
+          "starGain": 453,
+          "heat": 453,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 251,
+          "created_at": "2026-04-03T15:49:07Z",
+          "pushed_at": "2026-12-09T01:27:19Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 92,
+          "breakdown": {
+            "heat": 97,
+            "community": 97,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English 简体中文 日本語 한국어 Deutsch Français Español हिन्दी Português Русский العربية فارسی Italiano Polski Nederlands Türkçe Українська Tiếng Việt Bahasa Indonesia Svenska Ελληνικά Română Čeština Suomi Dansk Norsk Magyar ภาษาไทย Oʻzbekcha 繁體中文 Filipino עברית\n\nShared codebase context for agents and humans. Turn your codebase into a queryable knowledge graph. Trace dependencies, understand how components connect, and give your coding agent reusable context across sessions.\n\nStart free, no card required &rarr; &nbsp;&middot;&nbsp; Graphify keeps that graph always-on across your whole SDLC.",
+            "features": [
+              "Code maps for free, fully local. Code is parsed with tree-sitter AST: deterministic, no LLM, nothing leaves your machine. (Docs, PDFs, image",
+              "Every edge is explained. Each connection is tagged EXTRACTED (explicit in the source) or INFERRED (resolved by graphify), so you can tell wh",
+              "Not a vector index. No embeddings, no vector store: a real graph you traverse. Ask a question, trace the path between two things, or explain",
+              "Quickstart : build your first graph",
+              "CLI reference : every command and flag",
+              "Ask better graph questions : querying patterns",
+              "Configuration : environment variables and tuning",
+              "Supported inputs : languages and file types"
+            ],
+            "sections": [
+              "See it in action",
+              "What it does",
+              "When to reach for Graphify",
+              "Benchmarks: 0.497 recall@10, 0 LLM credits",
+              "Documentation",
+              "Prerequisites",
+              "uv manages its own Python, so this is the only step you need",
+              "or use the system Python with pipx:",
+              "Install",
+              "Make your assistant always use the graph",
+              "CLI skills or MCP instructions?",
+              "Connect your agent over MCP",
+              "Claude Code",
+              "Codex"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 45746
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "mksglu/context-mode",
+          "owner": "mksglu",
+          "name": "context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "homepage": "https://contextmode.ai",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "topics": [
+            "antigravity",
+            "claude",
+            "claude-code",
+            "claude-code-hooks",
+            "claude-code-plugins",
+            "claude-code-skill",
+            "codex",
+            "codex-cli"
+          ],
+          "stars": 35871,
+          "forks": 2452,
+          "open_issues": 13,
+          "starGain": 438,
+          "heat": 438,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 291,
+          "created_at": "2026-02-23T05:56:28Z",
+          "pushed_at": "2026-12-10T12:02:11Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 87.3,
+          "breakdown": {
+            "heat": 96,
+            "community": 85,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.\n\n35K GitHub stars · 1.1M npm downloads (read 2026-12-10, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources\n\nA coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
+            "features": [
+              "The plugin is free forever. Use it at home and at work, free of charge, under a source-available license.",
+              "Runs on your machine. The hooks, the sandbox and search run as local processes next to your agent.",
+              "The plugin keeps your data on your machine. Every index lives in ~/.context-mode : one context.db per project.",
+              "Zero telemetry. The plugin keeps all usage data on your machine. Security and privacy lists each network call it makes.",
+              "Works offline after install. Sandbox runs, file indexing and search use local SQLite and your own runtimes.",
+              "Code Mode. The agent writes a short script instead of reading the data, and only what the script prints reaches the context: see How it work",
+              "Small replies. On the 36 bench rows with 10 KB or more of raw output, the plugin's median reply is 99.4% smaller than the raw output.",
+              "Hacker News. \"MCP server that reduces Claude Code context consumption by 98%\" reached the front page with 570+ points and 107 comments on 20"
+            ],
+            "sections": [
+              "Context Mode",
+              "Why",
+              "Adoption: stars and npm downloads",
+              "Install",
+              "update",
+              "check",
+              "remove",
+              "one-time step: trust the plugin hooks",
+              "update",
+              "check",
+              "remove",
+              "update",
+              "check",
+              "remove"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 49621
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "apify/apify-mcp-server",
+          "owner": "apify",
+          "name": "apify-mcp-server",
+          "url": "https://github.com/apify/apify-mcp-server",
+          "homepage": "https://mcp.apify.com",
+          "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+          "language": "TypeScript",
+          "topics": [
+            "agents",
+            "ai",
+            "mcp",
+            "mcp-server"
+          ],
+          "stars": 20266,
+          "forks": 535,
+          "open_issues": 282,
+          "starGain": 179,
+          "heat": 179,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 707,
+          "created_at": "2025-01-02T15:43:09Z",
+          "pushed_at": "2026-12-10T23:15:24Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.7,
+          "breakdown": {
+            "heat": 84,
+            "community": 79,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 55,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Connect your agent to the largest marketplace of tools for AI.\n\nThe official Apify Model Context Protocol (MCP) server gives AI agents web scraping, data extraction, and browser automation through thousands of ready-made Actors from Apify Store, at https://mcp.apify.com .\n\nApify is the marketplace of ready-to-run tools for AI agents. One connection to the Apify MCP server gives your agent thousands of tools to choose from, for jobs like web fetch, SERP monitoring, lead generation and enrichment, and pulling data from e-commerce sites and social media. The server loads only what each task needs.",
+            "features": [
+              "Quickstart",
+              "Set up your client",
+              "Remote (hosted) or local MCP server",
+              "How an agent uses Apify Actors",
+              "Tools, resources, and prompts",
+              "Choose which tools load",
+              "UI mode configuration",
+              "Example prompts"
+            ],
+            "sections": [
+              "Apify MCP server",
+              "Contents",
+              "🚀 Quickstart",
+              "🤖 Set up your client",
+              "Remote (hosted) or local MCP server",
+              "How an agent uses Apify Actors",
+              "Actor output schemas",
+              "🛠️ Tools, resources, and prompts",
+              "Helper tools",
+              "Available tools",
+              "Tool annotations",
+              "Prompts and resources",
+              "Choose which tools load",
+              "UI mode configuration"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 40000
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Misakago/langcore-live2d-studio",
+          "owner": "Misakago",
+          "name": "langcore-live2d-studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio",
+          "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+          "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+          "language": "TypeScript",
+          "topics": [
+            "2d-animation",
+            "agent-skills",
+            "ai-agent",
+            "anime",
+            "arkit",
+            "avatar",
+            "cloudflare-workers",
+            "face-tracking"
+          ],
+          "stars": 1717,
+          "forks": 156,
+          "open_issues": 14,
+          "starGain": null,
+          "heat": 588.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 2,
+          "created_at": "2026-12-09T12:17:22Z",
+          "pushed_at": "2026-12-11T01:11:59Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 86.4,
+          "breakdown": {
+            "heat": 99,
+            "community": 60,
+            "activity": 83,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "1 Character Sheet → 47-Part Live2D Rig with Nano Banana 3 🍌 · Zero-SDK WebGL2 · Local ARKit 52 Face Tracking\n\nA zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore (语核酱) — decomposed from a single character sheet into 47 pixel-aligned RGBA layers with Nano Banana 3 , driven by custom 4×4 Cubic Bézier FFD, WebGL2 Hardware Stencil masking, Physics3 coupled pendulums, and 100% local MediaPipe ARKit 52 face tracking.\n\nCharacters people made with this repo. Names, sources, and thanks: 创意工坊 .",
+            "features": [
+              "Live Demo (Desktop & Mobile) : https://langcore-live2d-studio.togetherconsider.workers.dev",
+              "Demo on Bilibili : https://www.bilibili.com/video/BV1vgCez2Ekv/",
+              "Showcase on X (Twitter) : https://x.com/misakagogogo/status/2130546112713179347",
+              "QQ group : Join langcore-live2d-studio交流群 (1137322972).",
+              "Discord : https://discord.gg/8xuhXXWG8",
+              "Technical walkthrough by zwil Pan : https://x.com/myzwilpan/status/2130981360412291566",
+              "About LangCore / Noumi : Inspired by the mascot of LangCore Tech (语核科技) — visit langcore.cn (China) or noumi.ai (Global) to explore the AI e",
+              "How Nano Banana 3 splits one sheet into 47 layers"
+            ],
+            "sections": [
+              "LangCore Live2D Studio",
+              "Community Workshop",
+              "Technical walkthrough",
+              "Studio Preview (Desktop & Mobile)",
+              "Highlights",
+              "Reusable Agent Skill ( nb3-live2d-studio )",
+              "Quick Start",
+              "Project Structure",
+              "Links & Support",
+              "Contributing",
+              "License",
+              "Studio UI — this is not coincidence",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 19545
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "nightly-labs/openbot",
+          "owner": "nightly-labs",
+          "name": "openbot",
+          "url": "https://github.com/nightly-labs/openbot",
+          "homepage": "https://openbot.run/",
+          "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "bun",
+            "codex",
+            "electron",
+            "local-first",
+            "macos",
+            "solidjs",
+            "typescript"
+          ],
+          "stars": 16075,
+          "forks": 1569,
+          "open_issues": 10305,
+          "starGain": 359,
+          "heat": 359,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 120,
+          "created_at": "2026-08-12T21:32:03Z",
+          "pushed_at": "2026-12-11T01:34:07Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 87.8,
+          "breakdown": {
+            "heat": 92,
+            "community": 80,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local Codex App Server and Claude Code, plus Grok CLI, OpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI, Devin CLI, GitHub Copilot CLI, Mistral Vibe, and Hermes Agent through ACP. It gives every agent its own workspace and conversation, and provides local queues, file transfers, an embedded browser, and agent-to-agent messaging in one desktop app.\n\nOpenBot is ready for production use. A new release ships almost every day.\n\n- Prompt-driven agent creation and editing on desktop and mobile, with editable instructions, avatar, and section review before saving. - Persistent agents backed by independent Codex, Claude, Grok, OpenCode, Gemini, Cursor, Cline, Kimi, Devin, GitHub Copilot, Mistral, or Hermes sessions and local workspaces. - Custom OpenAI-compatible endpoints and custom ACP agents, with detection of local model servers (Ollama, LM Studio) and installed agents. - Per-agent context monitoring with automatic compaction before long threads exhaust the model window. - FIFO message queues with pause, resume, cancellation, and crash-safe persistence. - Agent-to-agent messages, replies, reactions, images, and managed file transfers. - Shared desktop channel chats with one task owner, explicit delegation, shared history, and Stop, Resume, Reassign, Archive, and Restore controls. - A persistent embedded browser that agents can open, inspect, and control. - Optional Computer Use on macOS, ",
+            "features": [
+              "Prompt-driven agent creation and editing on desktop and mobile, with editable instructions, avatar, and section review before saving.",
+              "Persistent agents backed by independent Codex, Claude, Grok, OpenCode, Gemini, Cursor, Cline, Kimi, Devin, GitHub Copilot, Mistral, or Herme",
+              "Custom OpenAI-compatible endpoints and custom ACP agents, with detection of local model servers (Ollama, LM Studio) and installed agents.",
+              "Per-agent context monitoring with automatic compaction before long threads exhaust the model window.",
+              "FIFO message queues with pause, resume, cancellation, and crash-safe persistence.",
+              "Agent-to-agent messages, replies, reactions, images, and managed file transfers.",
+              "Shared desktop channel chats with one task owner, explicit delegation, shared history, and Stop, Resume, Reassign, Archive, and Restore cont",
+              "A persistent embedded browser that agents can open, inspect, and control."
+            ],
+            "sections": [
+              "OpenBot",
+              "What works",
+              "Install",
+              "macOS",
+              "Windows",
+              "Linux",
+              "Nix",
+              "Agent setup",
+              "Development",
+              "Marketplace launch catalog",
+              "Local skills",
+              "Import agents from Grok Bot",
+              "Commands",
+              "macOS remote desktop permissions"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 72808
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "DEEIX-AI/cpui",
+          "owner": "DEEIX-AI",
+          "name": "cpui",
+          "url": "https://github.com/DEEIX-AI/cpui",
+          "homepage": "https://cpui.io",
+          "description": "Native desktop apps in Rust, rendered on the CPU.",
+          "language": "Rust",
+          "topics": [
+            "cpui",
+            "framework",
+            "gui",
+            "icons",
+            "immediate-mode",
+            "rust",
+            "ui"
+          ],
+          "stars": 1910,
+          "forks": 105,
+          "open_issues": 10,
+          "starGain": null,
+          "heat": 472.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 96,
+          "ageDays": 13,
+          "created_at": "2026-11-28T09:44:59Z",
+          "pushed_at": "2026-12-10T17:55:16Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.1,
+          "breakdown": {
+            "heat": 96,
+            "community": 60,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "CPUI Native desktop apps in Rust, rendered on the CPU. Website · Documentation · Components · 简体中文\n\nCPUI is a native UI framework for Rust desktop applications. It renders entirely on the CPU, requires no GPU, and an 800×600 window uses only 27 MB of memory.\n\n- Native. Applications compile to machine code, with no browser or script runtime. Windows, input methods, the clipboard, file dialogs and accessibility use the operating system's own interfaces. - Lightweight. An idle 800×600 window uses 27 MB of memory. The hello example builds to a 2 MB executable and opens its window within 100 ms on macOS. - Fast. An idle window draws nothing, and a change redraws only the affected region. A full 800×600 frame takes about 0.1 ms; scrolling a 100,000-row list takes about 0.2 ms per frame. See Performance. - Immediate mode. The interface is a function of the application's state. Widgets return their results where they are called, so if ui.button(\"Save\").clicked() is a complete click handler, and application data never needs to be synchronized with the interface. - Chained styling. Layout and appearance are set with chained methods such as .p(24).gap(12) . A theme is a set of named colors and sizes, with light and dark variants and five gray scales. - 40+ UI widgets , including sortable tables with multiple selection, trees, virtual lists, searchable selects, date and color pickers, dialogs, sheets, menus and toasts.",
+            "features": [
+              "Native. Applications compile to machine code, with no browser or script runtime. Windows, input methods, the clipboard, file dialogs and acc",
+              "Lightweight. An idle 800×600 window uses 27 MB of memory. The hello example builds to a 2 MB executable and opens its window within 100 ms o",
+              "Fast. An idle window draws nothing, and a change redraws only the affected region. A full 800×600 frame takes about 0.1 ms; scrolling a 100,",
+              "Immediate mode. The interface is a function of the application's state. Widgets return their results where they are called, so if ui.button(",
+              "Chained styling. Layout and appearance are set with chained methods such as .p(24).gap(12) . A theme is a set of named colors and sizes, wit",
+              "40+ UI widgets , including sortable tables with multiple selection, trees, virtual lists, searchable selects, date and color pickers, dialog",
+              "Getting started",
+              "Layout"
+            ],
+            "sections": [
+              "Features",
+              "Quick start",
+              "Widgets",
+              "Documentation",
+              "Examples",
+              "Platforms",
+              "Contributing",
+              "Acknowledgements",
+              "Friends",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7491
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "Aditya1404Sal/wasmdroid",
+          "owner": "Aditya1404Sal",
+          "name": "wasmdroid",
+          "url": "https://github.com/Aditya1404Sal/wasmdroid",
+          "homepage": "https://wasmdroid.dev",
+          "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+          "language": "JavaScript",
+          "topics": [
+            "android",
+            "android-emulator",
+            "apk",
+            "arm64",
+            "browser",
+            "jit",
+            "lineageos",
+            "linux-kernel"
+          ],
+          "stars": 1166,
+          "forks": 128,
+          "open_issues": 5,
+          "starGain": null,
+          "heat": 399.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 5,
+          "created_at": "2026-12-06T06:16:11Z",
+          "pushed_at": "2026-12-10T21:42:44Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.3,
+          "breakdown": {
+            "heat": 94,
+            "community": 57,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Android 17 (LineageOS 24) running entirely in a browser tab: https://wasmdroid.dev\n\nBuilt on unkernel by Pooya Parsa (@pi0): the Linux kernel compiled to WebAssembly. The Android port lives in the fork in ./unkernel (branch wasmdroid/v3 ).\n\n- Start Android 17 in a tab: the phone is ready to touch about 2.6 s after Start. - Use the phone on a stage with its controls beside it, in a light or dark theme. Choose CPUs (4 or 8) and Screen (1080 or 1440). - Browse the internet in the phone (TCP, web ports). - Sign in with a Google account (Google Play services through microG) and install apps with Aurora Store. - Install your own apps: drop or pick a .apk , or an app bundle ( .apks , .xapk , .apkm ). Games in .xapk files get their game data. - Save my phone in this browser and continue it later, or download the phone as one file and load it on another computer. - Read What's new, Report a problem, Delete download, Restart Android.",
+            "features": [
+              "Start Android 17 in a tab: the phone is ready to touch about 2.6 s after Start.",
+              "Use the phone on a stage with its controls beside it, in a light or dark theme. Choose CPUs (4 or 8) and Screen",
+              "Browse the internet in the phone (TCP, web ports).",
+              "Sign in with a Google account (Google Play services through microG) and install apps with Aurora Store.",
+              "Install your own apps: drop or pick a .apk , or an app bundle ( .apks , .xapk , .apkm ). Games in .xapk files",
+              "Save my phone in this browser and continue it later, or download the phone as one file and load it on another",
+              "Read What's new, Report a problem, Delete download, Restart Android.",
+              "Chrome, Edge, Firefox or Opera on a computer, or Chrome on an Android phone. Brave works after its Shields are turned"
+            ],
+            "sections": [
+              "What you can do",
+              "How it works",
+              "Limits",
+              "Repo layout",
+              "Build and deploy (outline)",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7583
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "google/anneal",
+          "owner": "google",
+          "name": "anneal",
+          "url": "https://github.com/google/anneal",
+          "homepage": "https://anneal.rs",
+          "description": "Formal verification for Rust programs in Lean 4",
+          "language": "Lean",
+          "topics": [
+            "formal-verification",
+            "lean4",
+            "rust",
+            "verification"
+          ],
+          "stars": 3869,
+          "forks": 113,
+          "open_issues": 538,
+          "starGain": null,
+          "heat": 833.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 16,
+          "created_at": "2026-11-24T18:24:40Z",
+          "pushed_at": "2026-12-11T01:04:35Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 88.4,
+          "breakdown": {
+            "heat": 100,
+            "community": 65,
+            "activity": 84,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Anneal is a formal verifier for Rust. As the Rust aphorism goes, if it compiles, it works. Anneal is built to extend this aphorism beyond safe Rust (to unsafe Rust) and beyond memory safety (to other safety or correctness properties).\n\nAnneal requires three ingredients: your program , your specification of intended program behavior, and your proof that your program conforms to your specification. Anneal validates these artifacts against each other and produces a human-readable receipt of what has been proven to be correct, what is assumed to be correct, and what isn't correct.\n\nRust promises that all safe Rust code is memory safe. It does this by encoding the requirements for memory safety in the type system, ensuring that if a program type checks, then it is memory safe.[^1] The same is not true of unsafe Rust code.",
+            "features": [
+              "Keep the TCB simple, small, and auditable : Anneal separates finding a",
+              "Compiler-to-MIR capture : translates rustc 's Mid-level Intermediate",
+              "Boundary and specification auditing : ensures untrusted Lean code cannot",
+              "Orchestration and receipt integrity : binds source inputs, compiler",
+              "Mechanized Rust MIR semantics : defines a semantics for MIR syntax that",
+              "Ground semantics in existing semantic authorities : Rather than judging",
+              "Formal refinement proofs against reference semantics ( lean-miri and",
+              "Differential testing and fuzzing against real rustc and Miri : we"
+            ],
+            "sections": [
+              "Anneal",
+              "Why safe Rust is not enough for unsafe code",
+              "How Anneal earns your trust",
+              "Agent skills",
+              "Acknowledgments",
+              "Security",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12645
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "netbirdio/netbird",
+          "owner": "netbirdio",
+          "name": "netbird",
+          "url": "https://github.com/netbirdio/netbird",
+          "homepage": "https://netbird.io",
+          "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+          "language": "Go",
+          "topics": [
+            "golang",
+            "mesh",
+            "mesh-networks",
+            "nat-traversal",
+            "netbird",
+            "vpn",
+            "wireguard",
+            "wireguard-vpn"
+          ],
+          "stars": 31693,
+          "forks": 1918,
+          "open_issues": 808,
+          "starGain": 38,
+          "heat": 38,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 2067,
+          "created_at": "2021-04-14T12:27:20Z",
+          "pushed_at": "2026-12-11T00:03:21Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 88.7,
+          "breakdown": {
+            "heat": 93,
+            "community": 84,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Start using NetBird at netbird.io See Documentation Join our Discord server or our Community forum 🚀 We are hiring! Join us at https://netbird.io/careers\n\nNetBird combines a configuration-free peer-to-peer private network and a centralized access control system in a single platform, making it easy to create secure private networks for your organization or home.\n\nConnect. NetBird creates a WireGuard-based overlay network that automatically connects your machines over an encrypted tunnel, leaving behind the hassle of opening ports, complex firewall rules, VPN gateways, and so forth.",
+            "features": [
+              "Download and install NetBird at https://app.netbird.io/install.",
+              "Follow the steps to sign up with Google, Microsoft, GitHub or your email address.",
+              "Check the NetBird admin UI.",
+              "A Linux VM with at least 1 CPU and 2 GB of memory.",
+              "The VM should be publicly accessible on TCP ports 80 and 443 and UDP port 3478 .",
+              "A public domain name pointing to the VM.",
+              "Docker with the Compose plugin (Compose v2 or higher). See the Docker installation guide.",
+              "Download and run the installation script:"
+            ],
+            "sections": [
+              "Self-host NetBird (video)",
+              "Key features",
+              "Quickstart with NetBird Cloud",
+              "Quickstart with self-hosted NetBird",
+              "A bit on NetBird internals",
+              "Reporting bugs and requesting features",
+              "Contributing",
+              "Community projects",
+              "Support acknowledgement",
+              "Acknowledgements",
+              "Legal"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14029
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "floci-io/floci",
+          "owner": "floci-io",
+          "name": "floci",
+          "url": "https://github.com/floci-io/floci",
+          "homepage": "https://floci.io/floci/",
+          "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+          "language": "Java",
+          "topics": [
+            "aws",
+            "aws-emulation",
+            "devops",
+            "docker",
+            "ec2",
+            "ecs",
+            "localstack",
+            "s3"
+          ],
+          "stars": 32461,
+          "forks": 3647,
+          "open_issues": 118,
+          "starGain": 31,
+          "heat": 31,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 296,
+          "created_at": "2026-02-18T02:28:29Z",
+          "pushed_at": "2026-12-11T01:28:10Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.7,
+          "breakdown": {
+            "heat": 90,
+            "community": 86,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Any Cloud. Locally. Light, fluffy, and always free No account. No auth token. No feature gates. Just docker compose up .\n\nQuick Start · Features · Services · SDKs · Testcontainers · Migration · Docs\n\nFloci is a free, open-source local AWS emulator for development, testing, and CI.",
+            "features": [
+              "/var/run/docker.sock:/var/run/docker.sock",
+              "It needs rootful Docker running Linux containers. Rootless Docker and Windows containers are not supported.",
+              "Turn it on with FLOCI NETWORK SECURITY GROUP ENFORCEMENT ENABLED=true ; it is off by default.",
+              "While it is on, SSH is published, and an application port is published on the host only when an ingress rule opens it to every address ( 0.0",
+              "FLOCI HOSTNAME=floci",
+              "AWS ENDPOINT URL=http://floci:4566"
+            ],
+            "sections": [
+              "What is Floci?",
+              "Quick Start",
+              "Watch it run",
+              "Before",
+              "After",
+              "Web Console",
+              "Running a different console",
+              "Features",
+              "Why Floci?",
+              "Architecture Overview",
+              "Supported Services",
+              "Real Docker Integration",
+              "Security group enforcement",
+              "Overriding default images"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 48637
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "kubernetes/kubernetes",
+          "owner": "kubernetes",
+          "name": "kubernetes",
+          "url": "https://github.com/kubernetes/kubernetes",
+          "homepage": "https://kubernetes.io",
+          "description": "Production-Grade Container Scheduling and Management",
+          "language": "Go",
+          "topics": [
+            "cncf",
+            "containers",
+            "go",
+            "kubernetes"
+          ],
+          "stars": 128948,
+          "forks": 45085,
+          "open_issues": 3463,
+          "starGain": 26,
+          "heat": 26,
+          "heatBasis": "trending",
+          "heatPercentile": 88,
+          "ageDays": 4570,
+          "created_at": "2014-06-06T22:56:04Z",
+          "pushed_at": "2026-12-10T05:33:14Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.5,
+          "breakdown": {
+            "heat": 88,
+            "community": 98,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Kubernetes, also known as K8s, is an open source system for managing [containerized applications] across multiple hosts. It provides basic mechanisms for the deployment, maintenance, and scaling of applications.\n\nKubernetes builds upon a decade and a half of experience at Google running production workloads at scale using a system called [Borg], combined with best-of-breed ideas and practices from the community.\n\nKubernetes is hosted by the Cloud Native Computing Foundation ([CNCF]). If your company wants to help shape the evolution of technologies that are container-packaged, dynamically scheduled, and microservices-oriented, consider joining the CNCF. For details about who's involved and how Kubernetes plays a role, read the CNCF [announcement].",
+            "features": [],
+            "sections": [
+              "Kubernetes (K8s)",
+              "To start using K8s",
+              "To start developing K8s",
+              "Support",
+              "Community Meetings",
+              "Adopters",
+              "Governance",
+              "Roadmap"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4236
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "apache/beam",
+          "owner": "apache",
+          "name": "beam",
+          "url": "https://github.com/apache/beam",
+          "homepage": "https://beam.apache.org/",
+          "description": "Apache Beam is a unified programming model for Batch and Streaming data processing.",
+          "language": "Java",
+          "topics": [
+            "batch",
+            "beam",
+            "big-data",
+            "golang",
+            "java",
+            "python",
+            "sql",
+            "streaming"
+          ],
+          "stars": 8737,
+          "forks": 4790,
+          "open_issues": 3715,
+          "starGain": null,
+          "heat": 91.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 3965,
+          "created_at": "2016-02-02T08:00:06Z",
+          "pushed_at": "2026-12-11T01:21:04Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 91.1,
+          "breakdown": {
+            "heat": 100,
+            "community": 79,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "<!-- Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --\n\nApache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines, as well as a set of language-specific SDKs for constructing pipelines and Runners for executing them on distributed processing backends, including Apache Flink, Apache Spark, Google Cloud Dataflow, and Hazelcast Jet.",
+            "features": [
+              "Choose a language:",
+              "Java → Java Quickstart",
+              "Python → Python Quickstart",
+              "Go → Go Quickstart",
+              "Run your first example:",
+              "Minimal WordCount example (available in this repository)",
+              "Understand core concepts:",
+              "End Users : Writing pipelines with an existing SDK, running it on an existing runner. These users want to focus on writing their application"
+            ],
+            "sections": [
+              "Apache Beam",
+              "🚀 Quick Start (Beginner Friendly)",
+              "Status",
+              "Overview",
+              "The Beam Model",
+              "SDKs",
+              "Runners",
+              "📚 Learn More",
+              "Contact Us"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9372
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "man-group/ArcticDB",
+          "owner": "man-group",
+          "name": "ArcticDB",
+          "url": "https://github.com/man-group/ArcticDB",
+          "homepage": "http://arcticdb.io",
+          "description": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+          "language": "C++",
+          "topics": [
+            "big-data",
+            "data",
+            "data-analysis",
+            "data-science",
+            "database",
+            "dataframe",
+            "pandas",
+            "quantitative-analysis"
+          ],
+          "stars": 2900,
+          "forks": 286,
+          "open_issues": 374,
+          "starGain": 67,
+          "heat": 67,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 1491,
+          "created_at": "2022-11-11T09:09:46Z",
+          "pushed_at": "2026-12-10T17:06:50Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.7,
+          "breakdown": {
+            "heat": 99,
+            "community": 65,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "--- :earth americas: ArcticDB Website 📘 ArcticDB Docs 📰: ArcticDB Blog :mega: Press Release :mega: Press Release :busts in silhouette: Community\n\nArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem. Launched in March 2023, it is the successor to Arctic.\n\nUse of ArcticDB in production (including business or commercial environments) or for a Database Service requires a paid for license from ArcticDB Limited . Please contact info@arcticdb.io for further details.",
+            "features": [
+              "Pandas in, Pandas out : Read and write Pandas DataFrames, NumPy arrays and native types to S3 and LMDB without leaving Python.",
+              "Built for time-series data : Efficiently index and query time-series data across billions of rows",
+              "Time travel : Travel back in time to see previous versions of your data and create customizable snapshots of the database",
+              "Schemaless Database : Append, update and modify data without being constrained by the existing schema",
+              "Optimised for streaming data : Built in support for efficient sparse data storage",
+              "Powerful processing : Filter, aggregate and create new columns on-the-fly with a Pandas-like syntax",
+              "C++ efficiency : Accelerate analytics though concurrency in the C++ data-processing engine",
+              "MinIO on Linux"
+            ],
+            "sections": [
+              "Quickstart",
+              "Prebuilt binary availability (for the current version)",
+              "Storage compatibility",
+              "Installation",
+              "Leave AWS to derive credential information",
+              "Manually specify creds",
+              "Documentation",
+              "License",
+              "Code of Conduct",
+              "Contributing/Building From Source",
+              "Community",
+              "Community projects"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10626
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "roundStars"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "anthropics/claude-code",
+          "owner": "anthropics",
+          "name": "claude-code",
+          "url": "https://github.com/anthropics/claude-code",
+          "homepage": "https://code.claude.com/docs/en/overview",
+          "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 158881,
+          "forks": 25278,
+          "open_issues": 13308,
+          "starGain": 201,
+          "heat": 201,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 656,
+          "created_at": "2025-02-22T17:41:21Z",
+          "pushed_at": "2026-12-10T22:25:04Z",
+          "license": "",
+          "rating": 4.5,
+          "composite": 88.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 98,
+            "activity": 79,
+            "maturity": 55
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 47,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your terminal, IDE, or tag @claude on Github.\n\nFor more installation options, uninstall steps, and troubleshooting, see the setup documentation.\n\n2. Navigate to your project directory and run claude .",
+            "features": [
+              "Install Claude Code:",
+              "Navigate to your project directory and run claude ."
+            ],
+            "sections": [
+              "Claude Code",
+              "Get started",
+              "Plugins",
+              "Reporting Bugs",
+              "Connect on Discord",
+              "Data collection, usage, and retention",
+              "How we use your data",
+              "Privacy safeguards"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 2867
+          },
+          "guard": {
+            "score": 1,
+            "signals": [
+              "noLicense"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "tiann/iDroid",
+          "owner": "tiann",
+          "name": "iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "homepage": "https://idroid.run/",
+          "description": "Open an app. You're in iOS.",
+          "language": "C++",
+          "topics": [
+            "android",
+            "ios",
+            "virtual-machine"
+          ],
+          "stars": 4964,
+          "forks": 602,
+          "open_issues": 124,
+          "starGain": null,
+          "heat": 1702.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 2,
+          "created_at": "2026-12-09T12:52:57Z",
+          "pushed_at": "2026-12-11T01:27:00Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 89,
+          "breakdown": {
+            "heat": 99,
+            "community": 70,
+            "activity": 89,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Run unmodified iOS natively on Android, inside an ordinary app. No flashing. No root. No CPU emulation.\n\nWebsite · Download APK · Demo Video · Known Issues · Discussions\n\niDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively on your phone's arm64 CPU, inside an ordinary app, without root or flashing. There is no CPU emulation and no hypervisor: a small program, ikernel , stands in for Apple's XNU kernel.",
+            "features": [
+              "Ordinary app, no flashing or root. Your Android system and data stay untouched.",
+              "Native speed. iOS code runs directly on your phone's CPU with no instruction",
+              "Hardware-accelerated graphics (up to 120 FPS). On supported GPUs, Metal runs on your",
+              "Full-screen touch, gestures, keys, and sound. Displays edge-to-edge around camera",
+              "Internet access. iOS apps share your Android device's outbound network connection,",
+              "Install .ipa apps. Share an .ipa file to iDroid or open it with \"Install in",
+              "ikernel plays XNU. Every system call iOS makes is intercepted via seccomp and",
+              "Real processes. Each iOS process runs as a Linux process inside the app's sandbox,"
+            ],
+            "sections": [
+              "Demo",
+              "What it can do",
+              "How it works",
+              "Requirements",
+              "Getting started",
+              "Troubleshooting & bug reports",
+              "Documentation",
+              "Legal",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 8769
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "zed-industries/gpui",
+          "owner": "zed-industries",
+          "name": "gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "homepage": "https://gpui.rs/",
+          "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "topics": [
+            "cross-platform",
+            "desktop",
+            "framework",
+            "gpu",
+            "gpu-acceleration",
+            "gpui",
+            "gui",
+            "mobile"
+          ],
+          "stars": 4569,
+          "forks": 148,
+          "open_issues": 268,
+          "starGain": 948,
+          "heat": 948,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 1634,
+          "created_at": "2022-06-20T19:43:39Z",
+          "pushed_at": "2026-12-11T00:55:55Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.9,
+          "breakdown": {
+            "heat": 98,
+            "community": 66,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.\n\nGPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes.\n\nRust version: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release ( rustup update stable ).",
+            "features": [
+              "Fast: Draws directly on each platform's graphics API ( Metal , DirectX 11 , wgpu , WebAssembly) at 120fps.",
+              "Familiar layout & styling: Flexbox layout alongside spacing, colors, borders, and hover states written as Rust method calls that read like T",
+              "Declarative views, explicit state: Views build element trees from state like React, without a Virtual DOM or hooks: update a plain Rust stru",
+              "Proven in production: Powers Zed and Delta every millisecond across desktop and the web.",
+              "Get Started Guide: Set up your platform toolchain and open your first interactive window.",
+              "Documentation: Guides on entities, contexts, views and elements, actions, async, accessibility, and testing.",
+              "GPUI Rust API Docs ( docs.rs ): Searchable reference for every GPUI type, trait, and styling method.",
+              "Official Examples: Runnable examples covering layout, text input, virtualized lists, custom shaders, menus, and AccessKit ( cargo run -p gpu"
+            ],
+            "sections": [
+              "GPUI",
+              "What is GPUI?",
+              "Pre-1.0 Status",
+              "Design Goals",
+              "Docs",
+              "Optional Dependency Patches",
+              "Linux: limits idle callbacks to about 10 ms per event-loop d",
+              "of them can't starve input and display events. Not in any ca",
+              "Linux and other EGL users: returns an error instead of panic",
+              "fails but eglGetError reports EGL SUCCESS, which some driver",
+              "Windows with the screen-capture feature: fixes monitor names",
+              "capture source list. Upstream fixed this in windows-capture ",
+              "(NiiightmareXD/windows-capture 148), but scap still depends ",
+              "Web with the multithreaded feature: silences wasm-bindgen's "
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 6069
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "libracoder/kiri",
+          "owner": "libracoder",
+          "name": "kiri",
+          "url": "https://github.com/libracoder/kiri",
+          "homepage": "https://runkiri.com",
+          "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+          "language": "Rust",
+          "topics": [
+            "containers",
+            "docker",
+            "kubernetes",
+            "linux",
+            "macos",
+            "oci",
+            "windows"
+          ],
+          "stars": 17376,
+          "forks": 861,
+          "open_issues": 124,
+          "starGain": 219,
+          "heat": 219,
+          "heatBasis": "snapshot",
+          "heatPercentile": 93,
+          "ageDays": 38,
+          "created_at": "2026-11-02T16:11:30Z",
+          "pushed_at": "2026-12-11T01:17:03Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 79,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 14,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Kiri: a tiny, fast container runtime for macOS, Windows and Linux\n\nDocker Desktop is slow to start and heavy when idle. Kiri is a lightweight replacement written in Rust. It runs your Docker images and works with the docker CLI, Compose and buildx you already use.\n\nQuickstart · Docs · Features · Download · Security · 简体中文",
+            "features": [
+              "macOS 14 or later, on Apple silicon or Intel",
+              "Windows 10 or 11 with WSL 2, on x86-64 or Arm",
+              "Linux (Ubuntu, Fedora and others)",
+              "Before you begin",
+              "Install and start Kiri",
+              "Why Kiri?",
+              "Quick Start",
+              "Features"
+            ],
+            "sections": [
+              "Before you begin",
+              "Step 1: Install and start Kiri",
+              "or headless CLI + daemon service:",
+              "Table of Contents",
+              "Why Kiri?",
+              "Quick Start",
+              "Features",
+              "Docker commands",
+              "Benchmarks",
+              "macOS",
+              "Linux",
+              "Windows",
+              "Run them yourself",
+              "Comparison"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16581
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "mozilla-mobile/firefox-ios",
+          "owner": "mozilla-mobile",
+          "name": "firefox-ios",
+          "url": "https://github.com/mozilla-mobile/firefox-ios",
+          "homepage": "",
+          "description": "Firefox for iOS",
+          "language": "Swift",
+          "topics": [
+            "browser",
+            "firefox",
+            "ios-app",
+            "mozilla",
+            "swift"
+          ],
+          "stars": 13083,
+          "forks": 3322,
+          "open_issues": 1412,
+          "starGain": null,
+          "heat": 129.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 88,
+          "ageDays": 4420,
+          "created_at": "2014-11-03T19:07:02Z",
+          "pushed_at": "2026-12-11T00:29:20Z",
+          "license": "MPL-2.0",
+          "rating": 4,
+          "composite": 82.3,
+          "breakdown": {
+            "heat": 88,
+            "community": 81,
+            "activity": 79,
+            "maturity": 70
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Download Firefox iOS and Focus iOS on the App Store.\n\nThis is a monolithic-repository, containing both the Firefox and Focus iOS projects.\n\nAs this is an iOS project, it is required to have Xcode on your system, and you should check that xcode-select -p points to /Applications/Xcode.app/Contents/Developer (or however you've named your Xcode.app ).",
+            "features": [
+              "Clone the repo locally",
+              "For their related build instructions, please follow the respective project readmes:",
+              "Firefox for iOS",
+              "Focus iOS",
+              "You can file a new issue or research existing bugs",
+              "Chat on Element channel fx-ios and focus-ios for general discussion, or write DMs to specific teammates for questions.",
+              "Open a ticket with your question."
+            ],
+            "sections": [
+              "Firefox for iOS and Focus iOS",
+              "Building the code",
+              "Automatic Installation (Recommended)",
+              "Manual Installation",
+              "Getting involved",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3499
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "pingdotgg/t3code",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "jamiepine/voicebox",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 2
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 2
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "Lee-xeo/Claude-Cage",
+      "category": "ai",
+      "lastPushed": "2026-11-12",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "category": "ai",
+      "lastPushed": "2026-11-17",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "kvcache-ai/Mooncake",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

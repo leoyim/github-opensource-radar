@@ -1,0 +1,90 @@
+{
+  "XiaomingX/ai-money-maker-handbook": {
+    "summary_zh": "把「用 AI 搞副业」的散落方法整理成可检索、可贡献的中文方案库：按方案博物馆分类，给出做内容搞流量、卖铲子而非挖金子、做资产而非卖时间四条方法论，附程序员副业与初创合伙人系列长文。759 天 11,032 星、1,013 fork、18 个未结 issue，Apache-2.0。",
+    "highlight_zh": "它是清单里少见的克制派——明确劝退「挖金子」、强调沉淀可复利的资产，而不是许诺快速变现。当日 +1,184 星含明显跟风成分，把它当线索库用、回原始来源核实时效才有价值；语言标注 CSS 但实质是文档合集，星标数不构成质量背书。"
+  },
+  "NousResearch/hermes-agent": {
+    "summary_zh": "Nous Research 的自改进 agent：内置学习循环，从交互经验中自动生成 skill 并在使用中持续迭代，支持从 OpenClaw 迁移，覆盖 Linux/macOS/WSL2 与原生 Windows，提供 CLI 与消息形态。506 天 270,250 星、61,731 fork，许可 NOASSERTION。",
+    "highlight_zh": "差异化在「技能会生长」——把每次用户纠正从一次性成本变成可复用资产。但学习循环是双刃剑：前期不审阅，agent 就会把错误习惯固化成 skill，后期返工更贵。270k 星的体量下要注意锁定版本，NOASSERTION 许可也需先厘清。"
+  },
+  "multica-ai/multica": {
+    "summary_zh": "面向团队的编码 agent 协作层：把 Antigravity、Claude Code、Codex 等接到同一共享看板，按 issue 分派任务、后台周期检查、进度交接，支持 31 种 agent CLI 且可自托管。331 天 60,042 星、7,882 fork，许可 NOASSERTION。",
+    "highlight_zh": "它解决的是协作层而非编码能力——把 agent 从「我的工具」变成「团队资源」，让负责人看得见谁在做、做到哪一步。价值取决于团队是否真有多种 agent 并行；31 种 CLI 的版本组合复杂，任务执行结果仍需人工复核。"
+  },
+  "Imbad0202/academic-research-skills": {
+    "summary_zh": "一组面向 Claude Code 的学术研究技能，覆盖 research→write→review→revise→finalize 全流程，强调 human-in-the-loop 而非全自动，提供苏格拉底式引导与配套 Experiment Agent，30 秒可安装。288 天 60,385 星、4,578 fork，许可 NOASSERTION。",
+    "highlight_zh": "它的清醒之处在于明说「人在回路、不全自动」——这在学术写作里是必要的克制。适合当流程脚手架与评审辅助；引用与数据仍要逐条回原文核对，把 agent 当流水线跑完只会撞上幻觉。许可 NOASSERTION，商用前需核对。"
+  },
+  "Graphify-Labs/graphify": {
+    "summary_zh": "把代码库连同文档、SQL schema、配置与 PDF 建成可查询知识图谱的 skill：本地解析 AST、检索不消耗 LLM 额度，接入 Claude Code/Cursor/Codex/Gemini CLI，兼容 MCP。251 天 159,548 星、15,376 fork，Apache-2.0，官方基线 recall@10 为 0.497。",
+    "highlight_zh": "难得的是给出了可核对数字而不是口号——0.497 recall@10 说明它更像辅助而非万能：能缩小范围，约一半相关项仍检索不到，最后要 agent 读代码确认。本地建图可离线、可复现、不外送源码，适合大型代码库的跨文件改动。"
+  },
+  "mksglu/context-mode": {
+    "summary_zh": "本地优先的免费插件：把工具输出挡在 agent 上下文窗口之外，存入 SQLite 沙箱并用 FTS5 全文检索按需取回，官方口径上下文字节减少约 99%，兼容 11 种编码 agent，数据不出本机。291 天 35,871 星、2,452 fork，许可 NOASSERTION。",
+    "highlight_zh": "它把「上下文不够」从提示词压缩问题转成存储检索问题，思路正确且本地优先。真正的门槛在取回精度——砍掉 99% 字节不难，难的是需要时能准确捞回那 1%；本地缓存还需管理清理，hooks 信任是一次性前置步骤。"
+  },
+  "apify/apify-mcp-server": {
+    "summary_zh": "Apify 官方 MCP server：让 agent 通过协议调用平台上成千上万个现成抓取 Actor，覆盖社交媒体、搜索引擎、地图与电商，输出带 schema、可选择性加载工具，支持远程托管与本地部署。707 天 20,266 星、535 fork，MIT。",
+    "highlight_zh": "它把「抓取能力」做成可插拔工具市场，接入成本低、覆盖广，Actor schema 让 agent 知道该期望什么。代价是数据链路交给第三方——社媒与电商抓取的合规性、Apify 的付费额度，都要在采用前算清楚。"
+  },
+  "Misakago/langcore-live2d-studio": {
+    "summary_zh": "零 SDK 的浏览器 Live2D 工作室：用 WebGL2 渲染，一张角色图经 Nano Banana 3 生成 47 部件 rig，配 Physics3 物理、本地 ARKit 52 点人脸追踪、五语言桌面与移动界面，附可复用 Agent Skill。2 天 1,717 星、156 fork，AGPL-3.0。",
+    "highlight_zh": "零 SDK + 本地人脸追踪把原本需要专有工具链的活搬进浏览器，数据不出本机，方向取巧且实用。但 2 天年龄与 AGPL-3.0 的强传染约束决定了它现在更像可玩的原型：适合尝鲜，不适合直接进产品。"
+  },
+  "nightly-labs/openbot": {
+    "summary_zh": "本地优先的桌面工作区：为 Codex、Claude、Grok 等提供独立 workspaces、任务队列、文件共享、浏览器控制与 agent 间通信，支持本地 skills 与 agent 市场，覆盖 macOS/Windows/Linux/Nix。120 天 16,075 星、1,569 fork，采用 Electron+SolidJS+Bun，许可 NOASSERTION。",
+    "highlight_zh": "它把「多 agent 同桌工作」具象成隔离工作区与任务队列，避免工作目录互相污染，隔离做对了。Electron 的安装体积与内存占用、NOASSERTION 许可是两处现实成本；适合单机并行管理多个 agent 的重度用户。"
+  },
+  "DEEIX-AI/cpui": {
+    "summary_zh": "纯 CPU 渲染的 Rust 原生桌面 UI 框架：采用立即模式设计，不依赖 GPU 与复杂渲染管线，提供组件、示例与文档，主打行为可预测、在无 GPU 或受控环境也能运行。13 天 1,910 星、105 fork，Apache-2.0。",
+    "highlight_zh": "在 GPU 加速成为标配时给出第二条路：行为容易推理、部署门槛低。代价是 13 天新项目的 API 仍在早期、105 fork 的社区规模小、复杂界面下 CPU 渲染可能吃力。先看它可能比直接用它更合适。"
+  },
+  "Aditya1404Sal/wasmdroid": {
+    "summary_zh": "把 Linux 内核编译成 WebAssembly，在浏览器标签页里跑完整的 Android 17（LineageOS 24）：无需安装或云手机，可拖入 APK 直接运行，基于 Pooya Parsa 的 unkernel，支持 arm64 与 JIT。5 天 1,166 星、128 fork，MIT。",
+    "highlight_zh": "把 Android 搬进浏览器且不依赖云手机，是实打实的工程成就，整条链路在客户端完成。它现在更像能力强的技术演示——5 天新仓、内存开销大、APK 来源安全需自担，先看 Limits 再动手，别当生产环境。"
+  },
+  "google/anneal": {
+    "summary_zh": "Google 出品、基于 Lean 4 的 Rust 形式化验证器：目标把「能编译就能跑」的保证扩展到 unsafe Rust，附「如何赢得信任」的可信边界说明与面向 AI 生成代码的 Agent skills。16 天 3,869 星、113 fork，Apache-2.0。",
+    "highlight_zh": "它把形式化验证从论文场景拉近 Rust 工程，并诚实讨论验证器本身的可信假设，比「银弹式宣传」可靠。现实门槛在规约编写——这是专家工具，验证通过也只覆盖已写规约的性质，不是自动化测试的替代品。"
+  },
+  "netbirdio/netbird": {
+    "summary_zh": "基于身份的零信任组网平台：底层用 P2P WireGuard 建加密通道、支持 NAT 穿透，把人、机器和 AI agent 接入同一身份治理体系，提供云端与自托管两种部署。2,067 天 31,693 星、1,918 fork，许可 NOASSERTION。",
+    "highlight_zh": "它的成熟体现在把身份、策略与 P2P 数据面分开处理，而非靠功能堆砌；把 agent 当一等连接对象是顺势而为。真正要下功夫的是访问策略设计，复杂 NAT 下的中继回退与自托管控制面可用性也要实测。"
+  },
+  "floci-io/floci": {
+    "summary_zh": "本地运行 AWS 服务的开源替代：不要账号、不要 token、没有功能门，docker compose up 即用，提供 Web 控制台、真实 Docker 集成、安全组强制，覆盖 EC2/ECS/S3 等常用服务与多语言 SDK。296 天 32,461 星、3,647 fork，MIT。",
+    "highlight_zh": "「无账号、无功能门」是它最实在的卖点——把模拟层从商业模式里解放出来。选型先看服务覆盖清单，缺的服务照样要回真云验证；本地模拟与真实 AWS 在边缘行为上仍有偏差，别把本地通过等同于线上可用。"
+  },
+  "kubernetes/kubernetes": {
+    "summary_zh": "容器编排的事实基座：跨主机管理容器化应用的部署、调度、伸缩与自愈，提供声明式 API、滚动升级、服务发现与庞大生态，有清晰的治理与路线图。4,570 天 128,948 星、45,085 fork，Apache-2.0。",
+    "highlight_zh": "收录它不为新闻性，而为对照价值——本期后端四席里，形式化验证、零信任网络、本地云模拟都在各自层解决问题，最终仍要落到编排层看待。理解 K8s 的边界，才知道那些新工具该接在哪一层。"
+  },
+  "apache/beam": {
+    "summary_zh": "Apache 的统一批流处理编程模型：用同一套 Beam Model 表达批处理与流处理，多语言 SDK 加 Runners 层把 pipeline 映射到不同执行引擎，覆盖窗口与触发器语义。3,965 天 8,737 星、4,790 fork，Apache-2.0。",
+    "highlight_zh": "它的价值是模型统一而不是性能最强——当批流口径必须一致、又不想绑定某个引擎时，这层抽象才真正划算。不同 Runner 的支持程度不一、抽象层有额外开销，单一引擎场景直接用原生 API 更轻。"
+  },
+  "man-group/ArcticDB": {
+    "summary_zh": "Man Group 出品的高性能无服务 DataFrame 数据库：把列式数据直接建在对象存储上，兼容 pandas 习惯，内置版本与回溯能力，面向 Python 数据科学与量化场景，提供预编译二进制与多平台安装。1,491 天 2,900 星、286 fork，许可 NOASSERTION。",
+    "highlight_zh": "「无服务 + 对象存储 + DataFrame 原生」这三点组合得很准，正好击中量化数据管理痛点。小众生态与 NOASSERTION 许可要在采纳前解决；对象存储延迟会影响交互体验，热点数据仍要缓存。"
+  },
+  "anthropics/claude-code": {
+    "summary_zh": "住在终端里的编码 agent：理解代码库、执行常规任务、解释复杂代码并处理 git 工作流，支持插件扩展，附数据收集、使用与保留说明及隐私保障。656 天 158,881 星、25,278 fork。",
+    "highlight_zh": "它是本期 agent 与工具方向多席（Multica、Graphify、context-mode、学术 skills）共同的宿主与生态底座。真正的决策点不是技术能力而是合规——许可字段为空、代码外发政策要先确认，改动仍需纳入 code review。"
+  },
+  "tiann/iDroid": {
+    "summary_zh": "在一个普通 Android 应用里原生运行未修改的 iOS：不刷机、不 root、不做 CPU 指令模拟，走虚拟化路线，提供 APK 下载、演示视频与排障渠道，附法律说明。2 天 4,971 星、604 fork、124 个未结 issue，GPL-3.0。",
+    "highlight_zh": "技术方向很有冲击力，且刻意避开了低效的 CPU 模拟路线。但 2 天年龄、124 个未结 issue 说明大量边界问题待解，跨平台运行 iOS 的合法性依赖具体辖区与授权条款——现在属于「值得关注」而非「值得依赖」。"
+  },
+  "zed-industries/gpui": {
+    "summary_zh": "Zed 编辑器背后的 Rust GPU 加速 UI 框架：融合立即模式与保留模式，原生支持 macOS/Windows/Linux 并可经 WebAssembly 跑到浏览器，来自 Zed 与 Delta 团队，标注 Pre-1.0。1,634 天 4,570 星、148 fork，当日 +948 星，许可 NOASSERTION。",
+    "highlight_zh": "它最大的背书是 Zed 这个真实大型应用，而非星标数；混合模式与 GPU 加速设计有说服力。Pre-1.0 意味着 API 仍可能变，Linux EGL 与 Windows 屏幕捕获等平台问题需要跟进，当日高涨幅含热度成分。"
+  },
+  "libracoder/kiri": {
+    "summary_zh": "用 Rust 写的轻量容器运行时：覆盖 macOS/Windows/Linux，主打低启动开销与低闲置占用，兼容常用 Docker 命令，提供 headless CLI 与守护进程，还能生成免费公开链接分享正在运行的服务，附可复跑基准。38 天 17,376 星、861 fork，Apache-2.0。",
+    "highlight_zh": "「轻量 + 兼容 Docker 命令 + 顺手给公开链接」组合得很实用，切中日常痛点。38 天新项目要先在低风险场景试；公开链接会把本地服务暴露到公网，误用会泄露数据，尤其要谨慎。"
+  },
+  "mozilla-mobile/firefox-ios": {
+    "summary_zh": "iOS 平台上的 Firefox 本体：单一仓库管理 Firefox 与 Focus 两款浏览器，提供自动安装与手动安装两条构建路径及完整贡献流程，强调隐私特性。4,420 天 13,083 星、3,322 fork，MPL-2.0。",
+    "highlight_zh": "收录它是作为基线——本期移动四席里，iDroid 跑 iOS、wasmdroid 跑 Android、gpui 画 UI，而它代表「原生客户端」这一极。当虚拟化与 GPU 路线热闹时，它提醒你还有完全原生的路，且仍是 iOS 浏览器体验的重要参照。"
+  }
+}
