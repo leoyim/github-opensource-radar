@@ -1,0 +1,1960 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:40:55.301+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-16",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 913,
+    "unclassified": 73,
+    "selected": 22,
+    "suppressedByHistory": 248,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 1,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "anthropics/knowledge-work-plugins",
+          "owner": "anthropics",
+          "name": "knowledge-work-plugins",
+          "url": "https://github.com/anthropics/knowledge-work-plugins",
+          "homepage": "",
+          "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+          "language": "Python",
+          "topics": [],
+          "stars": 38318,
+          "forks": 4321,
+          "open_issues": 202,
+          "starGain": 196,
+          "heat": 196,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 327,
+          "created_at": "2026-01-23T20:11:54Z",
+          "pushed_at": "2026-12-16T18:17:50Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81,
+          "breakdown": {
+            "heat": 86,
+            "community": 87,
+            "activity": 70,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Plugins that turn Claude into a specialist for your role, team, and company. Built for Claude Cowork, also compatible with Claude Code.\n\nCowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes.\n\nEach plugin bundles the skills, connectors, slash commands, and sub-agents for a specific job function. Out of the box, they give Claude a strong starting point for helping anyone in that role. The real power comes when you customize them for your company — your tools, your terminology, your processes — so Claude works like it was built for your team.",
+            "features": [
+              "Skills encode the domain expertise, best practices, and step-by-step workflows Claude needs to give you useful help. Claude draws on them au",
+              "Commands are explicit actions you trigger (e.g., /finance:reconciliation , /product-management:write-spec ).",
+              "Connectors wire Claude to the external tools your role depends on — CRMs, project trackers, data warehouses, design tools, and more — via MC",
+              "Swap connectors — Edit .mcp.json to point at your specific tool stack.",
+              "Add company context — Drop your terminology, org structure, and processes into skill files so Claude understands your world.",
+              "Adjust workflows — Modify skill instructions to match how your team actually does things, not how a textbook says to."
+            ],
+            "sections": [
+              "Knowledge Work Plugins",
+              "Why Plugins",
+              "Plugin Marketplace",
+              "Getting Started",
+              "Cowork",
+              "Claude Code",
+              "Add the marketplace first",
+              "Then install a specific plugin",
+              "How Plugins Work",
+              "Making Them Yours",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6488
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "promptfoo/promptfoo",
+          "owner": "promptfoo",
+          "name": "promptfoo",
+          "url": "https://github.com/promptfoo/promptfoo",
+          "homepage": "https://promptfoo.dev",
+          "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+          "language": "TypeScript",
+          "topics": [
+            "ci",
+            "ci-cd",
+            "cicd",
+            "evaluation",
+            "evaluation-framework",
+            "llm",
+            "llm-eval",
+            "llm-evaluation"
+          ],
+          "stars": 28521,
+          "forks": 3057,
+          "open_issues": 1146,
+          "starGain": 52,
+          "heat": 52,
+          "heatBasis": "trending",
+          "heatPercentile": 73,
+          "ageDays": 1328,
+          "created_at": "2023-04-28T15:48:49Z",
+          "pushed_at": "2026-12-16T23:47:30Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80,
+          "breakdown": {
+            "heat": 73,
+            "community": 85,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 43,
+            "devops": 37,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "promptfoo is a CLI and library for evaluating and red-teaming LLM-based apps. Stop using trial-and-error... start shipping secure, reliable agents\n\nWebsite · Getting Started · Red Teaming · Documentation · Discord\n\nnpm install -g promptfoo promptfoo init --example getting-started",
+            "features": [
+              "Test your prompts and models with automated evaluations",
+              "Secure your LLM apps with red teaming and vulnerability scanning",
+              "Compare models side-by-side (OpenAI, Anthropic, Azure, Bedrock, Ollama, and more)",
+              "Automate checks in CI/CD",
+              "Review pull requests for LLM-related security and compliance issues with code scanning",
+              "Share results with your team",
+              "Developer-first : Fast, with features like live reload and caching",
+              "Private : LLM evals run 100% locally - your prompts never leave your machine"
+            ],
+            "sections": [
+              "Promptfoo: LLM evals & red teaming",
+              "Quick Start",
+              "What can you do with Promptfoo?",
+              "Why Promptfoo?",
+              "Learn More",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4595
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "shanraisshan/claude-code-best-practice",
+          "owner": "shanraisshan",
+          "name": "claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "homepage": "https://linkedin.com/in/shanraisshan",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "topics": [
+            "agentic-ai",
+            "agentic-coding",
+            "agentic-engineering",
+            "agentic-workflow",
+            "ai",
+            "ai-agents",
+            "anthropic",
+            "best-practices"
+          ],
+          "stars": 71352,
+          "forks": 7027,
+          "open_issues": 61,
+          "starGain": 753,
+          "heat": 753,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 411,
+          "created_at": "2025-10-31T14:15:28Z",
+          "pushed_at": "2026-12-16T06:33:30Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.9,
+          "breakdown": {
+            "heat": 97,
+            "community": 91,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 95,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "from vibe coding to agentic engineering - practice makes claude perfect\n\nSee orchestration-workflow for implementation details of Command → Agent → Skill pattern.\n\nAll major workflows converge on the same architectural pattern: Research → Plan → Execute → Review → Ship",
+            "features": [
+              "RPI",
+              "Ralph Wiggum Loop",
+              "Andrej Karpathy (Founding Member, OpenAI) Workflow",
+              "Peter Steinberger (Creator of OpenClaw) Workflow",
+              "Boris Cherny (Creator of Claude Code) Workflow — 13 Tips · 10 Tips · 12 Tips · 2 Tips · 15 Tips · 6 Tips",
+              "Thariq (Anthropic) Workflow — Skills · Session Management",
+              "Plugin — another model's CLI runs inside Claude Code (slash commands like /codex:review )",
+              "MCP — Claude Code calls another model as a tool through Model Context Protocol"
+            ],
+            "sections": [
+              "claude-code-best-practice",
+              "🧠 CONCEPTS",
+              "🔥 Hot",
+              "⚙️ DEVELOPMENT WORKFLOWS",
+              "Others",
+              "🔀 CROSS-MODEL WORKFLOWS",
+              "🧰 SKILL COLLECTIONS",
+              "🤖 AGENT COLLECTIONS",
+              "💡 TIPS AND TRICKS (84)",
+              "🎬 VIDEOS / PODCASTS",
+              "🔔 SUBSCRIBE",
+              "☠️ STARTUPS / BUSINESSES",
+              "🤔 Does code matter?",
+              "REPORTS"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 74964
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "career-ops-hq/career-ops",
+          "owner": "career-ops-hq",
+          "name": "career-ops",
+          "url": "https://github.com/career-ops-hq/career-ops",
+          "homepage": "https://career-ops.org",
+          "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agent",
+            "ai-job-search",
+            "ats",
+            "career-ops",
+            "claude-code",
+            "claude-code-plugin",
+            "claude-plugin"
+          ],
+          "stars": 89007,
+          "forks": 16152,
+          "open_issues": 767,
+          "starGain": 228,
+          "heat": 228,
+          "heatBasis": "snapshot",
+          "heatPercentile": 87,
+          "ageDays": 256,
+          "created_at": "2026-04-04T18:21:18Z",
+          "pushed_at": "2026-12-16T22:17:48Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 88.5,
+          "breakdown": {
+            "heat": 87,
+            "community": 95,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English Español Deutsch Français Português (Brasil) 한국어 日本語 简体中文 繁體中文 Українська Русский Polski Dansk Norsk (bokmål) தமிழ் العربية हिन्दी Türkçe Tiếng Việt Bahasa Indonesia\n\nNew in 2.0 · the career-ops Map. Your scan can now search millions of job postings from tens of thousands of companies. Watch it (33&nbsp;s)\n\nhttps://github.com/user-attachments/assets/17bd24de-0932-47be-be72-7e9a58c996d4",
+            "features": [
+              "Still open? It checks that the posting is still live before you write a word.",
+              "Not you? It scores the role against your real CV and tells you to skip a weak fit. You can override it.",
+              "Worth it? It drafts the CV, the cover letter and the answers. You read them. You send them.",
+              "Who do I talk to? It finds the person and drafts the note. It never sends it.",
+              "Where does it all go? Your CV never leaves your machine, except to the AI provider you chose and the employers you apply to. Nothing about y",
+              "What should I learn? After a run of noes, it names the gap.",
+              "Auto-submit an application. It drafts the answer to every field; you review and click Submit. The script never POSTs ( prepare-application.m",
+              "Send an email. Drafts only. There is no mail transport anywhere in this codebase."
+            ],
+            "sections": [
+              "Your turn",
+              "You don't have to search alone",
+              "Sponsors",
+              "What career-ops does for you",
+              "What career-ops will not do",
+              "The career-ops Map",
+              "What leaves your computer",
+              "Features",
+              "How It Works",
+              "Quick Start",
+              "On a non-Debian/Ubuntu Linux distro (Fedora, Arch, ...), Chr",
+              "libraries aren't installed by the line above — install them ",
+              "your distro's package manager if PDF generation fails to lau",
+              "(Playwright's own docs list the required libraries per platf"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 52460
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "nexu-io/open-design",
+          "owner": "nexu-io",
+          "name": "open-design",
+          "url": "https://github.com/nexu-io/open-design",
+          "homepage": "https://open-design.ai",
+          "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai-design",
+            "byok",
+            "claude-code-for-design",
+            "claude-design",
+            "codex-design",
+            "cursor-design",
+            "deepseek"
+          ],
+          "stars": 112494,
+          "forks": 12629,
+          "open_issues": 1618,
+          "starGain": 138,
+          "heat": 138,
+          "heatBasis": "snapshot",
+          "heatPercentile": 79,
+          "ageDays": 233,
+          "created_at": "2026-04-28T04:25:20Z",
+          "pushed_at": "2026-12-17T01:09:02Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.6,
+          "breakdown": {
+            "heat": 79,
+            "community": 95,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "OpenDesign: The 1st Collaborative AI Design Agent Workspace\n\nWebsite · Download · OpenDesign Cloud · Discord · Follow @OpenDesignHQ\n\nOpenDesign is the 1st collaborative AI design agent workspace . Start with a brief, then use your coding agent or OpenDesign Cloud to create a prototype that follows your design system. Share it with your team for feedback, and let your agent refine it in the same project.",
+            "features": [
+              "🤖 Agent-native, model-agnostic. We don't ship an agent. The claude / codex / cursor-agent / copilot / hermes / kimi already on your PATH ar",
+              "🧠 Brand-grade by default. Every render reads the active package's DESIGN.md as the core brand contract. 151 design-system packages ship wit",
+              "🖥️ Local-first, BYOK at every layer. Native desktop apps for macOS (Apple Silicon + Intel) and Windows (x64). Linux desktop users can curre",
+              "🌍 Composable on four planes. Plugins carry runnable workflows · functional skills carry agent behavior · design templates carry rendering b",
+              "🔁 Refresh an existing codebase. Hand a git repo + DESIGN.md to the agent and it refactors your real components to the brand spec.",
+              "🔒 Privacy by conviction. Projects can run locally or in your own deployment. Cloud model and OpenDesign Cloud requests are sent to the corr",
+              "macOS (Apple Silicon · Intel x64) → open-design.ai or GitHub Releases",
+              "Windows (x64) → open-design.ai or GitHub Releases"
+            ],
+            "sections": [
+              "What is OpenDesign",
+              "Product tour",
+              "Core pages",
+              "Studio — create and refine in one project",
+              "Product videos with OpenMotion",
+              "Platform Compatibility",
+              "Demo",
+              "1 · Prototypes — web · desktop · mobile",
+              "2 · Live artifacts & dashboards",
+              "3 · Decks — magazine decks, weekly updates, pitches",
+              "4 · Images — gpt-image-2 , ImageRouter, custom API",
+              "5 · Video & HyperFrames — agent-native motion graphics",
+              "Why OpenDesign",
+              "Quick start"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 54560
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "future-agi/omega",
+          "owner": "future-agi",
+          "name": "omega",
+          "url": "https://github.com/future-agi/omega",
+          "homepage": "https://futureagi.com",
+          "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+          "language": "TypeScript",
+          "topics": [
+            "agent-framework",
+            "ai-agents",
+            "autonomous-agents",
+            "mcp",
+            "multi-agent",
+            "open-source",
+            "python",
+            "typescript"
+          ],
+          "stars": 1469,
+          "forks": 52,
+          "open_issues": 138,
+          "starGain": null,
+          "heat": 503.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 7,
+          "created_at": "2026-12-10T07:24:56Z",
+          "pushed_at": "2026-12-16T22:03:20Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 84.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 57,
+            "activity": 85,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Docs · Install · Quickstart · Code Examples · Evaluations · Comparisons · Architecture · Why Always Omega · Cookbook\n\nMany agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; Why Omega compares it with other frameworks, including where they lead.\n\nOmega is the next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve. Give an agent — or an entire autonomous organization — a goal, connect your tools and memory, and let them plan, act proactively on schedules and live events, persist across crashes, collaborate as a team, self-improve on verified outcomes, and drive real outcomes continuously.",
+            "features": [
+              "Goal-driven autonomy — hand over an objective, budget, and guardrails; Omega decomposes the mission into parallel tracks, delegates to speci",
+              "Proactive & ever-running — engineered for always-on agents that wake on webhooks, Slack/WhatsApp events, schedules, and sleep-time memory dr",
+              "True multi-agent teams — scale from a single powerhouse agent to coordinated societies with specialist roles, peer collaboration, structured",
+              "Complete, unified stack — native Omega Memory ( 30 pluggable stores, 10M+ -token horizon with opt-in reconstructive memory reconstructive: t",
+              "{topic} and {audience} bind dynamically at kickoff — reuse the same specialist team across any input or schedule.",
+              "context: [\"research\"] passes the Researcher's output directly to the Writer automatically.",
+              "crew.kickoff(...) orchestrates the team under shared budgets, tracing, and guardrails — swap in any of 33 model providers per agent.",
+              "controller.submit(...) persists the goal and state immediately without blocking the caller."
+            ],
+            "sections": [
+              "60-Second Quickstart",
+              "Option A: Install with npm (recommended)",
+              "Linux: Homebrew builds this formula from source (no bottle y",
+              "npm global install or zero-install npx",
+              "Or via Homebrew (macOS / Linux)",
+              "Linux: Homebrew builds this formula from source (no bottle y",
+              "TypeScript runtime, SDK, and Memory libraries (npm)",
+              "Python client (PyPI; on PEP 668 externally-managed Linux/mac",
+              "Prebuilt multi-arch container images (GHCR)",
+              "Or GitHub Releases installer (SHA-256 verified against SHA25",
+              "Don't have Node 22.18+? Use Homebrew above (bundles Node 22)",
+              "Option B: Docker stack ( docker compose up )",
+              "Option C: Build from source, CLI, and Python SDK",
+              "install.sh installs dependencies and builds the CLI itself; "
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 68848
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "CapSoftware/Cap",
+          "owner": "CapSoftware",
+          "name": "Cap",
+          "url": "https://github.com/CapSoftware/Cap",
+          "homepage": "https://cap.so",
+          "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+          "language": "Rust",
+          "topics": [
+            "app",
+            "cap",
+            "coss",
+            "loom",
+            "mac",
+            "nextjs",
+            "nextjs15",
+            "open-source"
+          ],
+          "stars": 26685,
+          "forks": 2627,
+          "open_issues": 976,
+          "starGain": 65,
+          "heat": 65,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 1125,
+          "created_at": "2023-11-17T20:31:46Z",
+          "pushed_at": "2026-12-17T01:21:58Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 87.5,
+          "breakdown": {
+            "heat": 90,
+            "community": 84,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Beautiful, shareable screen recordings. Open source, fast, and built for teams that want to own their data.\n\nCap is the open source alternative to Loom. It gives you fast screen recording, polished local editing, instant share links, comments, transcripts, analytics, team workspaces, custom domains, custom S3 storage, and full self-hosting when you need complete control.\n\nUse Cap for product demos, bug reports, onboarding, tutorials, design reviews, engineering walkthroughs, async standups, client updates, and any moment where showing the work is faster than scheduling another call.",
+            "features": [
+              "Record, edit, share. Capture your screen, camera, and microphone, then share a link or export a finished video.",
+              "Instant Mode for speed. Upload while recording and get a shareable link the moment you stop.",
+              "Studio Mode for polish. Record locally, edit with backgrounds, zooms, trimming, captions, and export controls.",
+              "A native desktop app. Cap runs on macOS, Windows, and Linux, with a web dashboard for viewing, sharing, and managing recordings.",
+              "Own your storage. Use Cap Cloud, connect your own S3-compatible bucket, keep recordings local, or self-host the full platform.",
+              "Privacy by default. Share publicly or privately, add passwords, use your own domain, or keep sensitive recordings off hosted infrastructure.",
+              "Async collaboration. Comments, reactions, transcripts, viewer analytics, and team workspaces keep feedback attached to the video.",
+              "Cap AI. Generate titles, summaries, clickable chapters, captions, and transcripts automatically."
+            ],
+            "sections": [
+              "Why Cap",
+              "Recording Modes",
+              "Data Ownership",
+              "Get Started",
+              "Self-Hosting",
+              "Deployment Options",
+              "Local Development",
+              "Repository Map",
+              "Analytics",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9213
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "img2threejs/img2threejs",
+          "owner": "img2threejs",
+          "name": "img2threejs",
+          "url": "https://github.com/img2threejs/img2threejs",
+          "homepage": "https://img2threejs.io",
+          "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+          "language": "Python",
+          "topics": [
+            "3d",
+            "ai-agents",
+            "claude-code",
+            "computer-graphics",
+            "generative",
+            "image-to-3d",
+            "procedural-generation",
+            "threejs"
+          ],
+          "stars": 23315,
+          "forks": 1983,
+          "open_issues": 128,
+          "starGain": 65,
+          "heat": 65,
+          "heatBasis": "snapshot",
+          "heatPercentile": 90,
+          "ageDays": 155,
+          "created_at": "2026-07-15T02:58:39Z",
+          "pushed_at": "2026-12-16T09:50:18Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.2,
+          "breakdown": {
+            "heat": 90,
+            "community": 83,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Build editable Three.js models from a single photo.\n\nFor the highest quality, we recommend native procedural Three.js . Refine the shape and materials of each part in code, without a mesh provider or Jev. Try it with one photo.\n\nFor a quick textured GLB draft, you can use Hyper3D or Tripo . Both generators are optional.",
+            "features": [
+              "Generation — Choose Hyper3D or Tripo . Export a GLB from Hyper3D or connect your Tripo MCP account for built-in generation. Check the credit",
+              "Rendering — For the built-in workflow, set up Blender’s bpy with img2 provision or use an existing runtime.",
+              "Review — Authorize the host model ( model: ) before sharing images. Jev is optional.",
+              "Objects and characters. Each subject is classified object , character , or hybrid . Objects follow the hard-surface pipeline; characters rou",
+              "Detail-first analysis. Before code generation the pipeline enumerates a detailInventory of identity-defining small details (gloss, bevel/rou",
+              "Maximum likeness for a specific person or character. An opt-in projection-first path fits a parametric template to image landmarks, de-light",
+              "Multi-view silhouette carving. An opt-in geometryDescriptor.visualHull intersects at least two deterministic orthographic binary silhouettes",
+              "CS2 weapon review gates. Knife and Glock-18 routes use family-specific component contracts. The review records exactness tier, family identi"
+            ],
+            "sections": [
+              "img2threejs",
+              "Showcase& 8239;↗ · Playground& 8239;↗ (sign& 8209;in&nbsp;re",
+              "Optional textured GLB workflows",
+              "Try it with one photo",
+              "What it does",
+              "Subjects and detail accuracy",
+              "How it works",
+              "Quick start",
+              "1. Install the base skill",
+              "2. Install the plugin harness",
+              "3. Plugin selection and readiness",
+              "4. Run a reconstruction in your agent",
+              "5. Audit and maintain the installation",
+              "Driving it harder"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 50178
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "ant-design/ant-design",
+          "owner": "ant-design",
+          "name": "ant-design",
+          "url": "https://github.com/ant-design/ant-design",
+          "homepage": "https://ant.design",
+          "description": "An enterprise-class UI design language and React UI library",
+          "language": "TypeScript",
+          "topics": [
+            "ant-design",
+            "antd",
+            "design-systems",
+            "react",
+            "typescript",
+            "ui-kit",
+            "ui-library"
+          ],
+          "stars": 100612,
+          "forks": 54600,
+          "open_issues": 1174,
+          "starGain": 16,
+          "heat": 16,
+          "heatBasis": "trending",
+          "heatPercentile": 82,
+          "ageDays": 4254,
+          "created_at": "2015-04-24T15:37:24Z",
+          "pushed_at": "2026-12-17T00:44:17Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.1,
+          "breakdown": {
+            "heat": 82,
+            "community": 97,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An enterprise-class UI design language and React UI library.\n\nChangelog · [Report Bug][github-issues-url] · [Request Feature][github-issues-url] · English · 中文\n\n- 🌈 Enterprise-class UI designed for web applications. - 📦 A set of high-quality React components out of the box. - 🛡 Written in TypeScript with predictable static types. - ⚙️ Whole package of design resources and development tools. - 🌍 Internationalization support for dozens of languages. - 🎨 Powerful theme customization based on CSS-in-JS.",
+            "features": [
+              "🌈 Enterprise-class UI designed for web applications.",
+              "📦 A set of high-quality React components out of the box.",
+              "🛡 Written in TypeScript with predictable static types.",
+              "⚙️ Whole package of design resources and development tools.",
+              "🌍 Internationalization support for dozens of languages.",
+              "🎨 Powerful theme customization based on CSS-in-JS.",
+              "Modern browsers",
+              "Server-side Rendering"
+            ],
+            "sections": [
+              "❤️ Sponsors",
+              "✨ Features",
+              "🖥 Environment Support",
+              "📦 Install",
+              "🔨 Usage",
+              "🔗 Links",
+              "⌨️ Development",
+              "🤝 Contributing",
+              "Issue funding",
+              "❤️ Backers"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9616
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "jonobr1/two.js",
+          "owner": "jonobr1",
+          "name": "two.js",
+          "url": "https://github.com/jonobr1/two.js",
+          "homepage": "http://two.js.org/",
+          "description": "A renderer agnostic two-dimensional drawing api for the web",
+          "language": "JavaScript",
+          "topics": [
+            "2d",
+            "animation",
+            "bitmap-graphics",
+            "canvas",
+            "es6",
+            "html5",
+            "javascript",
+            "renderer"
+          ],
+          "stars": 9009,
+          "forks": 508,
+          "open_issues": 33,
+          "starGain": 55,
+          "heat": 55,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 5215,
+          "created_at": "2012-09-05T23:19:40Z",
+          "pushed_at": "2026-12-16T20:16:11Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.9,
+          "breakdown": {
+            "heat": 86,
+            "community": 74,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render in multiple contexts: webgl, canvas2d, and svg.\n\nHome • Releases • Examples • Documentation • Changelog • Help\n\nDownload the latest minified library and include it in your html.",
+            "features": [],
+            "sections": [
+              "Two.js",
+              "Usage",
+              "Loading SVG",
+              "Custom Build",
+              "Using ES6 Imports",
+              "Running in Headless Environments",
+              "Build Documentation",
+              "Change Log"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7327
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "argoproj/argo-rollouts",
+          "owner": "argoproj",
+          "name": "argo-rollouts",
+          "url": "https://github.com/argoproj/argo-rollouts",
+          "homepage": "https://argo-rollouts.readthedocs.io/",
+          "description": "Progressive Delivery for Kubernetes",
+          "language": "Go",
+          "topics": [
+            "argo-rollouts",
+            "argoproj",
+            "bluegreen",
+            "canary",
+            "deployments",
+            "experiments",
+            "gitops",
+            "hacktoberfest"
+          ],
+          "stars": 3655,
+          "forks": 1292,
+          "open_issues": 729,
+          "starGain": null,
+          "heat": 45.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 84,
+          "ageDays": 2951,
+          "created_at": "2018-11-17T18:28:39Z",
+          "pushed_at": "2026-12-17T00:41:50Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 79.9,
+          "breakdown": {
+            "heat": 84,
+            "community": 70,
+            "activity": 77,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Argo Rollouts is a Kubernetes controller and set of CRDs which provide advanced deployment capabilities such as blue-green, canary, canary analysis, experimentation, and progressive delivery features to Kubernetes.\n\nArgo Rollouts (optionally) integrates with ingress controllers and service meshes, leveraging their traffic shaping abilities to gradually shift traffic to the new version during an update. Additionally, Rollouts can query and interpret metrics from various providers to verify key KPIs and drive automated promotion or rollback during an update.\n\nkubectl create namespace argo-rollouts kubectl apply -n argo-rollouts -f https://github.com/argoproj/argo-rollouts/releases/latest/download/install.yaml",
+            "features": [
+              "Few controls over the speed of the rollout",
+              "Inability to control traffic flow to the new version",
+              "Readiness probes are unsuitable for deeper, stress, or one-time checks",
+              "No ability to query external metrics to verify an update",
+              "Can halt the progression, but unable to automatically abort and rollback the update",
+              "Blue-Green update strategy",
+              "Canary update strategy",
+              "Fine-grained, weighted traffic shifting"
+            ],
+            "sections": [
+              "Argo Rollouts - Progressive Delivery for Kubernetes",
+              "What is Argo Rollouts?",
+              "Quick Start",
+              "Why Argo Rollouts?",
+              "Features",
+              "Supported Traffic Shaping Integrations",
+              "Documentation",
+              "Community",
+              "Who uses Argo Rollouts?",
+              "Community Blogs and Presentations"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8663
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "apple/container",
+          "owner": "apple",
+          "name": "container",
+          "url": "https://github.com/apple/container",
+          "homepage": "https://apple.github.io/container/documentation/",
+          "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+          "language": "Swift",
+          "topics": [],
+          "stars": 52406,
+          "forks": 1818,
+          "open_issues": 676,
+          "starGain": 45,
+          "heat": 45,
+          "heatBasis": "trending",
+          "heatPercentile": 81,
+          "ageDays": 565,
+          "created_at": "2025-05-30T21:26:05Z",
+          "pushed_at": "2026-12-15T22:59:44Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.8,
+          "breakdown": {
+            "heat": 81,
+            "community": 87,
+            "activity": 69,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "container is a tool that you can use to create and run Linux containers as lightweight virtual machines on your Mac. It's written in Swift, and optimized for Apple silicon.\n\nThe tool consumes and produces OCI-compatible container images, so you can pull and run images from any standard container registry. You can push images that you build to those registries as well, and run the images in any other OCI-compatible application.\n\ncontainer uses the Containerization Swift package for low-level container, image, and process management.",
+            "features": [
+              "Take a guided tour of container by building, running, and publishing a simple web server image.",
+              "Learn how to use various container features.",
+              "Explore the container-examples repo that contains examples that show you how to work with container , such as developing Linux apps in a con",
+              "Read a brief description and technical overview of container .",
+              "Browse the full command reference.",
+              "View the project API documentation."
+            ],
+            "sections": [
+              "Get started",
+              "Requirements",
+              "Initial install",
+              "Run your first container",
+              "Upgrade or downgrade",
+              "Uninstall",
+              "Next steps",
+              "Contributing",
+              "Project Status"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5455
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "docker/compose",
+          "owner": "docker",
+          "name": "compose",
+          "url": "https://github.com/docker/compose",
+          "homepage": "https://docs.docker.com/compose/",
+          "description": "Define and run multi-container applications with Docker",
+          "language": "Go",
+          "topics": [
+            "docker",
+            "docker-compose",
+            "go",
+            "golang",
+            "orchestration"
+          ],
+          "stars": 39283,
+          "forks": 6009,
+          "open_issues": 76,
+          "starGain": 37,
+          "heat": 37,
+          "heatBasis": "trending",
+          "heatPercentile": 79,
+          "ageDays": 4756,
+          "created_at": "2013-12-09T11:40:58Z",
+          "pushed_at": "2026-12-16T14:46:53Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81.5,
+          "breakdown": {
+            "heat": 79,
+            "community": 88,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Docker Compose - Where to get Docker Compose + Windows and macOS + Linux - Quick Start - Contributing - Legacy\n\nDocker Compose is a tool for running multi-container applications on Docker defined using the Compose file format. A Compose file is used to define how one or more containers that make up your application are configured. Once you have a Compose file, you can create and start your application with a single command: docker compose up .\n\nDocker Compose is included in Docker Desktop for Windows and macOS.",
+            "features": [
+              "Docker Compose",
+              "Where to get Docker Compose",
+              "Windows and macOS",
+              "Linux",
+              "Quick Start",
+              "Contributing",
+              "Legacy",
+              "/usr/local/lib/docker/cli-plugins OR /usr/local/libexec/docker/cli-plugins"
+            ],
+            "sections": [
+              "Table of Contents",
+              "Docker Compose",
+              "Where to get Docker Compose",
+              "Windows and macOS",
+              "Linux"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3532
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "envoyproxy/envoy",
+          "owner": "envoyproxy",
+          "name": "envoy",
+          "url": "https://github.com/envoyproxy/envoy",
+          "homepage": "https://www.envoyproxy.io",
+          "description": "Cloud-native high-performance edge/middle/service proxy",
+          "language": "C++",
+          "topics": [
+            "cars",
+            "cats",
+            "cats-over-dogs",
+            "cncf",
+            "corgis",
+            "more-cats",
+            "nanoservices",
+            "rocket-ships"
+          ],
+          "stars": 29392,
+          "forks": 5795,
+          "open_issues": 1951,
+          "starGain": 10,
+          "heat": 10,
+          "heatBasis": "trending",
+          "heatPercentile": 65,
+          "ageDays": 3782,
+          "created_at": "2016-08-08T15:07:24Z",
+          "pushed_at": "2026-12-17T01:36:40Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 77.3,
+          "breakdown": {
+            "heat": 65,
+            "community": 87,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Cloud-native high-performance edge/middle/service proxy\n\nEnvoy is hosted by the Cloud Native Computing Foundation (CNCF). If you are a company that wants to help shape the evolution of technologies that are container-packaged, dynamically-scheduled and microservices-oriented, consider joining the CNCF. For details about who's involved and how Envoy plays a role, read the CNCF announcement.\n\nOfficial documentation FAQ Example documentation Blog about the threading model Blog about hot restart Blog about stats architecture Blog about universal data plane API Blog on Lyft's Envoy dashboards",
+            "features": [
+              "Official documentation",
+              "FAQ",
+              "Example documentation",
+              "Blog about the threading model",
+              "Blog about hot restart",
+              "Blog about stats architecture",
+              "Blog about universal data plane API",
+              "Blog on Lyft's Envoy dashboards"
+            ],
+            "sections": [
+              "Documentation",
+              "Related",
+              "Contact",
+              "Contributing",
+              "Community Meeting",
+              "Security",
+              "Security Audit",
+              "Reporting security vulnerabilities",
+              "Continuous integration",
+              "OSS fuzzing",
+              "ppc64le builds",
+              "Other builds",
+              "Releases"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9525
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "kestra-io/kestra",
+          "owner": "kestra-io",
+          "name": "kestra",
+          "url": "https://github.com/kestra-io/kestra",
+          "homepage": "https://go.kestra.io/home",
+          "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+          "language": "Java",
+          "topics": [
+            "ai-agents",
+            "automation",
+            "control-plane",
+            "data-engineering",
+            "data-orchestration",
+            "data-orchestrator",
+            "devops",
+            "etl"
+          ],
+          "stars": 30536,
+          "forks": 3559,
+          "open_issues": 659,
+          "starGain": 11,
+          "heat": 11,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 2671,
+          "created_at": "2019-08-24T13:56:15Z",
+          "pushed_at": "2026-12-16T16:46:22Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.9,
+          "breakdown": {
+            "heat": 76,
+            "community": 86,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 43,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open-source orchestration platform for data, AI, and infrastructure workflows\n\nKestra is an open-source, event-driven orchestration platform for data, AI, and infrastructure workflows. It unifies scheduled and event-driven automation behind a declarative, language-agnostic interface. By bringing Infrastructure as Code best practices to your data, process, and microservice pipelines, you can build reliable workflows directly from the UI in just a few lines of YAML, let the built-in AI Copilot write them for you, or generate them straight from your coding agent (Claude Code, Cursor, Windsurf, and others) with Agent Skills.\n\n- ✨ What's New in 2.0 - 🚀 Quick Start - 🧩 Plugin Ecosystem - 📚 Key Concepts - 🎨 Build Workflows Visually - 🔧 Extensible and Developer-Friendly - 🌐 Join the Community - 🤝 Contributing - 📄 License - ⭐️ Stay Updated",
+            "features": [
+              "✨ What's New in 2.0",
+              "🚀 Quick Start",
+              "🧩 Plugin Ecosystem",
+              "📚 Key Concepts",
+              "🎨 Build Workflows Visually",
+              "🔧 Extensible and Developer-Friendly",
+              "🌐 Join the Community",
+              "🤝 Contributing"
+            ],
+            "sections": [
+              "🌟 What is Kestra?",
+              "📖 Table of Contents",
+              "✨ What's New in 2.0",
+              "🚀 Quick Start",
+              "Launch on AWS (CloudFormation)",
+              "Launch on Azure (Terraform deployment)",
+              "Launch on Google Cloud (Terraform deployment)",
+              "Get Started Locally in 5 Minutes",
+              "🧩 Plugin Ecosystem",
+              "📚 Key Concepts",
+              "🎨 Build Workflows Visually",
+              "🔧 Extensible and Developer-Friendly",
+              "Plugin Development",
+              "Infrastructure as Code"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 22520
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "cockroachdb/cockroach",
+          "owner": "cockroachdb",
+          "name": "cockroach",
+          "url": "https://github.com/cockroachdb/cockroach",
+          "homepage": "https://www.cockroachlabs.com",
+          "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+          "language": "Go",
+          "topics": [
+            "cockroachdb",
+            "database",
+            "distributed-database",
+            "go",
+            "hacktoberfest",
+            "sql"
+          ],
+          "stars": 32674,
+          "forks": 4191,
+          "open_issues": 7702,
+          "starGain": 4,
+          "heat": 4,
+          "heatBasis": "trending",
+          "heatPercentile": 71,
+          "ageDays": 4697,
+          "created_at": "2014-02-06T00:18:47Z",
+          "pushed_at": "2026-12-16T16:35:01Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 79.5,
+          "breakdown": {
+            "heat": 71,
+            "community": 86,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "CockroachDB is a cloud-native distributed SQL database designed to build, scale, and manage modern, data-intensive applications.\n\n- What is CockroachDB? - Docs - Starting with Cockroach Cloud - Starting with CockroachDB - Client Drivers - Deployment - Need Help? - Contributing - Design - Comparison with Other Databases - See Also\n\nCockroachDB is a distributed SQL database built on a transactional and strongly-consistent key-value store. It scales horizontally; survives disk, machine, rack, and even datacenter failures with minimal latency disruption and no manual intervention; supports strongly-consistent ACID transactions; and provides a familiar SQL API for structuring, manipulating, and querying data.",
+            "features": [
+              "What is CockroachDB?",
+              "Docs",
+              "Starting with Cockroach Cloud",
+              "Starting with CockroachDB",
+              "Client Drivers",
+              "Deployment",
+              "Need Help?",
+              "Contributing"
+            ],
+            "sections": [
+              "What is CockroachDB?",
+              "Docs",
+              "Starting with CockroachCloud",
+              "Starting with CockroachDB",
+              "Client Drivers",
+              "Deployment",
+              "Need Help?",
+              "Building from source",
+              "Contributing",
+              "Design",
+              "Licensing",
+              "Comparison with Other Databases",
+              "See Also"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7549
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "zed-industries/zed",
+          "owner": "zed-industries",
+          "name": "zed",
+          "url": "https://github.com/zed-industries/zed",
+          "homepage": "https://zed.dev",
+          "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+          "language": "Rust",
+          "topics": [
+            "gpui",
+            "rust-lang",
+            "text-editor",
+            "zed"
+          ],
+          "stars": 97044,
+          "forks": 12162,
+          "open_issues": 2781,
+          "starGain": 103,
+          "heat": 103,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 2126,
+          "created_at": "2021-02-20T03:01:06Z",
+          "pushed_at": "2026-12-16T18:46:04Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 90.1,
+          "breakdown": {
+            "heat": 90,
+            "community": 94,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Welcome to Zed, a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.\n\nOn macOS, Linux, and Windows you can download Zed directly or install Zed via your local package manager (macOS/Linux/Windows).\n\n- Building Zed for macOS - Building Zed for Linux - Building Zed for Windows",
+            "features": [
+              "Web (tracking discussion)",
+              "Is it showing a no license specified error for a crate you've created? If so, add publish = false under [package] in your crate's Cargo.toml",
+              "Is the error failed to satisfy license requirements for a dependency? If so, first determine what license the project has and whether this s",
+              "Is cargo-about unable to find the license for a dependency? If so, add a clarification field at the end of script/licenses/zed-licenses.toml"
+            ],
+            "sections": [
+              "Zed",
+              "Installation",
+              "Developing Zed",
+              "Contributing",
+              "Licensing",
+              "Sponsorship"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 2903
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "ccch1mneyyy/dsh-TUI",
+          "owner": "ccch1mneyyy",
+          "name": "dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+          "homepage": "https://tui.chimneys.ai/",
+          "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+          "language": "TypeScript",
+          "topics": [
+            "claude-code",
+            "coding-agent",
+            "deepseek",
+            "deepseek-harness",
+            "dsh-plugin",
+            "ink",
+            "react",
+            "terminal"
+          ],
+          "stars": 9110,
+          "forks": 433,
+          "open_issues": 92,
+          "starGain": 42,
+          "heat": 42,
+          "heatBasis": "snapshot",
+          "heatPercentile": 81,
+          "ageDays": 126,
+          "created_at": "2026-08-13T12:49:31Z",
+          "pushed_at": "2026-12-17T01:26:44Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79.4,
+          "breakdown": {
+            "heat": 81,
+            "community": 73,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 77,
+            "backend": 49,
+            "devops": 70,
+            "ai": 47,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Windows one-click installer (x64) : download dsh-tui-setup-win-x64.exe from Releases — per-user, no admin, fully offline, with Node and DSH bundled. - CLI install (Node ^24.22.3 =26.13.1 for current DSH, pnpm ≥10):\n\nnpm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui dsh-tui or short alias: dst\n\nSign in via /auth or /provider (or set DEEPSEEK API KEY ), and run /update anytime for a one-shot aligned upgrade. Full setup and troubleshooting: Getting started.",
+            "features": [
+              "Windows one-click installer (x64) : download dsh-tui-setup-win-x64.exe from Releases — per-user, no admin, fully offline, with Node and DSH ",
+              "CLI install (Node ^24.22.3 =26.13.1 for current DSH, pnpm ≥10):",
+              "Join dsh-tui-ecosystem and our Chinese-language chat groups (please read the Code of Conduct); companion projects live on Friends' Links.",
+              "The pixel whale's 22 hand-drawn frames and idle behaviors are ported from dsh-ui-whale by @lhh010 (BSD-3-Clause). Thank you for the art and "
+            ],
+            "sections": [
+              "Quick Start",
+              "Quick Reference",
+              "Plugin Ecosystem",
+              "Documentation",
+              "Featured & Listed",
+              "Community & Acknowledgments",
+              "Maintainers & Contributors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10512
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "pointfreeco/swift-composable-architecture",
+          "owner": "pointfreeco",
+          "name": "swift-composable-architecture",
+          "url": "https://github.com/pointfreeco/swift-composable-architecture",
+          "homepage": "https://www.pointfree.co/collections/composable-architecture",
+          "description": "A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.",
+          "language": "Swift",
+          "topics": [
+            "architecture",
+            "composition",
+            "modularity",
+            "swiftui",
+            "testability",
+            "uikit"
+          ],
+          "stars": 15045,
+          "forks": 1690,
+          "open_issues": 34,
+          "starGain": null,
+          "heat": 207.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 2418,
+          "created_at": "2020-05-03T23:18:40Z",
+          "pushed_at": "2026-12-16T21:08:35Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 92,
+            "community": 80,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The Composable Architecture (TCA, for short) is a library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind. It can be used in SwiftUI, UIKit, and more, and on any Apple platform (iOS, macOS, iPadOS, visionOS, tvOS, and watchOS).\n\nWhat is the Composable Architecture? Learn more Examples Basic usage Documentation FAQ Community Installation Translations\n\nThis library provides a few core tools that can be used to build applications of varying purpose and complexity. It provides compelling stories that you can follow to solve many problems you encounter day-to-day when building applications, such as:",
+            "features": [
+              "What is the Composable Architecture?",
+              "Learn more",
+              "Examples",
+              "Basic usage",
+              "Documentation",
+              "Community",
+              "Installation",
+              "Translations"
+            ],
+            "sections": [
+              "The Composable Architecture",
+              "What is the Composable Architecture?",
+              "Learn More",
+              "Examples",
+              "Basic Usage",
+              "Testing",
+              "Documentation",
+              "FAQ",
+              "Community",
+              "Installation",
+              "Companion libraries",
+              "Translations",
+              "Credits and thanks",
+              "Other libraries"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 27068
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "anshpay/simbox",
+          "owner": "anshpay",
+          "name": "simbox",
+          "url": "https://github.com/anshpay/simbox",
+          "homepage": "",
+          "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+          "language": "Python",
+          "topics": [
+            "apple",
+            "devtools",
+            "ios-simulator",
+            "kvm",
+            "linux",
+            "macos",
+            "qemu",
+            "swift"
+          ],
+          "stars": 3580,
+          "forks": 331,
+          "open_issues": 7,
+          "starGain": null,
+          "heat": 1097.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 9,
+          "created_at": "2026-12-08T11:49:20Z",
+          "pushed_at": "2026-12-16T21:29:56Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 97,
+            "community": 67,
+            "activity": 74,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The open-source, MIT-licensed execution fabric & orchestration control plane for Apple compute. Uniting Linux zero-VM simulators, instant-wake macOS KVM/TCG VMs, and team-owned Macs ( mac-native ) under one declarative spec ( simbox.toml ), policy/provenance router, preflight diagnostics ( simbox doctor ), and reproducible cross-backend CLI.\n\nBuilt on top of extraordinary open-source upstream engines: x86Sim (Linux zero-VM Apple 27.2 simulators, iPhone Duo, Metal-on-Vulkan, Hub UI — Linux simulator boot and memory benchmarks belong to x86Sim ) · reims-vgpu + QEMU (virtual Metal GPU and macOS KVM/TCG VM runtime) · xtool & omarchy-apple-dev (Linux Swift/Xcode build toolchain)\n\nDeclarative Fabric · Backend Parity · Roadmap · Live Demos · Benchmarks · Quickstart · Architecture · Mac-Free Dev Loop · Hardware Support · Cloud Deploy · Full Matrix",
+            "features": [
+              "linux-x86sim — Zero-VM Apple 27.2 Simulators & Linux Dev Loop ( simbox native + simbox dev + simbox turbo , powered by x86Sim , xtool , and ",
+              "Delegates ARM64 binary translation, Metal-over-Vulkan, Hub UI, and Apple 27.2 Simulator execution directly to x86Sim ( iOS 27.2, iPadOS 27.2",
+              "Adds SHA-256 managed installation, preflight checks, cgroup v2 zero-CPU freeze/thaw ( simbox turbo ), warm KSM pools, Swift/ xtool XCTest wi",
+              "Includes 66 ms warm macOS CLI userland ( plutil , otool , codesign , clang , sw vers ) via rootless Darling (zero sudo ).",
+              "linux-kvm-vm — Instant-On Full macOS VM Engine ( simbox vm + simbox iphone , powered by reims-vgpu + QEMU/KVM + Ambrosia)",
+              "macos26-x64 (Tahoe KVM): 16.2s cold boot to SSH, 46.9 ms QMP RAM standby at 0.00% CPU , 316 ms median instant wake to live SSH, 60 fps Metal",
+              "macos27-arm64 (Golden Gate): Genuine ARM64 macOS 27 via reims-vgpu + Ambrosia vmapple + hardware Vulkan Metal (native KVM on aarch64 Linux; ",
+              "13 built-in Mac display presets ( macbook-air-13 , macbook-pro-14 , macbook-pro-16 , mac-studio , studio-display , pro-display-xdr , etc.), "
+            ],
+            "sections": [
+              "simbox",
+              "Live Demos",
+              "Why simbox ?",
+              "Declarative Execution Fabric ( simbox.toml · simbox fabric ·",
+              "simbox.toml",
+              "These five steps require Apple hardware even if the list is ",
+              "Declared node metadata for inventory & routing evaluation.",
+              "Enroll a worker separately with a one-time join code.",
+              "Skip init if you saved the example above.",
+              "Evaluate policy/provenance routing and preview topology plac",
+              "Requires an eligible signing node to find a route.",
+              "Boot declared devices, inspect active topology state, track ",
+              "Set ARTIFACT ID to the digest returned by the hash command.",
+              "Benchmarks"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 31541
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "zheznanohana/nekodrop",
+          "owner": "zheznanohana",
+          "name": "nekodrop",
+          "url": "https://github.com/zheznanohana/nekodrop",
+          "homepage": "https://nekodrop.studiozhe.com",
+          "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+          "language": "Rust",
+          "topics": [
+            "airdrop",
+            "awdl",
+            "cpp20",
+            "csharp",
+            "iwlwifi",
+            "wifi",
+            "windows"
+          ],
+          "stars": 4129,
+          "forks": 283,
+          "open_issues": 31,
+          "starGain": null,
+          "heat": 635.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 30,
+          "created_at": "2026-11-17T00:12:03Z",
+          "pushed_at": "2026-12-17T01:33:04Z",
+          "license": "GPL-2.0",
+          "rating": 4,
+          "composite": 83.5,
+          "breakdown": {
+            "heat": 95,
+            "community": 67,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网； 同时打通OPPO 互传、小米互传、Google Quick Share、华为分享、LocalSend 与跨生态规则中继。 不需要 USB 网卡，不需要关闭安全启动，不需要 Linux 虚拟机，也不需要 Mac。\n\n简体中文 · 繁體中文 · English · 日本語 · 한국어 · Français · Español · Русский · Українська\n\n实机拍摄：未装任何 App 的 iPhone ↔ Windows 11，自带 Intel AX201，全程 Wi-Fi 在线。",
+            "features": [
+              "最高 74.6 MB/s 极速直连 ：v3 原生 Rust AirDrop 引擎同一个 846 MB 文件实测 74.6 MB/s，比旧引擎快约 30%；Intel AX201 双向 53 MB/s， 846 MB 文件约 16 秒传完、0 丢包，连发稳定不掉线，且不干扰亮屏 i",
+              "单卡同时上网 + AirDrop ：Intel 与 MediaTek（MT7902 / MT7925 / MT7922 / MT7920）支持 并发模式 ，一张网卡同时连 Wi-Fi 上网与收发 AirDrop；默认沿用原网卡 MAC 地址（路由器 DHCP 固定 IP、MAC ",
+              "纯用户态、零内核驱动门槛 ：基于 UMDF 寄存器代理驱动与 5 套独立用户态无线电后端（Intel / MediaTek / Realtek）， 无需关闭 Secure Boot、无需开启 Windows 测试模式 ，出问题一键回退到 Windows 原厂 Wi-Fi。",
+              "像原生系统一样顺手 ：AirDrop 风格雷达视图、资源管理器一级右键 用 nekodrop 发送 、拖文件、网页链接或网页图片到屏幕边的悬浮窗发给一台或多台设备、Ctrl+V 粘贴文件 / 截图 / 文字发送、默认发送设备、Windows 共享面板、系统通知预览与一键复制剪贴板",
+              "实验性高阶性能开关（默认关闭） ：Intel 并发模式可选开启 Wi-Fi 6 (HE) 上网 与 数据面加速 （64 槽位 STA RX Block Ack 重排 + 双线程异步 TAP 写入器，多线程下行实测 156–200 Mbps）。",
+              "装上就不用管 ：单安装包、内置自动更新（稳定版 / 预览版通道可选，GitHub 下载不动时可走镜像，安装前校验 SHA-256）、服务异常自动恢复，高风险实验特性全部默认关闭。",
+              "技能 是适配方法：识别芯片和板卡版本，判断能否复用现有后端或需要移植哪些部分，然后构建、验证双向 AirDrop 和恢复 Windows Wi-Fi。它按阶段走：点亮（按需模式）→ 提速（Block Ack / A-MPDU，如何判断瓶颈在空口还是上游）→ 同时连 Wi-Fi →",
+              "agent 按这个技能从头做到尾：读硬件 ID 或 issue，先评估再改代码，跑离线自测，最后给出改动说明和一份给网卡主人的测试步骤。它不会在你的电脑上装驱动或启动 radio，除非你明确要求并确认这台就是测试机。"
+            ],
+            "sections": [
+              "一个软件，打通六种互传协议",
+              "核心亮点",
+              "当前架构",
+              "速度",
+              "支持的无线网卡",
+              "自助适配网卡",
+              "安装与回退",
+              "界面截图",
+              "文档",
+              "交流群",
+              "贡献者",
+              "赞助",
+              "代码签名政策 / Code signing policy",
+              "许可"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20096
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "ardia-browser/ardia",
+          "owner": "ardia-browser",
+          "name": "ardia",
+          "url": "https://github.com/ardia-browser/ardia",
+          "homepage": "https://ardia.dev",
+          "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+          "language": "Rust",
+          "topics": [
+            "arc-alternative",
+            "browser",
+            "browser-automation",
+            "chromium",
+            "claude-code",
+            "codex",
+            "linux",
+            "macos"
+          ],
+          "stars": 4469,
+          "forks": 587,
+          "open_issues": 2337,
+          "starGain": 166,
+          "heat": 166,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 180,
+          "created_at": "2026-06-19T19:56:08Z",
+          "pushed_at": "2026-12-17T01:27:47Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 84.3,
+          "breakdown": {
+            "heat": 90,
+            "community": 70,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Arc’s sidebar and Dia’s polish on real Chromium. Free and open source. Full uBlock Origin built in. Zero built-in AI — bring your own agent with ardia CLI.\n\nDownload Ardia 0.2.51 for Mac · Windows, Linux, iPhone &amp; Android\n\n156 MB DMG · macOS 14 Sonoma or later · Apple Silicon · Notarized by Apple Like your paint wet? The nightly has every fix the day it’s made, smudges and all. Homebrew: brew install ardia-browser/tap/ardia · nightly: brew install ardia-browser/tap/ardia@nightly Also on: Windows (x64 &amp; Arm64) · Linux (x86-64) · iPhone (TestFlight) · Android (APK) ardia.dev · Moving from Arc · CLI for Claude Code &amp; Codex · Benchmarks · Changelog · Discord",
+            "features": [
+              "Work stays at work. Each profile keeps its own logins, history, extensions and colour. Swipe the sidebar to switch.",
+              "Little Ardia. ⌥⌘N opens a small window with one page and no sidebar.",
+              "Groups on contact. Drop a tab on a tab and they’re a group, named for you.",
+              "Moves in for you. Bookmarks, history, passwords and logins from Chrome, Safari, Firefox, Arc, Dia and five more. Arc’s spaces, pinned tabs a",
+              "Paints like Arc. Gradient themes per profile: up to three colours, some grain, some blur.",
+              "Syncs through your iCloud. End-to-end encrypted, in a folder in your own iCloud Drive. No server of ours in the middle.",
+              "Command bar. ⌘L finds tabs, history and bookmarks, does your sums, and knows doc.new and 16 friends.",
+              "Tidies up. ⌥⌘K sweeps the tabs you haven’t touched into Recently Cleaned."
+            ],
+            "sections": [
+              "Lose the toolbar.",
+              "Two pages, one window.",
+              "Refuses to leave the picture.",
+              "Your extensions come along.",
+              "Ads and trackers stay out.",
+              "Also in there",
+              "It’s actually Chromium.",
+              "Install on Linux",
+              "Build it yourself",
+              "Run it",
+              "How Dia's New Tab light works",
+              "Architecture notes",
+              "Status",
+              "Sponsors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 13132
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "JustVugg/colibri",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "Wei-Shaw/sub2api",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "AlexsJones/llmfit",
+      "category": "ai",
+      "lastPushed": "2026-12-15",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "mw00/project-maya",
+      "category": "ai",
+      "lastPushed": "2026-11-23",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "category": "ai",
+      "lastPushed": "2026-11-18",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "vllm-project/vllm-ascend",
+      "category": "ai",
+      "lastPushed": "2026-11-29",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "Pingpeterson/redgate-sql-compare-15",
+      "category": "data",
+      "score": 5.5
+    }
+  ]
+}

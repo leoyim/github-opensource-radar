@@ -1,0 +1,90 @@
+{
+  "anthropics/knowledge-work-plugins": {
+    "summary_zh": "Anthropic 官方开源的岗位插件库，为 Claude Cowork（同时兼容 Claude Code）补齐「把 Claude 变成某个职能专家」所需的整套配置：每个插件把技能、连接器、斜杠命令与子代理打包在一起，覆盖生物研究、客户支持、数据、设计、工程、金融、法务、市场、运营、人力资源、企业搜索等十余个职能目录。开箱即用，也可以按企业自己的工具、术语与流程二次定制，让同一套插件在不同团队里保持一致产出。327 天 38,318 星、4,321 fork、202 个未结 issue，Apache-2.0。",
+    "highlight_zh": "价值在官方背书的「职能模板 + 连接器清单」，省去从零拼技能与工具权限。集成前先逐项核对插件的连接器权限与数据范围；仓库无正式 release 标签，建议锁定提交而非跟随主分支。"
+  },
+  "promptfoo/promptfoo": {
+    "summary_zh": "面向大模型应用的评估与红队工具，以 CLI 与库两种形态提供：用声明式配置写评测用例，对比 GPT、Claude、Gemini、DeepSeek 等模型的输出，做提示词回归、Agent 与 RAG 质量检查，并内置红队/渗透式漏洞扫描；可直接接入 CI/CD，把评测结果变成流水线门禁。1,328 天 28,521 星、3,057 fork，版本 0.128.0，最新提交以依赖更新与 CI 测试修复为主。MIT。",
+    "highlight_zh": "适合把「提示词改动是否退步」变成可重复的回归测试，红队扫描还能在上线前发现提示注入一类的风险。红队攻击载荷需在获授权的目标上使用，模型调用成本与 1,146 个未结 issue 也是评估落地时要考虑的现实约束。"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "summary_zh": "一份围绕 Claude Code 的实践手册与仓库：从「vibe coding」过渡到 agentic engineering，主线是把常见工作流统一为 Research → Plan → Execute → Review → Ship，并用 Command → Agent → Skill 的编排模式组织实现细节。仓库按 best-practice、implementation、orchestration-workflow、tips、tutorial、agent-teams 等主题分目录，附有跟随 Claude 版本更新的 changelog。411 天 71,352 星、7,027 fork、61 个未结 issue，MIT。",
+    "highlight_zh": "适合当作团队落地 AI 编码的流程参考，而不是可以直接依赖的框架。内容随 Claude Code 版本快速变化（近期提交几乎每日更新），引用具体命令与配置前应对照当前版本文档核验。"
+  },
+  "career-ops-hq/career-ops": {
+    "summary_zh": "开源的 AI 求职 agent：2.0 版本上线 career-ops Map，可检索数万家公司、数百万条职位；按简历为每个岗位打 1–5 分，自动定制符合 ATS 的简历与求职信，准备面试并跟踪投递进度。运行在本地 Claude Code、Codex 等 AI 命令行中，最终提交动作由本人把关。256 天 89,007 星、16,152 fork、767 个未结 issue，MIT。",
+    "highlight_zh": "亮点是把职位发现、匹配评分、材料定制与进度管理收进一条本地流水线，数据留在自己机器上。简历与求职信涉及大量个人信息，务必检查本地存储与模型调用路径；职位数据准确性与投递结果需自行抽验。"
+  },
+  "nexu-io/open-design": {
+    "summary_zh": "本地优先的协作式 AI 设计 agent 工作区：从一个 brief 出发，用编码 agent 或 OpenDesign Cloud 生成遵循设计系统的原型，覆盖动效、网站、应用、仪表板、演示、图片与视频；团队成员可以在同一个项目里共享、反馈并让 agent 继续迭代。采用 BYOK，最新版本 open-design-v0.27.4。233 天 112,494 星、12,629 fork、1,618 个未结 issue，Apache-2.0。",
+    "highlight_zh": "把「设计稿—原型—反馈—迭代」放在同一工作区，并允许自带模型与本地运行，适合对数据位置有要求的团队。云版本为托管收费服务；项目迭代极快、未结 issue 较多，生产使用前建议固定版本并核验 BYOK 密钥存放方式。"
+  },
+  "future-agi/omega": {
+    "summary_zh": "future-agi 推出的 TypeScript 开源框架，面向长时间运行、可自我改进的自主 agent 与 agent 团队：给定目标后连接工具与记忆，agent 可按计划或实时事件主动行动、跨崩溃持久化状态、跨会话保留记忆，作为团队协作并按已验证结果自我改进。仓库配套架构文档、示例与基准，7 天内连续发布 v1.3.0、v1.4.0、v1.4.1 三个版本。7 天 1,469 星、52 fork、138 个未结 issue，Apache-2.0。",
+    "highlight_zh": "关注点是「跨会话持久 + 事件驱动 + 团队协作」的长任务形态，而非单轮问答。项目刚上线一周、API 尚不稳定；自我改进与主动行动需要明确的审批与边界，接入前应先读架构文档并限制可执行工具范围。"
+  },
+  "CapSoftware/Cap": {
+    "summary_zh": "开源的 Loom 替代品：提供快速屏幕录制、本地剪辑、即时分享链接、评论、转录、观看分析与团队工作区，支持自定义域名与自定义 S3 存储，并可完整自托管。客户端以 Rust 与 Tauri 构建，覆盖 Mac 与多平台，版本 cap-v0.7.1。1,125 天 26,685 星、2,627 fork、976 个未结 issue。",
+    "highlight_zh": "适合希望把录屏与分享数据握在自己手里的团队，自托管 + 自带对象存储是主要差异点。仓库许可标注为 NOASSERTION，商用或二次分发前需确认 LICENSE 的具体条款；自托管还需准备 S3、数据库与域名等基础设施。"
+  },
+  "img2threejs/img2threejs": {
+    "summary_zh": "把一张参考图片重建成「纯代码、程序化、带质量门控、可做动画」的 Three.js 模型，主打 token 高效的 image-to-3D 路径：推荐直接生成原生程序化 Three.js，用代码精修各部件的形状与材质，不依赖网格生成服务；也提供 Hyper3D、Tripo 等可选生成器输出带纹理的 GLB 草稿。仓库包含 forge、grimoire、runtime、skills 与测试，版本已到 v2.5.0。155 天 23,315 星、1,983 fork、128 个未结 issue，Apache-2.0。",
+    "highlight_zh": "产出是可读可改的代码而非封闭网格，便于继续动画与参数化调优，也更省模型 token。程序化路线对复杂写实模型仍有上限，质量取决于门控与迭代次数；可选 GLB 草稿依赖第三方服务，使用前需确认其计费与数据条款。"
+  },
+  "ant-design/ant-design": {
+    "summary_zh": "企业级 UI 设计语言与 React 组件库，6.x 版本提供高质量开箱组件、TypeScript 静态类型、数十种语言国际化与基于 CSS-in-JS 的主题定制，配套设计资源与开发工具，最新发布 6.7.4。4,254 天 100,612 星、54,600 fork、1,174 个未结 issue，MIT。",
+    "highlight_zh": "适合需要稳定组件体系与统一设计规范的中后台项目。大版本之间的样式与 API 变化仍需逐项核对迁移说明；CSS-in-JS 主题方案对首屏与包体有额外开销，升级前建议先跑完视觉回归。"
+  },
+  "jonobr1/two.js": {
+    "summary_zh": "与渲染器无关的二维绘图 API：同一套接口可分别渲染到 WebGL、Canvas 2D 与 SVG，保持零运行时依赖，适合浏览器里的矢量图形、动效与交互场景。仓库新增浏览器模糊测试与安全策略，最新发布 v0.8.26。5,215 天 9,009 星、508 fork、33 个未结 issue，MIT。",
+    "highlight_zh": "轻量、API 直观，需要「一次编写、按需切换渲染后端」的 2D 项目可以优先评估。项目以单人维护为主且更新频率不高，复杂文本排版与高级滤镜能力有限，长期项目建议锁定版本并留有回退方案。"
+  },
+  "argoproj/argo-rollouts": {
+    "summary_zh": "Kubernetes 的渐进式交付控制器与一组 CRD，提供蓝绿、金丝雀、金丝雀分析、实验与渐进发布能力；可选集成 Ingress 控制器与服务网格做流量切分，并向多种指标源查询 KPI，自动推进或回滚发布。最新发布 v1.11.0，文档与示例齐全。2,951 天 3,655 星、1,292 fork、729 个未结 issue，Apache-2.0。",
+    "highlight_zh": "适合把发布拆成可观测、可自动回滚的步骤，是 Argo 生态里的成熟选择。与具体 Ingress/网格、指标后端的组合配置较复杂，未结 issue 较多意味着升级前应核对已知问题；引入 CRD 也意味着集群权限与运维复杂度上升。"
+  },
+  "apple/container": {
+    "summary_zh": "Apple 官方开源的 Mac 容器工具：以轻量虚拟机方式创建并运行 Linux 容器，使用 Swift 编写并针对 Apple 芯片优化，兼容标准 OCI 容器镜像与仓库，可拉取、运行与推送镜像；底层依赖 Containerization Swift 包。最新发布 1.8.0。565 天 52,406 星、1,818 fork、676 个未结 issue，Apache-2.0。",
+    "highlight_zh": "为 Apple 芯片 Mac 提供了去第三方虚拟机方案的原生 OCI 容器路径。仅面向 Apple 平台，与 Docker Desktop 在卷挂载、网络与 Compose 生态上的能力仍有差距；676 个未结 issue 说明边界场景还在补齐。"
+  },
+  "docker/compose": {
+    "summary_zh": "用 Compose 文件定义并运行多容器应用的标准工具：一个 YAML 描述多个服务、网络与卷，一条 docker compose up 即可拉起整套环境，已内置在 Docker Desktop 中，面向 Windows、macOS 与 Linux。仓库以 Go 开发，最新发布 v5.8.1，当前迭代集中在启动等待与停止/重启的边界修复。4,756 天 39,283 星、6,009 fork，仅 76 个未结 issue，Apache-2.0。",
+    "highlight_zh": "本地开发与单机部署的事实标准，v5 系列仍在持续优化 depends_on 与容器生命周期等细节。生产环境的编排仍应交由 Kubernetes 等平台；跨版本升级前建议核对 Compose 规范与插件兼容性。"
+  },
+  "envoyproxy/envoy": {
+    "summary_zh": "CNCF 托管的云原生高性能边缘、中间与服务代理，以 C++ 实现，支持动态配置、热重启、统计体系与通用数据面 API（xDS），是服务网格与网关的常见数据面选择。仓库持续合并来自多家公司的功能与修复，最新发布 v1.40.2。3,782 天 29,392 星、5,795 fork、1,951 个未结 issue，Apache-2.0。",
+    "highlight_zh": "功能全面、生态成熟，适合需要统一南北向与东西向流量的团队。配置模型与过滤器链学习成本较高，C++ 扩展门槛大；1,951 个未结 issue 与快速版本节奏要求升级前评估变更影响。"
+  },
+  "kestra-io/kestra": {
+    "summary_zh": "开源的事件驱动编排平台，统一数据、AI 与基础设施工作流的调度自动化：用声明式 YAML 描述流程，语言无关，支持 Git 版本化，面向百万级执行规模；2.0 版本内置 AI Copilot 可从界面或编码 agent 生成工作流，并提供插件生态与可视化编排界面。最新发布 v2.1.1。2,671 天 30,536 星、3,559 fork、659 个未结 issue，Apache-2.0。",
+    "highlight_zh": "适合把数据管道、运维任务与 AI agent 放在同一套声明式编排里管理，避免多套调度器并存。Java 运行时资源占用与插件版本兼容需要在部署前评估；2.x 属于新主版本，升级前应核对插件与流程迁移说明。"
+  },
+  "cockroachdb/cockroach": {
+    "summary_zh": "云原生分布式 SQL 数据库，底层是事务性、强一致的键值存储，提供水平扩展、跨磁盘/机器/机架乃至数据中心故障的自动容错、强一致 ACID 事务与熟悉的 SQL 接口，面向数据密集型的现代应用。4,697 天 32,674 星、4,191 fork、7,702 个未结 issue。",
+    "highlight_zh": "强一致与自动容灾是其核心卖点，适合对多地域可用性有要求的业务。仓库许可标注为 NOASSERTION，部署与商用前需确认具体许可条款；7,702 个未结 issue 与分布式架构带来的运维、延迟调优成本需提前评估。"
+  },
+  "zed-industries/zed": {
+    "summary_zh": "高性能多人协作代码编辑器，由 Atom 与 Tree-sitter 的作者打造，以 Rust 与自研 GPUI 框架实现，支持 macOS、Linux 与 Windows；近期提交加入对 ACP v2 agent 的会话回退、Wasmtime 升级与缓存 token 上报等改进，版本推进到 v1.33.0 / v1.34.0-pre。2,126 天 97,044 星、12,162 fork、2,781 个未结 issue。",
+    "highlight_zh": "启动与输入响应快、内置协作与 AI agent 接入是主要吸引力，适合愿意尝试新编辑器的主力开发者。许可同样标注为 NOASSERTION，需要确认条款；插件生态相比 VS Code 仍小，版本迭代快，工作流强依赖插件的人应先在团队内试用。"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "summary_zh": "面向 DeepSeek DSH（DeepSeek Harness）生态的终端界面插件：以 TypeScript 与 Ink/React 实现，主打高性能低占用、像素鲸鱼与流畅鼠标交互，npm 一键安装（@deepseek-ai/dsh + @deepseek-harness-tui/dsh-tui），也提供 Windows 离线一键安装包并内置 Node 与 DSH；通过 /auth 或 /provider 登录，/update 一键升级。126 天 9,110 星、433 fork、92 个未结 issue，版本 v0.21.3，MIT。",
+    "highlight_zh": "给 DSH 提供了开箱可用的 TUI 交互层，安装门槛低，适合习惯终端工作流的用户。项目自称「DSH 官方首推」，接入前建议以 DeepSeek 官方渠道核实其支持级别；需准备 DeepSeek API Key，版本迭代快且对 Node 版本有明确要求。"
+  },
+  "pointfreeco/swift-composable-architecture": {
+    "summary_zh": "Point-Free 出品的 Swift 应用架构库（TCA），强调一致、可理解的应用构建方式：以组合、测试与易用性为核心，适用于 SwiftUI、UIKit 以及 iOS、macOS、iPadOS、visionOS、tvOS、watchOS 等全部 Apple 平台。仓库正在准备 2.0 迁移，最新发布 1.27.0。2,418 天 15,045 星、1,690 fork，仅 34 个未结 issue，MIT。",
+    "highlight_zh": "大型 Swift 项目需要清晰状态管理与可测试性时的成熟方案，文档与社区示例充足。概念与样板代码较多，新成员学习曲线明显；2.0 迁移已在推进，长期项目应提前跟进迁移指南。"
+  },
+  "anshpay/simbox": {
+    "summary_zh": "面向移动与 Apple 开发的开源执行编排层：把 Linux 上的零虚拟机模拟器、秒级唤醒的 macOS KVM/TCG 虚拟机与团队自有 Mac 统一在一份声明式 simbox.toml 之下，提供策略/溯源路由、预检诊断（simbox doctor）、.simtrace/.simstate 与跨后端 CLI，并支持 Android、iOS 模拟器与可视化批量执行。构建在 x86Sim、reims-vgpu + QEMU、xtool 等上游引擎之上。9 天 3,580 星、331 fork、7 个未结 issue，MIT。",
+    "highlight_zh": "思路是把 macOS/iOS 构建与模拟执行从「必须有一台 Mac」里解耦出来，为团队自有硬件做统一调度。项目上线仅 9 天、主贡献者集中，且依赖多个上游引擎与 KVM 硬件虚拟化，落地前应跑通 doctor 预检并核对各上游许可与兼容矩阵。"
+  },
+  "zheznanohana/nekodrop": {
+    "summary_zh": "让 Windows 笔记本用自带无线网卡原生收发 AirDrop：已适配 Intel、Realtek RTL8852CE、MediaTek MT7902 等网卡，无需 USB 网卡、关闭安全启动、Linux 虚拟机或 Mac，Wi-Fi 照常上网；同时打通 OPPO 互传、小米互传、Google Quick Share、华为分享与 LocalSend，并提供跨生态规则中继。30 天 4,129 星、283 fork、31 个未结 issue，版本 v3.3.3，GPL-2.0。",
+    "highlight_zh": "对没有 Mac 的 Windows 用户，是少见的「用自带网卡直接互通」方案，覆盖主流国产互传协议。驱动级实现受网卡型号与系统更新影响较大，升级前需确认支持列表；协议兼容性非官方保证，GPL-2.0 对二次分发有源码义务。"
+  },
+  "ardia-browser/ardia": {
+    "summary_zh": "基于 Chromium 的免费开源浏览器：保留 Arc 的侧边栏与 Dia 的视觉风格，内置完整 uBlock Origin，且不内置 AI，而是通过 ardia CLI 接入用户自带的 agent（如 Claude Code、Codex）；提供 macOS、Windows、Linux、iPhone 与 Android 版本及 nightly 通道，仓库以 Rust 开发。180 天 4,469 星、587 fork、2,337 个未结 issue，GPL-3.0。",
+    "highlight_zh": "为喜欢 Arc 交互但希望开源、无厂商 AI 绑定的人提供了替代选择，自带 agent CLI 接入是亮点。2,337 个未结 issue 与夜间版节奏说明成熟度仍在爬坡，主力浏览器替换前应充分试用并确认标签/扩展迁移成本；GPL-3.0 需注意分发义务。"
+  }
+}
