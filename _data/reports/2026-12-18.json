@@ -1,0 +1,1820 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:53:14.562+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-17",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 905,
+    "unclassified": 66,
+    "selected": 20,
+    "suppressedByHistory": 234,
+    "sameDateExempt": 0,
+    "removed": 2,
+    "removedTotal": 2,
+    "offTopic": 0,
+    "watchlisted": 3,
+    "regenerated": true,
+    "categories": 6
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "BaaRai/ARTEX",
+          "owner": "BaaRai",
+          "name": "ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "homepage": "",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "artex",
+            "autonomous-agents",
+            "bug-bounty",
+            "docker",
+            "golang",
+            "linux"
+          ],
+          "stars": 45175,
+          "forks": 16236,
+          "open_issues": 210,
+          "starGain": 1083,
+          "heat": 1083,
+          "heatBasis": "snapshot",
+          "heatPercentile": 98,
+          "ageDays": 70,
+          "created_at": "2026-10-08T21:14:39Z",
+          "pushed_at": "2026-12-17T22:08:39Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 89.3,
+          "breakdown": {
+            "heat": 98,
+            "community": 91,
+            "activity": 71,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 43,
+            "backend": 41,
+            "devops": 42,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Autonomous penetration testing that keeps its receipts.\n\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it.\n\nQuick start · Install guide · Screenshots · How it works · Installation · Configuration · Security",
+            "features": [
+              "It explores, it doesn't chat. Goal decomposition, intent dispatch, worker execution and",
+              "Two graphs, one audit trail. The shared asset graph says what exists ; the per-task",
+              "Findings with evidence. A recording MITM proxy and a browser extension capture real traffic;",
+              "Autonomy with brakes. Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,",
+              "Self-hosted and model-agnostic. One Go binary with the Next.js UI embedded, PostgreSQL,",
+              "Asset graph (shared across tasks). One source of truth for root domain / subdomain / ip /",
+              "Exploration graph (per task). The task's reasoning and progress: goal / intent / fact /",
+              "Anchors link them. exploration anchors(node id, asset id) ties intents, facts and findings"
+            ],
+            "sections": [
+              "ARTEX",
+              "Quick start",
+              "Multi-provider workers",
+              "Screenshots",
+              "How it works",
+              "Dual-graph architecture: exploration graph + asset graph",
+              "The engine loop",
+              "Durable attack chains, shared worker memory",
+              "Features",
+              "Evidence, not chat logs",
+              "Control without slowing down",
+              "Assets and coverage",
+              "Platform",
+              "Installation"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 71236
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "blader/humanizer",
+          "owner": "blader",
+          "name": "humanizer",
+          "url": "https://github.com/blader/humanizer",
+          "homepage": "https://skills.sh/blader/humanizer",
+          "description": "Agent skill that removes signs of AI-generated writing from text",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-humanizer",
+            "ai-writing",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "codex",
+            "cursor"
+          ],
+          "stars": 81864,
+          "forks": 6509,
+          "open_issues": 6,
+          "starGain": 364,
+          "heat": 364,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 334,
+          "created_at": "2026-01-18T05:30:15Z",
+          "pushed_at": "2026-12-13T07:49:04Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.1,
+          "breakdown": {
+            "heat": 95,
+            "community": 92,
+            "activity": 30,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Make AI writing sound like you. An editing skill for English prose.\n\nClaude Code · Codex · Cursor · Claude Desktop · More ways to install\n\nNo terminal? Open the prompt, copy it into your chat and paste your draft underneath.",
+            "features": [
+              "Wikipedia’s Signs of AI writing, maintained by WikiProject AI Cleanup.",
+              "El Attar et al. studied which signals vary by model and subject.",
+              "Rallapalli et al. compared style across eight genres and eleven models."
+            ],
+            "sections": [
+              "Humanizer",
+              "Try it",
+              "What changes",
+              "Match your voice",
+              "Usage",
+              "Installation",
+              "Claude Code",
+              "Codex",
+              "Install as an agent plugin",
+              "Cursor",
+              "GitHub CLI",
+              "pi",
+              "Claude.ai and Claude Desktop",
+              "Other agents"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14064
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "truefoundry/trueforge",
+          "owner": "truefoundry",
+          "name": "trueforge",
+          "url": "https://github.com/truefoundry/trueforge",
+          "homepage": "https://trueforge.dev",
+          "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "agentic-ai",
+            "agents",
+            "engineering-team",
+            "harness",
+            "harness-engineering"
+          ],
+          "stars": 7235,
+          "forks": 623,
+          "open_issues": 180,
+          "starGain": 279,
+          "heat": 279,
+          "heatBasis": "trending",
+          "heatPercentile": 91,
+          "ageDays": 148,
+          "created_at": "2026-07-23T09:16:13Z",
+          "pushed_at": "2026-12-18T00:20:21Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84,
+          "breakdown": {
+            "heat": 91,
+            "community": 73,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 43,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "TrueForge runs the agent execution loop for you - model calls, MCP tools, skills, sandboxing, approvals, context management, and session state - and exposes it three ways: a chat UI , an HTTP API with a TypeScript SDK , and an embeddable UI SDK .\n\nBuilding an agent is easy. Running one well is not - you need streaming, session persistence, tool servers, sandboxing, approvals, and a UI. TrueForge gives you that out of the box:\n\n- Initial setup from catalogs - configure models, MCP servers, skills, and a sandbox once; agents pick from what you connected. Presets come from shipped YAML catalogs you can customize. - Any model provider - OpenAI, Anthropic, Google Gemini, and other catalog providers, or any OpenAI-compatible endpoint. - MCP tools - remote MCP servers with header auth or OAuth, including in-chat authorization. - Skills - git-backed SKILL.md instruction packs, loaded on demand in the sandbox. - Sandbox as a tool - isolated code/file execution (Daytona today; more providers planned), provisioned only when needed. Secrets stay in the harness. - Human checkpoints - tool approval, ask-user-questions, and Generative UI in chat. - Context engineering - subagents, deferred tool loading, Code Mode, large-result offloading, and compaction. - Chat UI + SDK - use the bundled UI, automate with @truefoundry/trueforge-sdk , or embed @truefoundry/trueforge-ui .",
+            "features": [
+              "Initial setup from catalogs - configure models, MCP servers, skills, and a sandbox once; agents pick from what you connected. Presets come f",
+              "Any model provider - OpenAI, Anthropic, Google Gemini, and other catalog providers, or any OpenAI-compatible endpoint.",
+              "MCP tools - remote MCP servers with header auth or OAuth, including in-chat authorization.",
+              "Skills - git-backed SKILL.md instruction packs, loaded on demand in the sandbox.",
+              "Sandbox as a tool - isolated code/file execution (Daytona today; more providers planned), provisioned only when needed. Secrets stay in the ",
+              "Human checkpoints - tool approval, ask-user-questions, and Generative UI in chat.",
+              "Context engineering - subagents, deferred tool loading, Code Mode, large-result offloading, and compaction.",
+              "Chat UI + SDK - use the bundled UI, automate with @truefoundry/trueforge-sdk , or embed @truefoundry/trueforge-ui ."
+            ],
+            "sections": [
+              "TrueForge",
+              "Why TrueForge?",
+              "Getting started",
+              "Quickstart with npx",
+              "Architecture",
+              "Documentation",
+              "Benchmarks",
+              "Contributing",
+              "Talk to us",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9360
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "coreyhaines31/marketingskills",
+          "owner": "coreyhaines31",
+          "name": "marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "homepage": "https://marketing-skills.com",
+          "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-seo",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "claude-skills",
+            "codex"
+          ],
+          "stars": 66923,
+          "forks": 10005,
+          "open_issues": 46,
+          "starGain": 170,
+          "heat": 170,
+          "heatBasis": "snapshot",
+          "heatPercentile": 86,
+          "ageDays": 336,
+          "created_at": "2026-01-15T19:45:23Z",
+          "pushed_at": "2026-12-17T20:00:15Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.6,
+          "breakdown": {
+            "heat": 86,
+            "community": 92,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 31
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the Agent Skills spec.\n\nBuilt by Corey Haines. Need hands-on help? Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing? Check out AI Marketing Training. Want an autonomous AI agent that uses these skills to be your CMO? Try Magister.\n\nNew to the terminal and coding agents? Check out the companion guide Coding for Marketers.",
+            "features": [
+              "Fork this repository",
+              "Customize skills for your specific needs",
+              "Clone your fork into your projects",
+              "cro - Pages and forms",
+              "signup - Registration flows",
+              "onboarding - Post-signup activation",
+              "popups - Modals and overlays",
+              "paywalls - In-app upgrade moments"
+            ],
+            "sections": [
+              "Marketing Skills for AI Agents",
+              "Partners",
+              "What are Skills?",
+              "How Skills Work Together",
+              "Available Skills",
+              "Installation",
+              "Option 1: CLI Install (Recommended)",
+              "Install all skills",
+              "Install specific skills by choosing skills from the menu",
+              "Install specific skills from cli",
+              "List available skills",
+              "Option 2: Claude Code Plugin",
+              "Add the marketplace",
+              "Install all marketing skills"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 27877
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "doorlessai/explainer-video",
+          "owner": "doorlessai",
+          "name": "explainer-video",
+          "url": "https://github.com/doorlessai/explainer-video",
+          "homepage": "https://doorlessai.github.io/explainer-video/",
+          "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+          "language": "HTML",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "claude-skills",
+            "code-animation",
+            "codex",
+            "codex-skill",
+            "cursor",
+            "data-visualization"
+          ],
+          "stars": 3215,
+          "forks": 490,
+          "open_issues": 3,
+          "starGain": 503,
+          "heat": 503,
+          "heatBasis": "snapshot",
+          "heatPercentile": 98,
+          "ageDays": 12,
+          "created_at": "2026-12-06T11:32:02Z",
+          "pushed_at": "2026-12-17T12:02:51Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.9,
+          "breakdown": {
+            "heat": 98,
+            "community": 67,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID · 🇪🇸 ES\n\nRecreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost.\n\n💬 One prompt → 🎨 Pick from 100+ viral YouTube styles → 🎬 Finished 1080p MP4 (voice, captions & sound)",
+            "features": [
+              "Request a YouTube Style : Drop a channel or reference video link + your niche — top community picks get built into the catalog next.",
+              "Get Featured : Share a clip you rendered to get showcased in this README and on @AveryRunsAI on X."
+            ],
+            "sections": [
+              "Explainer Video",
+              "Why Explainer Video?",
+              "Viral YouTube Styles, Recreated in Code",
+              "Quick Start",
+              "1. Install via your coding agent",
+              "2. Describe the film you want",
+              "One-line CLI install via skills.sh (Claude Code / Codex / Cu",
+              "Or manual full-engine clone",
+              "Google Antigravity (loads Skill + Explainer Studio side-pane",
+              "Claude Code",
+              "OpenAI Codex / Cursor",
+              "Full Catalog — 132 Styles Across 8 Collections",
+              "FAQ",
+              "Community & Style Requests"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 95272
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Vincentwei1021/video-shotcraft",
+          "owner": "Vincentwei1021",
+          "name": "video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
+          "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "ai-video",
+            "claude-code",
+            "claude-code-skills",
+            "claude-skills",
+            "codex",
+            "motion-design"
+          ],
+          "stars": 27695,
+          "forks": 2508,
+          "open_issues": 5,
+          "starGain": 218,
+          "heat": 218,
+          "heatBasis": "snapshot",
+          "heatPercentile": 89,
+          "ageDays": 152,
+          "created_at": "2026-07-19T11:44:41Z",
+          "pushed_at": "2026-12-17T15:52:51Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.6,
+          "breakdown": {
+            "heat": 89,
+            "community": 84,
+            "activity": 58,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "▶ Browse all 150 shots in the Gallery · 🎬 Watch the Showcase\n\nTell Claude Code or Codex \"make a promo for my product\". The agent captures your real pages, picks shots from a library of tuned motion recipes, storyboards the film, animates it with Remotion, cuts it to the beat, adds sound design, checks every frame and hands you a finished MP4 you can keep editing.\n\nIt is not a video generator. Every frame is drawn by code from your own screenshots and copy, so the result is sharp, on-brand and fully editable.",
+            "features": [
+              "2026-09 · Motion Workbench. Keep editing the delivered film in a CapCut-style browser editor.",
+              "2026-08 · video-talkcraft , the narration-video",
+              "2026-08 · JianYing (CapCut CN) export. The final film becomes an editable JianYing draft: per-shot clips,",
+              "Concurrency cap. remotion still/render fails with \"Maximum for --concurrency is 2\" on low-core",
+              "Old headless removal. Recent Chrome/Chromium dropped the old headless mode, so pointing Remotion at",
+              "Blocked CDN. If remotion.media is unreachable (common in mainland China), the automatic headless-shell",
+              "Code and docs: Apache-2.0.",
+              "Freesound audio: each file under its recorded license; retain the project manifest and publish required CC BY credits."
+            ],
+            "sections": [
+              "video-shotcraft",
+              "What it does",
+              "What's new",
+              "❤️ Sponsors",
+              "Install",
+              "Use",
+              "Shot library",
+              "Motion Workbench",
+              "What you get",
+              "Showcase",
+              "Requirements",
+              "Audio and assets",
+              "License",
+              "Acknowledgements"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20578
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "cathrynlavery/diagram-design",
+          "owner": "cathrynlavery",
+          "name": "diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "homepage": "https://diagramdesign.dev",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "codex",
+            "data-visualization",
+            "diagrams",
+            "drawio",
+            "mermaid",
+            "svg"
+          ],
+          "stars": 82709,
+          "forks": 5687,
+          "open_issues": 34,
+          "starGain": 177,
+          "heat": 177,
+          "heatBasis": "snapshot",
+          "heatPercentile": 87,
+          "ageDays": 245,
+          "created_at": "2026-04-16T18:01:16Z",
+          "pushed_at": "2026-12-16T00:51:18Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.7,
+          "breakdown": {
+            "heat": 87,
+            "community": 92,
+            "activity": 53,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop.\n\nInstall · What it makes · Quickstart · Match your brand · Import · Export · Contributing\n\n- \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\" - \"I need a quadrant showing Q2 projects by impact vs effort.\" - \"Give me a sequence of a bearer call with token refresh on 401.\" - \"Onboard diagram-design to https://yoursite.com\" (pulls your palette and fonts so every diagram after this one matches your site)",
+            "features": [
+              "\"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\"",
+              "\"I need a quadrant showing Q2 projects by impact vs effort.\"",
+              "\"Give me a sequence of a bearer call with token refresh on 401.\"",
+              "\"Onboard diagram-design to https://yoursite.com\" (pulls your palette and fonts so every diagram after this one matches your site)",
+              "uses: actions/checkout@v5",
+              "uses: cathrynlavery/diagram-design@main",
+              "SVG extracts the node and injects Google Fonts so it renders standalone in browsers, Figma, and Illustrator. If the root has neither width n",
+              "PNG rasterizes the diagram via Playwright at 2× by default. One-time setup: pip install playwright && playwright install chromium ."
+            ],
+            "sections": [
+              "Install",
+              "Pi: register the checkout as a local package",
+              "Claude Code: symlink the inner skill",
+              "Other Agent Skills hosts: create only the roots you use",
+              "How it compares",
+              "Why I built it",
+              "What it makes",
+              "Onboarding: make it look like your brand",
+              "The flow",
+              "What gets extracted",
+              "Contrast checks happen automatically",
+              "Accessible by default",
+              "Offline fonts",
+              "Manual override"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 66772
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "mermaid-js/mermaid",
+          "owner": "mermaid-js",
+          "name": "mermaid",
+          "url": "https://github.com/mermaid-js/mermaid",
+          "homepage": "https://mermaid.js.org",
+          "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+          "language": "TypeScript",
+          "topics": [
+            "diagrams",
+            "diagrams-as-code",
+            "documentation",
+            "flowchart",
+            "javascript",
+            "mindmap",
+            "typescript",
+            "uml-diagrams"
+          ],
+          "stars": 91562,
+          "forks": 9631,
+          "open_issues": 1455,
+          "starGain": 43,
+          "heat": 43,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 4429,
+          "created_at": "2014-11-01T23:52:32Z",
+          "pushed_at": "2026-12-18T01:52:36Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.6,
+          "breakdown": {
+            "heat": 89,
+            "community": 93,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Live Editor! 📖 Documentation 🚀 Getting Started 🌐 CDN 🙌 Join Us 简体中文 Try Live Editor previews of future releases: Develop Next\n\nMermaid v13 is a rewrite of Mermaid, and its code is now in this repository. It accepts the same diagram syntax as v12. It renders without a browser DOM, so it runs in Node, Deno, web workers and browsers, and the same input always gives the same output.\n\nThe layout of the repository changed with it. The code used to be in one package, packages/mermaid . It is now split into many packages under packages/ : core , one diagram- package for each diagram type, and optional plugins and layout engines. If you have a fork, a branch or an open pull request from before the change, the files it touches have moved.",
+            "features": [
+              "Repository layout: which folder is what",
+              "Architecture: how a diagram goes from text to output",
+              "Contributing guide: how to set up, what to run, and how to send a pull request",
+              "Migrating a v12 pull request: how to evaluate and port an open v12 pull request onto v13, with the cross-agent migrate-pr-v13 skill (Claude,",
+              "Plugin maker's guide: how to add a diagram type, a layout engine or an extension of your own",
+              "About",
+              "Examples",
+              "Release"
+            ],
+            "sections": [
+              "Mermaid v13: the code has been refactored & restructured",
+              "Table of content",
+              "About",
+              "Features",
+              "Examples",
+              "Flowchart [ docs - live editor ]",
+              "Sequence diagram [ docs - live editor ]",
+              "Gantt chart [ docs - live editor ]",
+              "Class diagram [ docs - live editor ]",
+              "State diagram [ docs - live editor ]",
+              "Pie chart [ docs - live editor ]",
+              "Git graph [experimental - live editor ]",
+              "Bar chart (using gantt chart) [ docs - live editor ]",
+              "User Journey diagram [ docs - live editor ]"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 26785
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "vercel/next.js",
+          "owner": "vercel",
+          "name": "next.js",
+          "url": "https://github.com/vercel/next.js",
+          "homepage": "https://nextjs.org",
+          "description": "The React Framework",
+          "language": "JavaScript",
+          "topics": [
+            "blog",
+            "browser",
+            "compiler",
+            "components",
+            "hybrid",
+            "nextjs",
+            "node",
+            "react"
+          ],
+          "stars": 144078,
+          "forks": 32180,
+          "open_issues": 4258,
+          "starGain": 25,
+          "heat": 25,
+          "heatBasis": "trending",
+          "heatPercentile": 83,
+          "ageDays": 3725,
+          "created_at": "2016-10-05T23:32:51Z",
+          "pushed_at": "2026-12-18T01:57:03Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.1,
+          "breakdown": {
+            "heat": 83,
+            "community": 98,
+            "activity": 80,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "readme.md",
+            "excerpt": "Used by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrating powerful Rust-based JavaScript tooling for the fastest builds.\n\n- Visit our Learn Next.js course to get started with Next.js. - Visit the Next.js Showcase to see more sites built with Next.js.\n\nVisit https://nextjs.org/docs to view the full documentation.",
+            "features": [
+              "Visit our Learn Next.js course to get started with Next.js.",
+              "Visit the Next.js Showcase to see more sites built with Next.js."
+            ],
+            "sections": [
+              "Getting Started",
+              "Documentation",
+              "Community",
+              "Contributing",
+              "Good First Issues:",
+              "Security"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3105
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "danielwh2/ply2d",
+          "owner": "danielwh2",
+          "name": "ply2d",
+          "url": "https://github.com/danielwh2/ply2d",
+          "homepage": "https://sprite-stacking.dev",
+          "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "aseprite",
+            "canvas",
+            "claude-code",
+            "codex",
+            "cursor",
+            "fake-3d",
+            "game-engine"
+          ],
+          "stars": 2625,
+          "forks": 214,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 424.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 27,
+          "created_at": "2026-11-20T14:32:43Z",
+          "pushed_at": "2026-12-17T23:12:35Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 99,
+            "community": 64,
+            "activity": 55,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Install · Quick start · Formats · Adapters · Benchmarks · How it works · Agent skill\n\nBring a .glb , .obj , .vox , .aseprite , or PNG slice strip and render shaded, outlined fake-3D sprites on a plain 2D canvas. No WebGL context, no shaders, and zero runtime dependencies. Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity, plus the original coding-agent skill. By Daniel White.\n\nRendered directly with ply2d on a CPU 2D buffer (no WebGL): Monaco F1, Alpine Cottage, Headland Lighthouse, Riviera Villa, and Superyacht. Browse the gallery .",
+            "features": [
+              "Live uncached. A real GPU wins at every count, and 1,000 uncached cars exceed a 16.6 ms 60 fps frame on CPU.",
+              "72-angle cache. Copying only visible opaque spans beats Metal end to end at 100 and 1,000 cars. The tradeoff is fixed lighting and 5-degree ",
+              "No GPU (SwiftShader). Uncached CPU is 14.7x faster at 100 cars. Cached is 179x to 579x faster.",
+              "You need perspective cameras or full free-look.",
+              "You need fullscreen 1080p or 4K fill rate, or thousands of unique uncached objects.",
+              "You need PBR reflections, dynamic shadow maps, or skeletal skinning.",
+              "You already load Three.js, Babylon.js, or PlayCanvas on the page.",
+              "Vanilla turntable using procedural createVolume ."
+            ],
+            "sections": [
+              "Install",
+              "Quick start",
+              "React",
+              "Vanilla JS and TypeScript",
+              "2.5D game loop and depth-sorted FX",
+              "Formats and CLI",
+              "Engine adapters",
+              "Subpath exports",
+              "Benchmarks",
+              "Frame time vs Three.js",
+              "Memory",
+              "Use a 3D engine instead when",
+              "How it works",
+              "Coding-agent skill"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17402
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "storytold/pdfcraft",
+          "owner": "storytold",
+          "name": "pdfcraft",
+          "url": "https://github.com/storytold/pdfcraft",
+          "homepage": "https://getartcraft.com/apps/pdfcraft",
+          "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+          "language": "Rust",
+          "topics": [
+            "document-processing",
+            "documents",
+            "pdf",
+            "pdf-generation",
+            "pdf-processing",
+            "pdf-tools",
+            "pdf-viewer",
+            "rust"
+          ],
+          "stars": 23786,
+          "forks": 8116,
+          "open_issues": 4456,
+          "starGain": 164,
+          "heat": 164,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 79,
+          "created_at": "2026-09-30T13:39:37Z",
+          "pushed_at": "2026-12-18T01:34:38Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.8,
+          "breakdown": {
+            "heat": 93,
+            "community": 86,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The PDF workbench; an open-source, modern PDF reader and editor, built in pure Rust. Read, organize, combine, split and secure PDFs in a fast, native app, written in Rust from the ground up. macOS · Windows · Linux · FreeBSD · the web\n\nPdfCraft on getartcraft.com · ArtCraft · All Crafting Apps\n\nThe PdfCraft Showcase, a 13-page specimen PDF, open with the All tools panel and threaded comments.",
+            "features": [
+              "Discord: discord.gg/artcraft . This is the fastest way to get help and share feedback. The app has a Discord button in its title bar.",
+              "Collect a Windows startup log if the app opens a frozen window.",
+              "Web page: getartcraft.com/apps/pdfcraft",
+              "Source: github.com/storytold/pdfcraft",
+              "Deep zoom stays sharp. Large pages render in tiles, so text stays crisp at any magnification.",
+              "Built to survive bad files. Every page renders in isolation and damaged documents are repaired. Across the 983-file pdf.js test corpus the r",
+              "Layouts for every task: continuous, single page, two-up, view rotation, full screen and a distraction-free Read mode.",
+              "Light and dark themes , both designed to be easy on the eyes for long sessions."
+            ],
+            "sections": [
+              "Community",
+              "Highlights",
+              "Faithful",
+              "Fearless",
+              "Yours",
+              "Read anything, beautifully",
+              "Find it, select it, copy it",
+              "Navigate long documents",
+              "Organize pages like cards on a table",
+              "Combine and split without losing a thing",
+              "Open protected documents and respect their rules",
+              "Comments, forms, layers and attachments",
+              "Scan pages, then read the words back before trusting them",
+              "Every tool, one keystroke away"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 47406
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "rust-unofficial/awesome-rust",
+          "owner": "rust-unofficial",
+          "name": "awesome-rust",
+          "url": "https://github.com/rust-unofficial/awesome-rust",
+          "homepage": "",
+          "description": "A curated list of Rust code and resources.",
+          "language": "Rust",
+          "topics": [
+            "awesome",
+            "rust"
+          ],
+          "stars": 61586,
+          "forks": 3967,
+          "open_issues": 32,
+          "starGain": 50,
+          "heat": 50,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 4537,
+          "created_at": "2014-07-17T10:45:10Z",
+          "pushed_at": "2026-12-15T09:06:23Z",
+          "license": "CC0-1.0",
+          "rating": 4,
+          "composite": 81.2,
+          "breakdown": {
+            "heat": 92,
+            "community": 89,
+            "activity": 49,
+            "maturity": 73
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Applications - Audio and Music - Blockchain - Database - Embedded - Emulators - File manager - Finance - Games - Graphics - Image processing - Industrial automation - Message Queue - MLOps - Observability - Operating systems - Package Managers - Payments - Productivity - Routing protocols - Security tools - Social networks - System tools - Task scheduling - Text editors - Text processing - Utilities - Video - Virtualization - Web - Web Servers - Workflow Automation - Development tools - Build system - Debugging - Deployment - Embedded - FFI - Formatters - IDEs - Profiling - Services - Static analysis - Testing - Transpiling - Tunnel - Libraries - Artificial Intelligence - Genetic algorithms - Google Gemini - Machine learning - OpenAI - Tooling - Astronomy - Asynchronous - Audio and Music - Authentication - Automotive - Bioinformatics - Caching - Cloud - Command-line - Compression - Computation - Concurrency - Configuration - Cryptography - Data processing - Data streaming - Data structures - Data visualization - Database - Date and time - Distributed systems - Domain driven design - eBPF - Email - Encoding - Filesystem - Finance - Functional Programming - Game development - Geospatial - Graph algorithms - Graphics - GUI - Home automation - Image processing - Language specification - Licensing - Logging - Macro - Markup language - Memory management - Mobile - Network programming - Parsing - Peripherals - Platform specific - Reverse engineering - Scripting - Simulation - Soci",
+            "features": [
+              "Applications",
+              "Audio and Music",
+              "Blockchain",
+              "Database",
+              "Embedded",
+              "Emulators",
+              "File manager",
+              "Finance"
+            ],
+            "sections": [
+              "Awesome Rust",
+              "Applications",
+              "Audio and Music",
+              "Blockchain",
+              "Database",
+              "Embedded",
+              "Emulators",
+              "File manager",
+              "Finance",
+              "Games",
+              "Graphics",
+              "Image processing",
+              "Industrial automation",
+              "Message Queue"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 471986
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "komari-monitor/komari",
+          "owner": "komari-monitor",
+          "name": "komari",
+          "url": "https://github.com/komari-monitor/komari",
+          "homepage": "https://ss.akz.moe",
+          "description": "A simple server monitor tool.",
+          "language": "Go",
+          "topics": [
+            "monitoring",
+            "monitoring-tool",
+            "remote-control"
+          ],
+          "stars": 7716,
+          "forks": 859,
+          "open_issues": 6,
+          "starGain": 32,
+          "heat": 32,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 607,
+          "created_at": "2025-04-19T16:34:16Z",
+          "pushed_at": "2026-12-17T07:43:46Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78.1,
+          "breakdown": {
+            "heat": 86,
+            "community": 74,
+            "activity": 56,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Komari is a lightweight, self-hosted server monitoring solution. It provides a simple and efficient way to track server performance through a web interface, with metrics collected by a lightweight agent.\n\n- Real-time monitoring : Displays monitoring data at one-second intervals. - Lightweight and efficient : Uses minimal system resources and works well on servers of any size. - Self-hosted : Keeps you in control of your data and privacy. - Web interface : Provides an intuitive, easy-to-use monitoring dashboard. - Extensible : Supports custom themes and plugins.\n\nFor instructions on Docker deployment, binary installation, building from source, and updates, see the installation guide.",
+            "features": [
+              "Real-time monitoring : Displays monitoring data at one-second intervals.",
+              "Lightweight and efficient : Uses minimal system resources and works well on servers of any size.",
+              "Self-hosted : Keeps you in control of your data and privacy.",
+              "Web interface : Provides an intuitive, easy-to-use monitoring dashboard.",
+              "Extensible : Supports custom themes and plugins."
+            ],
+            "sections": [
+              "Komari",
+              "Features",
+              "Quick Start",
+              "Screenshots",
+              "Sponsors",
+              "Contributors",
+              "Support the Project"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9917
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "seaweedfs/seaweedfs",
+          "owner": "seaweedfs",
+          "name": "seaweedfs",
+          "url": "https://github.com/seaweedfs/seaweedfs",
+          "homepage": "https://seaweedfs.com",
+          "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+          "language": "Go",
+          "topics": [
+            "blob-storage",
+            "cloud-drive",
+            "distributed-file-system",
+            "distributed-storage",
+            "erasure-coding",
+            "fuse",
+            "hadoop-hdfs",
+            "hdfs"
+          ],
+          "stars": 36646,
+          "forks": 3179,
+          "open_issues": 716,
+          "starGain": 18,
+          "heat": 18,
+          "heatBasis": "trending",
+          "heatPercentile": 69,
+          "ageDays": 4539,
+          "created_at": "2014-07-14T16:41:37Z",
+          "pushed_at": "2026-12-18T00:30:25Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 78.3,
+          "breakdown": {
+            "heat": 69,
+            "community": 86,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "SeaweedFS is a simple and highly scalable distributed file system. There are two objectives:\n\n1. to store billions of files! 2. to serve the files fast!\n\nOne SeaweedFS cluster serves an S3 object store, a POSIX file system, a lakehouse with S3 Tables and a built-in Iceberg REST Catalog, and vector search with S3 Vector Buckets, all on shared storage. Each blob is one disk read away, capacity grows by starting another volume server, and cloud storage can be cached or tiered transparently. Blob reads and writes have O(1) complexity and can run at the full speed supported by the underlying hardware.",
+            "features": [
+              "to store billions of files!",
+              "to serve the files fast!",
+              "Download Binaries for different platforms",
+              "Wiki Documentation",
+              "HTTP REST API for the filer, master, and volume servers",
+              "Community: Slack, Twitter, Telegram, Reddit, Mailing List",
+              "SeaweedFS White Paper and introduction slides: 2025.5, 2021.5, 2019.3",
+              "Quick Start"
+            ],
+            "sections": [
+              "SeaweedFS",
+              "Quick Start",
+              "One command",
+              "Docker",
+              "Docker Compose",
+              "Kubernetes with Helm",
+              "Build from source",
+              "Development builds",
+              "Scale out",
+              "Why SeaweedFS",
+              "Fast",
+              "Scalable",
+              "The most complete S3 API",
+              "A data warehouse with S3 Tables"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 38573
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "azakhary/humanoit",
+          "owner": "azakhary",
+          "name": "humanoit",
+          "url": "https://github.com/azakhary/humanoit",
+          "homepage": "https://humanoit.dev",
+          "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+          "language": "JavaScript",
+          "topics": [],
+          "stars": 1643,
+          "forks": 228,
+          "open_issues": 5,
+          "starGain": null,
+          "heat": 563.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 2,
+          "created_at": "2026-12-15T16:09:30Z",
+          "pushed_at": "2026-12-17T22:02:15Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.5,
+          "breakdown": {
+            "heat": 100,
+            "community": 61,
+            "activity": 78,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "[▶ Watch the full demo (1:16)][demo] · Open the editor\n\nRun locally · First character · Editor guide · Export · Contribute\n\nThink of the body and face controls in MetaHuman Creator , the strand grooming tools in Ornatrix and the pattern-based clothing design in Marvelous Designer . Humanoit brings these workflows together in one open-source 3D editor.",
+            "features": [
+              "Start Companion. Review Show command , copy the Terminal or PowerShell command and run it in a second terminal. Leave it open. If Companion ",
+              "Connect and download. Verify the editor address in the approval window, choose Allow connection , review the listed packages and terms, then",
+              "Choose your Projects folder from Open or Save As . With Remember this connection enabled, Humanoit reconnects until you choose Disconnect in",
+              "Test without character files with npm run test:public . Run npm test for the full suite with local packages.",
+              "Explore the code in the editor, hair tools, clothing tools, Companion and package catalog.",
+              "Host the editor or connect an assistant using the browser and MCP guide. The Companion guide covers native tools and hardware support.",
+              "Report a bug or send a change using the contribution guide. Please report security issues privately."
+            ],
+            "sections": [
+              "Three creative workflows. One browser tab.",
+              "Run locally",
+              "Your first character",
+              "Save and export",
+              "Development",
+              "License and credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8194
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "manaflow-ai/cmux",
+          "owner": "manaflow-ai",
+          "name": "cmux",
+          "url": "https://github.com/manaflow-ai/cmux",
+          "homepage": "https://cmux.com",
+          "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+          "language": "Swift",
+          "topics": [
+            "amp",
+            "claude-code",
+            "cli",
+            "codex",
+            "coding-agents",
+            "gemini",
+            "ghostty",
+            "macos"
+          ],
+          "stars": 29238,
+          "forks": 2762,
+          "open_issues": 15678,
+          "starGain": 32,
+          "heat": 32,
+          "heatBasis": "trending",
+          "heatPercentile": 77,
+          "ageDays": 324,
+          "created_at": "2026-01-28T10:03:24Z",
+          "pushed_at": "2026-12-18T01:58:17Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 82.2,
+          "breakdown": {
+            "heat": 77,
+            "community": 85,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English 日本語 Tiếng Việt 简体中文 繁體中文 한국어 Deutsch Español Français Italiano Dansk Polski Русский Bosanski العربية Norsk Português (Brasil) ไทย Türkçe ភាសាខ្មែរ Українська\n\nNotification rings Panes get a blue ring and tabs light up when coding agents need your attention Notification panel See all pending notifications in one place, jump to the most recent unread In-app browser Split a browser alongside your terminal with a scriptable API ported from agent-browser Vertical + horizontal tabs Sidebar shows git branch, linked PR status/number, working directory, listening ports, and latest notification text. Split horizontally and vertically. SSH cmux ssh user@remote creates a workspace for a remote machine. Pass --command 'omp \"investigate auth\"' to run an initial command once in its first remote terminal. Browser panes route through the remote network so localhost just works. Drag an image into a remote session to upload via scp. Claude Code Teams cmux claude-teams runs Claude Code's teammate mode with one command. Teammates spawn as native splits with sidebar metadata and notifications. No tmux required.\n\n- Browser import — Import cookies, history, and sessions from Chrome, Firefox, Arc, and 20+ browsers so browser panes start authenticated - Custom commands — Define project-specific actions in cmux.json that launch from the command palette - Programmable — CLI and socket API to create workspaces, split panes, send keystrokes, and automate the browser - Native macOS app — Built with",
+            "features": [
+              "Browser import — Import cookies, history, and sessions from Chrome, Firefox, Arc, and 20+ browsers so browser panes start authenticated",
+              "Custom commands — Define project-specific actions in cmux.json that launch from the command palette",
+              "Programmable — CLI and socket API to create workspaces, split panes, send keystrokes, and automate the browser",
+              "Native macOS app — Built with Swift and AppKit, not Electron. Fast startup, low memory.",
+              "Ghostty compatible — Reads your existing ~/.config/ghostty/config for themes, fonts, and colors",
+              "GPU-accelerated — Powered by libghostty for smooth rendering",
+              "Keyboard shortcuts — Extensive shortcuts for workspaces, splits, browser, and more",
+              "Open source — Free and GPL-licensed"
+            ],
+            "sections": [
+              "Features",
+              "Install",
+              "DMG (recommended)",
+              "Homebrew",
+              "Shell completion",
+              "Why cmux?",
+              "The Zen of cmux",
+              "Documentation",
+              "Keyboard Shortcuts",
+              "Workspaces",
+              "Surfaces",
+              "Split Panes",
+              "Browser",
+              "Notifications"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 27936
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "lymvista/DeskDive",
+          "owner": "lymvista",
+          "name": "DeskDive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "homepage": "https://lymvista.github.io/DeskDive/",
+          "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+          "language": "Rust",
+          "topics": [
+            "codex",
+            "computer-use",
+            "computer-use-agent",
+            "deepseek",
+            "desktop-agent",
+            "desktop-automation",
+            "gemini-live",
+            "gui-agent"
+          ],
+          "stars": 2324,
+          "forks": 271,
+          "open_issues": 55,
+          "starGain": null,
+          "heat": 797,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 3,
+          "created_at": "2026-12-15T09:45:49Z",
+          "pushed_at": "2026-12-18T01:08:25Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87,
+          "breakdown": {
+            "heat": 97,
+            "community": 63,
+            "activity": 86,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 14,
+            "ai": 21,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "~17 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model.\n\nDownload · Quick start · Models &amp; Cost · MCP · Safety · Benchmarks · FAQ\n\nDiscussions · Contributing · Governance · Security · Website · Engineering Notes",
+            "features": [
+              "Ask by voice or text to inspect an open window, summarize a UI error, or fill out a form across desktop apps.",
+              "Point a coding agent at your live browser via MCP to reproduce a layout bug, apply a fix, and verify the rendered result.",
+              "Run fully offline with local Ollama + local Whisper STT ( openai-transcribe ) so screen frames and audio never leave your machine.",
+              "Step in physically with your mouse or keyboard at any time to pause, or lock destructive clicks behind a local Confirm button.",
+              "Windows first run : Binaries are not Authenticode-signed yet. Verify the archive against SHA256SUMS if desired, and click More info - Run an",
+              "macOS setup : See docs/macos.md for Gatekeeper clearance ( xattr -d com.apple.quarantine ), Screen Recording + Accessibility permissions, no",
+              "Linux X11 / Wayland : Primarily tested on Linux X11; Wayland desktops with XWayland work automatically, and --features wayland capture is do",
+              "Store API keys locally outside git (skip this step if using local Ollama + deskdive.example.toml ):"
+            ],
+            "sections": [
+              "DeskDive",
+              "Download",
+              "Let your coding agent install and wire it",
+              "Install directly or download a release binary",
+              "Linux or macOS",
+              "From source (Rust 1.89+)",
+              "Windows (PowerShell)",
+              "Quick start",
+              "Try it first with zero API keys",
+              "Connect a model and run",
+              "Models and cost",
+              "Use DeskDive from coding agents (MCP)",
+              "Safety and what leaves your computer",
+              "How DeskDive works"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17503
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "clash-verge-rev/clash-verge-rev",
+          "owner": "clash-verge-rev",
+          "name": "clash-verge-rev",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+          "homepage": "https://www.clashverge.dev",
+          "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+          "language": "TypeScript",
+          "topics": [
+            "clash",
+            "clash-meta",
+            "clash-verge",
+            "linux",
+            "mac",
+            "mihomo",
+            "tauri-app",
+            "windows"
+          ],
+          "stars": 165457,
+          "forks": 11839,
+          "open_issues": 602,
+          "starGain": 322,
+          "heat": 322,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 1122,
+          "created_at": "2023-11-21T18:24:03Z",
+          "pushed_at": "2026-12-18T01:54:18Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 92.2,
+          "breakdown": {
+            "heat": 94,
+            "community": 97,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Languages: English · Español · فارسی · 日本語 · 한국어 · Português · Русский · 简体中文\n\n请到发布页面下载对应的安装包：Release page Go to the Release page to download the corresponding installation package Supports Windows (x64/x86), Linux (x64/arm64) and macOS 11+ (intel/apple). 支持 Windows (x64/x86)、Linux (x64/arm64) 和 macOS 11+ (intel/apple)。\n\n- 💻 多次 技术迭代后 全新亮相。 - 🗺 全 高速稳定 正价节点。 - 🌏 海外团队 ，不跑路 - 🚀 线路 冗余 设计， 自动化运维 对抗各类封锁 - 👨‍🦲 团队架构师为 大厂 网络架构师 - 💰 极致 稳定 ，亲民价 价格 - 🌐 全面支持 流媒体及各AI访问 - 🙋 7 12小时真人客服。解决您的各类问题。",
+            "features": [
+              "💻 多次 技术迭代后 全新亮相。",
+              "🗺 全 高速稳定 正价节点。",
+              "🌏 海外团队 ，不跑路",
+              "🚀 线路 冗余 设计， 自动化运维 对抗各类封锁",
+              "👨‍🦲 团队架构师为 大厂 网络架构师",
+              "💰 极致 稳定 ，亲民价 价格",
+              "🌐 全面支持 流媒体及各AI访问",
+              "🙋 7 12小时真人客服。解决您的各类问题。"
+            ],
+            "sections": [
+              "Preview",
+              "Install",
+              "TG 频道: @clash verge rev",
+              "Promotion",
+              "✈️ AI云边 -- 全新架构机场 ClaudeBorder",
+              "🤖 GPTKefu —— 与 Crisp 深度整合的 AI 智能客服平台",
+              "⚡️ Anyuse —— 给 AI Agent 一站打通海内外搜索、社媒追踪与多模态 API",
+              "Features",
+              "FAQ",
+              "Donation",
+              "Development",
+              "Contributions",
+              "Acknowledgement",
+              "Privacy"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5899
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "totec448-spec/chat-on-steroids",
+          "owner": "totec448-spec",
+          "name": "chat-on-steroids",
+          "url": "https://github.com/totec448-spec/chat-on-steroids",
+          "homepage": "",
+          "description": "Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows.",
+          "language": "TypeScript",
+          "topics": [
+            "automation",
+            "chatgpt",
+            "chrome-extension",
+            "electron",
+            "linux",
+            "local-first",
+            "macos",
+            "mcp"
+          ],
+          "stars": 5967,
+          "forks": 774,
+          "open_issues": 84,
+          "starGain": null,
+          "heat": 433.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 117,
+          "created_at": "2026-08-22T14:16:24Z",
+          "pushed_at": "2026-12-18T01:35:04Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.9,
+          "breakdown": {
+            "heat": 95,
+            "community": 72,
+            "activity": 70,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 12,
+            "ai": 21,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Work on the real project. Let ChatGPT read and edit files, run tests, keep terminals open and use your desktop. Follow the actual tool results as they arrive.\n\nGive it a team. Split independent jobs across workers, then bring their results back. Workers keep their context, so the next task can pick up where they left off.\n\nStay in control of long tasks. Send a correction while work runs. Goal follows unfinished work; Loop keeps working within your brief. Compact & Resume carries the session and worker history into a fresh chat.",
+            "features": [
+              "Pick the model and effort per chat , with the same controls ChatGPT offers.",
+              "Folders you control. Choose exactly which folders ChatGPT may touch, and what it may do there.",
+              "Limit how many chats work at once , so a busy day does not hit your usage in one burst.",
+              "Command output in a dock. Watch what a running command prints, read-only, and stop it with one click.",
+              "Skills, plugins and pets , 13 languages, light and dark.",
+              "Respect limits and access decisions. Workers, Goal/Loop, Compact & Resume and finish checkpoints organize work; they do not grant extra quot",
+              "Respect safety decisions. Do not use local tools, browser control, plugins or another worker to carry out an action that the provider blocke",
+              "Understand the integration. CoS connects local tools through MCP. Its browser extension also observes and automates the ChatGPT browser UI a"
+            ],
+            "sections": [
+              "What you get",
+              "When it needs a human, it says so",
+              "Know what your chats are doing, away from your desk",
+              "When a chat is stuck, one row tells you why",
+              "Give a project more context, not more access",
+              "Link your own Telegram bot in a minute",
+              "Keep chats in projects",
+              "Responsible use and provider rules",
+              "Get started"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 11667
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "flutter/flutter",
+          "owner": "flutter",
+          "name": "flutter",
+          "url": "https://github.com/flutter/flutter",
+          "homepage": "https://flutter.dev",
+          "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+          "language": "Dart",
+          "topics": [
+            "android",
+            "app-framework",
+            "cross-platform",
+            "dart",
+            "dart-platform",
+            "desktop",
+            "flutter",
+            "flutter-package"
+          ],
+          "stars": 181675,
+          "forks": 31513,
+          "open_issues": 13703,
+          "starGain": 41,
+          "heat": 41,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 4304,
+          "created_at": "2015-03-06T22:54:58Z",
+          "pushed_at": "2026-12-18T01:50:41Z",
+          "license": "BSD-3-Clause",
+          "rating": 4,
+          "composite": 84.6,
+          "breakdown": {
+            "heat": 74,
+            "community": 100,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Flutter is Google's SDK for crafting beautiful, fast user experiences for mobile, web, and desktop from a single codebase. Flutter works with existing code, is used by developers and organizations around the world, and is free and open source.\n\nInstall Flutter Flutter documentation Development wiki Contributing to Flutter\n\nFor release and other announcements, join the flutter-announce mailing list. Our documentation also tracks breaking changes across releases.",
+            "features": [
+              "Install Flutter",
+              "Flutter documentation",
+              "Development wiki",
+              "Contributing to Flutter"
+            ],
+            "sections": [
+              "Documentation",
+              "Terms of service",
+              "About Flutter",
+              "Beautiful user experiences",
+              "Fast results",
+              "Productive development",
+              "Extensible and open model"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6946
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "JustVugg/colibri",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "mw00/project-maya",
+      "category": "ai",
+      "lastPushed": "2026-11-23",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "vxcontrol/pentagi",
+      "category": "ai",
+      "lastPushed": "2026-11-25",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-19",
+      "times": 1
+    },
+    {
+      "full_name": "langchain4j/langchain4j",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "modelsphere/modelsphere",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "apache/seatunnel",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "wuyoscar/AISafetyHot",
+      "category": "ai",
+      "lastPushed": "2026-11-21",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "Tranzoe/redgate-sql-toolbelt-essentials",
+      "category": "data",
+      "score": 3.5
+    },
+    {
+      "full_name": "Ralphfernandes2546/navicat-for-mongodb-17",
+      "category": "data",
+      "score": 3.5
+    },
+    {
+      "full_name": "merge-online/sql-prompt-11",
+      "category": "data",
+      "score": 3.5
+    }
+  ],
+  "reviewedAt": "2026-12-18T02:27:05.586Z"
+}

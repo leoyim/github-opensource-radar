@@ -1,0 +1,82 @@
+{
+  "BaaRai/ARTEX": {
+    "summary_zh": "自托管的多智能体自主渗透测试系统（社区延续自 Autumn-27/ARTEX）：规划器把目标拆成意图分发给工作进程，工作进程调用真实工具执行，每条发现都绑定回产生它的资产与 HTTP 流量。以「探索图 + 资产图」两张图组织证据——资产图全局共享域名、子域、IP 与端点，探索图记录单个任务的目标、意图与事实，二者用锚点关联；内置记录型 MITM 代理与浏览器扩展采集真实请求响应，并提供人工审批、argv 前缀规则与范围白名单等约束；单个 Go 二进制内嵌 Next.js 界面，PostgreSQL 存储，模型供应商无关。70 天 45,175★、16,236 fork、210 未结 issue，AGPL-3.0。",
+    "highlight_zh": "强调「证据而非聊天记录」的授权测试框架，适合对自有资产做持续安全验证。只能在书面授权范围内使用；AGPL-3.0 对二次分发有约束，较高的 fork 比例也说明其中不少是以部署方式使用。"
+  },
+  "blader/humanizer": {
+    "summary_zh": "一个让英文文章去掉「AI 腔」的编辑技能：整理 AI 文本的典型痕迹并逐条改写，让行文贴近写作者本人。规则参考 Wikipedia 的 Signs of AI writing（WikiProject AI Cleanup）及相关风格变异研究，包含「匹配你的语气」流程，支持 Claude Code、Codex、Cursor、Claude 网页与桌面端等宿主，也可只复制提示词使用。仓库以技能说明与提示词为主体，结构清晰。334 天 81,864★、6,509 fork、6 未结 issue，MIT。",
+    "highlight_zh": "面向英文写作润色的轻量技能，规则公开可查，便于审阅与本地化改写。它只管风格不核事实，非英文文本效果有限；用于正式材料前仍需人工复核语义是否被改动。"
+  },
+  "truefoundry/trueforge": {
+    "summary_zh": "开源的 Agent 执行框架：把模型调用、MCP 工具、技能、沙箱、人工审批、上下文管理与会话状态统一收进运行时，并以聊天界面、HTTP API（TypeScript SDK）和内嵌 UI SDK 三种方式对外提供。支持按目录配置模型供应商（OpenAI、Anthropic、Gemini 及任意 OpenAI 兼容端点）、远程 MCP 服务器（header 或 OAuth 鉴权）与 git 托管的 SKILL.md 技能包；沙箱按需创建（目前接 Daytona），上下文侧提供子代理、延迟工具加载、Code Mode、大结果卸载与压缩；可单进程 SQLite 本地运行，也可用 Postgres + Redis、Docker Compose 或 Helm 托管。148 天 7,235★、623 fork、180 未结 issue，MIT。",
+    "highlight_zh": "把 Agent 运行时里最容易重复造轮子的部分（流式、审批、沙箱、会话）打包成可自托管组件，适合团队直接复用。版本迭代快（0.190 线），升级前读变更日志；沙箱供应商可选面仍窄。"
+  },
+  "coreyhaines31/marketingskills": {
+    "summary_zh": "面向营销职能的 Agent 技能合集：把转化率优化、文案、SEO、分析、增长工程等任务整理为可按需加载的技能说明，面向用 Claude Code、Codex、Cursor、Windsurf 做营销的技术营销者与创始人。技能覆盖页面与表单、注册引导、弹窗与付费墙、SEO 等具体环节，可按主题单独安装或用 CLI 一次装全，原生支持 Agent Skills 规范。336 天 66,923★、10,005 fork、46 未结 issue，MIT。",
+    "highlight_zh": "把营销方法论固化成 agent 可直接调用的操作说明，适合作为营销类任务的起点模板。内容以方法论和提示词为主，结论需结合自有产品数据验证；README 含作者课程与服务推广链接，可按需取舍。"
+  },
+  "doorlessai/explainer-video": {
+    "summary_zh": "一个「解说视频」技能：让编码 agent 复刻 100 多个热门 YouTube 3D 与动画频道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的视觉风格，用纯代码（Three.js 与 Canvas）渲染解说短片，不用视频生成模型，主打零视频模型成本。仓库内置 132 种风格的目录（8 个合集）、多语言说明、安装脚本与演示，输入一句描述即可选风格并产出 1080p MP4，含旁白、字幕与音效。12 天 3,215★、490 fork、3 未结 issue，MIT。",
+    "highlight_zh": "适合做科普、产品解说短片的团队参考其「用代码复刻版式与动效」的路线。项目仅上线十余天，贡献者集中；直接仿用具体频道风格存在商标与版权边界，商用前请评估素材与音轨授权。"
+  },
+  "Vincentwei1021/video-shotcraft": {
+    "summary_zh": "面向 Claude Code 与 Codex 的电影级产品宣传片技能：agent 抓取你的真实页面与文案，从 124 张镜头配方卡中选镜并分镜，用 Remotion 逐帧渲染，按节拍剪辑、做声音设计并逐帧检查，交付可继续编辑的成片。附带 150 个动效预览、浏览器端 Motion Workbench 编辑器，以及剪映（CapCut 中国版）草稿导出——成片可按镜头拆成可编辑片段。152 天 27,695★、2,508 fork、5 未结 issue，Apache-2.0。",
+    "highlight_zh": "每一帧都由代码从你的素材画出，可复现、可改稿，适合产品团队批量出宣传素材。它依赖 Remotion 与无头浏览器渲染，商用前核对 Remotion 许可；Freesound 音频需按各自许可证署名；国内环境需处理渲染器 CDN 不可达问题。"
+  },
+  "cathrynlavery/diagram-design": {
+    "summary_zh": "图表设计技能：把架构图、象限图、时序图、流程图等 54 类图表画成单个自包含的 HTML + SVG 文件，强调无阴影、无外部图表库依赖的编辑级版式；可从目标网站提取配色与字体，让每张图贴合品牌；内置对比度检查、离线字体回退与无障碍默认值，并可经 GitHub Action 批量产出 SVG 或 2 倍 PNG。245 天 82,709★、5,687 fork、34 未结 issue，MIT。",
+    "highlight_zh": "产出是可直接交付、可入库、可再编辑的静态矢量图，适合给技术文档与方案书统一视觉。版式由模板约束，复杂系统图仍需人工精简；PNG 导出依赖 Playwright。"
+  },
+  "mermaid-js/mermaid": {
+    "summary_zh": "Mermaid v13 重写版：从文本描述生成流程图、时序图、甘特图、类图、状态图、饼图、Git 图、用户旅程图等图表。代码按职责拆成多个包——核心、每种图表一个包，以及可选插件与布局引擎；渲染不再依赖浏览器 DOM，可在 Node、Deno、Web Worker 与浏览器中运行，同一输入稳定产出同一结果；同时提供 v12 拉取请求迁移指南与插件开发者文档。4,429 天 91,562★、9,631 fork、1,455 未结 issue，MIT。",
+    "highlight_zh": "文档与仓库图表的事实标准，v13 的架构重构让服务端和 worker 渲染更可靠、输出更可复现。v13 是大版本重写，包结构与接口有变化，从 v12 升级前务必读迁移说明；未结 issue 数量高，提问前先检索历史。"
+  },
+  "vercel/next.js": {
+    "summary_zh": "Vercel 维护的 React 全栈框架：提供基于文件系统的路由、服务端渲染与流式输出、Server 与 Client 组件、数据获取、API 路由、构建优化以及部署平台集成，配有文档、学习课程与示例仓库。项目处在 16.x 迭代线（含 canary 预发布），社区与企业使用面广。3,725 天 144,078★、32,180 fork、4,258 未结 issue，MIT。",
+    "highlight_zh": "生态成熟、文档与部署链路完整，适合需要长期维护的 Web 产品。大版本特性更新快，升级应跟官方 codemod 与版本说明；4,258 个未结 issue 与其体量相称，遇到问题先搜历史讨论。"
+  },
+  "danielwh2/ply2d": {
+    "summary_zh": "零 WebGL 的 2.5D 像素美术渲染引擎：把 .glb、.obj、.vox、.aseprite 或 PNG 切片条转成带明暗与描边的伪 3D 精灵，画在普通 2D Canvas 上。渲染核心约 6.9 KiB gzip、零运行时依赖、严格 TypeScript 编写，附 React、Godot 4、Phaser 3、Unity 适配器，CLI 与编码 agent 技能；支持按角度的可见片段缓存、深度排序特效与子路径导出。27 天 2,625★、214 fork、0 未结 issue，MIT。",
+    "highlight_zh": "给无 GPU 或轻量场景（小游戏、目录页、低端设备）一个开销很低的伪 3D 方案。边界也很明确：不支持 PBR、动态阴影与骨骼蒙皮，需要透视相机或大屏高填充时仍应选 WebGL 引擎；项目仅一个月，接口可能变化。"
+  },
+  "storytold/pdfcraft": {
+    "summary_zh": "用纯 Rust 从零编写的开源 PDF 阅读与编辑工作台，覆盖 macOS、Windows、Linux、FreeBSD 与网页端：分块渲染支持深度缩放，提供连续、单页、双页、旋转、全屏与专注阅读等布局；页面可像卡片一样整理、合并与拆分，支持受保护文档、表单、批注、图层与附件、扫描页 OCR 文字层回读；内置多语言界面与命令面板。79 天 23,786★、8,116 fork、4,456 未结 issue，Apache-2.0。",
+    "highlight_zh": "原生性能与完整编辑能力兼顾，适合想摆脱商业 PDF 套件的团队。发布节奏很密（nightly 版本四十余个资产），建议走稳定通道；未结 issue 数量很高，表单、密文与复杂排版需先用真实文件实测。"
+  },
+  "rust-unofficial/awesome-rust": {
+    "summary_zh": "Rust 生态的资源清单：分「应用」与「库」两大类，下辖音频、数据库、嵌入式、模拟器、图形图像、消息队列、MLOps、可观测性、Web 与开发工具等数十个目录，收录相关项目并注明简介；由社区通过 PR 维护，配贡献规范与许可证说明。4,537 天 61,586★、3,967 fork、32 未结 issue，CC0-1.0。",
+    "highlight_zh": "检索 Rust 生态入口、选型时快速了解同类方案的清单。它是目录而不是软件，收录不等于背书；条目质量与活跃度需自行抽查，关键项目仍应回到各自仓库看发布与维护状态。"
+  },
+  "komari-monitor/komari": {
+    "summary_zh": "轻量自托管的服务器监控面板：轻量 agent 采集指标，前端以约 1 秒级刷新展示实时状态；强调资源占用低、数据掌握在自己手里，提供直观的 Web 仪表盘，并支持自定义主题与插件扩展；支持 Docker、二进制与源码部署。607 天 7,716★、859 fork、6 未结 issue，MIT。",
+    "highlight_zh": "适合小团队或个人管理多台服务器的轻量方案，部署简单、面板清爽。对公网开放前加反向代理与访问控制；告警、长期存储与指标导出等能力需按需核对是否满足运维要求。"
+  },
+  "seaweedfs/seaweedfs": {
+    "summary_zh": "为「存十亿级文件、并快速读取」设计的分布式存储系统：单集群同时提供 S3 兼容对象存储、POSIX 文件系统、带内置 Iceberg REST Catalog 的 S3 Tables 湖仓，以及向量检索用的 S3 Vector Buckets；每个 blob 一次磁盘读即可取出，读写复杂度 O(1)，容量通过增加卷服务器横向扩展，支持透明缓存与分层。4,539 天 36,646★、3,179 fork、716 未结 issue，Apache-2.0。",
+    "highlight_zh": "在海量小文件场景以简单架构换取可预测的性能与较低的运维复杂度。正式部署前需评估主节点与元数据组件的高可用与备份；未结 issue 多为运维问答，选型时以稳定标签版本为准。"
+  },
+  "azakhary/humanoit": {
+    "summary_zh": "在浏览器里完成 3D 角色全流程的开源编辑器：把体型与面部雕刻、按发束的头发梳理、基于 2D 纸样的服装设计与布料垂坠模拟、表情与姿势检查放进同一个项目；编辑器基于 Three.js，可导出 GLB 与 OBJ，并配套本地服务 Humanoit Companion 准备角色文件、运行布料模拟等工具，需要桌面版 Chrome/Edge 与 Node 22.12+。2 天 1,643★、228 fork，MIT。",
+    "highlight_zh": "把 MetaHuman 式角色塑造、Ornatrix 式毛发梳理与 Marvelous Designer 式纸样服装放进一个开源网页端，方向有辨识度。项目上线仅两天，且必须运行本地 Companion 并下载百余 MB 资源，建议在隔离环境评估其本地服务权限与包来源；商用前核对第三方工具条款。"
+  },
+  "manaflow-ai/cmux": {
+    "summary_zh": "基于 Ghostty 的 macOS 原生终端（Swift + AppKit，不用 Electron）：垂直与水平标签、分屏、可停靠的内嵌浏览器、SSH 工作区与远程端口转发、命令面板与项目级自定义命令，并通过 CLI 与 socket API 提供脚本化控制；为同时运行多个编码 agent 而设计，带通知面板与通知环，兼容 Ghostty 现有配置的主题字体。324 天 29,238★、2,762 fork、15,678 未结 issue，README 声明 GPL 许可（GitHub 未识别出 SPDX）。",
+    "highlight_zh": "面向多 agent 并行工作的终端组织方式，原生渲染、资源占用低。仅支持 macOS；未结 issue 数量异常庞大（多为自动化提交与通知），遇到问题先看置顶与已合并项；许可证字段与 README 声明不一致，商用前以仓库 LICENSE 原文为准。"
+  },
+  "lymvista/DeskDive": {
+    "summary_zh": "约 17 MB 的原生 Rust 桌面操作代理，定位为 OpenAI Skydive 的开源替代：1080p 截屏约 5.7 ms、真实桌面点击 10–15 ms，可接 DeepSeek、Gemini、Ollama 或任意 OpenAI 兼容端点，也可作为 stdio MCP 服务器接入编码 agent；支持语音或文本指令操作桌面应用、离线本地模型、高危操作确认与随时人工接管。3 天 2,324★、271 fork、55 未结 issue，Apache-2.0。",
+    "highlight_zh": "把「看屏幕—点鼠标」的闭环做到毫秒级且体积很小，适合做桌面自动化与无障碍流程。仅上线三天，Windows 二进制尚未 Authenticode 签名、macOS 需要手工授权；它能看见并操作整个桌面，务必在可控机器上使用并先读安全说明。"
+  },
+  "clash-verge-rev/clash-verge-rev": {
+    "summary_zh": "基于 Tauri 的现代跨平台代理客户端（Windows、macOS、Linux）：面向订阅与规则体验的图形界面，支持多内核、订阅导入与更新、代理组切换、系统代理与 TUN 模式、配置增强与日志等常用能力；多语言界面，版本持续迭代（v2.6.x 线）。1,122 天 165,457★、11,839 fork、602 未结 issue，GPL-3.0。",
+    "highlight_zh": "图形化规则管理与订阅切换成熟，适合作为桌面代理的日常入口。README 夹带推广位，安装包只从 Releases 页获取并核对校验；代理工具的使用须遵守所在地法律法规与服务条款，企业环境部署前应先过合规与安全评估。"
+  },
+  "totec448-spec/chat-on-steroids": {
+    "summary_zh": "给 ChatGPT 加上编码 agent 式本地能力的应用：通过本地 MCP 与 Chrome 扩展，让 ChatGPT 读写项目文件、跑测试、保持终端，并组织 Goal / Loop / Compact & Resume 等长任务；支持多 worker 拆分并行、每会话模型与推理强度选择、文件夹与并发上限控制，可用 ntfy 或自建 Telegram 机器人做通知与远程暂停，提供 Windows、macOS、Linux 安装包。117 天 5,967★、774 fork、84 未结 issue，MIT。",
+    "highlight_zh": "让订阅版 ChatGPT 也能操作本地项目，并用权限、并发与审批控件给自动化加约束。它通过浏览器 UI 与本地工具扩展模型能力，可能与服务商使用条款产生冲突（仓库也提示遵守提供方规则）；正式研发仍建议走官方工具链。"
+  },
+  "flutter/flutter": {
+    "summary_zh": "Google 的跨平台 UI 工具包：用单一代码库构建移动、Web、桌面与嵌入式界面，由 Dart 框架、渲染引擎、Material 与 Cupertino 组件库及 DevTools 工具链组成；发布稳定版与多个预发布通道，文档与包生态成熟。4,304 天 181,675★、31,513 fork、13,703 未结 issue，BSD-3-Clause。",
+    "highlight_zh": "一套代码覆盖多端、UI 一致性与迭代效率突出，适合界面复杂、交互丰富或预算有限的产品。引擎层问题排查门槛较高，包体积与桌面端体验需实测；采用前评估团队 Dart 储备以及各平台插件维护状态。"
+  }
+}

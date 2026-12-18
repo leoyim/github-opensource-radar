@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 156,
-    "publicCount": 84,
+    "count": 158,
+    "publicCount": 86,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -10753,6 +10753,147 @@
           "guide-xyplorer",
           "install-xyplorer",
           "open-source"
+        ]
+      }
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "name": "ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "ai",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-18",
+      "removedAt": "2026-12-18",
+      "issues": [
+        "2026-12-18"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库创建 7 天，星标规模与时间不相称",
+          "detail": "创建于 2026-12-11，目前 3,880 星、270 fork、56 个未结 issue，单日新增为当期最高。产品本身有 5 个发布版本、每个含约 40 个资产，说明有真实交付，但星标增速明显快于同类新项目。"
+        },
+        {
+          "type": "correlation",
+          "label": "星标账号高度集中为同一天批量注册的空账号",
+          "detail": "对仓库事件流里的星标账号抽样 100 个：73 个账号的注册日期完全相同（2026-11-05），其中 84 个账号名下 0 个仓库、0 粉丝、0 关注。这些账号在 12-18 的 01:22—02:02（UTC）约四十分钟内先后完成星标。"
+        },
+        {
+          "type": "correlation",
+          "label": "同一批账号的星标时间几乎重合",
+          "detail": "抽样明细显示 bisector 类随机命名账号（如 olirnaodombote-s、frazoguj-cecouse、yckhtonfu、hz03297）注册时间落在同一天不同时刻，注册后长期无任何仓库，却在同一小时内集中为本仓库点星。"
+        },
+        {
+          "type": "metadata",
+          "label": "近期事件流几乎只有星标动作",
+          "detail": "仓库最近 100 条公开事件中 96 条为 WatchEvent，仅 1 条 IssueComment、1 条 Create、1 条 Push、1 条 Issues；正常的流行项目通常会同时出现 fork、提交、讨论等多类事件。"
+        },
+        {
+          "type": "content",
+          "label": "项目主体是完整的技术工程",
+          "detail": "仓库包含 Python 推理服务、Rust/Cargo 组件、MLX 与 C++ 后端适配、vLLM 集成、文档、AGENTS/CLAUDE 说明与 CI 配置，贡献者含多名有历史提交的开发者，最近发布 v0.3.1 并修复队列与播放问题。"
+        }
+      ],
+      "verdict": "项目本身是可审阅的完整工程，但本期的星标增长呈现明确的批量账号集中投放特征：抽样中约七成星标来自同日注册的零仓库账号，且在同一小时内完成。按本站对刷星、刷量的判定口径，本期对该条目不进入推荐位，并在后续判断中把其热度数据视为不可用。",
+      "advice": "若关注本地音乐生成与推理部署，仍可参考项目的公开代码与技术文档；评估其受欢迎程度时，建议以代码活跃度、发布内容与真实讨论为准，而非星标数或榜单名次。",
+      "snapshot": {
+        "stars": 3880,
+        "forks": 270,
+        "open_issues": 56,
+        "license": "Apache-2.0",
+        "created_at": "2026-12-11T04:21:45Z",
+        "pushed_at": "2026-12-17T08:59:57Z",
+        "topics": [
+          "llama-cpp",
+          "local-ai",
+          "looped-transformer",
+          "mlx",
+          "music-generation",
+          "song-generation",
+          "text-to-audio",
+          "text-to-music"
+        ]
+      }
+    },
+    {
+      "full_name": "Tranzoe/redgate-sql-toolbelt-essentials",
+      "owner": "Tranzoe",
+      "name": "redgate-sql-toolbelt-essentials",
+      "url": "https://github.com/Tranzoe/redgate-sql-toolbelt-essentials",
+      "description": "Redgate SQL Toolbelt Essentials; SQL Server development and deployment toolkit for Windows desktop; schema compare, source control integration and automated deployments. Database developers and DBAs.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-18",
+      "removedAt": "2026-12-18",
+      "issues": [
+        "2026-12-18"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立 4 天，全部提交由单一账号完成",
+          "detail": "创建于 2026-12-14，累计 8 条提交，集中在 12-10 至 12-17，作者只有 Tranzoe；星标 189、fork 0、issue 0，作者名下仓库与发布均无历史工程记录。"
+        },
+        {
+          "type": "content",
+          "label": "README 是预制的落地页，按钮指向自建的跳转站",
+          "detail": "README 首屏是徽章、封面图与「Deploy on Windows 10/11」大按钮，图片素材指向 ./assets/Click-light.svg、Click-dark.svg，点击跳转到 tranzoe.github.io 上的同名单页；正文以「First 3 clicks」「Keyboard shortcuts」「FAQ」等营销式结构堆叠，结尾声明与 Redgate 无关联，属通用落地页模板。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口经编码隐藏在页面元信息中",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串（104,116,116,112,115,58,47,47,…），解码后为 https://file-installer.cc/v1/… 的外部分发地址；提交信息为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载/安装地址硬编码到页面与所谓应用包中。"
+        },
+        {
+          "type": "content",
+          "label": "源码为多语言占位桩文件，与自述功能不对应",
+          "detail": "全仓 27 个文件，源码主体只有 files/ 下 5 个 1 KB 左右的桩文件（cli.rs 仅枚举命令行参数并打印帮助、config.php 只读写一个配置文件结构、paths.lua 与 pkg/config.go、src/cli.php 各约 1 KB），存在 Rust/PHP/Go/Lua 多种互不关联的碎片，没有可编译运行的产品实现。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证自相矛盾，主题与命名借用第三方品牌",
+          "detail": "README 徽章标注 MIT，而 LICENSE 文件内容是 CC BY-SA 4.0 且署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库名与标题直接使用 Redgate SQL Toolbelt Essentials 商品名，并标注 v4.7.22 与「Windows 10/11」。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同批数据库工具类仓库同构",
+          "detail": "本期观察名单中同时出现 Ralphfernandes2546/navicat-for-mongodb-17、merge-online/sql-prompt-11 等同为「商业数据库工具名 + 版本/序号」的仓库，均无 fork 与 issue、仅靠落地页引流；本期全部事件 100 条中 100 条为 WatchEvent，无任何开发互动。"
+        }
+      ],
+      "verdict": "仓库以商业数据库工具为名，实际交付的是预制落地页与一份混淆的第三方安装入口，仓库内没有与自述功能对应的可运行实现。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位。",
+      "advice": "如需相关数据库开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 189,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-14T00:15:23Z",
+        "pushed_at": "2026-12-17T16:56:55Z",
+        "topics": [
+          "desktop-package",
+          "how-to-install-redgate-sql",
+          "redgate",
+          "redgate-flyway-enterprise-10-tutorial",
+          "redgate-sql",
+          "redgate-sql-compare-15-windows",
+          "redgate-sql-compare-15-windows-11",
+          "redgate-sql-monitor-12-windows-11"
         ]
       }
     }
