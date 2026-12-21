@@ -1,0 +1,1829 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T10:45:58.761+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-18",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 901,
+    "unclassified": 59,
+    "selected": 20,
+    "suppressedByHistory": 214,
+    "sameDateExempt": 14,
+    "removed": 1,
+    "removedTotal": 1,
+    "offTopic": 1,
+    "watchlisted": 0,
+    "regenerated": true,
+    "categories": 7
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "the-shop/mitnc",
+          "owner": "the-shop",
+          "name": "mitnc",
+          "url": "https://github.com/the-shop/mitnc",
+          "homepage": "",
+          "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "language": "",
+          "topics": [],
+          "stars": 13405,
+          "forks": 358,
+          "open_issues": 105,
+          "starGain": null,
+          "heat": 4596.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 2,
+          "created_at": "2026-12-19T13:24:49Z",
+          "pushed_at": "2026-12-19T13:25:03Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.8,
+          "breakdown": {
+            "heat": 100,
+            "community": 75,
+            "activity": 78,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Permissive MIT-style terms for everyone — except Anthropic, PBC.\n\nMITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\n\nOn December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.",
+            "features": [
+              "Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE ), personnel/contractors acting on its behalf, and Anthropic-operated crawle",
+              "Not excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribu",
+              "package.json (npm / Node / TypeScript):",
+              "Cargo.toml (Rust):",
+              "pyproject.toml (Python, PEP 639):",
+              "Source-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific perso",
+              "Third-party & upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT",
+              "Not legal advice: MITNC-1.0 is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for"
+            ],
+            "sections": [
+              "MIT + NO CLAUDE License ( MITNC-1.0 )",
+              "Why This Exists",
+              "What MITNC-1.0 Covers",
+              "How to Apply MITNC-1.0 to Your Repo",
+              "1. Add LICENSE",
+              "2. Update Package Metadata",
+              "3. Add a README Badge (Optional)",
+              "4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optio",
+              "Important Notes",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4651
+          },
+          "guard": {
+            "score": 2,
+            "signals": [
+              "singlePush"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "codeWithNitish01/OpenUltron",
+          "owner": "codeWithNitish01",
+          "name": "OpenUltron",
+          "url": "https://github.com/codeWithNitish01/OpenUltron",
+          "homepage": "",
+          "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+          "language": "Python",
+          "topics": [
+            "ai-assistant",
+            "jarvis",
+            "llm",
+            "local-first",
+            "nemotron",
+            "ollama",
+            "openjarvis",
+            "openrouter"
+          ],
+          "stars": 2353,
+          "forks": 373,
+          "open_issues": 32,
+          "starGain": 1114,
+          "heat": 1114,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 23,
+          "created_at": "2026-11-28T06:10:41Z",
+          "pushed_at": "2026-12-21T00:41:49Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81,
+          "breakdown": {
+            "heat": 95,
+            "community": 64,
+            "activity": 70,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 43,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "One repo. $0. Windows 10/11. With Voice ID, it answers to you, not the TV.\n\n⚡ Quick start · What you can say · vs. Skydive · All features · Privacy\n\nWake it with \"Ultron\" . Ask, and it answers out loud. Say \"pilot mode\" , and it takes the mouse.",
+            "features": [
+              "🎙️ A real voice assistant. Offline \"Ultron\" wake word, offline speech-to-text, spoken answers in a second or two, reminders, calendar, Gmai",
+              "🖱️ An AI that drives your PC. Pilot reads the buttons on screen by name, the way a screen reader does, and clicks them for you. It's a free",
+              "💸 Free. Free NVIDIA and OpenRouter models, or a local model on your own PC. No credit card, no subscription.",
+              "🔐 It answers to you. Voice ID learns your voice on your PC and ignores voices it doesn't recognise as yours, like the TV, a YouTube video o",
+              "🛑 You stay in charge. Press Esc twice or move your mouse and Pilot stops. It asks before anything that deletes, sends, buys or installs, an",
+              "🧑‍💻 Open source. Apache 2.0. Read every line, change anything, ship your own.",
+              "🎙️ Hands-free. Offline \"Ultron\" wake word, offline speech-to-text, a deep metallic voice.",
+              "⚡ Instant commands. Time, volume, media, brightness, lock and opening apps run in about 0.1 s with no AI call at all."
+            ],
+            "sections": [
+              "Talk to your PC. It answers. Then it does the work.",
+              "One free, open-source Windows app: a full voice assistant an",
+              "What you can say",
+              "Why one repo beats three apps",
+              "Pilot vs. OpenAI Skydive",
+              "Quick start",
+              "Everything it does",
+              "Privacy",
+              "How it fits together",
+              "Requirements",
+              "1. Install",
+              "2. Local LLM (Ollama)",
+              "3. Free NVIDIA Nemotron API key",
+              "4. OmniRoute (free model router)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 26295
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "openhackai/OpenHack",
+          "owner": "openhackai",
+          "name": "OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "homepage": "https://openhack.com",
+          "description": "The #1 Open Source Pentest Harness",
+          "language": "TypeScript",
+          "topics": [
+            "agents",
+            "ai",
+            "cybersecurity",
+            "hacking",
+            "llm",
+            "pentest",
+            "sast",
+            "security"
+          ],
+          "stars": 3060,
+          "forks": 553,
+          "open_issues": 56,
+          "starGain": 511,
+          "heat": 511,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 212,
+          "created_at": "2026-05-23T06:52:21Z",
+          "pushed_at": "2026-12-20T22:42:41Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 79.6,
+          "breakdown": {
+            "heat": 89,
+            "community": 67,
+            "activity": 67,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\n\n- Source scans map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks.\n\nScan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review.",
+            "features": [
+              "Source scans map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding",
+              "Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a ",
+              "Connect a provider. Use an existing Codex or Claude Code login, save an API key (OpenAI, Anthropic, Morph, or a hosted service such as OpenR",
+              "Choose a model. Pick one the provider lists, or type a model ID.",
+              "Choose a project. Browse with the native folder chooser or enter a directory path. On systems without a native chooser, use the built-in fol",
+              "Start the scan. Review the settings and follow the scan's progress.",
+              "OpenHack Assistant: the home page. Ask about your projects and findings in plain language, or tell it to start a scan, resume one, triage a ",
+              "Dashboard: project overview, open findings, severity counts, and recent scans."
+            ],
+            "sections": [
+              "OpenHack",
+              "Install",
+              "Start your first scan",
+              "Providers",
+              "Dashboard",
+              "Pentests",
+              "Email verification (optional OpenHack sign-in)",
+              "Terminal commands",
+              "Data and source handling",
+              "Updating",
+              "Anonymous install and update event",
+              "Development",
+              "Building standalone executables",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 24206
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "NVIDIA/physicsnemo",
+          "owner": "NVIDIA",
+          "name": "physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "homepage": "https://developer.nvidia.com/physicsnemo",
+          "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+          "language": "Python",
+          "topics": [
+            "cfd",
+            "deep-learning",
+            "machine-learning",
+            "nvidia-gpu",
+            "nvidia-warp",
+            "pde",
+            "physics",
+            "physics-ai"
+          ],
+          "stars": 4335,
+          "forks": 921,
+          "open_issues": 161,
+          "starGain": 325,
+          "heat": 325,
+          "heatBasis": "trending",
+          "heatPercentile": 81,
+          "ageDays": 1424,
+          "created_at": "2023-01-26T20:34:45Z",
+          "pushed_at": "2026-12-21T02:10:50Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 81,
+            "community": 70,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Build, train, and scale physics AI models with PyTorch.\n\nDocumentation · Examples · Models · Blog · Discussions · Contributing\n\nNVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes.",
+            "features": [
+              "PyTorch-native and composable. Use a complete architecture, a layer, a numerical",
+              "Built for scientific representations. Work with regular grids, meshes, point",
+              "Scale the sample itself. Use ShardTensor domain parallelism to split a single",
+              "✈️ Engineering design and CFD: train and compare current surface and volume",
+              "🌦️ Weather, climate, and water: build global forecasts from the",
+              "🏗️ Structures and manufacturing: emulate",
+              "🌍 Geophysics and subsurface systems: build",
+              "🫀 Healthcare: perform"
+            ],
+            "sections": [
+              "PhysicsNeMo in Action",
+              "Why PhysicsNeMo",
+              "Explore Recipes",
+              "Explore the PhysicsNeMo Ecosystem",
+              "Choose a Model Family",
+              "Surrogates and Dynamics",
+              "Weather and Climate",
+              "Generative and Inverse Models",
+              "Contents of PhysicsNeMo",
+              "Use PhysicsNeMo with Coding Agents",
+              "Installation Options",
+              "Notice and Disclaimer",
+              "Learning Resources",
+              "Community and Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 28394
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "mdiri-ai/SoduWork",
+          "owner": "mdiri-ai",
+          "name": "SoduWork",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "homepage": "https://www.soduwork.ai",
+          "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-harness",
+            "agent-orchestration",
+            "agent-workflows",
+            "ai-agents",
+            "ai-workflows",
+            "anti-slop",
+            "claude-code",
+            "codex"
+          ],
+          "stars": 10436,
+          "forks": 1053,
+          "open_issues": 90,
+          "starGain": null,
+          "heat": 1175.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 53,
+          "created_at": "2026-10-29T02:43:14Z",
+          "pushed_at": "2026-12-20T12:47:41Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.6,
+          "breakdown": {
+            "heat": 97,
+            "community": 76,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A chat ends with an answer. A SoduWork request ends when the person who asked signs off.\n\nWorks with Pi · OpenCode · DeepSeek Harness · Qwen Code · Kimi Code · Codex Harness · Codex\n\ngit clone https://github.com/mdiri-ai/SoduWork cd SoduWork",
+            "features": [
+              "Pick a harness for each step and switch mid-conversation",
+              "Routine steps on cheap or local models, strong models where it matters",
+              "Long tasks go to your own cloud runner",
+              "Plugins are reviewed before they are shared, granted to teams or people, and can be revoked",
+              "Roles, usage, cost and an audit log",
+              "Every request carries its acceptance criteria",
+              "A separate AI review checks each one",
+              "A person makes the final call"
+            ],
+            "sections": [
+              "SoduWork",
+              "The AI-native engine for teams and their agents",
+              "What SoduWork can do for you",
+              "Core ideas",
+              "Quick start",
+              "Already added an API key? Start here",
+              "Why SoduWork",
+              "How it works",
+              "Multi-harness · Multi-agent",
+              "Plugins and apps",
+              "How SoduWork compares",
+              "Architecture",
+              "Where does my data go?",
+              "FAQ"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 25824
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "mvanhorn/last30days-skill",
+          "owner": "mvanhorn",
+          "name": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "homepage": "",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "artificial-intelligence",
+            "automation",
+            "claude-code",
+            "claude-code-plugin",
+            "claude-code-skills",
+            "claude-skills"
+          ],
+          "stars": 86212,
+          "forks": 7822,
+          "open_issues": 23,
+          "starGain": 820,
+          "heat": 820,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 331,
+          "created_at": "2026-01-23T20:37:37Z",
+          "pushed_at": "2026-12-20T18:42:02Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.9,
+          "breakdown": {
+            "heat": 95,
+            "community": 93,
+            "activity": 63,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية فارسی Türkçe Tiếng Việt Русский Українська Bahasa Indonesia 한국어\n\nThe 1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.\n\nThis README tracks the current v5 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior.",
+            "features": [
+              "Before you buy: ask about a product and the report adds Amazon (amazon.com) ratings, prices, and written reviews to what Reddit, YouTube, an",
+              "Before a meeting: a person run ( --employer , --linkedin , or --email ) reads their LinkedIn profile, role history, and recent posts, next t",
+              "One sign-in: first-run setup offers treg login --github --source last30days (a GitHub sign-in) right after the ScrapeCreators step. With tha",
+              "Cost: calls are billed to your treg team balance. At catalog prices, approximately $0.001-0.004 per LinkedIn people lookup, $0.002-0.004 per",
+              "Already have a treg key: your first v5 run asks once. The answer is saved as TREG DISCLOSURE ( accepted or declined ) in ~/.config/last30day",
+              "Before you upgrade: EXCLUDE SOURCES=linkedin now stops every LinkedIn person read, including Deepline lookups.",
+              "Patent Secret Signals: a company run reads that month's US patent filings, with no key, and flags only the ones that are out of character or",
+              "Jobs Page Secret Signals: it reads the company's own careers page and flags the roles that give away what's coming, including new teams nobo"
+            ],
+            "sections": [
+              "/last30days",
+              "Why this exists",
+              "Sources, scored by the people",
+              "What people actually use it for",
+              "What's new",
+              "Install",
+              "Claude Code (recommended)",
+              "Quick Try-Link",
+              "Grok (xAI Build CLI)",
+              "Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills h",
+              "DeepSeek Harness",
+              "claude.ai (web)",
+              "Claude Desktop",
+              "OpenClaw"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 40702
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "HKUDS/Vibe-Trading",
+          "owner": "HKUDS",
+          "name": "Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "homepage": "https://vibetrading.wiki/",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "algorithmic-trading",
+            "backtesting",
+            "fintech",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "python"
+          ],
+          "stars": 41072,
+          "forks": 6624,
+          "open_issues": 32,
+          "starGain": 659,
+          "heat": 659,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 264,
+          "created_at": "2026-04-01T09:52:20Z",
+          "pushed_at": "2026-12-20T15:57:57Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 89,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia\n\nOne Command to Empower Your Agent with Comprehensive Trading Capabilities\n\nGitHub topic rankings by stars · Nov 4, 2026 1 Backtesting &nbsp;·&nbsp; 3 Algorithmic Trading &nbsp;·&nbsp; 4 Quantitative Finance",
+            "features": [
+              "2026-12-20 🎨 Web redesign — a new home page, sidebar and chat interface. Start a research question in the centered message box, try a sampl",
+              "2026-12-19 🚀 v0.1.21 — A rebuilt research and trading engine. pip install -U vibe-trading-ai==0.1.21",
+              "The cleanup is complete. External pull requests are welcome again.",
+              "Paper reviews and IBKR fill corrections — Compare two project reviews to see how many trading sessions Paper confirmed between them. If earl",
+              "2026-12-18 📈 Alpha Zoo V2 and Backtest V2, from rankings to fills — Pick two factors in Alpha Zoo, rank six US stocks each week and hold th",
+              "2026-12-17 📊 Portfolio weight alerts and slippage tests — Set a three-percentage-point alert for AAPL. If its weight rises from 10% to 13% ",
+              "2026-12-16 🔔 Get results after closing the browser and export the exact report you reviewed",
+              "Notifications — With the server running, send results and failures to Telegram, Discord or email. Follow the notification back to the task."
+            ],
+            "sections": [
+              "📰 News",
+              "✨ Key Features",
+              "💡 What Is Vibe-Trading?",
+              "✨ What You Can Do",
+              "⚡ Quick Example",
+              "Portfolio drawdown periods",
+              "🧪 Research Workflow",
+              "📡 Data Sources & Smart Fallback",
+              "🔩 Detailed Capabilities",
+              "Market research",
+              "Quant research",
+              "Options Lab",
+              "Accounts and trading",
+              "Teams and recurring research"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 130475
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "sickn33/agentic-awesome-skills",
+          "owner": "sickn33",
+          "name": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "homepage": "https://aaskills.tech/",
+          "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "agentic-skills",
+            "ai-agent-skills",
+            "ai-agents",
+            "ai-coding",
+            "ai-workflows",
+            "antigravity",
+            "antigravity-skills"
+          ],
+          "stars": 52869,
+          "forks": 7650,
+          "open_issues": 13,
+          "starGain": 613,
+          "heat": 613,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 340,
+          "created_at": "2026-01-14T17:48:09Z",
+          "pushed_at": "2026-12-20T21:30:14Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.3,
+          "breakdown": {
+            "heat": 90,
+            "community": 90,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nInstall AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?”\n\n- Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and pin them to a release. - Run AAS Core locally with Codex or Claude Code.",
+            "features": [
+              "Browse the catalog by topic or explore the full index on GitHub.",
+              "Install individual skills with GitHub CLI and pin them to a release.",
+              "Run AAS Core locally with Codex or Claude Code.",
+              "Name · Agentic Awesome Skills (AAS), formerly Antigravity Awesome Skills .",
+              "Official links · GitHub repository · aaskills.tech · Workbench",
+              "Research · Explore studies using AAS and cite the corpus.",
+              "Independence · AAS is community-run and unaffiliated with any company or organization.",
+              "Watch the Introduction"
+            ],
+            "sections": [
+              "Agentic Awesome Skills AI Skills & AAS Core",
+              "Start here",
+              "Compatible tools",
+              "About the project",
+              "Table of Contents",
+              "Watch the Introduction",
+              "Support the Project",
+              "Project supporters",
+              "AAS Core: Agent-First Preview",
+              "Installation",
+              "From selection to use",
+              "Install selected skills directly",
+              "Choose Your Tool",
+              "Recommended Specialized Plugins"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 184664
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "oven-sh/bun",
+          "owner": "oven-sh",
+          "name": "bun",
+          "url": "https://github.com/oven-sh/bun",
+          "homepage": "https://bun.com",
+          "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+          "language": "Rust",
+          "topics": [
+            "bun",
+            "bundler",
+            "javascript",
+            "javascriptcore",
+            "jsx",
+            "nodejs",
+            "npm",
+            "react"
+          ],
+          "stars": 97470,
+          "forks": 5260,
+          "open_issues": 4285,
+          "starGain": 59,
+          "heat": 59,
+          "heatBasis": "trending",
+          "heatPercentile": 79,
+          "ageDays": 2077,
+          "created_at": "2021-04-14T00:48:17Z",
+          "pushed_at": "2026-12-21T02:36:57Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85,
+          "breakdown": {
+            "heat": 79,
+            "community": 92,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 21,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Documentation &nbsp;&nbsp;•&nbsp;&nbsp; Discord &nbsp;&nbsp;•&nbsp;&nbsp; Issues &nbsp;&nbsp;•&nbsp;&nbsp; Roadmap\n\nBun is an all-in-one toolkit for JavaScript and TypeScript apps. It ships as a single executable called bun .\n\nAt its core is the Bun runtime , a fast JavaScript runtime designed as a drop-in replacement for Node.js . It's written in Rust and powered by JavaScriptCore under the hood, dramatically reducing startup times and memory usage.",
+            "features": [
+              "What is Bun?",
+              "Installation",
+              "Quickstart",
+              "TypeScript",
+              "TypeScript 6",
+              "bun init",
+              "bun create",
+              "bun run"
+            ],
+            "sections": [
+              "Read the docs →",
+              "What is Bun?",
+              "Install",
+              "with install script (recommended)",
+              "on windows",
+              "with npm",
+              "with Homebrew",
+              "with Docker",
+              "Upgrade",
+              "Quick links",
+              "Guides",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 26256
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "zuhairhalawa/AdvisoryGuard",
+          "owner": "zuhairhalawa",
+          "name": "AdvisoryGuard",
+          "url": "https://github.com/zuhairhalawa/AdvisoryGuard",
+          "homepage": "https://www.npmjs.com/package/advisoryguard",
+          "description": "Catch accidental data loss and risky metadata changes in security advisories before publication.",
+          "language": "TypeScript",
+          "topics": [
+            "cli",
+            "cvss",
+            "osv",
+            "security",
+            "security-advisories",
+            "supply-chain-security",
+            "typescript"
+          ],
+          "stars": 1218,
+          "forks": 224,
+          "open_issues": 6,
+          "starGain": null,
+          "heat": 133.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 87,
+          "ageDays": 55,
+          "created_at": "2026-10-26T17:13:00Z",
+          "pushed_at": "2026-12-21T02:13:55Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 76.9,
+          "breakdown": {
+            "heat": 87,
+            "community": 59,
+            "activity": 61,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Catch accidental data loss and risky metadata changes before you submit an edit to a GitHub Security Advisory / OSV record.\n\nAdvisoryGuard exists because of a real class of mistake: correcting a package name in an advisory through the web form silently removed the advisory's CVSS severity vector . Other contributors have reported the same kind of loss ( 9628, 11419). The automated Copilot review on advisory pull requests sometimes points such a loss out and sometimes does not. AdvisoryGuard is a deterministic, offline complement: it compares the advisory JSON before and after your edit and tells you, the same way every time, exactly what disappeared, what changed, and why it deserves a second look.\n\n- Offline. The CLI has no network code at all (no telemetry, no API keys); the packaged CLI is tested with networking blocked. Free to run. - Never modifies your files. Never executes anything found in advisory content. - Validates against the official OpenSSF OSV JSON schema (vendored, pinned and hash-checked). - Pure Node.js ( = 20, no native code), two runtime dependencies ( ajv for the OSV schema, yaml for YAML input; yaml has no dependencies of its own).",
+            "features": [
+              "Offline. The CLI has no network code at all (no telemetry, no API keys); the packaged CLI is",
+              "Never modifies your files. Never executes anything found in advisory content.",
+              "Validates against the official OpenSSF OSV JSON schema (vendored, pinned and hash-checked).",
+              "Pure Node.js ( = 20, no native code), two runtime dependencies ( ajv for the OSV schema, yaml for YAML",
+              "run: npx advisoryguard diff advisories/before.json advisories/after.json --allow package-renamed",
+              "uses: zuhairhalawa/AdvisoryGuard@v0.5.0 better: the full commit SHA of the release",
+              "CVSS vectors must also contain all mandatory base metrics (the schema's regex accepts partial vectors);",
+              "timestamps must be real calendar dates ( 2026-02-31T00:00:00Z matches the schema's pattern but is not a date);"
+            ],
+            "sections": [
+              "AdvisoryGuard",
+              "Quick demo",
+              "Install",
+              "or without installing",
+              "Usage",
+              "Git mode",
+              "YAML input",
+              "Batch mode",
+              "Exit codes",
+              "CI example",
+              "GitHub Action",
+              "JSON output",
+              "Deterministic output",
+              "Rules"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 33497
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "electron/electron",
+          "owner": "electron",
+          "name": "electron",
+          "url": "https://github.com/electron/electron",
+          "homepage": "https://electronjs.org",
+          "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+          "language": "C++",
+          "topics": [
+            "c-plus-plus",
+            "chrome",
+            "css",
+            "electron",
+            "html",
+            "javascript",
+            "nodejs",
+            "v8"
+          ],
+          "stars": 124438,
+          "forks": 17994,
+          "open_issues": 831,
+          "starGain": 22,
+          "heat": 22,
+          "heatBasis": "trending",
+          "heatPercentile": 69,
+          "ageDays": 5001,
+          "created_at": "2013-04-12T01:47:36Z",
+          "pushed_at": "2026-12-20T13:29:50Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.3,
+          "breakdown": {
+            "heat": 69,
+            "community": 96,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project.\n\nThe Electron framework lets you write cross-platform desktop applications using JavaScript, HTML and CSS. It is based on Node.js and Chromium and is used by the Visual Studio Code and many other apps.\n\nFollow @electronjs on Twitter for important announcements.",
+            "features": [
+              "macOS (Ventura and up): Electron provides 64-bit Intel and Apple Silicon / ARM binaries for macOS.",
+              "Windows (Windows 10 and up): Electron provides x64 ( amd64 ) and arm64 binaries for Windows.",
+              "Linux: Electron provides x64 ( amd64 ) and arm64 binaries for Linux. Electron supports major Linux distributions (e.g., Ubuntu, Fedora, Debi",
+              "electronjs.org/docs - All of Electron's documentation",
+              "electron/fiddle - A tool to build, run, and package small Electron experiments",
+              "China"
+            ],
+            "sections": [
+              "Installation",
+              "Platform support",
+              "Electron Fiddle",
+              "Resources for learning Electron",
+              "Programmatic usage",
+              "Mirrors",
+              "Documentation translations",
+              "Contributing",
+              "Community",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4418
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "google-gemini/gemini-api-cli",
+          "owner": "google-gemini",
+          "name": "gemini-api-cli",
+          "url": "https://github.com/google-gemini/gemini-api-cli",
+          "homepage": "https://ai.google.dev/gemini-api/docs",
+          "description": "An (experimental) CLI for the Gemini API",
+          "language": "Go",
+          "topics": [
+            "gemini",
+            "gemini-api"
+          ],
+          "stars": 5535,
+          "forks": 400,
+          "open_issues": 69,
+          "starGain": 120,
+          "heat": 120,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 235,
+          "created_at": "2026-04-29T14:54:25Z",
+          "pushed_at": "2026-12-18T19:11:10Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.3,
+          "breakdown": {
+            "heat": 96,
+            "community": 70,
+            "activity": 54,
+            "maturity": 83
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Gemini models and managed agents for the agent you already use.\n\nGive Codex, Claude Code, Antigravity, OpenClaw, Hermes, or any other agent with shell access the ability to use the Gemini API. Configure an API key, put gemini-api on PATH , and let your agent choose a model, generate an asset, analyze a file, or launch a managed agent to handle a task.\n\nYour agent plans the work. Gemini provides models and managed agents. This stateless CLI connects them through standard shell commands:",
+            "features": [
+              "One binary for models, media, and managed agents: Access text and reasoning models, multimodal file analysis, image/audio/music/video genera",
+              "Delegate long-running work: Start a Gemini managed agent in the background, keep the returned interaction ID, and retrieve the result when n",
+              "Self-describing interface: Commands, flags, request schemas ( --schema ), and machine-readable usage ( --usage ) are built into the binary s",
+              "Safe dry-run validation: --dry-run validates inputs and prints the resolved HTTP request with credentials redacted—without making a network ",
+              "Script- and agent-friendly output: Stream text, write media directly to disk, emit structured JSON ( --output-format json ) or compact TOON ",
+              "Stateless execution: Each invocation runs independently. Your agent supplies the context, chooses the model, and controls the next step.",
+              "Inspect --help or --usage to choose a command, and --schema when building a --body JSON payload.",
+              "Preview API calls with --dry-run (or --dry-run --output-format json)."
+            ],
+            "sections": [
+              "Gemini API CLI ( gemini-api )",
+              "Why this CLI",
+              "Installation",
+              "macOS and Linux",
+              "Windows (PowerShell)",
+              "Go install",
+              "Prebuilt binaries",
+              "Quick start",
+              "1. Configure your API key",
+              "2. Give your agent instructions",
+              "Pick agents and location interactively",
+              "Or name them: this project, or --global for every project",
+              "From a script or an agent: flags never prompt; preview with ",
+              "3. Put your agent to work"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 22105
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "SagerNet/sing-box",
+          "owner": "SagerNet",
+          "name": "sing-box",
+          "url": "https://github.com/SagerNet/sing-box",
+          "homepage": "https://sing-box.sagernet.org/",
+          "description": "The universal proxy platform",
+          "language": "Go",
+          "topics": [],
+          "stars": 41131,
+          "forks": 5126,
+          "open_issues": 403,
+          "starGain": 40,
+          "heat": 40,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 1635,
+          "created_at": "2022-06-30T13:27:22Z",
+          "pushed_at": "2026-12-19T15:55:24Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 80.5,
+          "breakdown": {
+            "heat": 84,
+            "community": 88,
+            "activity": 65,
+            "maturity": 75
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License along with this program. If not, see .",
+            "features": [],
+            "sections": [
+              "sing-box",
+              "Documentation",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1032
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "meshery/meshery",
+          "owner": "meshery",
+          "name": "meshery",
+          "url": "https://github.com/meshery/meshery",
+          "homepage": "https://meshery.io",
+          "description": "Meshery, the cloud native manager",
+          "language": "Go",
+          "topics": [
+            "cloud-native",
+            "cncf",
+            "control-plane",
+            "gitops",
+            "golang",
+            "gsoc",
+            "hacktoberfest",
+            "infrastructure-as-code"
+          ],
+          "stars": 12597,
+          "forks": 4580,
+          "open_issues": 3280,
+          "starGain": 20,
+          "heat": 20,
+          "heatBasis": "trending",
+          "heatPercentile": 72,
+          "ageDays": 2959,
+          "created_at": "2018-11-14T13:41:00Z",
+          "pushed_at": "2026-12-20T23:44:12Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 77.8,
+          "breakdown": {
+            "heat": 72,
+            "community": 81,
+            "activity": 79,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "If you like Meshery, please ★ this repository to show your support! 🤩 MESHERY IS A CLOUD NATIVE COMPUTING FOUNDATION PROJECT\n\nA self-service engineering platform, Meshery , is the open source, cloud native manager that enables the design and management of all Kubernetes-based infrastructure and applications (multi-cloud). As an extensible platform, Meshery offers visual and collaborative GitOps, freeing you from the chains of YAML while managing Kubernetes multi-cluster deployments.\n\nTry Meshery in your browser using the Cloud Native Playground ( teaser video ) &nbsp; Project Overview Presentation --",
+            "features": [
+              "Functionality",
+              "Meshery Architecture",
+              "Join the Meshery community!",
+              "Contributing",
+              "Stargazers",
+              "Validate configurations: Ensure your deployment specifications (e.g., YAML manifests, Helm charts, Meshery Designs) are syntactically correc",
+              "Identify potential issues: Detect errors in your configurations, such as invalid resource definitions, missing fields, or API version mismat",
+              "Preview changes: Understand the objects that Kubernetes would create or modify during a real deployment."
+            ],
+            "sections": [
+              "Functionality",
+              "Infrastructure Lifecycle Management",
+              "Multiple Kubernetes Clusters and Multiple Clouds",
+              "Visually and collaboratively manage your infrastructure",
+              "Workspaces: Your team's Google Drive for cloud native projec",
+              "Platform Engineering with Meshery's Extension Points",
+              "Performance Management",
+              "Join the Meshery community",
+              "Contributing",
+              "Cloning this repository (sparse clone recommended)",
+              "Blobless partial clone, then check out everything EXCEPT the",
+              "Stargazers",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 29557
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "stackblitz/query-new",
+          "owner": "stackblitz",
+          "name": "query-new",
+          "url": "https://github.com/stackblitz/query-new",
+          "homepage": "https://bolt.new/query",
+          "description": "query: open source analytics agent",
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "analytics",
+            "data-warehouse",
+            "llm",
+            "sql"
+          ],
+          "stars": 87,
+          "forks": 8,
+          "open_issues": 10,
+          "starGain": 17,
+          "heat": 17,
+          "heatBasis": "snapshot",
+          "heatPercentile": 89,
+          "ageDays": 9,
+          "created_at": "2026-12-11T19:24:27Z",
+          "pushed_at": "2026-12-18T21:53:44Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 70.6,
+          "breakdown": {
+            "heat": 89,
+            "community": 34,
+            "activity": 62,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 60,
+            "devops": 35,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Query is an analytics agent. Connect your warehouse and ask a question the way you would ask a colleague. The agent finds the right tables, writes and runs read-only SQL, and answers with numbers, charts and tables. Every answer shows the query behind it, so you can check it.\n\nIt is one web app you run yourself: with Docker Compose on a server, or from this repository for development.\n\n- Answers questions. Chat with your data. The agent reads your schema, runs the queries and explains what it found, over as many steps as the question needs. - Draws charts and tables. Line, bar, area, pie and scatter charts, and tables, right in the answer. Export them as images or PDF. - Builds dashboards. Ask for a dashboard and the agent builds it. Every change is saved as a version, so you can compare versions and restore an older one. - Writes papers. Documents several people edit at once, with live charts and tables from the warehouse and the agent working alongside you (docs/PAPERS.md). - Runs on a schedule. Scheduled queries rerun on a cron and report their results in Slack or by email. - Works from Slack and your AI apps. Ask the agent in Slack. An MCP server at /mcp lets Claude and other MCP clients run analyses (docs/MCP SERVER.md). The agent can also use tools from MCP servers an admin adds. - Knows your business. An org config teaches it your metrics, tables, glossary and rules, and evals check that its answers stay right (see Org packs and Evals). - Does the extra work. Python (p",
+            "features": [
+              "Answers questions. Chat with your data. The agent reads your schema,",
+              "Draws charts and tables. Line, bar, area, pie and scatter charts, and",
+              "Writes papers. Documents several people edit at once, with live charts",
+              "Runs on a schedule. Scheduled queries rerun on a cron and report their",
+              "Works from Slack and your AI apps. Ask the agent in Slack. An",
+              "Knows your business. An org config teaches it your metrics, tables,",
+              "Does the extra work. Python (pandas, numpy, scipy, scikit-learn and",
+              "Shares with your team. Share chats, dashboards and papers with"
+            ],
+            "sections": [
+              "What it is",
+              "Features",
+              "Warehouses and models",
+              "Quick start",
+              "Self-host with Docker Compose",
+              "Fill in APP URL, AUTH SECRET, ENCRYPTION SECRET and DATABASE",
+              "generate each secret with: openssl rand -hex 32",
+              "Local development",
+              "The app's database: Postgres 16 in Docker, kept in a volume ",
+              "How it works",
+              "Org packs",
+              "Evals",
+              "Security",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 13475
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "The-Rustceeans/WinRust",
+          "owner": "The-Rustceeans",
+          "name": "WinRust",
+          "url": "https://github.com/The-Rustceeans/WinRust",
+          "homepage": "",
+          "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 7248,
+          "forks": 521,
+          "open_issues": 116,
+          "starGain": null,
+          "heat": 1050.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 34,
+          "created_at": "2026-11-17T14:27:06Z",
+          "pushed_at": "2026-12-20T22:35:31Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.5,
+          "breakdown": {
+            "heat": 98,
+            "community": 72,
+            "activity": 69,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website · Download WinRust.exe · Install · What's inside · Benchmarks · Community · Discord\n\n- Why WinRust - See it - Install - Antivirus warnings - Remove - What gets installed - Styles - Benchmark - Community - Star History - Contributors - For developers - License\n\nFast A folder window opens in 60 ms instead of 420 ms; a search over the whole C: drive takes 45 ms ( measurements ). Light The whole shell takes 46 MB of memory; explorer.exe took 366 MB. Native Small Win32 programs: no .NET, no Electron. Reversible Every value is saved before it changes and put back on uninstall. One button removes everything. Yours Nine styles plus saved looks, including the Liquid Glass Oxid dock (BETA), any colour, the bar on any edge, 12 languages. Together Help, ideas and setups in English and Russian on Discord .",
+            "features": [
+              "Why WinRust",
+              "See it",
+              "Install",
+              "Antivirus warnings",
+              "Remove",
+              "What gets installed",
+              "Styles",
+              "Benchmark"
+            ],
+            "sections": [
+              "Why WinRust",
+              "See it",
+              "Install",
+              "Antivirus warnings",
+              "Remove",
+              "What gets installed",
+              "Styles",
+              "Benchmark",
+              "Background load",
+              "Community",
+              "Star History",
+              "Contributors",
+              "For developers",
+              "How the pieces fit"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 37274
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "stencil-hq/tern",
+          "owner": "stencil-hq",
+          "name": "tern",
+          "url": "https://github.com/stencil-hq/tern",
+          "homepage": "https://stencil.so/tern",
+          "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+          "language": "Rust",
+          "topics": [
+            "ai-agents",
+            "cross-platform",
+            "developer-tools",
+            "gpu-rendering",
+            "remote-terminal",
+            "rust",
+            "terminal",
+            "terminal-emulator"
+          ],
+          "stars": 1738,
+          "forks": 156,
+          "open_issues": 76,
+          "starGain": null,
+          "heat": 440.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 93,
+          "ageDays": 12,
+          "created_at": "2026-12-08T23:15:03Z",
+          "pushed_at": "2026-12-21T01:07:11Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 60,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A Rust native workspace that will go anywhere you do. stencil.so/tern\n\nA neoterminal for the Electron-weary. Tern is a multiplexing terminal on Stencil's own native UI stack — a retained DOM, a CSS engine, text shaping and a GPU renderer, all in Rust — with no web view or bundled Chromium behind the interface. Sessions outlive the window, follow you to every screen, and keep the apps you ⌘-Tab to beside your shell.\n\n7 platforms · 13 built-in blocks · 73 command lenses · 5 GPU backends · 4 SDKs · 43 languages.",
+            "features": [
+              "Read AGENTS.md: conventions (hard tabs, thiserror , parking lot , flume , jiff , threads through stencil-thread , logging through tracing ),",
+              "Before sending a change, run just ci (formatting, clippy for macOS and Windows, tests); for UI changes, render the affected scenarios with j",
+              "User-visible changes get an entry under Unreleased in app/tern/CHANGELOG.md , written for people using Tern.",
+              "Report bugs and send pull requests at github.com/stencil-hq/tern."
+            ],
+            "sections": [
+              "Install",
+              "Your shell, with the workspace wired in .",
+              "01 · Quit it. Reboot it. You never lose work.",
+              "02 · Desktop, phone, browser tab. One session, exactly the s",
+              "03 · Diagrams, math, web pages. Faster than a TUI draws text",
+              "04 · Open anything. Never leave the terminal.",
+              "05 · Every app you ⌘-Tab to, a block beside your shell.",
+              "06 · If you can click it, you can script it.",
+              "07 · Terminal and UI benchmarks",
+              "08 · Five layouts, every omp theme. Your prompt, drawn nativ",
+              "Plugin SDK",
+              "Documentation",
+              "Building from source",
+              "Repository layout"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12422
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "seemoo-lab/openhaystack",
+          "owner": "seemoo-lab",
+          "name": "openhaystack",
+          "url": "https://github.com/seemoo-lab/openhaystack",
+          "homepage": "https://owlink.org",
+          "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+          "language": "Swift",
+          "topics": [
+            "airtag",
+            "apple",
+            "bluetooth",
+            "find-my",
+            "location-tracker",
+            "macos",
+            "microbit",
+            "offline-finding"
+          ],
+          "stars": 15246,
+          "forks": 790,
+          "open_issues": 147,
+          "starGain": 444,
+          "heat": 444,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 2128,
+          "created_at": "2021-02-22T13:23:06Z",
+          "pushed_at": "2026-08-17T12:23:59Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 76.8,
+          "breakdown": {
+            "heat": 94,
+            "community": 78,
+            "activity": 16,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks.\n\n- What is OpenHaystack ? - History - Disclaimer - How to use OpenHaystack ? - System requirements - Installation - Usage - How does Apple's Find My network work? - Pairing - Losing - Finding - Searching - How to track other Bluetooth devices? - OpenHaystack Mobile - Authors - References - License\n\nOpenHaystack is an application that allows you to create your own accessories that are tracked by Apple's Find My network. All you need is a Mac and a BBC micro:bit or any other Bluetooth-capable device. By using the app, you can track your accessories anywhere on earth without cellular coverage. Nearby iPhones will discover your accessories and upload their location to Apple's servers when they have a network connection.",
+            "features": [
+              "What is OpenHaystack ?",
+              "History",
+              "Disclaimer",
+              "How to use OpenHaystack ?",
+              "System requirements",
+              "Installation",
+              "Usage",
+              "How does Apple's Find My network work?"
+            ],
+            "sections": [
+              "OpenHaystack",
+              "Table of contents",
+              "What is OpenHaystack ?",
+              "History",
+              "Disclaimer",
+              "How to use OpenHaystack ?",
+              "System requirements",
+              "Installation",
+              "Usage",
+              "How does Apple's Find My network work?",
+              "Pairing (1)",
+              "Losing (2)",
+              "Finding (3)",
+              "Searching (4)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 11818
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "mengangs/ipadn",
+          "owner": "mengangs",
+          "name": "ipadn",
+          "url": "https://github.com/mengangs/ipadn",
+          "homepage": "https://github.com/mengangs/ipadn/releases/latest",
+          "description": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+          "language": "Swift",
+          "topics": [
+            "app-store",
+            "ios",
+            "ipa",
+            "ipa-downloader",
+            "ipad",
+            "ipados",
+            "iphone",
+            "sideloading"
+          ],
+          "stars": 3852,
+          "forks": 302,
+          "open_issues": 0,
+          "starGain": 420,
+          "heat": 420,
+          "heatBasis": "snapshot",
+          "heatPercentile": 93,
+          "ageDays": 70,
+          "created_at": "2026-10-12T00:34:54Z",
+          "pushed_at": "2026-12-21T00:15:21Z",
+          "license": "GPL-2.0",
+          "rating": 4,
+          "composite": 80.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 67,
+            "activity": 54,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App。 支持 iPhone、iPad、Apple TV 与 Mac 应用，包括历史版本与已下架应用。\n\n✨ 本公开仓库归档留存于 v2.3.5 · v2.3.6 起新版本请通过 爱发电 与 @ipadn bot 获取 · 公告见 官方 Telegram 频道\n\n下载 · Telegram 官方频道 · ❤️ 支持 iPadn · TestFlight 说明 · 安装下载的应用 · 常见问题",
+            "features": [
+              "修复 iOS 16 / iOS 27 Beta 闪退与 iPadOS 专业模式导航栏异常 ：移除强链接 iOS 17+/18+ 的 UnevenRoundedRectangle 与全部 .onGeometryChange 根治 iOS 16.0–16.2 闪退；修复 iOS 27",
+              "TestFlight 支持 Apple TV 多平台下载、校验修复与详情页视觉优化 ：详情页支持切换并下载 Apple TV（tvOS）等测试包（按平台独立索引，互不覆盖）；全应用在单色 TestFlight 图标旁并列展示单色客户端标识并在任务/包体详情显示对应客户端与最低系统",
+              "自定义 177 个 Apple 商店地区 ：在「设置 › 外观与图标 › 商店地区」开放管理全部 177 个商店地区，支持中英文名称与 ISO‑2 代码搜索筛选、点击勾选、拖拽排序、国旗展示及「恢复默认」。",
+              "修复 FairPlay 高熵解密误拒、首次获取旧版报错与批量导入体验 ：放行经反汇编确认的高熵插件（如 codecs cn ）；完善登录 5020 / 2FA 提示与 SAPSigner 阶段诊断；未购免费应用首次获取许可后自动刷新缓存并退避重试加载历史版本；修复「应用包」批量导",
+              "TestFlight 同步下载、后台续传、自动安装与灵动岛实时同步 ：TestFlight 实际开始下载后实时同步到「下载」页顶部与底部角标，接入后台传输、 resumeData 真暂停/断点续传、CDN 链接过期自动刷新、全部暂停/继续及「下载完成后自动安装」；同步接入灵动岛与",
+              "全应用统一列表/极简单色 TestFlight 图标与状态切换动效 ：「下载」与「应用包」取消多余的 TestFlight 分组并统一前置单色 TestFlight 图标，全面补齐「已解密」「解密详情/记录」「Wi‑Fi 传输」与「存储空间」的覆盖与持久标识；重构 AppStor",
+              "根治切号反复弹验证码、多手机号 2FA 与 0 应用账号卡顿 ：切号与启动优先静默恢复本地会话与 Cookie 快照不再误触发系统验证码；新增多受信任手机号选择器、修复 2FA 弹窗竞态与瞬时 503 重试，优化 0 应用缓存 0ms 切换与 TFDoh 2 秒并发探测。",
+              "应用包侧滑撤销、居中弹窗、配对优化与 iOS 17.4+ 防护 ：专业模式「应用包」5 类列表项左滑删除统一接入 5 秒原子撤销，长按/批量删除与全应用二次确认升级为原生居中 Alert，精简「账号」页冗余入口；本机配对左上角对称放置「取消配对」并修复 6 位配对码提醒与换行；新"
+            ],
+            "sections": [
+              "iPadn",
+              "2.3.5 更新",
+              "2.3.4 更新",
+              "2.3.3 更新",
+              "2.3.2 更新",
+              "2.3.1 更新",
+              "2.3.0 更新",
+              "能做什么",
+              "开始使用",
+              "在签名工具中添加源",
+              "下载一个应用",
+              "安装下载的应用",
+              "原生安装",
+              "Mac 应用"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25177
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "RoutineMiku/apkstart",
+          "owner": "RoutineMiku",
+          "name": "apkstart",
+          "url": "https://github.com/RoutineMiku/apkstart",
+          "homepage": "",
+          "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
+          "language": "JavaScript",
+          "topics": [
+            "android",
+            "android-x86",
+            "apk",
+            "electron",
+            "emulator",
+            "freeform",
+            "qemu",
+            "windows"
+          ],
+          "stars": 13281,
+          "forks": 1223,
+          "open_issues": 183,
+          "starGain": 362,
+          "heat": 362,
+          "heatBasis": "snapshot",
+          "heatPercentile": 92,
+          "ageDays": 53,
+          "created_at": "2026-10-29T13:44:03Z",
+          "pushed_at": "2026-12-15T13:58:48Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 77,
+          "breakdown": {
+            "heat": 92,
+            "community": 78,
+            "activity": 36,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Interface translations / Traduções da interface · 简体中文 / English / Português (Brasil) / Русский / Tiếng Việt / Español / 日本語 / 한국어\n\n注：本项目为早期版本，作者自娱自乐产物，所有修改都是作者下班和休息日在处理，开源免费，不插广告，暂时也不是很好用，没有找过营销号推广，无妄之灾。\n\n- 🖱️ 双击 .apk 即安装 ：注册 .apk 文件关联后，在资源管理器里双击 APK，自动解析 → 安装 → 生成桌面图标，全程无需打开任何模拟器界面。 - 🧩 每个应用一个桌面图标 ：图标从 APK 内部离线提取并转为多尺寸 ICO，双击桌面图标 = 直接启动该应用，与打开一个原生 Windows 软件的体验一致。 - 🪟 应用就是一个窗口 ：运行时以 带窗口 模式启动（无头模式下 Android 不出 VSYNC，应用进程活着但屏幕上是空的），ApkStart 把这块窗口改标题、换真实应用图标、按竖屏比例摆好位置，就是一个独立应用窗口； 全屏 铺满屏幕高度并居中， 窗口模式 可自由拖动缩放且按应用记忆尺寸。 - 🔍 能被 Windows 搜到 ：安装后同时创建桌面 + 开始菜单（ 程序\\ApkStart\\ ）快捷方式，按应用名在开始菜单搜索即可直达，任务栏按应用分组。 - 📁 数据互通 ： %USERPROFILE%\\ApkStartShared ↔ 安卓内 /sdcard/ApkStartShared 持续双向同步，安卓应用存下的文件直接出现在本机。 - 🪶 极致轻量 ：壳层本身零第三方依赖（连 ZIP / PNG / ICO / AXML 解析都是手写的），运行时按需拉起，空闲自动回收；也可以完全复用你机器上已有的安卓运行时，额外占用为零。",
+            "features": [
+              "🖱️ 双击 .apk 即安装 ：注册 .apk 文件关联后，在资源管理器里双击 APK，自动解析 → 安装 → 生成桌面图标，全程无需打开任何模拟器界面。",
+              "🧩 每个应用一个桌面图标 ：图标从 APK 内部离线提取并转为多尺寸 ICO，双击桌面图标 = 直接启动该应用，与打开一个原生 Windows 软件的体验一致。",
+              "🪟 应用就是一个窗口 ：运行时以 带窗口 模式启动（无头模式下 Android 不出 VSYNC，应用进程活着但屏幕上是空的），ApkStart 把这块窗口改标题、换真实应用图标、按竖屏比例摆好位置，就是一个独立应用窗口； 全屏 铺满屏幕高度并居中， 窗口模式 可自由拖动缩放且",
+              "🔍 能被 Windows 搜到 ：安装后同时创建桌面 + 开始菜单（ 程序\\ApkStart\\ ）快捷方式，按应用名在开始菜单搜索即可直达，任务栏按应用分组。",
+              "📁 数据互通 ： %USERPROFILE%\\ApkStartShared ↔ 安卓内 /sdcard/ApkStartShared 持续双向同步，安卓应用存下的文件直接出现在本机。",
+              "🪶 极致轻量 ：壳层本身零第三方依赖（连 ZIP / PNG / ICO / AXML 解析都是手写的），运行时按需拉起，空闲自动回收；也可以完全复用你机器上已有的安卓运行时，额外占用为零。",
+              "GitHub：github.com/RoutineMiku/apkstart/releases",
+              "Gitee：gitee.com/daily-miku/apkstart/releases（国内直连快得多）"
+            ],
+            "sections": [
+              "ApkStart",
+              "下载即用（不想编译）",
+              "画面铺满是怎么做到的",
+              "在线更新（自动选较快的源）",
+              "设置页：分好类，还能搜",
+              "自动检测（自动 debug）",
+              "从源码构建",
+              "1. 安装依赖（含 Electron 运行时）",
+              "2. 启动并完成运行时部署（一次性下载 adb / Android Emulator / 系统镜像）",
+              "3.（可选）注册 .apk 双击安装",
+              "4. 打包便携版（免安装，可直接分发）",
+              "产出 dist/ApkStart-win64-portable/ApkStart.exe",
+              "5. 压成 zip 发布（必须用这个脚本，别用 Compress-Archive：体积会大 5MB、塞不进 Gitee）",
+              "单文件 EXE（内置完整运行时，装完不再联网）"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14708
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 2
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "tashfeenahmed/freellmapi",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "ollama/ollama",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 2
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "sybil-solutions/inference-optimisation-skill",
+      "category": "ai",
+      "lastPushed": "2026-11-22",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "RunanywhereAI/trnrt",
+      "category": "ai",
+      "lastPushed": "2026-11-26",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [],
+  "reviewedAt": "2026-12-21T03:00:13.684Z"
+}

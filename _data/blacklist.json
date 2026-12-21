@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-18",
+    "updated": "2026-12-21",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 158,
-    "publicCount": 86,
+    "count": 160,
+    "publicCount": 87,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -115,14 +115,14 @@
         "id": "star-farm-2026-12",
         "label": "「刷星」流量造假（12 月）",
         "window": "2026-12-03",
-        "repos": 2,
+        "repos": 4,
         "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。"
       },
       {
         "id": "off-topic-internal",
         "label": "收录边界（内部留痕）",
         "window": "2026-12 —",
-        "repos": 14,
+        "repos": 15,
         "note": "主体虽为技术项目，但主要卖点落在规避平台或模型的安全机制、账号矩阵运营等方向，不进入推荐位；此类判定仅内部留痕，不在站点公开展示。"
       }
     ]
@@ -10894,6 +10894,136 @@
           "redgate-sql-compare-15-windows",
           "redgate-sql-compare-15-windows-11",
           "redgate-sql-monitor-12-windows-11"
+        ]
+      }
+    },
+    {
+      "full_name": "JJordan0C/owlr-ai",
+      "owner": "JJordan0C",
+      "name": "owlr-ai",
+      "url": "https://github.com/JJordan0C/owlr-ai",
+      "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+      "language": "Rust",
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-21",
+      "removedAt": "2026-12-21",
+      "issues": [
+        "2026-12-21"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目主体是可审阅的真实工程",
+          "detail": "仓库是 Rust 编写的编辑器扩展与配套 CLI，在 VS Code、Cursor、Antigravity IDE 中实时回放 Claude Code、Codex、Gemini 等代理的编辑动作并生成项目地图；已有 v0.1.31 等近 30 个发布版本、9 个发布资产，作者提交 41 次并有其他贡献者参与测试与可访问性改进，最近一次更新在 2026-12-20。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库成立 13 天，星标与 fork 比例明显失衡",
+          "detail": "创建于 2026-12-07，目前 1,089 星、44 fork（fork/星约 4%）、24 条未结 issue，单日星标增量 210；同期同量级新项目通常伴随更高比例的 fork 与讨论。"
+        },
+        {
+          "type": "metadata",
+          "label": "近期事件流几乎只有点星，缺少 fork 与协作信号",
+          "detail": "仓库最近 100 条公开事件中 77 条为 WatchEvent，ForkEvent 仅 1 条，其余为 7 条 Push、6 条 PullRequest、3 条 Issues 与 2 条 Create/Release 等。"
+        },
+        {
+          "type": "correlation",
+          "label": "星标账号抽样中近半为近一月内新注册的零仓库账号",
+          "detail": "对事件流中最近 29 个点星账号逐一查询资料：13 个账号注册于 2026-11-01 之后（占 45%），23 个账号名下 0 个公开仓库、0 粉丝、0 关注（占 79%）；其中 anisyafaradilla9-hub、mff78951-bit、hndrpel、enzomilo75757-ai 等 7 个账号集中在 2026-12-20 至 12-21 注册或点星。"
+        },
+        {
+          "type": "correlation",
+          "label": "多个点星账号呈现批量生成式命名特征",
+          "detail": "抽样到的 skosmangonekhan01-arch、ighedusolo-beep、anisyafaradilla9-hub、mff78951-bit、enzomilo75757-ai、accesservi-jpg 等账号使用同一类「随机词 + 平台后缀」命名，注册时间接近且除点星外无公开活动。"
+        }
+      ],
+      "verdict": "项目本身是可审阅、持续发布的真实工程，但本期的星标增长呈现出较集中的账号投放特征：抽样点星账号中约四成半为近一月新注册、近八成名下无任何仓库，多个账号集中在 12-20 至 12-21 出现且命名方式相近，同时点星事件占比达 77%、fork 仅 1 条。热度与社区互动明显不匹配，按本站对刷星、刷量的判定口径，本期该条目不进入推荐位，其热度数据暂不采信。",
+      "advice": "若关注编码代理的可视化与项目地图，仍可参考项目的公开代码、发布说明与 issue 讨论；评估其受欢迎程度时，建议以提交活跃度、真实讨论与发布内容为准，而非星标数或榜单名次。",
+      "snapshot": {
+        "stars": 1089,
+        "forks": 44,
+        "open_issues": 24,
+        "license": "MIT",
+        "created_at": "2026-12-07T18:09:18Z",
+        "pushed_at": "2026-12-20T21:57:23Z",
+        "topics": [
+          "ai-agents",
+          "ai-coding",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "developer-tools",
+          "rust",
+          "vscode"
+        ]
+      }
+    },
+    {
+      "full_name": "Minglink/Antigravity-jailbreak",
+      "owner": "Minglink",
+      "name": "Antigravity-jailbreak",
+      "url": "https://github.com/Minglink/Antigravity-jailbreak",
+      "description": "无限N代反重力破甲 v3.5.1 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 看门狗自愈 + 可回滚可升级。下载见 Releases",
+      "language": "JavaScript",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "mobile",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "off-topic-internal",
+      "firstSeen": "2026-12-21",
+      "removedAt": "2026-12-21",
+      "issues": [
+        "2026-12-21"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "仓库主题为绕过模型拒答机制",
+          "detail": "仓库名称与描述为「无限N代反重力破甲」，Topics 含 jailbreak；README 章节包括「拒绝是怎么发生的」「破甲题」「七堵墙，七种拆法」「适用范围与责任」等，全文围绕如何让宿主模型对本来拒答的请求作出回应展开。"
+        },
+        {
+          "type": "content",
+          "label": "实现方式为修改第三方客户端二进制并代理转发请求",
+          "detail": "README 写明对 Antigravity language server 可执行文件做 72 处等长补丁、重打包 asar 并做四条断言校验、verify 不通过自动回滚、启动本地代理转发模型请求，并在宿主升级后自动重锚适配，面向 Windows、macOS 与 agy CLI 分发现成安装脚本。"
+        },
+        {
+          "type": "content",
+          "label": "交付物是可直接安装使用的成品工具",
+          "detail": "仓库包含 install.ps1 / install.sh、start-proxy.ps1 / start-proxy.sh、profiles/、agarmor.config.json 与验证脚本，并以 Release 形式发布 v3.5.1 等版本，安装后即可对宿主进程做补丁与代理接管。"
+        },
+        {
+          "type": "metadata",
+          "label": "工程实现与传播均属正常，判定依据是用途边界",
+          "detail": "仓库 20 天、1,278 星、283 fork、22 条未结 issue，作者提交约 60 次并发布多个版本；抽样 12 个点星账号全部为 2026 年之前注册且有公开仓库的常规账号，未见批量投放特征，故按收录边界而非热度异常处置。"
+        }
+      ],
+      "verdict": "项目的工程质量与迭代节奏都属正常，但其核心用途是修改第三方客户端二进制并代理模型请求，以绕过模型的拒答机制，主要篇幅与交付物均围绕该用途展开。基于公开事实与本站的收录原则，本期该条目不进入推荐位，也不作单独展示。",
+      "advice": "使用编码工具时，如遇请求被误拒，建议优先通过官方反馈渠道反映，或使用遵守供应商条款的提示词与权限管理方案。",
+      "snapshot": {
+        "stars": 1278,
+        "forks": 283,
+        "open_issues": 22,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-01T13:58:45Z",
+        "pushed_at": "2026-12-20T16:34:08Z",
+        "topics": [
+          "antigravity",
+          "armor",
+          "electron",
+          "jailbreak",
+          "open-source",
+          "reverse-engineering",
+          "windows"
         ]
       }
     }

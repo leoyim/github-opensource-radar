@@ -1,0 +1,82 @@
+{
+  "the-shop/mitnc": {
+    "summary_zh": "一份面向 AI 训练与使用场景的许可证草案（MITNC-1.0）：对 Anthropic 以外的所有主体沿用 MIT 式宽松授权，同时明确把 Anthropic 及其关联方、代理爬虫、训练与评测管线排除在任何权利之外，并保留文本与数据挖掘权利（援引欧盟 DSM 指令第 4 条第 3 款）。仓库仅含 LICENSE 与 README 两个文件，README 给出在 package.json、Cargo.toml、pyproject.toml 中替换许可证字段、添加徽章与封禁爬虫的可选步骤，并声明它属于 source-available 而非 OSI 认可的开源许可，且不构成法律意见。2 天 13,405★、358 fork、105 未结 issue。",
+    "highlight_zh": "把「定向排除 + 保留数据挖掘权」写成了可直接套用的许可证文本与迁移清单，适合关注 AI 训练授权边界的维护者参考。采用前需法务评估条款可执行性与生态兼容性，它不属于 OSI 开源许可，也仅适用于你拥有版权的作品。"
+  },
+  "codeWithNitish01/OpenUltron": {
+    "summary_zh": "Windows 10/11 上的开源语音助手：以离线唤醒词「Ultron」与离线语音识别起步，支持本地声纹（只响应本人而非电视或旁人）、常驻的神经球 HUD，以及可接管鼠标键盘的 Pilot 模式——按屏幕可访问性标签定位控件并代点，遇删除、发送、购买、安装会先询问，按两次 Esc 或移动鼠标即可中止。模型侧可接免费额度的 NVIDIA Nemotron、OpenRouter 或本地 Ollama 兜底，常驻指令（时间、音量、媒体、亮度、锁屏、开应用）约 0.1 秒内本地完成。基于 Stanford OpenJarvis，Python 编写、Apache-2.0，23 天 2,353★、373 fork。",
+    "highlight_zh": "把语音唤醒、声纹识别、离线识别与屏幕控件驱动装进一个 Windows 桌面应用，免费模型的组合降低了试用门槛。不足是依赖免费额度与第三方路由，且能操控鼠标键盘，建议只在明确授权的桌面环境试用并保留人工接管。"
+  },
+  "openhackai/OpenHack": {
+    "summary_zh": "本地运行的 AI 安全扫描器（自述「开源渗透测试工作台」）：源码扫描把代码库拆成聚焦的审查任务、对候选发现逐条质疑并判定证据，确认的问题附带可自行运行的验证脚本；Web 应用渗透测试在 Docker 沙箱里从外部探测，每条发现由独立 agent 复现并写出 PoC。支持复用 Codex/Claude 登录或填写 OpenAI、Anthropic 等 API Key，结果在浏览器面板或终端查看，扫描记录与配置留在本地工作区。TypeScript 编写、AGPL-3.0，212 天 3,060★、553 fork，已发布 v2.1.1 等 5 个版本。",
+    "highlight_zh": "把 SAST 与黑盒渗透测试做成多 agent 的本地工作流，每条结论都要求独立复现与证据，适合在授权范围内做安全自测。仅可用于自有或已书面授权的目标；AGPL-3.0 对二次分发有约束，AI 发现仍需人工复核，模型调用会产生 API 费用。"
+  },
+  "NVIDIA/physicsnemo": {
+    "summary_zh": "NVIDIA 开源的物理机器学习（Physics-ML / SciML）框架，基于 PyTorch，提供物理约束神经网络、神经算子、代理模型与扩散/生成式逆问题模型等可组合组件，并附带覆盖 CFD、气象气候、水文、结构制造、地球物理与医疗等领域的训练配方与模型库。新版以统一 2.x 接口取代旧模块路径，提供 ShardTensor 域并行以切分单个样本，并整理可与编码代理配合使用的 skills 与文档。Python 编写、Apache-2.0，1,424 天 4,335★、921 fork、161 未结 issue。",
+    "highlight_zh": "面向科研与工程仿真的成熟框架：从网格、点云到算子的组件齐全，配方和基线模型可直接复用，适合做 AI for Science 的团队。依赖较重（NVIDIA GPU 与 SciPy 生态），多数算子需要 CUDA 环境，从旧版迁移需对照 2.0 迁移指南。"
+  },
+  "mdiri-ai/SoduWork": {
+    "summary_zh": "面向团队与 agent 的开源 AI 原生工作引擎（可自托管）：把「请求—执行—审查—签收」做成共享事务池。每个请求先由 AI 补全验收标准，再指派给自己、同事或 agent；不同 harness（Pi、OpenCode、DeepSeek Harness、Qwen Code、Kimi Code、Codex 等）可按步骤切换并支持 ACP 接入；执行后由另一模型独立审查，最后必须由提出者人工签收。对话中跑通的流程可保存为插件，经审核后共享给团队并可控授权；自带模型目录、角色/用量/成本与审计日志，提供 Windows/macOS/Linux 桌面客户端与 Docker 自托管部署。JavaScript 编写、MIT，53 天 10,436★、1,053 fork，已迭代至 v1.14.2。",
+    "highlight_zh": "针对「AI 产出快但信任慢」的团队场景，把验收标准、独立审查和人工签收写进工作流，并让同一套插件跨 harness 复用。目前处于公测阶段，自托管涉及 Hub、管理台与 PostgreSQL 多组件，接入第三方 harness 还需各自账号体系，生产使用前建议先小团队试用。"
+  },
+  "mvanhorn/last30days-skill": {
+    "summary_zh": "一个面向 Claude Code、Codex、Cursor 等 Agent Skills 宿主的「近 30 天」跨平台调研技能：并行检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub、arXiv、Techmeme、LinkedIn、招聘页与美国专利等 30 余类来源，按真实互动量（点赞、播放、赔率、融资与招聘信号）排序，再由模型综合成一份带引用与来源计数的简报。支持按人名、公司、话题或「最近什么在爆」的发现模式查询，提供 MCP 入口、多语言说明与 v5.1.0 等 10 个资产的发布包。Python 编写、MIT，331 天 86,212★、7,822 fork。",
+    "highlight_zh": "把十几个内容平台拼成一个面向 agent 的检索管线，适合做会前背调、竞品与舆情跟踪。部分来源依赖登录态、浏览器会话或付费 Key（如 LinkedIn、Amazon），需留意平台条款与个人隐私；输出由模型综合，关键结论仍应回看原始链接。"
+  },
+  "HKUDS/Vibe-Trading": {
+    "summary_zh": "HKUDS 开源的「个人交易 agent」：把金融问题转成研究报告、可运行回测与模拟组合。提供市场与财报检索、31 个预设研究团队（股票、量化、加密与风险）、478 个 alpha 的量化实验室（覆盖五个因子库、可做样本外检验）、期权收益与希腊字母分析、纸面交易与日志复盘（Shadow Account），并支持 20 家券商的连接器与按券商授权；可让 agent 在设定授权范围内下单并可随时停止，资金仍留在券商侧。提供命令行 `vibe-trading`、Web 聊天、API 与 MCP 接口，附 arXiv 技术报告。Python 编写、MIT，264 天 41,072★、6,624 fork。",
+    "highlight_zh": "把 agent、回测框架与券商接口放在一套工作流里，研究和模拟交易链路完整，适合量化与金融 agent 的工程实践。涉及真实资金前请先只用纸面交易，注意回测过拟合、数据源授权与自动化交易合规，项目快速迭代且接口可能变化。"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "summary_zh": "一个面向 AI 编码 agent 的技能库与配套运行时：收录 3,882+ 个可按需安装的 SKILL.md 技能，覆盖代码审查、数据库迁移、可访问性审计等任务；提供 AAS Core，让 agent 在本机目录中检索、选择并预览执行计划，也支持 CLI、MCP 与插件方式接入 Claude Code、Codex、Cursor、Gemini CLI、Antigravity 等工具。仓库带有自动同步的目录索引、社区讨论与研究引用，每周按 v22.x 节奏发布。Python 编写、MIT，340 天 52,869★、7,650 fork。",
+    "highlight_zh": "把它当成 agent 技能的目录与本地检索层来用，可以少走「装哪个技能」的弯路。技能由社区贡献、质量与安全性参差，安装前应审阅 SKILL.md 与脚本来源；仓库体量很大，首次同步与检索需考虑磁盘与索引成本。"
+  },
+  "oven-sh/bun": {
+    "summary_zh": "集 JavaScript/TypeScript 运行时、打包器、测试运行器与包管理器于一体的工具链，单文件可执行程序 bun 以 Rust 编写、底层采用 JavaScriptCore，主打更低的启动时间与内存占用，并兼容多数 Node.js API 与 npm 包。当前发布 v1.5.x 系列并持续修复模块解析、bun build 与 node:http 等回归问题，同时跟进 TypeScript 6 与 JSX 支持。Rust 编写、自定义许可，2,077 天 97,470★、5,260 fork，未结 issue 4,285 条。",
+    "highlight_zh": "作为一体化 JS 工具链，它的安装速度、测试器与打包体验在日常开发中很有吸引力，适合愿意跟进快速迭代的项目。许可证为非 SPDX 识别的自定义文本（GitHub 标为 NOASSERTION），企业使用前应审阅 LICENSE.md；未结 issue 数量较高，升级前关注回归修复说明。"
+  },
+  "zuhairhalawa/AdvisoryGuard": {
+    "summary_zh": "一个离线、确定性输出的安全公告校验 CLI：对比编辑前后的安全公告或 OSV 记录 JSON，指出被误删或异常的字段（例如网页表单修改包名时丢失 CVSS 严重性向量），并按随仓附带、带哈希校验的 OpenSSF OSV JSON Schema 校验格式；会检查 CVSS 必填指标、真实日历日期等规则。CLI 无任何网络代码，不修改文件、不执行公告内容，纯 Node.js（≥20）与两个运行依赖实现，提供 Git 差异模式、YAML 输入、批量模式、退出码、GitHub Action 与 pre-commit 钩子。TypeScript 编写、MIT，55 天 1,218★、224 fork，v0.5.0 已发布。",
+    "highlight_zh": "把「安全公告编辑事故」这个具体痛点做成了小而确定的工具，适合维护 GitHub Security Advisory 或 OSV 数据的团队接入 CI。项目年轻且目前主要靠单一作者维护，规则覆盖范围有限，应作为评审辅助而非替代人工审核。"
+  },
+  "electron/electron": {
+    "summary_zh": "用 JavaScript、HTML 与 CSS 构建跨平台桌面应用的框架，基于 Chromium 与 Node.js，被 VS Code 等大量桌面软件采用。当前维护多条发布线（v45.8.2、v44.13.3、v43.10.1 与 v46 测试版），近期提交以升级 Chromium 162、Node 26 与修复鼠标事件转发、扩展 Service Worker 优先级等为主，发布包覆盖 Windows x64/arm64、macOS Intel/Apple Silicon 与 Linux。C++ 编写、MIT，5,001 天 124,438★、17,994 fork、831 未结 issue。",
+    "highlight_zh": "桌面跨平台的事实标准之一，生态、文档与多语言社区成熟，适合继续押注长期维护的团队。代价是体积与内存占用较高，需跟随 Chromium 安全更新节奏；大量未结 issue 意味着遇到冷门问题要准备自行定位或绕行。"
+  },
+  "google-gemini/gemini-api-cli": {
+    "summary_zh": "Google 官方实验性的 Gemini API 命令行工具：一个无状态 Go 二进制，把文本与推理模型、多模态文件分析、图像/音频/音乐/视频生成以及托管 agent 统一到 shell 命令中，方便 Codex、Claude Code 或其他具备终端能力的 agent 调用。内置自描述接口（`--schema`、`--usage`）、安全的 `--dry-run` 请求预览、流式输出与 JSON/TOON 结构化结果；可后台启动 Gemini 托管 agent，凭 interaction ID 取回结果。Go 编写、Apache-2.0，235 天 5,535★、400 fork，已发布 v0.8.0 等 5 个版本。",
+    "highlight_zh": "把 Gemini 能力做成对 agent 友好的 shell 接口，自描述 schema 与 dry-run 设计减少了参数猜测与误调用。项目仍标注 experimental，部分模型为预览状态；API Key 计费、数据外发与 agent 的终端权限需自行管控。"
+  },
+  "SagerNet/sing-box": {
+    "summary_zh": "通用代理平台 sing-box：以 Go 实现的统一代理内核，覆盖多种入站/出站协议、路由规则、DNS 解析与流量嗅探，可用于构建本地或服务端网络转发工具。近期更新包括仅路由的域名解析、WireGuard 与 Tailscale 嗅探、HTTP/2 与 HTTP/3 客户端的连接轮换、Naive 接收窗口配置，以及为 Windows 客户端发布 NativeAOT 符号；同时维护稳定版与 v1.15.0 测试线（各含上百个发布资产）。Go 编写、GPL-3.0 附加名称条款，1,635 天 41,131★、5,126 fork、403 未结 issue。",
+    "highlight_zh": "协议覆盖与路由能力都很完整的代理内核，常被第三方客户端作为底层引擎集成。许可证为 GPL-3.0 且附加不得擅自使用名称的条款，二次分发需注意合规；代理类工具的使用必须遵守所在地法律法规与网络服务条款。"
+  },
+  "meshery/meshery": {
+    "summary_zh": "CNCF 托管的云原生管理器与自助式工程平台：用于设计、验证和管理 Kubernetes 多集群与多云基础设施，提供可视化协同的 GitOps 界面、配置校验与变更预览、工作区、性能管理与可扩展的插件体系，配套 mesheryctl 命令行与适配器生态。近期提交集中在 UI 可访问性、登录参数修复与文档整理，已发布 v1.0.88 等 5 个版本。Go 编写、Apache-2.0，2,959 天 12,597★、4,580 fork、3,280 未结 issue。",
+    "highlight_zh": "适合已经在用 Kubernetes 多集群、希望把 YAML/Helm 管理可视化并引入校验与协同的团队，CNCF 治理与插件生态是加分项。系统组件多、学习曲线较陡，未结 issue 数量较高，落地前建议先做小范围 PoC。"
+  },
+  "stackblitz/query-new": {
+    "summary_zh": "StackBlitz 开源的「Query」分析 agent：连接数据仓库后可用自然语言提问，agent 读取 schema、编写并执行只读 SQL，以数字、表格与折线/柱状/面积/饼图/散点图作答，并展示每条答案背后的查询语句。支持版本化仪表板、多人协作的论文式文档（Papers）、定时查询并通过 Slack 或邮件发送结果、Slack 入口与 /mcp 的 MCP 服务；组织配置可定义指标、表、术语表与规则，评测集用于校验回答稳定性，并支持 Python（pandas、numpy、scipy、scikit-learn）分析。可本地开发或用 Docker Compose 自托管（PostgreSQL 16 存储），TypeScript 编写、MIT，9 天 87★、8 fork。",
+    "highlight_zh": "把「提问—写 SQL—出图—沉淀文档」做成可自托管的一体化分析工作台，答案附查询语句便于核对，适合想把问数能力留在自己环境里的团队。项目刚开源、星标与社区规模都很小，仓库连接器与 v0.1.0 接口仍在演进，上线前需充分 PoC 并做好密钥管理。"
+  },
+  "The-Rustceeans/WinRust": {
+    "summary_zh": "用 Rust 重写的 Windows 桌面外壳替代方案：以单个安装包提供任务栏、文件管理器、NTFS 文件搜索、任务管理器与磁盘清理，全部为小型 Win32 原生程序，不依赖 .NET 或 Electron。项目自测整壳内存约 46 MB（对比 explorer.exe 约 366 MB），文件夹窗口打开约 60 ms、全盘搜索约 45 ms；提供 9 种界面风格与 12 种语言，卸载时恢复所有改动并支持一键移除。当前发布 v0.8.7（3 个资产），贡献者以 Lemxy 为主并有十余名社区开发者参与。Rust 编写、Apache-2.0（另附 MIT 双许可），34 天 7,248★、521 fork、116 未结 issue。",
+    "highlight_zh": "面向希望减轻 Windows 外壳资源占用、又偏好原生性能的用户，性能数据与可逆卸载设计有吸引力。它会关闭 Windows Search、隐藏任务栏甚至替换 Explorer 外壳，安装包未签名会触发 SmartScreen 警告，建议先在虚拟机试用并保留还原点；早期版本系统级改动风险较高。"
+  },
+  "stencil-hq/tern": {
+    "summary_zh": "Stencil Labs 推出的原生终端与工作区（Tern）：用自研 Rust 原生 UI 栈实现保留式 DOM、CSS 引擎、文本整形与 GPU 渲染，界面层不依赖 WebView 或 Chromium。会话由守护进程托管，关窗、重启后窗格与滚动历史仍在；桌面、手机与浏览器（WASM/WebGPU）可附着同一会话，远程连接走 QUIC 并采用后量子密钥。内置 Mermaid、TeX、diff、Markdown、代码编辑与 LSP、文件、Git、浏览器、Jupyter、SQLite、看板、画布与 agent 聊天等原生块，73 个命令透镜可把 git/cargo/docker/kubectl/terraform 输出变成表格与树，另提供 Luau 插件沙箱与四语言 SDK。7 平台、43 种语言，Rust 编写、MIT，12 天 1,738★、156 fork、76 未结 issue。",
+    "highlight_zh": "把终端、富文本块、编辑器与 agent 会话整合进一个原生渲染的工作区，跨设备持续会话是亮点，适合重度终端用户与愿意尝鲜的团队。项目仅 12 天、76 条未结 issue，性能基准由项目自测，安装脚本与移动端/WASM 客户端仍在快速迭代，建议先试用再评估长期依赖。"
+  },
+  "seemoo-lab/openhaystack": {
+    "summary_zh": "达姆施塔特工业大学 seemoo-lab 开源的离线查找框架：让用户自制蓝牙跟踪标签，借助 Apple「查找」网络的众包机制定位自己的物品。提供 macOS 应用来生成密钥对、部署到 BBC micro:bit 或其他蓝牙设备，并在丢失后通过附近 iPhone 上报的位置在地图上找回；仓库还包含 OpenHaystack Mobile、协议解析文档与 CVE-2020-9986 相关材料。Swift 编写、AGPL-3.0，2,128 天 15,246★、790 fork、147 未结 issue，最新版本 v0.5.3。",
+    "highlight_zh": "研究「查找」网络与离线查找协议的经典开源项目，适合做隐私与安全教学、学术复现或自用防丢器。仅可用于跟踪自己拥有或获授权的设备；依赖 Apple 网络与账号机制，存在随时失效的可能，且近期维护频率较低。"
+  },
+  "mengangs/ipadn": {
+    "summary_zh": "iOS 端的 App Store 应用包下载与安装工具（Swift 原生应用）：在 iPhone、iPad 上搜索、下载并安装自己拥有的 App，支持历史版本、已下架/TestFlight 应用、Apple TV 与 Mac 应用，可管理 177 个商店地区与多账号切换（含 2FA）、通过签名工具源或原生方式安装。功能覆盖已解密标记、Wi‑Fi 传输、后台续传与灵动岛进度等细节。公开仓库归档停留在 v2.3.5，v2.3.6 起的新版本通过爱发电赞助与 Telegram Bot 分发，README 另声明与仿冒站点无关。Swift 编写、GPL-2.0，70 天 3,852★、302 fork，仓库无未结 issue。",
+    "highlight_zh": "端上体验与功能完整度都较高，适合已拥有正版应用、需要管理历史版本或多区账号的高级用户参考。功能涉及应用包解密与跨区下载，存在版权与 Apple 条款风险；公开仓库已归档、后续版本走第三方付费渠道，且二进制来源无法从仓库直接审计，合规与信任成本需优先评估。"
+  },
+  "RoutineMiku/apkstart": {
+    "summary_zh": "Windows 上的安卓应用运行器：双击 APK 即自动解析、安装并生成桌面图标，应用以独立窗口与桌面快捷方式运行，壳层本身零第三方依赖（ZIP/PNG/ICO/AXML 解析均手写），按需拉起并自动回收自持的 QEMU 运行时，也可复用本机已有的安卓运行时。支持应用数据目录与安卓 /sdcard/ApkStartShared 双向同步、从 APK 提取图标生成多尺寸 ICO、全屏/窗口模式记忆、自动更新选源（GitHub 与 Gitee 镜像）与多语言界面。JavaScript/Electron 编写、MIT，53 天 13,281★、1,223 fork、183 未结 issue，最新 v0.6.7。",
+    "highlight_zh": "把「双击 APK 就像装了个 Windows 软件」的体验做得相当完整，窗口化嵌入与数据互通是实用设计，MIT 许可与活跃社区也是加分项。首次运行需下载较大的安卓运行时与系统镜像，依赖硬件虚拟化，早期版本问题仍多；APK 来源应可信，作者也提醒项目曾被营销号带火、未做过推广。"
+  }
+}
