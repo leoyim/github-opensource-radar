@@ -1,0 +1,1943 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T09:53:37.726+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-21",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 880,
+    "unclassified": 59,
+    "selected": 22,
+    "suppressedByHistory": 216,
+    "sameDateExempt": 20,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "1jehuang/jcode",
+          "owner": "1jehuang",
+          "name": "jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "homepage": "https://jcode.sh",
+          "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "language": "Rust",
+          "topics": [
+            "ai",
+            "ai-agent",
+            "ai-coding-agent",
+            "claude",
+            "cli",
+            "coding-agent",
+            "llm",
+            "mcp"
+          ],
+          "stars": 23457,
+          "forks": 2761,
+          "open_issues": 1232,
+          "starGain": 442,
+          "heat": 442,
+          "heatBasis": "trending",
+          "heatPercentile": 94,
+          "ageDays": 351,
+          "created_at": "2026-01-05T09:43:36Z",
+          "pushed_at": "2026-12-22T01:11:30Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.3,
+          "breakdown": {
+            "heat": 94,
+            "community": 84,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 49,
+            "devops": 42,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "High-performance coding agents. Run agents in parallel with one shared background process.\n\nThe installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if jcode is not found.\n\nWant to switch to prereleases (Linux x86 64) and live-update running sessions? Run:",
+            "features": [
+              "Token optimization",
+              "KV cache",
+              "Hill-climbable measurements"
+            ],
+            "sections": [
+              "jcode",
+              "Installation",
+              "macOS & Linux",
+              "Benches",
+              "RAM per additional session",
+              "Screenshots",
+              "Swarm",
+              "OAuth and Providers",
+              "Customizability / Self-Dev",
+              "Other"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9017
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "pbakaus/impeccable",
+          "owner": "pbakaus",
+          "name": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "homepage": "https://impeccable.style",
+          "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "language": "Rust",
+          "topics": [
+            "agent-skills",
+            "ai",
+            "anti-slop",
+            "design",
+            "slop"
+          ],
+          "stars": 129305,
+          "forks": 7919,
+          "open_issues": 74,
+          "starGain": 400,
+          "heat": 400,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 401,
+          "created_at": "2025-11-16T01:52:04Z",
+          "pushed_at": "2026-12-22T00:51:10Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 90,
+          "breakdown": {
+            "heat": 93,
+            "community": 95,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit .\n\nIt installs the skills for your coding tools. No account needed.\n\nReload your coding tool, then run /impeccable init in your agent ( $impeccable init on Codex).",
+            "features": [
+              "Words for what you want. \"Make it pop\" leaves your agent to guess. /impeccable bolder the pricing cards loads a playbook written for that on",
+              "A reviewer. critique scores the design against usability heuristics and ranks what to fix first. audit checks accessibility, performance, th",
+              "A slop detector. 63 deterministic rules flag the tells above, plus quality problems like cramped padding and skipped headings. No LLM, no AP",
+              "uses: actions/checkout@v4",
+              "run: npx impeccable detect --sarif src/ impeccable.sarif test $? -eq 2",
+              "uses: github/codeql-action/upload-sarif@v3",
+              "A manual copy skips the design hook and subagents. Run npx impeccable install to get them; it writes each tool's hook pointing at the right ",
+              "OpenCode also needs .opencode/commands/impeccable.md copied into your project's .opencode/commands/ to provide /impeccable ."
+            ],
+            "sections": [
+              "Impeccable",
+              "Why",
+              "How it works",
+              "24 commands",
+              "Live mode",
+              "Three ways to run the detector",
+              "Installation",
+              "Project files and git",
+              "impeccable-ignore-start",
+              "Ephemeral output, runtime state, and per-dev overrides.",
+              "The / prefix covers .impeccable at the repo root or in a nes",
+              "Shared artifacts stay tracked: config.json, live/config.json",
+              "design.json, design-full.md, surfaces/ .md, critique/ignore.",
+              "impeccable-ignore-end"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20781
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "yetone/magpie",
+          "owner": "yetone",
+          "name": "magpie",
+          "url": "https://github.com/yetone/magpie",
+          "homepage": "https://usemagpie.ai",
+          "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "language": "Go",
+          "topics": [
+            "ai-agents",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "codex",
+            "deepseek",
+            "gemini-cli",
+            "github-copilot"
+          ],
+          "stars": 51073,
+          "forks": 4849,
+          "open_issues": 7439,
+          "starGain": 312,
+          "heat": 312,
+          "heatBasis": "snapshot",
+          "heatPercentile": 86,
+          "ageDays": 89,
+          "created_at": "2026-09-23T16:22:35Z",
+          "pushed_at": "2026-12-21T17:41:21Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87,
+          "breakdown": {
+            "heat": 86,
+            "community": 89,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Claude Code on your ChatGPT Pro. Codex on your Claude Max. Claude Desktop on your GLM Coding Plan. Add every plan you pay for once, and every agent can use all of them. No plan stays locked to the agent you bought it for, and when one runs out, the next takes over.\n\nThanks to Kimi for supporting magpie and the open source community.\n\nWebsite &nbsp;·&nbsp; Download &nbsp;·&nbsp; Docs &nbsp;·&nbsp; Reference &nbsp;·&nbsp; Plugins &nbsp;·&nbsp; Discord &nbsp;·&nbsp; English · 简体中文",
+            "features": [
+              "Pool every plan you pay for : the Claude, ChatGPT, Copilot, Gemini or Grok plan you're signed in to, a coding plan sold as a key (GLM, Kimi ",
+              "Pick any model for any agent from one list. magpie edits the one key that matters in the agent's own config.",
+              "Keep going when a quota runs out : a provider's next account takes over, and a routing group moves on to another model or provider, so the a",
+              "Keep your secrets off the vendor's servers : once you turn masking on in Settings → Privacy & Security (it's off by default), keys, password",
+              "Claude : drives the real local claude binary and bridges your agent's tools over MCP",
+              "Codex / ChatGPT : your ChatGPT plan's models, in every other agent",
+              "GitHub Copilot , Gemini (Code Assist) , Antigravity (through your own agy CLI), Grok (SuperGrok) and more",
+              "Any OpenCode auth plugin or pi package from npm"
+            ],
+            "sections": [
+              "magpie",
+              "All your plans, one pool. Any agent.",
+              "Is magpie for you?",
+              "Quick start",
+              "Supported agents",
+              "How it fits together",
+              "What it does",
+              "Any model, any agent",
+              "Privacy masking",
+              "Providers",
+              "Subscriptions",
+              "Routing groups",
+              "Plugins",
+              "Usage and cost"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 26264
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "DietrichGebert/ponytail",
+          "owner": "DietrichGebert",
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "homepage": "https://ponytail.dev",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "cursor-rules",
+            "developer-tools",
+            "llm"
+          ],
+          "stars": 217804,
+          "forks": 12851,
+          "open_issues": 451,
+          "starGain": 547,
+          "heat": 547,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 193,
+          "created_at": "2026-06-12T00:52:37Z",
+          "pushed_at": "2026-12-14T17:44:57Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.1,
+          "breakdown": {
+            "heat": 95,
+            "community": 98,
+            "activity": 27,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details .\n\nYou know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one.\n\nTwo things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path traversal, forged tokens, rate limiting, malformed CSV rows, caching) it passed all 30 runs: less code, no less safe. Method, per-task tables and limits: benchmarks/results/2026-10-07-agentic.md.",
+            "features": [],
+            "sections": [
+              "Already built with Ponytail",
+              "Numbers",
+              "Before / after",
+              "The review, rebuilt",
+              "The audit, rebuilt",
+              "New in 5.4: task to PR",
+              "New in 5.3: the band",
+              "How it works",
+              "The prompt",
+              "Install",
+              "Commands",
+              "FAQ",
+              "Sponsors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17630
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Bndrwe/bob",
+          "owner": "Bndrwe",
+          "name": "bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "homepage": "https://github.com/bndrwe/bob/releases/latest",
+          "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+          "language": "Python",
+          "topics": [
+            "3d",
+            "agents",
+            "ai-agents",
+            "cad",
+            "llm-tools",
+            "mcp",
+            "path-tracing",
+            "rattle"
+          ],
+          "stars": 2834,
+          "forks": 247,
+          "open_issues": 58,
+          "starGain": null,
+          "heat": 971.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 3,
+          "created_at": "2026-12-18T20:56:48Z",
+          "pushed_at": "2026-12-21T20:33:15Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.5,
+          "breakdown": {
+            "heat": 98,
+            "community": 64,
+            "activity": 85,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A 3D modeling, lighting and rendering engine for AI agents. One 1.11 MB file, no dependencies.\n\nDownload the latest release or install in one line. If you want to support future work on Bob, buy me a coffee. Setup and capability questions: FAQ.\n\n- Small: one static binary of 1,105,600 bytes, no dependencies. - Fast: on Bob's 31-part benchmark set, up to 422x faster than Blender (194x on average) and up to 2.7x faster than Sculta (1.9x on average) (numbers and limits). Many cuts on one big part stay fast: a 384x192 sphere with 268 overlapping crater cuts builds in about 2 s, every part watertight. - Photoreal: a CPU path tracer with HDRI and physical skies, real metals, glass, subsurface scattering, photo textures, depth of field and lens effects. - Made for agents: the core language fits on one screen ( bob spec , about 1,000 tokens), and every part comes back with compact checks an agent can read (closed solid, holes, volume, size, parts that almost touch), so it can see and fix its own mistakes. Errors give the line, the column and the fix, and --preview checks a scene without a full render. Batch runs build many models or variants in one call; through MCP, 20 variants of one part cost about 70% fewer tokens per model than 20 separate calls. Works from the shell or as an MCP server.",
+            "features": [
+              "Small: one static binary of 1,105,600 bytes, no dependencies.",
+              "Fast: on Bob's 31-part benchmark set, up to 422x faster than Blender (194x on average) and",
+              "Photoreal: a CPU path tracer with HDRI and physical skies, real metals, glass, subsurface",
+              "Made for agents: the core language fits on one screen ( bob spec , about 1,000 tokens), and",
+              "mug: V=128 F=98 WT=ok NM=0 B=0 g=0 vol=0.167 bbox=[-0.40,-0.40,0.00]..[0.40,0.40,1.00]",
+              "handle: V=300 F=290 WT=ok NM=0 B=0 g=0 vol=0.005 bbox=[0.41,-0.05,0.20]..[0.64,0.05,0.80]",
+              "mug: V=422 F=400 WT=ok NM=0 B=0 g=1 vol=0.172 bbox=[-0.40,-0.40,0.00]..[0.62,0.40,1.00]",
+              "Modeling: boxes, cylinders, cones, spheres, tori, revolve, extrude, tubes, terrain,"
+            ],
+            "sections": [
+              "Bob",
+              "How to use it",
+              "What it does",
+              "Animation",
+              "Using Bob's files in other tools",
+              "Benchmarks",
+              "Limits",
+              "Building",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16288
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "simplexai-labs/linger",
+          "owner": "simplexai-labs",
+          "name": "linger",
+          "url": "https://github.com/simplexai-labs/linger",
+          "homepage": "https://heylinger.com",
+          "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-teams",
+            "ai-agent",
+            "desktop-app",
+            "local-ai",
+            "local-llm",
+            "mcp",
+            "memory",
+            "open-source"
+          ],
+          "stars": 6943,
+          "forks": 630,
+          "open_issues": 369,
+          "starGain": null,
+          "heat": 889.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 42,
+          "created_at": "2026-11-10T03:50:38Z",
+          "pushed_at": "2026-12-22T01:48:44Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 87.6,
+          "breakdown": {
+            "heat": 98,
+            "community": 73,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open-Source &nbsp;&nbsp;·&nbsp;&nbsp; Local AI &nbsp;&nbsp;·&nbsp;&nbsp; Consumer Macs &amp; PCs\n\n- A Claude-class brain, running locally. A 125B model on a 12 GB GPU, on everyday Macs and PCs. - The Grok Bot experience on your PC. Zero token fees for local inference. - A loyal AI sidekick. It remembers what matters, proactively gets things done, and keeps your data on your device.\n\n- 🚀 2026-12: Added PolyStrata v0.2.20-poly.10 with Qwen4-35B-A3B (native vision, embedded MTP, true zero-thinking none reasoning effort) and BasinKV sparse long-context KV offload across Windows/Linux CUDA and Apple Silicon Metal — 82–94 tok/s at 128K ( UD-Q3 K XL , 8 GB NVIDIA VRAM cap), 131–191 tok/s up to 256K on an RTX 4090 D 24 GB ( UD-Q4 K XL ), and 105 tok/s at 256K on Apple M5 Ultra Metal ( UD-Q4 K XL ). Install it from Settings › Models in Linger Desktop 0.2.1 . ⚡ - 🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090. ⚡",
+            "features": [
+              "A Claude-class brain, running locally. A 125B model on a 12 GB GPU, on everyday Macs and PCs.",
+              "The Grok Bot experience on your PC. Zero token fees for local inference.",
+              "A loyal AI sidekick. It remembers what matters, proactively gets things done, and keeps your data on your device.",
+              "🚀 2026-12: Added PolyStrata v0.2.20-poly.10 with Qwen4-35B-A3B (native vision, embedded MTP, true zero-thinking none reasoning effort) and ",
+              "🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060",
+              "Desktop and browser: Your apps, your Chrome, already signed in. Agents open the apps on your Mac, Windows PC or Linux desktop and click and ",
+              "Agent teams: One plan for every agent. When a job needs more than one agent, Another Me brings in the agents you have, creates the ones it i",
+              "Task delegation: Long work runs in the background while the chat stays with you. An agent hands long work to background copies of itself and"
+            ],
+            "sections": [
+              "📣 Latest news",
+              "Cool features",
+              "Local models: A Claude-class brain on a 12 GB GPU",
+              "Model Autopilot: The smartest model your machine can run",
+              "Linger Benchmark: Local agents tested on real everyday work",
+              "Wiki and memory: It remembers your business",
+              "Proactive Another Me: It speaks up when it matters",
+              "More features",
+              "Quick start",
+              "Option 1: the desktop app (Beta)",
+              "Option 2: Docker Compose",
+              "macOS (Apple silicon) or Linux",
+              "Windows (x64, ordinary non-elevated PowerShell)",
+              "Mobile app (Beta)"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 32800
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "fastrepl/anarlog",
+          "owner": "fastrepl",
+          "name": "anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "homepage": "https://anarlog.so",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "topics": [
+            "ai-notetaker",
+            "byok",
+            "gpui",
+            "local-first",
+            "mcp",
+            "meeting-notes",
+            "notetaking",
+            "open-source"
+          ],
+          "stars": 12591,
+          "forks": 972,
+          "open_issues": 23,
+          "starGain": 793,
+          "heat": 793,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 743,
+          "created_at": "2024-12-09T02:51:21Z",
+          "pushed_at": "2026-12-22T01:52:35Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.8,
+          "breakdown": {
+            "heat": 97,
+            "community": 77,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The local-first, open-source AI notepad for meetings.\n\nWebsite &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.",
+            "features": [
+              "No bot joins your call. anarlog captures audio directly on your device. Nothing appears in the participant list.",
+              "Local when you choose it. Built-in transcription models run on-device: live on supported Apple Silicon Macs, and Whisper in batches on Apple",
+              "Your data, in a format you can read. Notes and transcripts live in local SQLite, recordings are local files, and you can export Markdown whe",
+              "Bring your own AI. Use your own API key with a supported provider, or any OpenAI-compatible local server.",
+              "Cloud is optional. Local recording and notes don't require an account. Hosted AI, encrypted CloudSync, and sharing are Anarlog Pro features,",
+              "MIT-licensed. Fork it, audit it, or build it yourself.",
+              "Read CONTRIBUTING.md before opening a pull request.",
+              "Report bugs on Discord."
+            ],
+            "sections": [
+              "Install",
+              "APT repository (Debian and Ubuntu)",
+              "Why anarlog",
+              "anarlog, Granola, and Otter",
+              "Anarlog 2.0: rebuilt in GPUI",
+              "What runs where",
+              "How AI works",
+              "CLI and MCP",
+              "Bug reports and feedback",
+              "Repository map",
+              "Local development",
+              "or",
+              "Name history",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20915
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "ag-ui-protocol/ag-ui",
+          "owner": "ag-ui-protocol",
+          "name": "ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "homepage": "https://ag-ui.com",
+          "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+          "language": "TypeScript",
+          "topics": [
+            "ag-ui-protocol",
+            "agent-frontend",
+            "agent-ui",
+            "agentic-workflow",
+            "ai-agents"
+          ],
+          "stars": 23690,
+          "forks": 2004,
+          "open_issues": 765,
+          "starGain": 450,
+          "heat": 450,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 594,
+          "created_at": "2025-05-07T12:49:37Z",
+          "pushed_at": "2026-12-21T23:35:32Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.9,
+          "breakdown": {
+            "heat": 92,
+            "community": 83,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.\n\nAgents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a terminal, or Slack.\n\nStart a new app. The CLI scaffolds a frontend (CopilotKit on Next.js, or a terminal client) wired to the agent framework you pick:",
+            "features": [
+              "Partners: LangChain · CrewAI",
+              "Built in: Microsoft Agent Framework · Google ADK (JS) · Google Antigravity · AWS Strands Agents · Mastra · Pydantic AI · Agno · LlamaIndex ·",
+              "More frameworks: Claude Agent SDK · Claude Managed Agents · IBM watsonx Orchestrate · Langroid · Spring AI · Cloudflare Agents · Omnara · Ge",
+              "Specs: Oracle Agent Spec",
+              "Deployment: Amazon Bedrock AgentCore",
+              "Questions and ideas: Discord and GitHub Discussions",
+              "Bugs: GitHub Issues",
+              "What's next: the roadmap and the draft spec"
+            ],
+            "sections": [
+              "The open protocol that connects any agent to any app.",
+              "Quick start",
+              "server.py",
+              "Where AG-UI fits",
+              "Integrations",
+              "Full list of integrations",
+              "SDKs",
+              "Features: what you can build",
+              "How it works",
+              "Event reference",
+              "Community",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 19510
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Bennettxai/FounderOS",
+          "owner": "Bennettxai",
+          "name": "FounderOS",
+          "url": "https://github.com/Bennettxai/FounderOS",
+          "homepage": "https://founderos.sh",
+          "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "dashboard",
+            "founder-os",
+            "nextjs",
+            "open-source",
+            "operator-os",
+            "personal-productivity",
+            "sqlite"
+          ],
+          "stars": 2092,
+          "forks": 526,
+          "open_issues": 16,
+          "starGain": 43,
+          "heat": 43,
+          "heatBasis": "trending",
+          "heatPercentile": 82,
+          "ageDays": 168,
+          "created_at": "2026-07-07T11:58:37Z",
+          "pushed_at": "2026-12-21T18:47:37Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 76.2,
+          "breakdown": {
+            "heat": 82,
+            "community": 64,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "This repo is FounderOS 2.0: a desktop app (Electron) where a business owner runs the company with agents, computers and one shared brain. It's a local fork of BusinessOS (fork base upstream/main 7b55da3 ), with 12 modules on the BusinessOS Go backend, the bundled OptimalEngine, the Content Lab service ( services/content-lab/ ) and MIOSA compute, drawn with the FounderOS Glass library. It has no hosted remote, and nothing here is pushed.\n\n- docs/founderos/SETUP.md : prerequisites, first run, every env var, fakes and live spend, services, tests and gates, the desktop app, the component library, upstream merges, troubleshooting. - SPEC.md : the build spec (v1.2, 2026-11-22), with module specs in spec/modules/ . - BUILD-LOG.md : every item's state, date and proof. BLOCKERS.md : what's waiting, and on what.\n\nQuick start: FOS HEADLESS=1 make fos-dev , then scripts/fos/dev-verify , then open http://127.0.0.1:5300 : no sign-in on a local install, it opens straight on Home as the install's owner. FOS SIGN IN=1 in desktop/backend-go/.env brings back accounts and sign-in (tests, hosted installs, a Mac shared between people). Stop with make fos-stop .",
+            "features": [
+              "docs/founderos/SETUP.md : prerequisites, first run, every env var, fakes and live spend, services, tests and gates, the desktop app, the com",
+              "SPEC.md : the build spec (v1.2, 2026-11-22), with module specs in spec/modules/ .",
+              "A real desktop environment with draggable, resizable, and persistent module windows.",
+              "A local Go backend with PostgreSQL, Redis, authentication, workspace isolation, roles, and teams.",
+              "A bundled Optimal Engine for governed knowledge, memory, search, and agent context.",
+              "A real local terminal surface powered by a PTY, xterm.js, and your own shell environment.",
+              "A foundational module map for operations, knowledge, relationships, projects, tasks, communication, and integrations.",
+              "A custom-module builder for shaping the system around how your business actually works."
+            ],
+            "sections": [
+              "FounderOS 2.0",
+              "BusinessOS",
+              "What You Get",
+              "Start Here",
+              "What the first run creates",
+              "Build modules from the business",
+              "Prerequisites",
+              "Daily Development",
+              "Local Data",
+              "Authentication and Team Access",
+              "Connect Optimal Engine",
+              "Architecture",
+              "Tests",
+              "Docker"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12148
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "raysan5/raylib",
+          "owner": "raysan5",
+          "name": "raylib",
+          "url": "https://github.com/raysan5/raylib",
+          "homepage": "http://www.raylib.com",
+          "description": "A simple and easy-to-use library to enjoy videogames programming",
+          "language": "C",
+          "topics": [
+            "android",
+            "c",
+            "embedded",
+            "esp32",
+            "game-development",
+            "game-engine",
+            "gamedev",
+            "graphics"
+          ],
+          "stars": 36071,
+          "forks": 3447,
+          "open_issues": 7,
+          "starGain": 18,
+          "heat": 18,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 4806,
+          "created_at": "2013-10-24T15:46:04Z",
+          "pushed_at": "2026-12-21T19:36:00Z",
+          "license": "Zlib",
+          "rating": 4,
+          "composite": 78.6,
+          "breakdown": {
+            "heat": 76,
+            "community": 86,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "raylib is a simple and easy-to-use library to enjoy videogames programming.\n\nraylib is highly inspired by Borland BGI graphics lib and by XNA framework and it's especially well suited for prototyping, tooling, graphical applications, embedded systems and education.\n\nNOTE for ADVENTURERS: raylib is a programming library to enjoy videogames programming; no fancy interface, no visual helpers, no debug button... just coding in the most pure spartan-programmers way.",
+            "features": [
+              "NO external dependencies , all required libraries are included in raylib",
+              "Multiple platforms supported: Windows, Linux, MacOS, RPI, Android, HTML5... and more!",
+              "Written in plain C code (C99) using PascalCase/camelCase notation",
+              "Hardware accelerated with OpenGL: 1.1, 2.1, 3.3, 4.3, ES 2.0, ES 3.0",
+              "Unique OpenGL abstraction layer (usable as standalone module): rlgl",
+              "Software Renderer backend (no OpenGL required!): rlsw",
+              "Multiple Texture formats supported, including compressed formats (DXT, ETC, ASTC)",
+              "Multiple Fonts formats supported (TTF, OTF, FNT, BDF, sprite fonts)"
+            ],
+            "sections": [],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11101
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "juansebsol/re-pixel",
+          "owner": "juansebsol",
+          "name": "re-pixel",
+          "url": "https://github.com/juansebsol/re-pixel",
+          "homepage": "",
+          "description": "RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust.",
+          "language": "Rust",
+          "topics": [
+            "esrgan",
+            "image-enlarger",
+            "image-upscaler-free",
+            "kandinsky",
+            "noise-reduction",
+            "rust",
+            "upscale-photo"
+          ],
+          "stars": 1726,
+          "forks": 114,
+          "open_issues": 14,
+          "starGain": null,
+          "heat": 279.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 27,
+          "created_at": "2026-11-24T18:14:59Z",
+          "pushed_at": "2026-12-21T05:57:14Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 79.8,
+          "breakdown": {
+            "heat": 99,
+            "community": 59,
+            "activity": 60,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "RePixel AI image upscaling and restoration that runs on your own computer. Open source and written in Rust. No account, no subscription, no cloud. Download · Models · Requirements · Build · Docs\n\nA blurred, heavily compressed portrait enlarged 4× with Fine detail, shown close up:\n\nFine detail is generative: it draws new hair, skin and lace, so the result looks like the picture but has detail the original never had.",
+            "features": [
+              "Six upscaling models for photos, web images, art, text and generative detail (below).",
+              "Restoration: face restoration, compression repair, denoise and sharpen.",
+              "Any output size: a scale factor, or an exact width or height.",
+              "Batch processing: queue many images, enhance them all, and export as PNG or JPEG. Originals are never",
+              "Compare: Original, Enhanced, Split and Side by Side views, with zoom and pan.",
+              "Crop, rotate, flip and straighten before enlarging.",
+              "Large images: processed in seamless tiles in the background, with progress and Stop.",
+              "Command line: repixel-cli runs the same engine from a terminal or a script."
+            ],
+            "sections": [
+              "Example",
+              "Features",
+              "Models",
+              "Download",
+              "System requirements",
+              "Command line",
+              "Build from source",
+              "Documentation",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7683
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "getarcaneapp/arcane",
+          "owner": "getarcaneapp",
+          "name": "arcane",
+          "url": "https://github.com/getarcaneapp/arcane",
+          "homepage": "https://getarcane.app",
+          "description": "Modern Docker Management, Designed for Everyone",
+          "language": "Go",
+          "topics": [
+            "always-free",
+            "bsd-3-clause",
+            "commercial-ready",
+            "compose",
+            "container-management",
+            "containers",
+            "docker",
+            "docker-compose"
+          ],
+          "stars": 11197,
+          "forks": 502,
+          "open_issues": 9,
+          "starGain": 28,
+          "heat": 28,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 612,
+          "created_at": "2025-04-19T00:43:29Z",
+          "pushed_at": "2026-12-22T01:56:44Z",
+          "license": "BSD-3-Clause",
+          "rating": 4,
+          "composite": 79.8,
+          "breakdown": {
+            "heat": 84,
+            "community": 75,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "For setup instructions, configuration details, and development guides, visit the official documentation site .\n\nThis project is supported by the following amazing people:\n\nView the Software Bill of Materials (SBOM) for Arcane at getarcane.app/sbom .",
+            "features": [],
+            "sections": [
+              "Documentation",
+              "Sponsors",
+              "Security & Transparency",
+              "Translating"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2633
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "tokio-rs/tokio",
+          "owner": "tokio-rs",
+          "name": "tokio",
+          "url": "https://github.com/tokio-rs/tokio",
+          "homepage": "https://tokio.rs",
+          "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+          "language": "Rust",
+          "topics": [
+            "asynchronous",
+            "networking",
+            "rust"
+          ],
+          "stars": 34119,
+          "forks": 3551,
+          "open_issues": 457,
+          "starGain": 27,
+          "heat": 27,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 3755,
+          "created_at": "2016-09-09T22:31:36Z",
+          "pushed_at": "2026-12-20T19:57:14Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.6,
+          "breakdown": {
+            "heat": 80,
+            "community": 86,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A runtime for writing reliable, asynchronous, and slim applications with the Rust programming language. It is:\n\nFast : Tokio's zero-cost abstractions give you bare-metal performance.\n\nReliable : Tokio leverages Rust's ownership, type system, and concurrency model to reduce bugs and ensure thread safety.",
+            "features": [
+              "Fast : Tokio's zero-cost abstractions give you bare-metal",
+              "Reliable : Tokio leverages Rust's ownership, type system, and",
+              "Scalable : Tokio has a minimal footprint, and handles backpressure",
+              "A multithreaded, work-stealing based task [scheduler].",
+              "A reactor backed by the operating system's event queue (epoll, kqueue,",
+              "Asynchronous [TCP and UDP][net] sockets.",
+              "[ tracing ] (formerly tokio-trace ): A framework for application-level tracing and async-aware diagnostics.",
+              "tokio - view changelog"
+            ],
+            "sections": [
+              "Tokio",
+              "Overview",
+              "Example",
+              "Getting Help",
+              "Contributing",
+              "Related Projects",
+              "Changelog",
+              "Supported Rust Versions",
+              "Release schedule",
+              "Bug patching policy",
+              "Previous LTS releases",
+              "License",
+              "Contribution"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9680
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "etcd-io/etcd",
+          "owner": "etcd-io",
+          "name": "etcd",
+          "url": "https://github.com/etcd-io/etcd",
+          "homepage": "https://etcd.io",
+          "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+          "language": "Go",
+          "topics": [
+            "cncf",
+            "consensus",
+            "database",
+            "distributed-database",
+            "distributed-systems",
+            "etcd",
+            "go",
+            "key-value"
+          ],
+          "stars": 52805,
+          "forks": 10688,
+          "open_issues": 640,
+          "starGain": 17,
+          "heat": 17,
+          "heatBasis": "trending",
+          "heatPercentile": 72,
+          "ageDays": 4916,
+          "created_at": "2013-07-06T21:57:21Z",
+          "pushed_at": "2026-12-21T21:58:53Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.6,
+          "breakdown": {
+            "heat": 72,
+            "community": 91,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 70
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Note : The main branch may be in an unstable or even broken state during development. For stable versions, see [releases][github-release].\n\netcd is a distributed reliable key-value store for the most critical data of a distributed system, with a focus on being:\n\nSimple : well-defined, user-facing API (gRPC) Secure : automatic TLS with optional client cert authentication Fast : benchmarked 10,000 writes/sec Reliable : properly distributed using Raft",
+            "features": [
+              "Simple : well-defined, user-facing API (gRPC)",
+              "Secure : automatic TLS with optional client cert authentication",
+              "Fast : benchmarked 10,000 writes/sec",
+              "Reliable : properly distributed using Raft",
+              "go.etcd.io/etcd/api/v3",
+              "go.etcd.io/etcd/client/pkg/v3",
+              "go.etcd.io/etcd/client/v3",
+              "go.etcd.io/etcd/etcdctl/v3"
+            ],
+            "sections": [
+              "etcd",
+              "Documentation",
+              "Maintainers",
+              "Getting started",
+              "Getting etcd",
+              "Running etcd",
+              "etcd TCP ports",
+              "Running a local etcd cluster",
+              "Install etcd client v3",
+              "Next steps",
+              "Contact",
+              "Community meetings",
+              "Contributing",
+              "Reporting bugs"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10197
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "kividbio/kividb",
+          "owner": "kividbio",
+          "name": "kividb",
+          "url": "https://github.com/kividbio/kividb",
+          "homepage": "https://kividb.io",
+          "description": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
+          "language": "Rust",
+          "topics": [
+            "cache",
+            "database",
+            "dragonfly-alternative",
+            "drop-in-replacement",
+            "full-text-search",
+            "high-performance",
+            "in-memory",
+            "io-uring"
+          ],
+          "stars": 1115,
+          "forks": 103,
+          "open_issues": 33,
+          "starGain": null,
+          "heat": 110.4,
+          "heatBasis": "velocity",
+          "heatPercentile": 100,
+          "ageDays": 67,
+          "created_at": "2026-10-16T01:07:52Z",
+          "pushed_at": "2026-12-22T01:48:01Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 83.1,
+          "breakdown": {
+            "heat": 100,
+            "community": 56,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "KiviDB is a fast, multi-threaded alternative to Redis® and Valkey, written in Rust. It speaks the Redis protocol (RESP2 and RESP3), so existing Redis clients, redis-cli and libraries work unchanged, and it has full-text and vector search built in. It runs every core on a sharded in-memory key-value design, and persists to snapshots and an optional append-only file.\n\nOn 32 cores of AWS bare metal, KiviDB 1.3.0 serves 21.5 million pipelined GETs per second: 9× Redis 8.10 and 2.4× Dragonfly , ahead of Garnet, at 0.36 ms p99. Against 1.2.2 it answers up to 1.8× the vector searches a second, builds a vector index in about 70% of the time, and keeps small hashes, sets, sorted sets and lists in a half to a twelfth of the memory (benchmarks).\n\nsudo apt update && sudo apt install -y ca-certificates curl sudo install -d -m 0755 /etc/apt/keyrings curl -fsSL https://packages.kividb.io/kividb.gpg sudo tee /etc/apt/keyrings/kividb.gpg /dev/null echo \"deb [signed-by=/etc/apt/keyrings/kividb.gpg] https://packages.kividb.io/deb stable main\" \\",
+            "features": [
+              "uses: kividbio/kividb@master the latest release, on localhost:6379",
+              "Redis 8.10 compatible : strings, lists, hashes, sets, sorted sets, streams, bitmaps,",
+              "Search and vectors : Redis Stack–style FT. commands for full-text, tag, numeric,",
+              "JSON and time series : JSON. and TS. commands",
+              "Probabilistic types : Bloom and Cuckoo filters, Count-min sketches, Top-K and",
+              "Persistence : snapshots ( dump.kdb ), optionally compressed, and an optional",
+              "Replication and cluster : --replicaof , cluster mode with gossip, failure detection,",
+              "Security : ACL users, requirepass , protected mode, and TLS with client certificates"
+            ],
+            "sections": [
+              "Install",
+              "Quick start",
+              "Performance",
+              "Features",
+              "Documentation",
+              "Contributing",
+              "Security",
+              "License",
+              "Trademarks"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11106
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "benbjohnson/litestream",
+          "owner": "benbjohnson",
+          "name": "litestream",
+          "url": "https://github.com/benbjohnson/litestream",
+          "homepage": "https://litestream.io",
+          "description": "Streaming replication for SQLite.",
+          "language": "Go",
+          "topics": [
+            "replication",
+            "s3",
+            "sqlite"
+          ],
+          "stars": 14836,
+          "forks": 479,
+          "open_issues": 57,
+          "starGain": 7,
+          "heat": 7,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 2267,
+          "created_at": "2020-10-06T19:16:01Z",
+          "pushed_at": "2026-12-21T19:41:14Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 90,
+            "community": 77,
+            "activity": 66,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 41,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Litestream is a standalone disaster recovery tool for SQLite. It runs in the background, tracks changes in the SQLite write-ahead log, and replicates them incrementally to a local file or a supported remote storage backend.\n\nIf you need support or have ideas for improving Litestream, please visit GitHub Issues. Please visit the Litestream web site for installation instructions and documentation.\n\nFor optional service confinement, see the systemd hardening guide.",
+            "features": [
+              "Thanks to Cory LaNou for giving early feedback and testing when Litestream was still pre-release.",
+              "Thanks to Michael Lynch for digging into issues and contributing to the documentation.",
+              "Thanks to Kurt Mackey for feedback and testing.",
+              "Thanks to Sam Weston for figuring out how to run Litestream on Kubernetes and writing up the docs for it.",
+              "Thanks to Rafael & Jungle Boogie for helping to get OpenBSD release builds working.",
+              "Thanks to Simon Gottschlag, Marin,Victor Björklund, Jonathan Beri Yuri, Nathan Probst, Yann Coleu, and Nicholas Grilly for frequent feedback"
+            ],
+            "sections": [],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5707
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "CodebuffAI/freebuff",
+          "owner": "CodebuffAI",
+          "name": "freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "homepage": "https://freebuff.com",
+          "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "ai-coding-agent",
+            "app-builder",
+            "autonomous-agents",
+            "cli",
+            "code-generation",
+            "coding-agent",
+            "deepseek"
+          ],
+          "stars": 15019,
+          "forks": 1649,
+          "open_issues": 360,
+          "starGain": 63,
+          "heat": 63,
+          "heatBasis": "trending",
+          "heatPercentile": 78,
+          "ageDays": 895,
+          "created_at": "2024-07-09T21:21:56Z",
+          "pushed_at": "2026-12-22T01:14:30Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.4,
+          "breakdown": {
+            "heat": 78,
+            "community": 80,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 77,
+            "backend": 40,
+            "devops": 85,
+            "ai": 56,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The largest free AI coding agent, used by over a million developers. Free unlimited usage of powerful coding models funded by ads — no subscription, credit card, or API key required.\n\nFreebuff brings specialized coding agents, full-stack web deployment, and frontier-level models (including DeepSeek V4.1 Flash, performing at Claude Opus 5 level on benchmarks) to your desktop, browser, terminal, and phone — alongside Buffy, Freebuff's free unlimited personal AI assistant. Built by the team behind Codebuff and backed by Y Combinator.\n\nThe Freebuff apps for iOS and Android let you follow and continue your chats from your phone, including chats running on your computer while Freebuff Desktop is open: download on the App Store or Google Play.",
+            "features": [
+              "Codebase context — File-finding agents map the relevant parts of a project before editing.",
+              "Implementation and review — Agents divide work, make changes, run commands, and review their own diffs with per-turn undo.",
+              "Research and browser use — Agents investigate documentation and test applications in a real browser.",
+              "Parallel local work — Desktop isolates concurrent agents in separate git worktrees.",
+              "Built-in hosting — The browser workspace and website builder provide sandboxes, live previews, and one-click publishing with auth and databa",
+              "Website",
+              "Documentation (docs.freebuff.page)",
+              "Freebuff Code"
+            ],
+            "sections": [
+              "Freebuff",
+              "Choose your Freebuff",
+              "Quick start",
+              "How Freebuff compares",
+              "Models",
+              "How Freebuff works",
+              "Free unlimited access",
+              "Contributing",
+              "Agent framework",
+              "Links"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8758
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "alibaba/open-code-review",
+          "owner": "alibaba",
+          "name": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "homepage": "https://open-codereview.ai",
+          "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "language": "Go",
+          "topics": [
+            "agent",
+            "agent-skills",
+            "code-review",
+            "code-review-assistant",
+            "harness",
+            "repository-level-context"
+          ],
+          "stars": 59765,
+          "forks": 4632,
+          "open_issues": 340,
+          "starGain": 61,
+          "heat": 61,
+          "heatBasis": "snapshot",
+          "heatPercentile": 75,
+          "ageDays": 218,
+          "created_at": "2026-05-18T02:16:36Z",
+          "pushed_at": "2026-12-21T11:40:21Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.8,
+          "breakdown": {
+            "heat": 75,
+            "community": 90,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 49,
+            "data": 42
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil)\n\nOpen Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started.\n\nIt reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, ocr scan reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff.",
+            "features": [
+              "Incomplete coverage — On larger changesets, agents tend to \"cut corners,\" selectively reviewing only some files and missing others.",
+              "Position drift — Reported issues frequently don't match the actual code location, with line numbers or file references drifting off target.",
+              "Unstable quality — Natural-language-driven Skills are hard to debug, and review quality fluctuates significantly with minor prompt variation",
+              "Precise file selection — Determines exactly which files need review and which should be filtered, ensuring no important change is missed.",
+              "Smart file bundling — Groups related files into a single review unit (e.g., message en.properties and message zh.properties are bundled toge",
+              "Fine-grained rule matching — Matches review rules to each file's characteristics, keeping the model's attention sharply focused and eliminat",
+              "External positioning and reflection modules — Independent comment-positioning and comment-reflection modules systematically improve both the",
+              "Scenario-tuned prompts — Prompt templates deeply optimized for code review, improving effectiveness while reducing token consumption."
+            ],
+            "sections": [
+              "What is Open Code Review?",
+              "Benchmark",
+              "Why Open Code Review?",
+              "The Problem with General-Purpose Agents",
+              "Core Design: Deterministic Engineering × Agent Hybrid",
+              "How to Use",
+              "Prerequisites",
+              "Agent Skills",
+              "CLI",
+              "Workspace mode — review all staged, unstaged, and untracked ",
+              "Current branch — review changes since it diverged from main ",
+              "Branch range — reviews feature-branch's changes since it div",
+              "Single commit",
+              "Resume an interrupted range or commit review"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17460
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "movekit-dev/exercise-database",
+          "owner": "movekit-dev",
+          "name": "exercise-database",
+          "url": "https://github.com/movekit-dev/exercise-database",
+          "homepage": "https://movekit-dev.github.io/exercise-database/",
+          "description": "Open exercise database in JSON & CSV with muscles, equipment, gym aliases, and 3D MP4 previews. Zero-key ExerciseDB alternative backed by MoveKit's commercial H.264 workout animations and API.",
+          "language": "HTML",
+          "topics": [
+            "3d-animation",
+            "exercise-animations",
+            "exercise-api",
+            "exercise-database",
+            "exercise-dataset",
+            "exercise-library",
+            "exercise-videos",
+            "exercisedb-alternative"
+          ],
+          "stars": 367,
+          "forks": 38,
+          "open_issues": 3,
+          "starGain": 245,
+          "heat": 245,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 19,
+          "created_at": "2026-12-02T15:22:46Z",
+          "pushed_at": "2026-12-21T21:31:05Z",
+          "license": "CC-BY-4.0",
+          "rating": 4,
+          "composite": 78.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 47,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 18,
+            "devops": 10,
+            "ai": 15,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open JSON and CSV dataset of 708 exercises across 13 languages (English + pt-BR , es , de , fr , it , tr , pl , ko , ja , hi , ar , zh-CN ) with canonical names, gym aliases, 16 primary muscles, 29 equipment types, 14 movement patterns, MET estimates, mechanic/force tags, legacy ExerciseDB & free-exercise-db ID crosswalks, and watermarked 3D MP4 evaluation previews. An open, zero-key ExerciseDB alternative backed by MoveKit's commercial 3D animation library.\n\nLive Interactive 3D Exercise Browser &nbsp; &nbsp; Setup: starter code, agent prompt, data files, SQL export &nbsp; &nbsp; Clean Commercial 3D Packs &nbsp; &nbsp; TypeScript SDK &amp; CLI &nbsp; &nbsp; Agent Skills &amp; MCP\n\nBarbell Bench Press Barbell Squat Barbell Deadlift Pull Ups Dumbbell Lateral Raise Kettlebell Swing",
+            "features": [
+              "Bodyweight (171): data/equipment/bodyweight.json",
+              "Dumbbell (138): data/equipment/dumbbell.json",
+              "Bench (108): data/equipment/bench.json",
+              "Barbell (91): data/equipment/barbell.json",
+              "Machine (86): data/equipment/machine.json",
+              "Cable Machine (71): data/equipment/cable-machine.json",
+              "Suspension Straps (50): data/equipment/suspension-straps.json",
+              "Kettlebell (38): data/equipment/kettlebell.json"
+            ],
+            "sections": [
+              "MoveKit Exercise Database",
+              "Free vs. Paid",
+              "Quickstart (no API key)",
+              "12-Language i18n Pack (13 Languages Total)",
+              "How it compares (legal clarity vs legacy datasets)",
+              "Sample record",
+              "Coverage by muscle and equipment",
+              "Upgrade to clean 3D videos and coaching cues",
+              "Self-hosted: pull the 12 free sample clips (or every exercis",
+              "Coding agents / AI workout coaches (Claude Code, Cursor, Cod",
+              "Frequently asked questions",
+              "Is this a free ExerciseDB alternative without RapidAPI or ra",
+              "Can I use the JSON metadata and preview videos in a commerci",
+              "Why use H.264 MP4 loops instead of animated GIFs in React Na"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 27749
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "crabrowser/cra",
+          "owner": "crabrowser",
+          "name": "cra",
+          "url": "https://github.com/crabrowser/cra",
+          "homepage": "https://crabrowser.app",
+          "description": "The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go.",
+          "language": "Swift",
+          "topics": [
+            "appkit",
+            "arc",
+            "arc-alternative",
+            "arc-browser",
+            "arc-search",
+            "browser",
+            "cef",
+            "chromium"
+          ],
+          "stars": 1488,
+          "forks": 205,
+          "open_issues": 96,
+          "starGain": null,
+          "heat": 159,
+          "heatBasis": "velocity",
+          "heatPercentile": 91,
+          "ageDays": 58,
+          "created_at": "2026-10-24T17:47:26Z",
+          "pushed_at": "2026-12-22T01:22:47Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.5,
+          "breakdown": {
+            "heat": 91,
+            "community": 60,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A native macOS browser with a sidebar instead of a tab strip. Free and open-source, built to replace Arc one to one.\n\nDownload for macOS · Intel Mac · iPhone (App Store) · crabrowser.app · What's new · Help · Discord\n\nArc ends on 22 December 2026. Cra keeps the parts of it worth keeping: spaces, pinned tabs that remember where they started, favorites, a command bar that searches everything, Today tabs that archive themselves, split view, Little Windows and Arc's keyboard shortcuts. Import your Arc sidebar in one go and carry on where you left off.",
+            "features": [
+              "Arc: spaces, pinned tabs, folders, favorites and the archive, plus passwords and",
+              "Yab and Ardia: spaces, pinned tabs, folders and favorites, plus sign-ins and",
+              "Phi: spaces, pinned tabs, folders and favorites, plus passwords, sign-ins and",
+              "Crest: spaces, favorites, pinned tabs, folders, open tabs and archived tabs, plus",
+              "Dia, Chrome, Brave, Edge, Opera, Vivaldi, Chromium, Helium: tabs, bookmarks, history,",
+              "Zen and Firefox: open tabs, bookmarks and history, and Zen's spaces, Essentials and",
+              "Safari: whatever Safari exports itself (File ▸ Export Browsing Data): bookmarks,",
+              "Every bug fix ships with a test that fails without it. Once a fix is released, its test is locked in"
+            ],
+            "sections": [
+              "Install",
+              "Coming from Arc",
+              "Import",
+              "Keyboard",
+              "How Cra is built and tested",
+              "Privacy and security",
+              "Support Cra",
+              "iPhone",
+              "Build from source",
+              "Licence"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 10320
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "incoai/splash",
+          "owner": "incoai",
+          "name": "splash",
+          "url": "https://github.com/incoai/splash",
+          "homepage": "https://inco.ai/blog/splash/",
+          "description": "A local inference engine for Apple silicon, built around the model.",
+          "language": "C++",
+          "topics": [
+            "apple-silicon",
+            "coding-agents",
+            "llm-inference",
+            "macos",
+            "metal",
+            "speculative-decoding"
+          ],
+          "stars": 4689,
+          "forks": 495,
+          "open_issues": 363,
+          "starGain": 87,
+          "heat": 87,
+          "heatBasis": "trending",
+          "heatPercentile": 85,
+          "ageDays": 94,
+          "created_at": "2026-09-18T20:01:48Z",
+          "pushed_at": "2026-12-21T09:04:59Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.2,
+          "breakdown": {
+            "heat": 85,
+            "community": 69,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 21,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A local inference engine for Apple silicon, built around the model.\n\nSplash runs coding agents and OpenAI- or Anthropic-compatible applications on a single Mac. It combines DFlash2 speculative decoding with specialized Metal kernels, continuous batching, and automatic memory management.\n\nSplash reuses cached prefixes across requests and conversations, even under memory pressure.",
+            "features": [
+              "Weights · Splash also supports compatible AWQ, GPTQ, AutoRound and compressed-tensors",
+              "LoRA · Add --lora DIR to apply a PEFT adapter without changing the base weights.",
+              "Mac app · Open … next to a model to choose a chat template or load a LoRA adapter",
+              "Splash 1.0 measured the 35B and 27B on a 16-core GPU with 48 GB. Ratios are against the next-fastest engine in the launch benchmark.",
+              "Splash 1.4.0 measured Flash-Next Q2 0 on a 20-core GPU with 64 GB. Ratios are against Strata serving the same GGUF.",
+              "What’s new in Splash 1.9.1",
+              "Documentation: configuration, API, internals, building, and testing.",
+              "Issues and feedback"
+            ],
+            "sections": [
+              "Splash",
+              "Quick start",
+              "Use the API",
+              "Models",
+              "Settings",
+              "Performance",
+              "GGUF against llama.cpp",
+              "Design",
+              "More"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10619
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "yuliskov/SmartTube",
+          "owner": "yuliskov",
+          "name": "SmartTube",
+          "url": "https://github.com/yuliskov/SmartTube",
+          "homepage": "https://smarttubeapp.github.io",
+          "description": "Browse media content with your own rules on Android TV",
+          "language": "Java",
+          "topics": [
+            "android",
+            "android-tv",
+            "android-tv-box",
+            "java",
+            "kotlin",
+            "retrofit2",
+            "rxjava-android"
+          ],
+          "stars": 37437,
+          "forks": 2442,
+          "open_issues": 905,
+          "starGain": 37,
+          "heat": 37,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 2338,
+          "created_at": "2020-07-28T12:53:52Z",
+          "pushed_at": "2026-12-21T15:30:36Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.2,
+          "breakdown": {
+            "heat": 74,
+            "community": 86,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 15,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "My development environment was infected by unknown malicious software, as a result of which a few builds may have been affected. Once the issue was detected, I secured everything with a full disk wipe, restored a clean setup, and now all builds are scanned with VirusTotal. The F-Droid version will also be verified before release.\n\nPublic keys may have been compromised, which is why I am sharing this issue. You can download the new version and the new public key below, and instructions for restoring backups are provided.\n\nNo extra actions are required since the app uses one-time connection codes . These codes have very limited permissions (for example, they cannot change your password). Still, you can revoke them if you want full peace of mind.",
+            "features": [
+              "Open myaccount.google.com/security",
+              "Find “Your connections to third-party apps & services”",
+              "Tap “See all connection” and locate YouTube TV or Google Drive",
+              "Select the app → “Remove access”",
+              "Clean interface",
+              "SponsorBlock integration",
+              "Adjustable playback speed",
+              "8K resolution support"
+            ],
+            "sections": [
+              "Important announcement about the app",
+              "How to revoke access:",
+              "SmartTube",
+              "✅ Features",
+              "❌ Limitations",
+              "Device support",
+              "Installation",
+              "Installation (Chromecast with Google TV)",
+              "Installation (Xiaomi devices with Chinese firmware)",
+              "Updating",
+              "Compatibility",
+              "Features",
+              "Interface",
+              "SponsorBlock"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 31884
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "tashfeenahmed/freellmapi",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "ollama/ollama",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 2
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "can1357/oh-my-pi",
+      "category": "ai",
+      "lastPushed": "2026-12-12",
+      "times": 1
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "modelflare-ai/AnyModelBot",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "codeWithNitish01/OpenUltron",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "opensetlabs/openset-llm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "modelsphere/modelsphere",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}

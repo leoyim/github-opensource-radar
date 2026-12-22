@@ -1,0 +1,90 @@
+{
+  "1jehuang/jcode": {
+    "summary_zh": "用 Rust 编写的高性能编码代理宿主：多个会话共享常驻后台进程，同一仓库内可同时运行多路代理并自动协调文件改动冲突（A 改了 B 读过的文件会通知 B），代理还能自行派生团队并行干活。支持 Claude/Codex OAuth 与多家模型供应商、终端内视频输入，并内置「自开发模式」让代理修改自身源码后重新编译接力。README 自测 10 个无头会话合计约 62 MB 内存，单会话增量约 0.67 MiB；列入 Y Combinator S26、发布 v1.11.7 等十多个版本，351 天 23,457★、2,761 fork、1,232 未结 issue。",
+    "highlight_zh": "适合需要并行跑多个编码代理、又在意内存与启动速度的团队。性能数字与竞品对比均为作者自测，且大量依赖单一主维护者；自开发模式会改写自身源码，接入前建议在独立分支和可回滚环境中评估。"
+  },
+  "pbakaus/impeccable": {
+    "summary_zh": "给编码代理用的「设计词汇与检查器」：一条 npx impeccable install 把技能装进 Claude Code、Codex、Copilot 等约 20 种代理，提供 steer（bolder/quieter/distill/typeset/layout 等）、review（critique 评分与 audit 审计）、finish（polish/harden/clarify/optimize）共 24 条命令；核心是 63 条确定性规则、不调用大模型的「AI 味」检测器，可扫目录或渲染后的 URL，输出 JSON、SARIF、GitHub Annotations 与 GitLab Code Quality 报告，另附 Chrome 扩展与浏览器内 live 改版模式。Rust 引擎 + TypeScript 工具链，Apache-2.0，401 天 129,305★、7,919 fork、74 未结 issue。",
+    "highlight_zh": "把「界面别做成模板感」落成可进 CI 的确定性规则，是它区别于提示词合集的地方。规则基于启发式，对高度定制的品牌设计可能误报；live 模式会调用项目的校验脚本并改本地源码，在不熟悉的仓库使用前先看清脚本内容。"
+  },
+  "yetone/magpie": {
+    "summary_zh": "把各自为政的模型订阅收进一个本地网关：已登录的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 售卖的 GLM、Kimi Code、火山、百炼等编码套餐，以及按量计费的 API Key 和本地模型，统一成一份清单；在 Agents 页给每个代理挑模型，magpie 改写该代理配置文件里的关键一项，配额用完时自动切到同一供应商的下一账号或路由组里的下一模型。提供菜单栏应用、窗口、TUI、Web UI 与 CLI，支持 macOS/Windows/Linux、Docker 与 Termux，带可选的本地脱敏（默认关闭）。Go 编写、MIT，89 天 51,073★、4,849 fork、7,439 未结 issue。",
+    "highlight_zh": "多代理、多账号、多套餐用户能省去反复改 base URL 与密钥的麻烦。需要注意：把某家订阅用于其未授权的客户端可能违反服务条款，封号风险由使用者承担；未结 issue 超过七千条，脱敏默认关闭，密钥仍保存在本机配置中。"
+  },
+  "DietrichGebert/ponytail": {
+    "summary_zh": "一个让编码代理「像最懒的资深同事那样写代码」的技能包：先看仓库里已有的组件与浏览器原生能力，只写任务真正需要的那几行，不砍校验、错误处理、安全与可访问性。提供安装脚本与 20 种代理插件清单、review、task-to-pr 等技能，并有公开基准：Claude Code 同一模型 Opus 5.5 跑 39 个任务各 5 次，代码量 -53%、耗时 -41%、成本 -26%、token -45%，同时「风险逻辑附带测试」比例从 68% 升到 98%。JavaScript、MIT，193 天 217,804★、12,851 fork、451 未结 issue。",
+    "highlight_zh": "核心主张是「必要而非高尔夫式压缩」，适合想压低代理冗长输出的团队。所有数字均为项目自报且绑定特定模型与任务集，建议用自己的仓库复测；星标量级极大但关注与讨论规模相对有限，热度不应替代实测。"
+  },
+  "Bndrwe/bob": {
+    "summary_zh": "面向 AI 代理的 3D 建模、布光与渲染引擎：单个约 1.11 MB 的静态二进制、零依赖，自带约 1000 token 的 Rattle 脚本语言；每建好一个部件就回报是否闭合实体、孔洞数、体积、尺寸以及两部件「几乎接触但未连接」，代理据此自行修正，再输出 PNG/GIF/视频 与 GLB/STL/OBJ，也可作为 MCP 服务器批量出变体。CPU 路径追踪支持 HDRI、物理天空、金属、玻璃、次表面散射、景深与镜头效果；自测 31 件基准上平均比 Blender 快 194 倍（最高 422 倍）。Python 编写、MIT，3 天 2,834★、247 fork。",
+    "highlight_zh": "「检查结果回传 → 代理自纠」的闭环对生成可打印模型很实用，体积小也利于云代理环境部署。项目仅 3 天且高度依赖单一作者与 AI 协作，性能对比为自测；编译与运行仅原生支持 Linux x86-64，macOS/Windows 需经 Docker 或 WSL。"
+  },
+  "simplexai-labs/linger": {
+    "summary_zh": "主打「完全跑在本机」的个人代理桌面应用：自带 MoE 推理引擎 PolyStrata，把模型最忙的专家留在显存、其余放内存或 SSD，宣称 125B 的 Qwen3.8-Flash-Next 可在 12 GB 显卡 + 64 GB 内存上运行；BasinKV 稀疏 KV 卸载把 128K–256K 长上下文压进消费级显存，并支持 Qwen4-35B-A3B 的原生视觉、MTP 投机解码与 Apple Silicon Metal。应用含记忆、主动任务与本地知识库等模块，桌面版已发到 0.2.7。TypeScript 单仓多包、许可证为自定义条款（非标准 SPDX 标识），42 天 6,943★、630 fork、369 未结 issue。",
+    "highlight_zh": "想在个人电脑上跑长上下文本地代理的用户可以重点看它的显存分层与 KV 卸载思路。许可证为自定义条款、需逐条确认分发与商用边界；「125B 上 12 GB 显卡」依赖 64 GB 内存与量化权重，速度数据均由团队自测，项目仅 42 天，建议先小规模验证。"
+  },
+  "fastrepl/anarlog": {
+    "summary_zh": "本地优先的开源会议笔记应用，定位为 Granola 的替代：不派机器人进会议，直接采集本机音频，可在设备上转写（Apple Silicon 支持实时，其他平台用内置 Whisper 批量处理），笔记与转写存放在本地 SQLite；摘要与问答可选本地模型服务器（Ollama、LM Studio）或自带密钥的云服务。提供 macOS 菜单栏应用、Windows/Linux 测试版、Apple 芯片模拟器、MCP 与多语言界面，源码为 Rust + GPUI 桌面端、pnpm 单仓与 Supabase 同步组件。MIT（另附企业版许可文件），743 天 12,591★、972 fork、仅 23 未结 issue，今日 +793。",
+    "highlight_zh": "适合重视会议隐私、不想让第三方机器人入会的团队。实时转写目前仅限受支持的 Apple Silicon Mac；若开启联网搜索，检索词仍会发往其托管服务，选本地模型前需逐一确认数据流向。"
+  },
+  "ag-ui-protocol/ag-ui": {
+    "summary_zh": "面向 Agent 与前端的开放事件协议：用一条双向事件流替代各框架自定义的接线，代理可流式输出 token、在回复中途调用工具、更新共享状态、暂停等待人工确认甚至派生下级代理，同一代理可同时驱动 Web、移动端、终端或 Slack。1.0 规范已冻结并由 JSON Schema 定义，TypeScript、Python、.NET SDK 由规范生成，且 0.x 与 1.0 双向兼容；提供 create-ag-ui-app 脚手架（CopilotKit + Next.js 或终端客户端）。MIT，594 天 23,690★、2,004 fork、765 未结 issue。",
+    "highlight_zh": "想让多套代理框架共用同一前端渲染层的团队可以直接采用。规范虽已 1.0，生态仍在快速补齐，未结 issue 较多；采用前建议固定规范版本，并评估 SDK 生成链路的升级节奏。"
+  },
+  "Bennettxai/FounderOS": {
+    "summary_zh": "面向「一人公司」的桌面经营指挥台（Electron）：把沟通、获客、社媒、财务、代理与知识图谱拆成 12 个 AI 辅助部门，运行在一个共享的「大脑」之上。项目自述为 BusinessOS（Miosa-osa/BusinessOS）的本地分支，保留 Go 后端、内置 OptimalEngine 检索与记忆、Content Lab 内容服务，并附带名为 FounderOS Glass 的第二桌面工作区（Build 画布、终端、应用、代理、记忆、计算机）；本地安装默认免登录，也支持开启账号与团队访问。TypeScript、Apache-2.0，168 天 2,092★、526 fork、16 未结 issue，暂无正式发布包。",
+    "highlight_zh": "适合想把个人业务搬到一块本地面板、并愿意自己部署后端与数据库的尝鲜者。它是上游的分支而非独立原创新项目，上游仅 156★；当前无发布版本、由单人提交为主，fork 数相对星标偏高，评估时应以代码与自建部署为准。"
+  },
+  "raysan5/raylib": {
+    "summary_zh": "经典 C 语言游戏编程库的最新迭代：零外部依赖（所需库均内置）、纯 C99、覆盖 Windows/Linux/macOS/树莓派/Android/HTML5 等平台，支持 OpenGL 1.1 到 4.3 与 ES 2.0/3.0，另有不依赖 OpenGL 的软件渲染后端；提供 3D 形状、模型、骨骼动画、PBR 材质、着色器、VR 立体渲染、音频与数学模块，并附 220 多个示例。Zlib 许可，13 年 36,071★、3,447 fork、仅 7 未结 issue，最新版本 6.2（10 个发布资产）。",
+    "highlight_zh": "原型开发、教学与嵌入式图形场景的稳妥选择，接口简单且社区成熟。它刻意不提供编辑器与可视化工具，复杂项目仍需搭配引擎或自建工具链；大批量 3D 场景与高级渲染需求应评估成熟的专用引擎。"
+  },
+  "juansebsol/re-pixel": {
+    "summary_zh": "本地运行的 AI 图像放大与修复桌面应用，Rust 编写：内置六类模型分别面向照片、网络图、插画、文字与生成式细节，支持人脸修复、压缩修复、降噪与锐化；可批量处理、切分对比、裁剪旋转，大图采用无缝分块后台处理，原图不会被覆盖，另附命令行 repixel-cli。模型不随包分发，由应用内从发布方按其自身许可下载（生成式 Fine detail 约 8.1 GB）。Apache-2.0，27 天 1,726★、114 fork、14 未结 issue，已发布 v0.4.0 等版本并支持 CUDA 与 AppImage。",
+    "highlight_zh": "不想把照片上传云端、又需要可控放大流程的用户值得一试。生成式细节会「画出原图没有的内容」，用于证件、档案或取证类图像时需明确标注；各模型许可不同且需另行下载，作者为单人维护。"
+  },
+  "getarcaneapp/arcane": {
+    "summary_zh": "现代 Docker 管理面板（当前 main 为 v3）：以 Go 后端提供容器、Compose 栈、镜像、卷与备份等管理接口，前端为 SvelteKit 单页应用，另有独立 CLI；支持多云与远程环境、作业与更新检查的并行化、LDAP 组成员同步、审计日志与 41 个发布资产的跨平台构建，并提供公开的软件物料清单（SBOM）与 Cosign 签名公钥。BSD-3-Clause，612 天 11,197★、502 fork、仅 9 未结 issue，最新 v3.4.2，当日 +28。",
+    "highlight_zh": "替代 Portainer 或桌面版 Docker UI 的候选，许可宽松、发布与供应链透明度做得好。v3 与 2.x 处于并行维护，升级前需读迁移说明；它能管理宿主机 Docker 套接字，暴露到公网前务必配置认证与 TLS。"
+  },
+  "tokio-rs/tokio": {
+    "summary_zh": "Rust 异步生态的基石运行时，刚在 12 月 20 日准备 v1.55.0 发布：提供多线程工作窃取任务调度器、基于 epoll/kqueue/IOCP 的反应堆，以及异步 TCP/UDP 套接字，另含 tokio-macros、tokio-stream、tokio-util、tokio-test 等配套 crate。设计强调零成本抽象、所有权保证的线程安全、反压与取消语义，是大量 Rust 网络服务与数据库客户端的默认依赖。MIT，13 年 34,119★、3,551 fork、457 未结 issue，本轮提交涉及管道关闭修复、宏特性文档与弃用内置 simplex 模块。",
+    "highlight_zh": "写 Rust 异步服务基本绕不开的依赖，稳定与生态成熟度无需多言。它只提供运行时与 I/O 原语，不包含 HTTP、数据库等完整框架；版本仍处 1.x 线，注意关注特性开关（features）以控制编译体积与依赖面。"
+  },
+  "etcd-io/etcd": {
+    "summary_zh": "CNCF 生态中用于存放分布式系统最关键数据的可靠键值存储：以 Raft 共识维护高可用复制日志，提供定义清晰的 gRPC 接口、默认自动 TLS 与可选客户端证书认证，官方基准约每秒一万次写，并配有 etcdctl 客户端与鲁棒性测试套件。它是 Kubernetes 等系统保存集群状态的核心组件，由大量生产用户背书。Apache-2.0，13 年 52,805★、10,688 fork、640 未结 issue，当前维护 v3.5.x、v3.6.x、v3.7.x 多条发布线，最新 v3.7.5。",
+    "highlight_zh": "自建 Kubernetes 或需要强一致协调服务的团队的标准选择，运维文档与迁移工具成熟。它面向小体积元数据而非大数据量存储，对磁盘 fsync 延迟敏感；大版本升级前需要按官方指南做滚动迁移并评估快照与碎片整理策略。"
+  },
+  "kividbio/kividb": {
+    "summary_zh": "Rust 编写的多线程 Redis / Valkey 替代品：兼容 RESP2 与 RESP3 协议，现有客户端、redis-cli 与各语言库无需改动，并内置全文与向量检索；采用分片内存键值设计，支持快照与可选追加日志持久化。官方基准宣称 32 核 AWS 裸机上 1.3.0 版本达到每秒 2,150 万次管道 GET，为 Redis 8.10 的 9 倍、Dragonfly 的 2.4 倍，p99 0.36 ms，小型哈希/集合/有序集合内存占用为原来的一半至十二分之一。AGPL-3.0，67 天 1,115★、103 fork、33 未结 issue，已发布 v1.3.0 等 25 个资产的版本，并提供 apt/dnf/Homebrew/Docker 与 GitHub Action。",
+    "highlight_zh": "想在不改客户端的前提下获得更高单机吞吐与内置向量能力的团队可列入候选。所有性能数字均由项目自测；AGPL-3.0 对网络服务场景下的代码开放有约束，生产切换前应做兼容性与持久化演练。"
+  },
+  "benbjohnson/litestream": {
+    "summary_zh": "SQLite 的独立灾难恢复工具：后台运行并持续跟踪 WAL，把变更增量复制到本地文件或 S3、SFTP 等远程存储，支持时间点恢复，让单文件数据库获得类似流式备份的能力。近期 v0.5.21 发布 33 个资产，开发集中在 VFS 层持久化与重建加固、doctor 子命令清理已弃用的复制配置，以及关闭超时与最终同步的边界处理；作者 Ben Johnson 也是 BoltDB 等项目的作者，现有维护由多位核心贡献者共同推进。Apache-2.0，6 年 14,836★、479 fork、57 未结 issue。",
+    "highlight_zh": "边缘节点、单机小服务里用 SQLite 又要异地备份时的成熟方案，运维侵入小、恢复链路清晰。复制会在源库创建内置锁表并改变页数，不适合要求字节级不可变的数据库；高写入负载下需评估 WAL 增长与远程存储延迟。"
+  },
+  "CodebuffAI/freebuff": {
+    "summary_zh": "由广告支持的免费 AI 编码代理：无需订阅、信用卡或 API Key，提供桌面端（macOS/Windows/Linux）、终端 CLI（npm install -g freebuff）、浏览器工作区、iOS/Android 应用，以及整站托管、数据库与部署能力；另有免费个人助理 Buffy，可跨 Gmail、日历、Slack、Notion、GitHub 执行操作。由 Codebuff 团队打造并称获 Y Combinator 支持，仓库为公开快照，由机器人持续从私有仓库同步，含 360 条未结 issue 与 1.0.420 系列 beta 发布。TypeScript、Apache-2.0，895 天 15,019★、1,649 fork，今日 +63。",
+    "highlight_zh": "零成本体验完整编码代理与全栈托管，对预算敏感的个人开发者有吸引力。免费由广告与账号体系支撑，代码与使用数据会经过其服务；模型能力对比为厂商自述，公开仓库是自动同步的镜像，社区无法直接看到开发全过程。"
+  },
+  "alibaba/open-code-review": {
+    "summary_zh": "阿里巴巴开源 AI 代码评审 CLI（文档中称 OpenCodeReview）：起源于集团自用的官方评审助手，两年服务数万名开发者；读取 Git diff，把变更文件交给配置好的大模型，通过带工具调用的代理读取完整文件、检索代码库、查看其他变更文件以获得上下文，并输出带精确行号的结构化评审意见，另支持 ocr scan 审计整份文件。提供 GitHub Action、install.ps1/sh、npm 包与多种代理插件，公开 AACR-Bench 基准数据集（Hugging Face），README 有十余种语言版本。Go 编写、Apache-2.0，218 天 59,765★、4,632 fork、340 未结 issue，最新 v1.14.17 含 7 个发布资产。",
+    "highlight_zh": "已有 LLM 网关、希望把代码评审自动接进流水线的团队可以直接试。它会把变更代码发送到所配置的模型端点，私有仓库需确认数据出境与合规；基准由项目自建，实际评审质量高度依赖所选模型与仓库规范。"
+  },
+  "movekit-dev/exercise-database": {
+    "summary_zh": "开放的动作训练数据集：708 个动作、13 种语言（英、葡、西、德、法、意、土、波、韩、日、印地、阿、简中），提供规范化名称、健身房别名、16 组主要肌群、29 种器械、14 种动作模式、MET 估算、向心/离心等力学标签，以及与 legacy ExerciseDB、free-exercise-db 的 ID 对照；数据以 JSON/CSV 存放在 data/ 目录并按 CC BY 4.0 授权，配套交互式 3D 浏览器、SQL 导出与代理提示词。3D MP4 预览带水印仅限开发评估，无水印版本由 MoveKit 商业包提供。19 天 367★、38 fork，今日 +245，已发布 v1.0.20261221。",
+    "highlight_zh": "做健身或康复类应用时可用它省去自建动作元数据。需注意它是商业产品 MoveKit 的免费入口，预览视频有水印且仅限评估用途；元数据 CC BY 4.0 需署名，动作要领与 MET 值未经医学审定，用于康复或医疗建议前应请专业人士复核。"
+  },
+  "crabrowser/cra": {
+    "summary_zh": "面向 macOS 的原生浏览器，目标是「一比一替代 Arc」：Arc 于 2026 年 12 月 22 日停止服务后，Cra 保留其侧边栏而非标签条的设计、Spaces、钉住标签、Today 自动归档标签、命令栏、Little Windows、分屏、Boosts、Easels、Peek 与快捷键，并可一次性导入 Arc 侧边栏、密码与登录态；界面用 Swift（AppKit + SwiftUI），内核为 Chromium，支持 Chrome 扩展，DRM 流媒体自动切换到 Safari 引擎走 FairPlay。另有 iPhone 版，签名公证并通过 Sparkle 自动更新。MIT，58 天 1,488★、205 fork、96 未结 issue，最新 v1.0.3。",
+    "highlight_zh": "Arc 关停后寻找平替的 Mac 用户值得试用，功能对齐表做得相当完整。项目年轻、主要面向 macOS 且依赖 Chromium 跟进安全更新；DRM 与 iCloud 密钥依赖苹果生态，非 Mac 用户和追求多平台同步的团队暂不适用。"
+  },
+  "incoai/splash": {
+    "summary_zh": "面向 Apple 芯片的本地推理引擎，围绕模型做系统级优化：结合 DFlash2 投机解码、定制 Metal 内核、连续批处理与自动显存管理，让编码代理与兼容 OpenAI / Anthropic 接口的应用在一台 Mac 上运行；跨请求与会话复用缓存前缀，显存紧张时也能保持命中。提供桌面应用（Apple M3 及以上、macOS 26.4+）与 Homebrew CLI，一条命令启动服务后可直接 splash claude / codex / opencode 等代理接入。支持 Qwen4-35B、Qwen3.8-27B、Muse-Glimmer 等模型的 GGUF 与 MLX 版本，并自动匹配草稿模型。C++ 等、Apache-2.0，94 天 4,689★、495 fork、363 未结 issue，最新 1.9.1。",
+    "highlight_zh": "只用 Mac 又想本地跑编码代理的开发者值得关注，接口兼容性好、上手命令简洁。仅支持 Apple Silicon 且桌面端门槛到 M3 与 macOS 26.4；吞吐数据为官方自报，模型体积与内存需求要先对照推荐配置表。"
+  },
+  "yuliskov/SmartTube": {
+    "summary_zh": "面向 Android TV 与电视盒子的开源媒体客户端，提供 SponsorBlock 跳过赞助片段、播放速度调节、最高 8K 与 60fps、HDR、直播聊天、可自定义按钮，且不依赖 Google 服务；支持 Android 4.3 及以上的电视与盒子，不适用于手机平板及新式 VegaOS 设备。README 置顶了重要的安全公告：作者开发环境曾被恶意软件感染，个别构建可能受影响、旧公钥可能泄露，已全盘重装、新版本改用新密钥并对构建做 VirusTotal 扫描，建议用户撤销旧的 YouTube TV / Google Drive 连接授权。Java 编写、MIT，6 年 37,437★、2,442 fork、905 未结 issue，最新 32.99 与 32.99s。",
+    "highlight_zh": "老款 Android TV 提升播放体验的成熟选择，功能与社区都稳定。当前应只从官方渠道获取新版并更换公钥、按公告清理旧授权；作为第三方 YouTube 客户端存在条款风险，设备不支持时需确认机型。"
+  }
+}
