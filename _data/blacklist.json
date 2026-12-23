@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 160,
-    "publicCount": 87,
+    "count": 161,
+    "publicCount": 88,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -114,9 +114,9 @@
       {
         "id": "star-farm-2026-12",
         "label": "「刷星」流量造假（12 月）",
-        "window": "2026-12-03",
-        "repos": 4,
-        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。"
+        "window": "2026-12-03 — 2026-12-23",
+        "repos": 5,
+        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。 12-23 期归集第 3 个条目 PopostAI/popost：仓库成立 34 天、8,907 星而仅 3 条未结 issue；抽样 94 个近期点星账号中 55 个注册于 35 天内、44 个注册于 3 天内、69 个名下无公开仓库，多个账号集中在 12-22 至 12-23 出现且命名带有平台后缀；近期 100 条事件中 95 条为点星。"
       },
       {
         "id": "off-topic-internal",
@@ -11024,6 +11024,69 @@
           "open-source",
           "reverse-engineering",
           "windows"
+        ]
+      }
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "owner": "PopostAI",
+      "name": "popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "language": "TypeScript",
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "agent",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-23",
+      "removedAt": "2026-12-23",
+      "issues": [
+        "2026-12-23"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目本身是可审阅的真实工程，定位为社交内容再创作代理技能",
+          "detail": "仓库以 TypeScript 编写，包含技能目录、脚本、依赖锁定文件与 npm 包配置，README 与中文版合计约 78 KB，介绍把 10 余家社交平台的链接转为可编辑项目、200+ 模板与 20+ 编码代理支持；已产生 566 fork，最近一次推送在 2026-12-22。判断其热度是否可信，需要结合星标账号与社区互动数据，而非仅看功能描述。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库成立 34 天，星标增长与讨论量明显不匹配",
+          "detail": "仓库创建于 2026-11-19，目前 8,907 星、566 fork，但未结 issue 仅 3 条，贡献者记录为 3 个账号（Clipcat-ai、sueddie273-ai、a2888409），最近 100 条公开事件中 95 条为 WatchEvent，其余仅 5 条 ForkEvent，缺少持续的 issue 讨论与代码评审信号。"
+        },
+        {
+          "type": "correlation",
+          "label": "点星账号抽样中近六成为近 35 天内注册账号，四成半为三天内新号",
+          "detail": "对最近 95 个点星事件涉及的账号逐一查询资料（成功获取 94 个）：55 个注册于 2026-11-18 之后（占 58.5%），44 个注册于 2026-12-20 之后（占 46.8%）；69 个名下 0 个公开仓库（占 73.4%），且抽样账号粉丝数与关注数普遍为 0。"
+        },
+        {
+          "type": "correlation",
+          "label": "多个点星账号集中在同一天注册或出现，并呈现批量命名特征",
+          "detail": "抽样到 0-delbfy7、marcusbura-bit、asifmomo30-pixel、isaac3153o-source、rittikaroyrity-blip、Cornel911、sagarpanhwar2288-ship-it、LES888-lgtm、jannatulkaeima-gif、bot17botof-oss、kolawoleadeola46-star、hrhridoy26-cell、elfforest04-source、abdulbasitadebayo54-debug、raneemashraf96-cpu、muhammedlukman525-hue、oliviaaass885-ops、samdassat1980-cpu 等账号，均于 2026-12-22 至 12-23 注册或出现；命名普遍带有 -bit、-source、-lgtm、-pixel、-gif、-cell、-hue、-ops、-debug、-star 等平台后缀，除点星外几乎无公开活动。"
+        }
+      ],
+      "verdict": "项目本身是可审阅、有实际功能的 TypeScript 工程，但本期星标增长呈现出明显的账号集中投放特征：抽样 94 个点星账号中约 58.5% 注册于近 35 天内、46.8% 注册于近 3 天内、73.4% 名下无任何公开仓库，多个账号集中在 12-22 至 12-23 出现且命名方式相近；同时近期事件流 95% 为点星、未结 issue 仅 3 条、贡献者集中。热度与社区互动明显不匹配，按本站对刷星、刷量的判定口径，本期该条目不进入推荐位，其热度数据暂不采信。",
+      "advice": "若关注社交内容再创作或代理技能，可另行查阅项目的公开代码与文档，并在自有账号与预算内小规模试用；评估社区受欢迎程度时，建议以真实 issue、合并的 Pull Request 与发布记录为准，而非星标数或榜单名次。",
+      "snapshot": {
+        "stars": 8900,
+        "forks": 566,
+        "open_issues": 3,
+        "license": "NOASSERTION",
+        "created_at": "2026-11-19T07:20:33Z",
+        "pushed_at": "2026-12-22T13:42:02Z",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "carousel-generator",
+          "claude-code",
+          "codex",
+          "content-creation",
+          "content-repurposing"
         ]
       }
     }

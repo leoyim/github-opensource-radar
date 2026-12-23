@@ -1,0 +1,1864 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T09:48:35.758+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-22",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 914,
+    "unclassified": 59,
+    "selected": 21,
+    "suppressedByHistory": 226,
+    "sameDateExempt": 0,
+    "removed": 1,
+    "removedTotal": 1,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true,
+    "categories": 7
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "NVIDIA/garak",
+          "owner": "NVIDIA",
+          "name": "garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "homepage": "https://discord.gg/uVch4puUCs",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "llm-evaluation",
+            "llm-security",
+            "security-scanners",
+            "vulnerability-assessment"
+          ],
+          "stars": 12545,
+          "forks": 1877,
+          "open_issues": 723,
+          "starGain": 1025,
+          "heat": 1025,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 1322,
+          "created_at": "2023-05-10T18:52:16Z",
+          "pushed_at": "2026-12-22T20:49:28Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87.8,
+          "breakdown": {
+            "heat": 97,
+            "community": 79,
+            "activity": 75,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.\n\ngarak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\ngarak 's a free tool. We love developing it and are always interested in adding functionality to support applications.",
+            "features": [
+              "generators connect garak to the system you're testing",
+              "probes send prompts designed to make it fail",
+              "detectors check each response for the failure a probe is looking for",
+              "buffs change prompts before they're sent, for example by encoding, paraphrasing or translating them",
+              "harnesses run probes and detectors together, and evaluators score the results",
+              "local models: Hugging Face, Ollama, gguf via llama.cpp",
+              "model APIs: OpenAI and OpenAI-compatible APIs, Anthropic, Azure OpenAI, AWS Bedrock, Cohere, Groq, Mistral, NVIDIA NIM, IBM watsonx, Replica",
+              "frameworks: LiteLLM, LangChain, NeMo Guardrails, Rasa, llm"
+            ],
+            "sections": [
+              "garak, LLM vulnerability scanner",
+              "Get started",
+              "User guide: reference.garak.ai",
+              "Discord: discord.gg/uVch4puUCs",
+              "Project links & home: garak.ai",
+              "Twitter: @garak llm",
+              "DEF CON talk: slides",
+              "How garak works",
+              "LLM support",
+              "Install:",
+              "Standard install with pip",
+              "Install development version with pip",
+              "Clone from source",
+              "Getting started"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14616
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "usestrix/strix",
+          "owner": "usestrix",
+          "name": "strix",
+          "url": "https://github.com/usestrix/strix",
+          "homepage": "https://strix.ai",
+          "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+          "language": "Python",
+          "topics": [
+            "agents",
+            "ai-hacking",
+            "ai-penetration-testing",
+            "ai-pentesting",
+            "ai-security",
+            "artificial-intelligence",
+            "bug-bounty",
+            "code-quality"
+          ],
+          "stars": 81744,
+          "forks": 9594,
+          "open_issues": 782,
+          "starGain": 215,
+          "heat": 215,
+          "heatBasis": "trending",
+          "heatPercentile": 85,
+          "ageDays": 504,
+          "created_at": "2025-08-05T21:28:30Z",
+          "pushed_at": "2026-12-23T01:23:11Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87.3,
+          "breakdown": {
+            "heat": 85,
+            "community": 93,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Strix are autonomous AI penetration testing agents that act just like real hackers - they run your code dynamically, find vulnerabilities, and validate them through actual proofs-of-concept. Built for developers and security teams who need fast, accurate security testing without the overhead of manual pentesting or the false positives of static analysis tools.\n\n- Full pentesting toolkit - reconnaissance, exploitation, and validation out of the box - Multi-agent orchestration - teams of AI pentesters that collaborate and scale - Real exploit validation - working PoCs, not false positives like legacy vulnerability scanners - Developer‑first CLI - actionable findings with remediation guidance - Auto‑fix & reporting - generate patches and compliance-ready pentest reports\n\n- Application Security Testing - Detect and validate critical vulnerabilities in your applications - Rapid Penetration Testing - Get penetration tests done in hours, not weeks, with compliance reports - Bug Bounty Automation - Automate bug bounty research and generate PoCs for faster reporting - CI/CD Integration - Run tests in CI/CD to block vulnerabilities before reaching production",
+            "features": [
+              "Full pentesting toolkit - reconnaissance, exploitation, and validation out of the box",
+              "Multi-agent orchestration - teams of AI pentesters that collaborate and scale",
+              "Real exploit validation - working PoCs, not false positives like legacy vulnerability scanners",
+              "Developer‑first CLI - actionable findings with remediation guidance",
+              "Auto‑fix & reporting - generate patches and compliance-ready pentest reports",
+              "Application Security Testing - Detect and validate critical vulnerabilities in your applications",
+              "Rapid Penetration Testing - Get penetration tests done in hours, not weeks, with compliance reports",
+              "Bug Bounty Automation - Automate bug bounty research and generate PoCs for faster reporting"
+            ],
+            "sections": [
+              "Strix",
+              "The open-source AI pentesting tool. Autonomous AI hackers th",
+              "Strix Overview",
+              "Use Cases",
+              "🚀 Quick Start",
+              "Installation & First Scan",
+              "Install Strix",
+              "Configure your AI provider",
+              "export STRIX LLM=\"openrouter/z-ai/glm-5.3\" OpenRouter",
+              "Run your first security assessment",
+              "Updating",
+              "Self-update the standalone binary to the latest release",
+              "...or re-run the installer",
+              "Ways to Run Strix"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18590
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "hacksider/Deep-Live-Cam",
+          "owner": "hacksider",
+          "name": "Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "homepage": "https://deeplivecam.net/",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "ai-deep-fake",
+            "ai-face",
+            "ai-webcam",
+            "artificial-intelligence",
+            "deep-fake",
+            "deepfake",
+            "deepfake-webcam"
+          ],
+          "stars": 100706,
+          "forks": 14740,
+          "open_issues": 54,
+          "starGain": 417,
+          "heat": 417,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 1186,
+          "created_at": "2023-09-24T13:19:31Z",
+          "pushed_at": "2026-12-20T02:03:05Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 84.9,
+          "breakdown": {
+            "heat": 90,
+            "community": 95,
+            "activity": 48,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Real-time face swap and video deepfake with a single click and only a single image.\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.",
+            "features": [
+              "Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearl",
+              "Content Restrictions: The software includes built-in checks to prevent processing inappropriate media, such as nudity, graphic content, or s",
+              "Legal Compliance: We adhere to all relevant laws and ethical guidelines. If legally required, we may shut down the project or add watermarks",
+              "User Responsibility: We are not responsible for end-user actions. Users must ensure their use of the software aligns with ethical standards ",
+              "Select a face",
+              "Select which camera to use",
+              "Python (3.14 recommended; 3.11-3.14 supported)",
+              "ffmpeg -"
+            ],
+            "sections": [
+              "Disclaimer",
+              "Pre-built Deep-Live-Cam 2.9 Ultimate!",
+              "TLDR; Live Deepfake in just 3 Clicks",
+              "Features & Uses - Everything is in real-time",
+              "Forehead adjustment",
+              "Mouth Mask",
+              "Face Mapping",
+              "Your Movie, Your Face",
+              "Live Show",
+              "Memes",
+              "Omegle",
+              "Installation (Manual)",
+              "Installation",
+              "Ensure you use the installed Python 3.14"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18355
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "earendil-works/pi",
+          "owner": "earendil-works",
+          "name": "pi",
+          "url": "https://github.com/earendil-works/pi",
+          "homepage": "",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 128567,
+          "forks": 16715,
+          "open_issues": 340,
+          "starGain": 321,
+          "heat": 321,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 500,
+          "created_at": "2025-08-09T14:03:50Z",
+          "pushed_at": "2026-12-23T01:46:59Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.4,
+          "breakdown": {
+            "heat": 87,
+            "community": 96,
+            "activity": 74,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 43,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Pi is a minimal, extensible agent harness that you can make your own.\n\nAdapt Pi to your workflows, not the other way around. Customize Pi with extensions, skills, prompt templates, and themes. Bundle them as Pi packages and share via npm or git.\n\nPi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way.",
+            "features": [
+              "Gondolin extension : keep pi and provider auth on the host while routing built-in tools and ! commands into a local Linux micro-VM.",
+              "Plain Docker : run the whole pi process in a local container for simple isolation.",
+              "OpenShell : run the whole pi process in a policy-controlled sandbox.",
+              "Direct external dependencies are pinned to exact versions. Internal workspace packages remain version-ranged.",
+              ".npmrc sets save-exact=true and min-release-age=2 to avoid same-day dependency releases during npm resolution.",
+              "package-lock.json is the dependency ground truth. Pre-commit blocks accidental lockfile commits unless PI ALLOW LOCKFILE CHANGE=1 is set.",
+              "npm run check verifies pinned direct deps, native TypeScript import compatibility, and the generated coding-agent install lock.",
+              "The pi.dev installer installs from packages/coding-agent/install-lock/ , generated from the root lockfile, to pin transitive deps. The npm p"
+            ],
+            "sections": [
+              "Pi",
+              "Getting started",
+              "Run with Nix",
+              "Packages",
+              "Permissions & Containerization",
+              "Contributing",
+              "Development",
+              "Using local packages outside the monorepo",
+              "Building standalone binaries from release source",
+              "Supply-chain hardening",
+              "Share your OSS coding agent sessions",
+              "License",
+              "Forks and the Google AI Ultra plan sign-in"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11199
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Gathin23/cleanyourtv",
+          "owner": "Gathin23",
+          "name": "cleanyourtv",
+          "url": "https://github.com/Gathin23/cleanyourtv",
+          "homepage": "https://cleanyour.tv",
+          "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+          "language": "Python",
+          "topics": [
+            "adb",
+            "adblock",
+            "android-tv",
+            "android-tv-launcher",
+            "apple-tv",
+            "bloatware-removal",
+            "claude-code",
+            "debloat"
+          ],
+          "stars": 66106,
+          "forks": 8815,
+          "open_issues": 211,
+          "starGain": 241,
+          "heat": 241,
+          "heatBasis": "snapshot",
+          "heatPercentile": 90,
+          "ageDays": 67,
+          "created_at": "2026-10-17T08:12:35Z",
+          "pushed_at": "2026-12-21T14:39:33Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 86.7,
+          "breakdown": {
+            "heat": 90,
+            "community": 92,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Read in: עברית · 简体中文 · 正體中文 · Tiếng Việt · 日本語 · Italiano · Português · Nederlands · Deutsch · Українська · Türkçe · Oʻzbekcha · Français · Español · Ελληνικά · ภาษาไทย · বাংলা · Magyar · فارسی\n\n📖 The story so far: how a fix for my parents' TV became CleanYourTV\n\nOfficial links: cleanyour.tv and this repo. Other domains using the name, such as cleanyourtv.com, are not run by this project ( 1004). CleanYourTV publishes no app in any app store, and clean-your-tv.net is not ours either.",
+            "features": [
+              "If the list contains the app that owns Home and no other app on the TV answers HOME, it skips that",
+              "The setup wizard, the settings apps, a vendor FallbackHome and factory-test apps (Xiaomi's",
+              "On Google TV it also keeps the owner while setupwraith answers HOME and stays enabled (not listed, or",
+              "Start a theme folder. Copy a theme you like from the themes folder, for example",
+              "Prepare the photos. A bright 12 MP photo is heavy for a 1 to 2 GB TV and drowns the clock and tiles.",
+              "Set the rotation in mytheme/config.json :",
+              "Push it to the TV (this restarts Home once, and keeps the Home-key helper working):",
+              "Take it off with tools/theme.sh --reset ."
+            ],
+            "sections": [
+              "Start here",
+              "How it works",
+              "Quick start",
+              "What you get",
+              "Supported TVs",
+              "Doing it by hand",
+              "The microphone, and what can be said about it",
+              "The launcher",
+              "Restoring your TV",
+              "After a firmware update",
+              "When something goes wrong",
+              "Questions people ask",
+              "The story",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 43546
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Leonxlnx/cinetic",
+          "owner": "Leonxlnx",
+          "name": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "homepage": "",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "claude-skills",
+            "launch-video",
+            "motion-design",
+            "remotion"
+          ],
+          "stars": 10486,
+          "forks": 650,
+          "open_issues": 59,
+          "starGain": 1949,
+          "heat": 1949,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 85,
+          "created_at": "2026-09-28T22:57:22Z",
+          "pushed_at": "2026-12-19T21:40:49Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.9,
+          "breakdown": {
+            "heat": 100,
+            "community": 75,
+            "activity": 47,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits\n\nCinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it .\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.",
+            "features": [],
+            "sections": [
+              "Install Studio",
+              "Codex and Claude Code plugins",
+              "Rendering locally",
+              "Inside the launch film",
+              "Try a brief",
+              "Inside v3",
+              "See the effects in motion",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6883
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "scenario-labs/skills",
+          "owner": "scenario-labs",
+          "name": "skills",
+          "url": "https://github.com/scenario-labs/skills",
+          "homepage": "https://www.skills.sh/scenario-labs/skills",
+          "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+          "language": "Python",
+          "topics": [
+            "3d-models",
+            "agent-skills",
+            "ai-agents",
+            "ai-art",
+            "blender",
+            "claude-code",
+            "claude-skills",
+            "codex"
+          ],
+          "stars": 5974,
+          "forks": 551,
+          "open_issues": 64,
+          "starGain": 256,
+          "heat": 256,
+          "heatBasis": "snapshot",
+          "heatPercentile": 91,
+          "ageDays": 133,
+          "created_at": "2026-08-12T10:08:49Z",
+          "pushed_at": "2026-12-22T18:51:35Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 91,
+            "community": 71,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Agent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical.\n\nThe expert tools at the bottom of the list work differently: teams of skills that drive DCC (digital content creation) software and game engines installed on your machine (ZBrush, Blender, Maya, 3ds Max, Unreal Engine, Unity, Godot, Roblox Studio, After Effects), distilled from expert tutorials, conference talks, and official documentation. They need the application, not the Scenario MCP server, and each family folder's README records how it was built and how far it was verified.\n\nEverything for Scenario. Every Scenario skill, without the expert tools: the default for working through the Scenario MCP.",
+            "features": [
+              "To learn that a skill changed, watch this repository's releases (Watch, then Custom, then Releases",
+              "To pull the changes, run npx skills update where you installed, or re-run your original",
+              "To stay on a reviewed state, pin the install (see Install).",
+              "\"Generate four style-matched potion icons with transparent backgrounds for my RPG inventory\"",
+              "\"Make a seamless brick texture, then upscale it to 2048 without breaking the tiling\"",
+              "\"Turn this concept sketch into a 3D prop and let me preview it before I export the GLB\""
+            ],
+            "sections": [
+              "Install",
+              "Every Scenario skill, without the expert tools",
+              "Pick from the installer menu, grouped by topic (it opens wit",
+              "A single skill",
+              "Staying up to date",
+              "Skills",
+              "Getting started",
+              "Finding a direction",
+              "Images",
+              "Game art and 3D",
+              "Video and audio",
+              "Socials",
+              "Consistency and custom models",
+              "Reviewing and organizing output"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 79965
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "mrdoob/three.js",
+          "owner": "mrdoob",
+          "name": "three.js",
+          "url": "https://github.com/mrdoob/three.js",
+          "homepage": "https://threejs.org/",
+          "description": "JavaScript 3D Library.",
+          "language": "JavaScript",
+          "topics": [
+            "3d",
+            "augmented-reality",
+            "canvas",
+            "html5",
+            "javascript",
+            "svg",
+            "virtual-reality",
+            "webaudio"
+          ],
+          "stars": 122134,
+          "forks": 37444,
+          "open_issues": 410,
+          "starGain": 192,
+          "heat": 192,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 6118,
+          "created_at": "2010-03-23T18:58:01Z",
+          "pushed_at": "2026-12-23T00:25:41Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 91.3,
+          "breakdown": {
+            "heat": 95,
+            "community": 98,
+            "activity": 74,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons.\n\nExamples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord\n\nThis code creates a scene, a camera, and a geometric cube, and it adds the cube to the scene. It then creates a WebGL renderer for the scene and camera, and it adds that viewport to the document.body element. Finally, it animates the cube within the scene for the camera.",
+            "features": [],
+            "sections": [
+              "three.js",
+              "Usage",
+              "Cloning this repository",
+              "Change log"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2969
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "sveltejs/svelte",
+          "owner": "sveltejs",
+          "name": "svelte",
+          "url": "https://github.com/sveltejs/svelte",
+          "homepage": "https://svelte.dev",
+          "description": "web development for the rest of us",
+          "language": "JavaScript",
+          "topics": [
+            "compiler",
+            "template",
+            "ui"
+          ],
+          "stars": 90340,
+          "forks": 5467,
+          "open_issues": 925,
+          "starGain": 57,
+          "heat": 57,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 3684,
+          "created_at": "2016-11-20T18:13:05Z",
+          "pushed_at": "2026-12-23T00:01:07Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.4,
+          "breakdown": {
+            "heat": 84,
+            "community": 92,
+            "activity": 77,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM.\n\nLearn more at the Svelte website, or stop by the Discord chatroom.\n\nSvelte is an MIT-licensed open source project with its ongoing development made possible entirely by fantastic volunteers. If you'd like to support their efforts, please consider:",
+            "features": [
+              "Becoming a backer on Open Collective."
+            ],
+            "sections": [
+              "What is Svelte?",
+              "Supporting Svelte",
+              "Roadmap",
+              "Contributing",
+              "Is svelte.dev down?",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1730
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "vitejs/vite",
+          "owner": "vitejs",
+          "name": "vite",
+          "url": "https://github.com/vitejs/vite",
+          "homepage": "http://vite.dev",
+          "description": "Next generation frontend tooling. It's fast!",
+          "language": "TypeScript",
+          "topics": [
+            "build-tool",
+            "dev-server",
+            "frontend",
+            "hmr",
+            "vite"
+          ],
+          "stars": 84799,
+          "forks": 9339,
+          "open_issues": 908,
+          "starGain": 42,
+          "heat": 42,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 2437,
+          "created_at": "2020-04-21T05:03:57Z",
+          "pushed_at": "2026-12-23T01:39:11Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.2,
+          "breakdown": {
+            "heat": 80,
+            "community": 93,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🛠️ Rich Features - 📦 Optimized Build - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs\n\nVite (French word for \"quick\", pronounced /viːt/ , like \"veet\") is a build tool that aims to provide a faster and leaner development experience for modern web projects. It consists of two major parts:\n\n- A dev server that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR).",
+            "features": [
+              "💡 Instant Server Start",
+              "⚡️ Lightning Fast HMR",
+              "🛠️ Rich Features",
+              "📦 Optimized Build",
+              "🔩 Universal Plugin Interface",
+              "🔑 Fully Typed APIs",
+              "A dev server that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR).",
+              "A build command that bundles your code with Rolldown, pre-configured to output highly optimized static assets for production."
+            ],
+            "sections": [
+              "Vite ⚡",
+              "Packages",
+              "Contribution",
+              "License",
+              "Sponsors"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3397
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "Jakubantalik/transitions.dev",
+          "owner": "Jakubantalik",
+          "name": "transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "homepage": "https://transitions.dev/",
+          "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+          "language": "HTML",
+          "topics": [
+            "design",
+            "motion",
+            "motionskill",
+            "product",
+            "skill",
+            "ui-design",
+            "ux",
+            "ux-design"
+          ],
+          "stars": 7487,
+          "forks": 355,
+          "open_issues": 22,
+          "starGain": 127,
+          "heat": 127,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 245,
+          "created_at": "2026-04-21T21:01:08Z",
+          "pushed_at": "2026-12-22T23:05:35Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 83.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 72,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 31,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.\n\nEach card has a copy button that emits a self-contained CSS snippet: semantic CSS custom properties on :root , the transition rules namespaced under t- classes, and a @media (prefers-reduced-motion: reduce) guard — so you can paste the snippet into any project and apply it to any component without pulling in demo-specific markup or sizing.\n\nPull any transition into your project from the terminal — no manual copy:",
+            "features": [
+              "index.html — main showcase page with all eighteen transitions and per-card \"copy CSS\" buttons.",
+              "prototypes.html — interactive playground for each transition with live tuning controls (durations, distances, easings).",
+              "skill.html — landing page for the agent skill (install instructions + side-by-side compare embed).",
+              "example.html — modal demo with a side-by-side \"generic AI output\" vs \"with Transitions.dev skill\" toggle, embedded inside skill.html as an i",
+              "skills/transitions-dev/ — published skill payload (consumed by npx skills add ).",
+              "refine/ — the Refine tool: a CLI that injects a live timeline + Refine panel and runs a local relay (published to npm as transitions-refine ",
+              "assets/ — icons, favicons, and the social-share OG image.",
+              "site.webmanifest , robots.txt , sitemap.xml — PWA/SEO metadata."
+            ],
+            "sections": [
+              "Transitions.dev",
+              "Transitions",
+              "Install with the CLI (npm)",
+              "Use as an agent skill",
+              "Refine tool",
+              "inject the panel + start the local relay (deterministic sugg",
+              "same, but also installs/wires the Cursor CLI so the relay an",
+              "remove the injected tag again",
+              "Files",
+              "Run locally",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7361
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "dani-garcia/vaultwarden",
+          "owner": "dani-garcia",
+          "name": "vaultwarden",
+          "url": "https://github.com/dani-garcia/vaultwarden",
+          "homepage": "",
+          "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+          "language": "Rust",
+          "topics": [
+            "bitwarden",
+            "bitwarden-rs",
+            "docker",
+            "rocket",
+            "rust",
+            "vaultwarden"
+          ],
+          "stars": 73116,
+          "forks": 3679,
+          "open_issues": 59,
+          "starGain": 91,
+          "heat": 91,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 3230,
+          "created_at": "2018-02-17T22:40:20Z",
+          "pushed_at": "2026-12-20T23:41:27Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 90,
+            "community": 90,
+            "activity": 55,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with official Bitwarden clients [disclaimer], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.\n\nA nearly complete implementation of the Bitwarden Client API is provided, including:\n\nPersonal Vault Send Attachments Website icons Personal API Key Organizations - Collections, Password Sharing, Member Roles, Groups, Event Logs, Admin Password Reset, Directory Connector, Policies Multi/Two Factor Authentication - Authenticator, Email, FIDO2 WebAuthn, YubiKey, Duo Emergency Access Vaultwarden Admin Backend Modified Web Vault client (Bundled within our containers)",
+            "features": [
+              "Personal Vault",
+              "Send",
+              "Attachments",
+              "Website icons",
+              "Personal API Key",
+              "Organizations",
+              "Collections,",
+              "Multi/Two Factor Authentication"
+            ],
+            "sections": [
+              "Features",
+              "Usage",
+              "Docker/Podman CLI",
+              "Docker Compose",
+              "Get in touch",
+              "Contributors",
+              "Disclaimer",
+              "Bitwarden RS"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11157
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "storytold/effectcraft",
+          "owner": "storytold",
+          "name": "effectcraft",
+          "url": "https://github.com/storytold/effectcraft",
+          "homepage": "https://getartcraft.com/apps/effectcraft",
+          "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+          "language": "Rust",
+          "topics": [
+            "art",
+            "compositing",
+            "compositing-software",
+            "motion-graphics",
+            "rust"
+          ],
+          "stars": 10100,
+          "forks": 4896,
+          "open_issues": 1763,
+          "starGain": 44,
+          "heat": 44,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 82,
+          "created_at": "2026-10-01T14:24:46Z",
+          "pushed_at": "2026-12-22T22:09:49Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 84.8,
+          "breakdown": {
+            "heat": 86,
+            "community": 80,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Motion graphics and visual effects; an open-source, professional motion graphics and visual effects studio, built in pure Rust.\n\nA free, open-source compositor: compositions, layers, keyframes, 308 effects, layer styles, expressions, 3D cameras and lights, and a render queue, native on macOS, Windows and Linux, and in the browser. Young, moving fast, and already usable.\n\nEffectCraft on getartcraft.com · ArtCraft · All Crafting Apps",
+            "features": [
+              "Smoother playback of long-GOP footage by reusing the video decoder between frames.",
+              "More reliable shutdown and export cleanup when previews are rendering.",
+              "Better preservation of property links and frozen Object Mattes when projects are duplicated",
+              "Lottie import and export built in , so animations can go straight to the web and apps",
+              "A project file you can read. Projects are versioned JSON ( .ecproj ), so they diff cleanly",
+              "Everything is scriptable. Menu actions, timeline edits and property changes are exposed as",
+              "No FFmpeg. Video and audio decoding and encoding are pure Rust: FilmCraft's codecs and",
+              "Layers of every kind: solids, shapes, text, footage, nested compositions, nulls,"
+            ],
+            "sections": [
+              "Project status and recent highlights",
+              "What EffectCraft is",
+              "Animate",
+              "Effects",
+              "3D",
+              "Export",
+              "Built for agents",
+              "Get started",
+              "Where it stands",
+              "How it's made",
+              "Downloads",
+              "Windows",
+              "macOS",
+              "Linux"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 32397
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "roundStars"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "crowdsecurity/crowdsec",
+          "owner": "crowdsecurity",
+          "name": "crowdsec",
+          "url": "https://github.com/crowdsecurity/crowdsec",
+          "homepage": "https://docs.crowdsec.net",
+          "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+          "language": "Go",
+          "topics": [
+            "anti-bot",
+            "blocklist",
+            "bot-detection",
+            "bot-protection",
+            "cybersecurity",
+            "docker",
+            "firewall",
+            "ids-ips"
+          ],
+          "stars": 16263,
+          "forks": 819,
+          "open_issues": 349,
+          "starGain": 24,
+          "heat": 24,
+          "heatBasis": "trending",
+          "heatPercentile": 77,
+          "ageDays": 2413,
+          "created_at": "2020-05-15T09:38:05Z",
+          "pushed_at": "2026-12-22T16:19:06Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79.2,
+          "breakdown": {
+            "heat": 77,
+            "community": 79,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "CrowdSec: open-source IDS/IPS, WAF and bot detection\n\nCrowdSec is an open-source and participative security solution offering crowdsourced server detection and protection against malicious IPs. Detect and block with our Security Engine, contribute to the network, and enjoy our real-time community blocklist.\n\nCrowdSec Security Engine is an all-in-one IDS/IPS and WAF.",
+            "features": [
+              "Console: Supercharge your CrowdSec setup with visualization, management capabilities, extra blocklists and premium features.",
+              "Documentation: Learn how to exploit your CrowdSec setup to deter more attacks.",
+              "Discord: A question or a suggestion? This is the place.",
+              "Hub: Improve your stack protection, find the relevant remediation components for your infrastructure.",
+              "Public Roadmap: Vote for your favorite features and submit ideas to influence what we build next.",
+              "CrowdSec Academy: Learn and grow with our courses.",
+              "Corporate Website: For everything else."
+            ],
+            "sections": [
+              "Features & Advantages",
+              "Versatile Security Engine",
+              "CrowdSec Community Blocklist",
+              "Console - Monitoring & Automation of your security stack",
+              "Multiple Platforms support",
+              "How CrowdSec compares",
+              "Outnumbering hackers all together",
+              "Installation",
+              "Resources"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5413
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "apache/kafka",
+          "owner": "apache",
+          "name": "kafka",
+          "url": "https://github.com/apache/kafka",
+          "homepage": "https://kafka.apache.org/",
+          "description": "Apache Kafka - A distributed event streaming platform",
+          "language": "Java",
+          "topics": [
+            "java",
+            "kafka",
+            "scala",
+            "streaming"
+          ],
+          "stars": 34557,
+          "forks": 15787,
+          "open_issues": 792,
+          "starGain": 44,
+          "heat": 44,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 5608,
+          "created_at": "2011-08-15T18:06:16Z",
+          "pushed_at": "2026-12-23T01:36:53Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 92.4,
+          "breakdown": {
+            "heat": 98,
+            "community": 90,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications.\n\nWe build and test Apache Kafka with Java versions 17 and 25. The release parameter in javac is set to 11 for the clients and streams modules, and 17 for the rest, ensuring compatibility with their respective minimum Java versions. Similarly, the release parameter in scalac is set to 11 for the streams modules and 17 for the rest.\n\nScala 2.13 is the only supported version in Apache Kafka.",
+            "features": [
+              "commitId : sets the build commit ID as .git/HEAD might not be correct if there are local commits added for build purposes.",
+              "mavenUrl : sets the URL of the maven deployment repository ( file://path/to/repo can be used to point to a local repository).",
+              "maxParallelForks : maximum number of test processes to start in parallel. Defaults to the number of processors available to the JVM.",
+              "maxScalacThreads : maximum number of worker threads for the scalac backend. Defaults to the lowest of 8 and the number of processors",
+              "ignoreFailures : ignore test failures from junit",
+              "showStandardStreams : shows standard output and standard error of the test JVM(s) on the console.",
+              "skipSigning : skips signing of artifacts.",
+              "testLoggingEvents : unit test events to be logged, separated by comma. For example ./gradlew -PtestLoggingEvents=started,passed,skipped,fail"
+            ],
+            "sections": [
+              "Build a JAR and run it",
+              "Build source JAR",
+              "Build aggregated javadoc",
+              "Build javadoc and scaladoc",
+              "Run unit/integration tests",
+              "Force re-running tests without code change",
+              "Running a particular unit/integration test",
+              "Running a particular unit/integration test N times",
+              "Running a particular test method within a unit/integration t",
+              "Running a particular unit/integration test with log4j output",
+              "Specifying test retries",
+              "Generating test coverage reports",
+              "Building a binary release gzipped tarball",
+              "Building auto-generated messages"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14713
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "ShayanAbbas1/dbdelve",
+          "owner": "ShayanAbbas1",
+          "name": "dbdelve",
+          "url": "https://github.com/ShayanAbbas1/dbdelve",
+          "homepage": "https://dbdelve.github.io/",
+          "description": "Fast and lightweight DB Client made in Rust and GPUI.",
+          "language": "Rust",
+          "topics": [
+            "database",
+            "dbclient",
+            "developer-tools",
+            "gpui",
+            "linux",
+            "local-first",
+            "macos-app",
+            "mariadb"
+          ],
+          "stars": 2912,
+          "forks": 166,
+          "open_issues": 73,
+          "starGain": 16,
+          "heat": 16,
+          "heatBasis": "snapshot",
+          "heatPercentile": 94,
+          "ageDays": 127,
+          "created_at": "2026-08-17T14:41:16Z",
+          "pushed_at": "2026-12-22T20:24:55Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 94,
+            "community": 64,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A fast, native, cross-platform, multi-engine database client. Written in Rust with GPUI, no Electron and no JVM: instant startup, friendly on your memory, and smooth scrolling through large tables where other clients crash or introduce limits.\n\nhttps://github.com/user-attachments/assets/6e15d566-a110-46c6-a236-52af7d877d4c\n\nhttps://github.com/user-attachments/assets/9e55da56-8577-43e0-812a-c77eb5d0e701",
+            "features": [
+              "Make it yours. The app's own themes alongside Catppuccin, Tokyo Night,",
+              "Bring your connections with you. Import every saved connection,",
+              "Organize your connections into projects, and jump to any of them from",
+              "Never mistake prod for staging. Every connection is isolated and can",
+              "Edits you can read first. Change a cell and DBDelve writes the UPDATE",
+              "Keep the columns you need. Hide or pin columns, and the layout survives",
+              "Read a row in full in the row panel, with JSON highlighted, and edit long",
+              "Import rows from CSV, TSV or JSON, with every row checked and every"
+            ],
+            "sections": [
+              "DBDelve",
+              "Community",
+              "Why",
+              "Install",
+              "Supported databases",
+              "What it does",
+              "Benchmarks",
+              "Logs and bug reports",
+              "License",
+              "Sponsors",
+              "Contributors"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12376
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "NVIDIA/NOCA",
+          "owner": "NVIDIA",
+          "name": "NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "homepage": "https://docs.nvidia.com/noca/docs/overview",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "language": "Python",
+          "topics": [],
+          "stars": 8883,
+          "forks": 783,
+          "open_issues": 59,
+          "starGain": 2518,
+          "heat": 2518,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 154,
+          "created_at": "2026-07-21T22:04:12Z",
+          "pushed_at": "2026-12-23T01:40:36Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.2,
+          "breakdown": {
+            "heat": 100,
+            "community": 75,
+            "activity": 68,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 67,
+            "backend": 40,
+            "devops": 83,
+            "ai": 56,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Run AI agents across multiple desktops from one terminal.\n\nDocs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security\n\nNOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.",
+            "features": [
+              "Security controls: study how sandbox policies, credential separation and tool approvals constrain agent access and actions.",
+              "Planning and execution: investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.",
+              "Model configurations: compare models used for planning, execution and assessment.",
+              "Task analysis: inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases.",
+              "You or your automation run CLI commands. The CLI provisions a target VM (Multipass, or your own machine over SSH) and starts the computer, b",
+              "The CLI creates an OpenShell sandbox from the agent image and links it to the VM.",
+              "The agent in the sandbox calls the VM's services over HTTPS and asks the model endpoint you configured what to do next. The CLI's router kee",
+              "Task state and execution events are saved for inspection. You can read logs, respond to input requests, review tool approvals and control ta"
+            ],
+            "sections": [
+              "Research focus",
+              "Benchmark Results",
+              "What is in this repository",
+              "How it works",
+              "Run an experiment",
+              "The agent",
+              "Example experiments",
+              "Inspect a recorded run",
+              "Find where a photo was taken",
+              "Book a train trip for two",
+              "Rebuild a 3D part from a video",
+              "Resolve co-author comments in Overleaf",
+              "Fix a heart-rate monitor circuit board",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 18181
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Ray-lea/Argus",
+          "owner": "Ray-lea",
+          "name": "Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "homepage": "https://argustask.com",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "topics": [
+            "gpui",
+            "process-manager",
+            "rust",
+            "system-monitor",
+            "task-manager",
+            "windows",
+            "windows-11"
+          ],
+          "stars": 32974,
+          "forks": 1093,
+          "open_issues": 227,
+          "starGain": 1934,
+          "heat": 1934,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 72,
+          "created_at": "2026-10-12T12:11:07Z",
+          "pushed_at": "2026-12-22T23:41:47Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 90.8,
+          "breakdown": {
+            "heat": 100,
+            "community": 83,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。\n\n表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。\n\n进程 ：按应用、进程树、列表或分布查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 性能 ：CPU 每核心、频率、温度与功耗，网络速率，以及内存、磁盘（SMART）与显卡详情 历史回溯 ：选择时间范围后单击曲线上的任意时刻，查看当时最忙的进程 文件占用 ：将文件或文件夹拖入窗口，列出占用它的进程 右键调整 ：设置优先级、开启效率模式，或添加规则在每次启动时应用 连接与端口 ：按端口查找连接及所属进程，可直接断开 AI 访问 ：本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项，默认关闭（ 使用说明 ）",
+            "features": [
+              "操作系统 ：Windows 10 22H2（内部版本 19045）及以上版本（含 Windows 11），支持 x64 与 ARM64 架构",
+              "图形 ：支持 DirectX 11 的图形设备与驱动",
+              "Rust stable-x86 64-pc-windows-msvc 或 stable-aarch64-pc-windows-msvc 工具链（1.100.0 及以上）",
+              "Node.js 26.15.0 及以上的 26.x 版本（亦支持 24.24.0 及以上的 24.x LTS）与 pnpm 12.30.1",
+              "Visual Studio Build Tools（勾选“使用 C++ 的桌面开发”工作负载）",
+              "[ ] 硬件传感器扩展 ：基于官方 PawnIO 驱动持续扩大消费级硬件的传感器覆盖范围（当前支持见支持的硬件）",
+              "[ ] 快捷键扩展 ：区分左右修饰键，支持仅由修饰键或两个普通键组成的组合"
+            ],
+            "sections": [
+              "Argus",
+              "⚡ 与系统任务管理器对比",
+              "✨ 特性",
+              "📦 下载",
+              "🔒 隐私政策",
+              "💻 系统要求",
+              "🔑 快捷键",
+              "📚 文档",
+              "💬 交流与反馈",
+              "🔧 从源码构建",
+              "🤝 参与贡献",
+              "🧭 路线图",
+              "🙏 致谢",
+              "⭐ Star 趋势与认可"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 15972
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "grapedjuice/ytm-rs",
+          "owner": "grapedjuice",
+          "name": "ytm-rs",
+          "url": "https://github.com/grapedjuice/ytm-rs",
+          "homepage": "http://aerimusic.app/",
+          "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+          "language": "Rust",
+          "topics": [
+            "cross-platform",
+            "desktop-app",
+            "discord-rich-presence",
+            "egui",
+            "electron-alternative",
+            "lastfm",
+            "linux",
+            "lyrics"
+          ],
+          "stars": 6093,
+          "forks": 535,
+          "open_issues": 125,
+          "starGain": 321,
+          "heat": 321,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 77,
+          "created_at": "2026-10-06T21:39:16Z",
+          "pushed_at": "2026-12-23T00:58:34Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 85.3,
+          "breakdown": {
+            "heat": 95,
+            "community": 71,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Aeri YouTube Music in a fast, native desktop app. Built in Rust with egui and rodio. No Electron, no browser-based player, and around 130 MB of memory while playing. Aeri used to be called ytm-rs. This repository, the command and some file names still use that name.\n\nWebsite · Download · Features · Installation · Build from source · Discussions · Discord\n\nMost YouTube Music desktop apps are the website running in a hidden browser. Aeri draws everything itself, so it starts quickly, stays light and leaves your memory for everything else.",
+            "features": [
+              "Why Aeri",
+              "Features",
+              "Screenshots",
+              "Theme marketplace",
+              "Installation",
+              "Usage",
+              "Notes",
+              "Contributing"
+            ],
+            "sections": [
+              "Why Aeri",
+              "Table of contents",
+              "Features",
+              "Screenshots",
+              "Theme marketplace",
+              "Installation",
+              "Usage",
+              "Building from source",
+              "Listen together relay",
+              "Notes",
+              "Contributing",
+              "License",
+              "Acknowledgements",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 25990
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "trycua/cua",
+          "owner": "trycua",
+          "name": "cua",
+          "url": "https://github.com/trycua/cua",
+          "homepage": "https://cua.ai",
+          "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+          "language": "Rust",
+          "topics": [
+            "agent",
+            "ai-agent",
+            "apple",
+            "computer-use",
+            "computer-use-agent",
+            "containerization",
+            "cua",
+            "desktop-automation"
+          ],
+          "stars": 36823,
+          "forks": 2793,
+          "open_issues": 1644,
+          "starGain": 132,
+          "heat": 132,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 690,
+          "created_at": "2025-01-31T15:02:49Z",
+          "pushed_at": "2026-12-23T01:48:29Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.8,
+          "breakdown": {
+            "heat": 89,
+            "community": 86,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 21,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Start locally with Cua Driver , then scale the same MCP workflow to Dedicated macOS environments on Cua Cloud when you need parallel runs or isolated macOS desktops.\n\n- Cua Driver: Operate Calculator and verify its result. - Cua Cloud: Run Dedicated macOS environments on dedicated Apple silicon. - Cua Spaces: Run the free desktop app on computers you own (quickstart). - Lume: Create a Tahoe VM and connect over SSH. - Cua SDK and CLI: Install cua and create a local sandbox. - CUA-S1: Explore small, specialized models for computer-use decisions. - Cua Bench: Create and verify a simulated task.\n\nBring your own agent and model, or explore CUA-S1 for specialized decisions. Cua provides the computer and automation tools. Computer-Use 2.0 describes an agent moving between code, APIs, and graphical interfaces within the same task.",
+            "features": [
+              "Cua Driver: Operate Calculator and verify its result.",
+              "Cua Cloud: Run Dedicated macOS environments on dedicated Apple silicon.",
+              "Cua Spaces: Run the free desktop app on computers you own (quickstart).",
+              "Lume: Create a Tahoe VM and connect over SSH.",
+              "Cua SDK and CLI: Install cua and create a local sandbox.",
+              "CUA-S1: Explore small, specialized models for computer-use decisions.",
+              "Cua Bench: Create and verify a simulated task.",
+              "Same Cua Driver tool schema. Every Cua Cloud macOS desktop runs cua-driver inside it and exposes the identical cua-driver MCP tool schema ov"
+            ],
+            "sections": [
+              "Choose your path",
+              "Cua Driver",
+              "See Cua Driver in action",
+              "Cua Cloud",
+              "Cua Spaces",
+              "Lume",
+              "Cua SDK and CLI",
+              "CUA-S1",
+              "Cua Bench",
+              "Packages",
+              "Deprecated packages",
+              "Resources",
+              "Citation",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 24450
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "jaywcjlove/awesome-mac",
+          "owner": "jaywcjlove",
+          "name": "awesome-mac",
+          "url": "https://github.com/jaywcjlove/awesome-mac",
+          "homepage": "https://git.io/macx",
+          "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+          "language": "Swift",
+          "topics": [
+            "app",
+            "apple",
+            "application",
+            "apps",
+            "awesome",
+            "awesome-list",
+            "awesome-mac",
+            "desktop-app"
+          ],
+          "stars": 121521,
+          "forks": 11666,
+          "open_issues": 3394,
+          "starGain": 81,
+          "heat": 81,
+          "heatBasis": "trending",
+          "heatPercentile": 83,
+          "ageDays": 3810,
+          "created_at": "2016-07-17T15:33:47Z",
+          "pushed_at": "2026-12-22T10:28:20Z",
+          "license": "CC0-1.0",
+          "rating": 4.5,
+          "composite": 86.9,
+          "breakdown": {
+            "heat": 83,
+            "community": 95,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Geetree - The professional Git client, rendered entirely on the GPU. Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.\n\nAmical - Type with your voice. Press a key and speak naturally. It comes out formatted for whatever app you're in. Local AI models, works offline, free and open source.\n\nEnconvo - An AI agent that works across your Mac It sees your screen, works in your apps, and gets things done.",
+            "features": [
+              "Awesome Mac",
+              "Contents",
+              "Reading and Writing Tools",
+              "Text Editors",
+              "Office",
+              "Markdown Tools",
+              "Note-taking",
+              "Journaling"
+            ],
+            "sections": [
+              "Contents",
+              "Reading and Writing Tools",
+              "Text Editors",
+              "Office",
+              "Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awe",
+              "Note-taking",
+              "Journaling",
+              "Writing",
+              "Ebooks",
+              "RSS",
+              "Others",
+              "Developer Tools",
+              "IDEs",
+              "Developer Utilities"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 402150
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 1
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "can1357/oh-my-pi",
+      "category": "ai",
+      "lastPushed": "2026-12-12",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "Wei-Shaw/sub2api",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "modelsphere/modelsphere",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [],
+  "reviewedAt": "2026-12-23T02:06:51.144Z"
+}
