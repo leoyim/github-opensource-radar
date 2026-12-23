@@ -22,5 +22,8 @@
   "devDependencies": {
     "@types/sanitize-html": "^2.16.2",
     "playwright-core": "^1.65.1"
+  },
+  "overrides": {
+    "css-select": "^7.0.0"
   }
 }
