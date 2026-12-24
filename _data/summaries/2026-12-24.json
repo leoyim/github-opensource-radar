@@ -1,0 +1,90 @@
+{
+  "sai2fast/zword": {
+    "summary_zh": "面向 AI 代理的逆向工程引擎：读取可执行文件、动态库、固件与应用包，自动识别函数与引用关系，把机器码还原为可读的 C 伪代码，并在每次回答中附上对应原始字节作为证据。README 以 shell32.dll 的 34,000 个函数为例，称全量反编译约 19 秒、首个问题约 0.1 秒响应，同时提供桌面预览、终端与代理调用入口。6,133★、Apache-2.0、Rust，仓库成立 17 天。",
+    "highlight_zh": "适合需要批量体检二进制或让代理做逆向辅助的团队；反编译结果仍需人工核对，用于安全研究须遵守目标软件的许可与授权范围。"
+  },
+  "deepseek-ai/3FS": {
+    "summary_zh": "DeepSeek 开源的分布式文件系统，面向 AI 训练与推理负载设计：采用分离式架构聚合大量 SSD 与 RDMA 网络带宽，用 CRAQ 链复制保证强一致性，元数据服务基于事务型键值存储（如 FoundationDB），并同时提供 FUSE、USRBIO 用户态接口与原生客户端。12,555★、MIT、C++，仓库约 665 天。",
+    "highlight_zh": "适合自建大模型训练集群、需要共享存储层的团队；部署依赖 RDMA 网络与多组件运维能力，建议先做小规模验证再上生产。"
+  },
+  "nautechsystems/nautilus_trader": {
+    "summary_zh": "以 Rust 为核心、Python 作为策略控制面的多资产交易引擎，覆盖研究、确定性回测仿真到实盘执行：事件驱动架构、异步网络、可选 Redis 状态持久化，支持多种订单类型、条件触发与交易所适配器。32,709★、LGPL-3.0、Rust，仓库约 3,104 天，仍有活跃提交。",
+    "highlight_zh": "适合研究量化交易系统架构与确定性回测的工程师；实盘使用前需自行完成风控、断线与资金安全验证，回测表现不代表实盘收益。"
+  },
+  "huggingface/transformers": {
+    "summary_zh": "Hugging Face 维护的模型定义框架，覆盖文本、视觉、音频与多模态模型，统一直流、训练与导出接口：提供 pipeline 一站式推理、生成与对话、本地服务命令行（兼容 OpenAI SDK）、显存优化与量化方案，并配套版本迁移指南与文档索引。170,182★、Apache-2.0、Python，仓库约 2,977 天。",
+    "highlight_zh": "做模型推理与微调的通用基线，生态完整；大版本 API 有变更，升级前请对照迁移指南并锁定版本。"
+  },
+  "XinaTian/MROffice": {
+    "summary_zh": "可自托管的在线办公编辑器项目：支持 Word、Excel、PowerPoint 与 PDF 的文件编辑、公式计算与实时协作，强调「AI 在文档旁」——圈选内容后由助手修改、改动需确认生效，并提供 MCP 接口供外部代理读写 Office 文件。4,535★、AGPL-3.0、TypeScript，仓库约 43 天，README 说明后续继续在 MRNote 仓库发布。",
+    "highlight_zh": "适合想评估「Office + AI 协作」架构的团队；AGPL 与商业条款需仔细阅读，README 显示主仓库已迁移，选型前先确认后续维护位置。"
+  },
+  "google/skills": {
+    "summary_zh": "Google 官方维护的代理技能集合，覆盖 Google Cloud 与相关产品：包含入门与鉴权、解决方案架构、多产品组合、Agent Gateway 安全、数据分析等技能包，通过 npx 工具按需选择技能与目标代理，并支持项目级或全局安装与更新。27,160★、Apache-2.0、Python，仓库约 267 天。",
+    "highlight_zh": "使用 Google Cloud 的团队可用来给编码代理补产品知识；技能会引导代理操作云资源，务必先在测试项目验证权限边界与费用影响。"
+  },
+  "citrolabs/ego-lite": {
+    "summary_zh": "为 AI 代理打造的浏览器：代理在独立的 Space 中运行网页自动化任务，与用户自己的浏览互不干扰，同时共享已登录状态；官方强调速度与更少的令牌消耗，提供安装脚本、任务示例与基准测试。29,513★、MIT、JavaScript，仓库约 252 天，已有 430 条未结 issue。",
+    "highlight_zh": "适合需要代理跑网页流程又不想被打断的团队；把登录态交给代理存在账号风险，建议只在隔离账号与受控站点上使用。"
+  },
+  "JetBrains/kotlin": {
+    "summary_zh": "JetBrains 主导开发的多平台编程语言及其编译器、标准库与构建插件的官方仓库：支持 JVM、JavaScript/Wasm、原生平台等目标，README 提供入门指引、社区渠道与构建环境要求、Gradle 任务与依赖校验说明。53,701★，Kotlin 语言实现，仓库约 5,427 天，是 Android 与后端服务的主流选择之一。",
+    "highlight_zh": "关注语言演进或多平台方案的开发者可读源码理解编译器实现；仅使用语言本身时，直接装发行版即可，无需自行构建仓库。"
+  },
+  "solidjs/solid": {
+    "summary_zh": "声明式 UI 库：不用虚拟 DOM，而是把模板编译为真实 DOM 节点，并以细粒度响应式更新——只有依赖该状态的代码会重新运行；提供 signal、memo、store 等原语，组件函数只执行一次，支持流式 SSR、渐进式水合与异步一等公民。37,194★、MIT、TypeScript，仓库约 3,165 天。",
+    "highlight_zh": "适合追求运行时体积与更新粒度的前端团队；生态规模小于 React/Vue，且细粒度响应式需要改变组件写法，建议已在维护重渲染问题的项目优先评估。"
+  },
+  "nrwl/nx": {
+    "summary_zh": "面向 TypeScript 与多语言代码库的 Monorepo 平台：核心用 Rust 提升性能，按需缓存未变化任务、只运行受影响项目，提供插件系统适配 Vite、Webpack、Jest、Gradle、Maven、Go 等工具，并集成远程缓存与 CI 能力，还强调面向编码代理的上下文支持。29,529★、MIT、TypeScript，仓库约 3,421 天。",
+    "highlight_zh": "适合中大型 Monorepo 优化构建与 CI 耗时；插件与配置体系较复杂，小仓库引入的收益有限，建议先量化当前构建瓶颈。"
+  },
+  "onlook-dev/onlook": {
+    "summary_zh": "面向设计师的开源可视化代码编辑器：本地优先的桌面应用，打开真实 Git 仓库并运行开发服务器，在画布上实时查看应用、用可视化方式调整样式，并接入用户自己的编码代理（如 Claude Code、Codex）写代码；可导出 HTML、PNG、JPEG、PDF 用于交付。28,583★、Apache-2.0、TypeScript，仓库约 911 天。",
+    "highlight_zh": "设计师与前端协作的本地工具，适合已有代码仓库、希望可视化微调界面的团队；它依赖外部代理与真实运行环境，复杂重构仍应回到代码与评审流程。"
+  },
+  "louislam/uptime-kuma": {
+    "summary_zh": "自托管监控工具：支持 HTTP(S)、TCP、关键字、JSON 查询、WebSocket、Ping、DNS、推送、Docker 容器等多种探测，提供现代响应式界面、多语言、多状态页与证书信息，通知渠道覆盖 90 余种服务，并支持 2FA 与代理。95,879★、MIT、JavaScript，仓库约 2,000 天。",
+    "highlight_zh": "个人或小团队做站点与内网服务可用性监控的成熟选择；作为自托管服务需关注自身高可用与数据备份，避免监控与被监控对象一起宕机。"
+  },
+  "caddyserver/caddy": {
+    "summary_zh": "Go 编写的多平台 Web 服务器与反向代理：默认自动申请与续期 HTTPS 证书，支持 HTTP/1.1、HTTP/2 与 HTTP/3，配置可用 Caddyfile 或原生 JSON，并提供 JSON API 动态调整；具备集群证书协调、加密 ClientHello 与模块化扩展能力。80,416★、Apache-2.0、Go，仓库约 4,362 天。",
+    "highlight_zh": "静态站点反代与自动 HTTPS 的省心选择；生产环境仍应规划证书存储、配置备份与灰度变更，模块化扩展需注意插件质量。"
+  },
+  "astral-sh/ruff": {
+    "summary_zh": "Rust 编写的 Python 代码检查与格式化工具：宣称比 Flake8 等快 10 到 100 倍，内置 900 余条规则并原生实现常见插件规则，支持 pyproject.toml 配置、自动修复、缓存，以及与 Black、isort 的兼容模式，适配编辑器与 Monorepo 分层配置。52,070★、MIT、Rust，仓库约 1,597 天。",
+    "highlight_zh": "Python 项目的默认 linter 与 formatter 选择，迁移成本低、速度收益明显；启用自动修复前应在版本控制下跑全量测试。"
+  },
+  "directus/directus": {
+    "summary_zh": "面向任意 SQL 数据库的协作后端与数据平台：连接 Postgres、MySQL、MariaDB、SQL Server、SQLite、Oracle、CockroachDB 等后自动生成 REST 与 GraphQL 接口，提供可视化管理界面、字段级权限控制、内置 AI 助手与原生 MCP 服务，可自托管或使用云服务。39,361★、TypeScript，许可证字段为 NOASSERTION，仓库约 5,125 天。",
+    "highlight_zh": "适合把既有数据库快速开放为接口与管理后台的场景；许可条款并非标准开源协议，商用与再分发前需阅读官方授权，AI 与 MCP 接入要限制权限范围。"
+  },
+  "supabase/supabase": {
+    "summary_zh": "基于 Postgres 的开发平台：提供托管数据库、认证与授权、自动生成的 REST 与 GraphQL 接口、实时订阅、数据库函数与边缘函数、文件存储、向量与嵌入工具包及管理面板。116,254★、Apache-2.0、TypeScript，仓库约 2,630 天。",
+    "highlight_zh": "应用后端的一站式方案，适合需要数据库、鉴权与存储的小团队；自托管组件多、运维成本不低，行级权限与密钥管理必须按官方指南配置。"
+  },
+  "apache/airflow": {
+    "summary_zh": "Apache 软件基金会的调度平台：用 Python 以代码方式编写、调度和监控工作流，围绕有向无环图组织任务依赖，提供丰富算子与连接器、Web 界面、版本化发布策略与 Kubernetes 执行方式。48,059★、Apache-2.0、Python，仓库约 4,272 天。",
+    "highlight_zh": "数据管道调度的行业标准，适合已有较多批处理任务与数据源集成的团队；部署与调优复杂度不低，小规模定时任务可用更轻的方案。"
+  },
+  "n8n-io/n8n": {
+    "summary_zh": "公平代码（fair-code）的工作流自动化平台：以可视化画布配合代码节点构建自动化流程，支持自托管或云端，宣称连接 1,500 多个集成与 9,000 多个模板，强调 AI 原生能力——可接入多家模型供应商、编排多步智能体并加入人工审批与可观测性。215,151★、TypeScript，许可证字段为 NOASSERTION，仓库约 2,742 天。",
+    "highlight_zh": "适合把内部系统串联并把 AI 步骤纳入流程的团队；注意许可证不是标准开源协议、自托管对资源有要求，涉及外部动作的流程务必加人工确认。"
+  },
+  "gelenmedya/rustyfiles": {
+    "summary_zh": "用 Rust 从零编写的跨平台文件管理器，支持 Windows 与 macOS：标签页、双栏、压缩包当文件夹浏览、空格快速预览，强调不卡顿——官方称打开十万文件目录约 0.1 秒、RAR 解压比官方工具快约十倍；还列出端到端加密的直连传输组件。20,031★、MIT、Rust，仓库约 46 天。",
+    "highlight_zh": "Windows 用户想换掉资源管理器的实用选项；早期版本功能增长快，涉及压缩包编辑与默认文件管理器替换前应先备份并小范围试用。"
+  },
+  "Louis-CFM/coucou": {
+    "summary_zh": "常驻 Mac 刘海与 iPhone 的 AI 编程代理助手：在刘海或锁屏查看并批准 Claude Code、Codex、Cursor 等代理的权限请求，记住会话与项目；新版本加入系统级听写、通话录音与转写、记忆检索和小型代理任务。7,740★、MIT、Swift，仓库约 87 天，已有 485 条未结 issue。",
+    "highlight_zh": "同时使用多个编码代理的 Mac 用户可减少切窗审批；它涉及麦克风、屏幕与账号权限，且支持平台有限，建议先确认隐私设置与所需权限范围。"
+  },
+  "microsoft/PowerToys": {
+    "summary_zh": "微软官方开源的 Windows 效率工具集合：包含 30 余个实用组件，覆盖窗口布局、批量重命名、颜色取色、命令面板、键盘管理等常见需求，提供用户级与机器级两种安装方式，并配有安装文档、版本说明与路线图。142,838★、MIT、C，仓库约 2,793 天。",
+    "highlight_zh": "Windows 桌面效率的官方首选套件，模块可按需开启；部分组件涉及全局快捷键与系统钩子，升级后若出现键位冲突应先检查已启用模块。"
+  },
+  "pepedd864/open-remote": {
+    "summary_zh": "开源跨平台远程桌面：覆盖 macOS、Windows、Linux、Android、iOS 与 Web，局域网内两台设备可免账号配对直连，远程访问可自托管服务端；支持硬件编解码协商、多显示器、剪贴板与系统音频、文件传输和常驻远程终端。899★、GPL-3.0、Dart，仓库约 22 天，今日新增约 791 星。",
+    "highlight_zh": "想自托管远程桌面的团队可关注，但项目仅三周、热度跃升快，尚未经长期安全验证；不建议直接用于生产或个人主机的公网访问。"
+  }
+}

@@ -1,0 +1,1981 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T09:42:11.187+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-23",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 966,
+    "unclassified": 57,
+    "selected": 22,
+    "suppressedByHistory": 241,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true,
+    "categories": 7
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "sai2fast/zword",
+          "owner": "sai2fast",
+          "name": "zword",
+          "url": "https://github.com/sai2fast/zword",
+          "homepage": "https://zword.to/",
+          "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+          "language": "Rust",
+          "topics": [],
+          "stars": 6133,
+          "forks": 757,
+          "open_issues": 71,
+          "starGain": 793,
+          "heat": 793,
+          "heatBasis": "snapshot",
+          "heatPercentile": 96,
+          "ageDays": 17,
+          "created_at": "2026-12-07T06:58:03Z",
+          "pushed_at": "2026-12-22T01:24:34Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 96,
+            "community": 72,
+            "activity": 64,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n\nQuick start · Desktop preview · Agents · Terminal · Formats · Benchmarks · Docs\n\nZword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call.",
+            "features": [
+              "Triage a whole target before your coffee cools. shell32.dll has 34,000 functions. Zword decompiles all of them in 19 seconds; Ghidra takes 1",
+              "Answers while you're still thinking. Zword answers its first question on a fresh binary in about a tenth of a second, with no project to cre",
+              "Run it anywhere, many at once. At about 60 MB a binary, a laptop runs dozens of analyses side by side, and a standard CI runner can check ev",
+              "Diff every release, not just the big ones. Re-decompiling a new version takes seconds, so patch diffing and regression hunting can cover eve",
+              "Lower bills at scale. 41 times less CPU time means 41 times fewer machine-hours when you sweep thousands of samples in the cloud."
+            ],
+            "sections": [
+              "Why Zword",
+              "Benchmarks",
+              "Accuracy: highest DecBench Union score among traditional dec",
+              "Speed: decompiling every function",
+              "What this changes in a real engagement",
+              "Quick start",
+              "Desktop preview",
+              "Use it from your agent",
+              "Use it from the terminal",
+              "What it reads",
+              "Documentation",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 22910
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "deepseek-ai/3FS",
+          "owner": "deepseek-ai",
+          "name": "3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "homepage": "",
+          "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+          "language": "C++",
+          "topics": [
+            "ai-infra",
+            "distributed-file-system",
+            "erasure-coding",
+            "kvcache",
+            "rdma"
+          ],
+          "stars": 12555,
+          "forks": 1318,
+          "open_issues": 239,
+          "starGain": 495,
+          "heat": 495,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 665,
+          "created_at": "2025-02-27T13:36:53Z",
+          "pushed_at": "2026-12-23T07:09:17Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.2,
+          "breakdown": {
+            "heat": 93,
+            "community": 78,
+            "activity": 68,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\n- Performance and Usability - Disaggregated Architecture : Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner. - Strong Consistency : Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about. - File Interfaces : Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API. - High-Performance I/O Interfaces : Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob clients for applications that need direct access without a FUSE mount.\n\n- Diverse Workloads - Data Preparation : Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently. - Dataloaders : Eliminates the need for prefetching or shuffling datasets by enabling random access to training samples across compute nodes.",
+            "features": [
+              "Performance and Usability",
+              "Disaggregated Architecture : Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling a",
+              "Strong Consistency : Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and",
+              "File Interfaces : Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is",
+              "High-Performance I/O Interfaces : Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob cli",
+              "Diverse Workloads",
+              "Data Preparation : Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of interm",
+              "Dataloaders : Eliminates the need for prefetching or shuffling datasets by enabling random access to training samples across compute nodes."
+            ],
+            "sections": [
+              "Fire-Flyer File System (3FS)",
+              "Documentation",
+              "Performance",
+              "1. Cluster-scale bandwidth",
+              "2. KVCache",
+              "Check out source code",
+              "Install dependencies",
+              "Docker build environment (recommended)",
+              "Native prerequisites (Ubuntu 24.04)",
+              "Build 3FS",
+              "CMake options",
+              "HF3FS SHUFFLE METHOD",
+              "Build component runtime images",
+              "Inside the build container"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16598
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "nautechsystems/nautilus_trader",
+          "owner": "nautechsystems",
+          "name": "nautilus_trader",
+          "url": "https://github.com/nautechsystems/nautilus_trader",
+          "homepage": "https://nautilustrader.io",
+          "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+          "language": "Rust",
+          "topics": [
+            "algorithmic-trading-engine",
+            "artificial-intelligence",
+            "crypto-trading",
+            "equity-trading",
+            "forex",
+            "futures-trading",
+            "machine-learning",
+            "options-trading"
+          ],
+          "stars": 32709,
+          "forks": 4552,
+          "open_issues": 135,
+          "starGain": 142,
+          "heat": 142,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 3104,
+          "created_at": "2018-06-25T06:26:16Z",
+          "pushed_at": "2026-12-24T01:35:12Z",
+          "license": "LGPL-3.0",
+          "rating": 4,
+          "composite": 84.2,
+          "breakdown": {
+            "heat": 84,
+            "community": 87,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Docs : - Website : - Support : support@nautilustrader.io\n\nNautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset, multi-venue trading systems.\n\nThe system spans research, deterministic simulation, and live execution within a single event-driven architecture, with Python serving as the control plane for strategy logic, configuration, and orchestration.",
+            "features": [
+              "Docs :",
+              "Website :",
+              "Support : support@nautilustrader.io",
+              "Fast : Rust core with the mimalloc allocator and asynchronous networking using tokio.",
+              "Reliable : Type- and thread-safety backed by Rust, with optional Redis-backed state persistence.",
+              "Portable : Runs on Linux, macOS, and Windows. Deploy using Docker.",
+              "Flexible : Modular adapters integrate any REST API or WebSocket feed.",
+              "Advanced : Time in force IOC , FOK , GTC , GTD , DAY , AT THE OPEN , AT THE CLOSE , advanced order types and conditional triggers. Execution"
+            ],
+            "sections": [
+              "Introduction",
+              "Features",
+              "Why NautilusTrader?",
+              "Integrations",
+              "Status",
+              "Roadmap",
+              "Security",
+              "Reporting a vulnerability",
+              "Versioning and releases",
+              "Branches",
+              "Precision mode",
+              "Installation",
+              "From PyPI",
+              "Installs the latest stable v1 wheel, which cannot run the v2"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 40979
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "huggingface/transformers",
+          "owner": "huggingface",
+          "name": "transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "homepage": "https://huggingface.co/transformers",
+          "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+          "language": "Python",
+          "topics": [
+            "audio",
+            "deep-learning",
+            "deepseek",
+            "gemma",
+            "glm",
+            "hacktoberfest",
+            "llm",
+            "machine-learning"
+          ],
+          "stars": 170182,
+          "forks": 35594,
+          "open_issues": 1240,
+          "starGain": 59,
+          "heat": 59,
+          "heatBasis": "trending",
+          "heatPercentile": 73,
+          "ageDays": 2977,
+          "created_at": "2018-10-29T13:56:00Z",
+          "pushed_at": "2026-12-23T23:30:19Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.6,
+          "breakdown": {
+            "heat": 73,
+            "community": 99,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "<!--- Copyright 2020 The HuggingFace Team. All rights reserved.\n\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --",
+            "features": [
+              "Check the installed version with python -c \"import transformers; print(transformers. version )\" . If Transformers isn't installed, install i",
+              "Read the docs index for that version at https://huggingface.co/docs/transformers/v /llms.txt, for example v5.22.2. For a .dev version, use h",
+              "If the version is 5.0 or later, read https://github.com/huggingface/transformers/blob/main/MIGRATION GUIDE V5.md. Don't use APIs from older ",
+              "Read the model card of each model you use on the Hugging Face Hub. Many models need specific arguments, like a chat template option or a min",
+              "Pipeline: Preprocess the input, run the model, and postprocess the output for a task with one class.",
+              "Text generation: Generate text with LLMs and VLMs, and control the decoding strategy and streaming.",
+              "Chat with models: Start a chat in your terminal with transformers chat , or pass a chat history to a pipeline.",
+              "Serve CLI: Start a local server compatible with the OpenAI SDK with transformers serve ."
+            ],
+            "sections": [
+              "Try a model",
+              "The secret to baking a really good cake is combining the per",
+              "Set up your coding agent",
+              "Run inference",
+              "Serve models",
+              "Train models",
+              "Use less memory and run faster",
+              "Add or change a model",
+              "Citation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12828
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "XinaTian/MROffice",
+          "owner": "XinaTian",
+          "name": "MROffice",
+          "url": "https://github.com/XinaTian/MROffice",
+          "homepage": "https://mr-note.com",
+          "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-agent",
+            "claude-code",
+            "codex",
+            "copilot",
+            "cursor",
+            "document-editor",
+            "docx"
+          ],
+          "stars": 4535,
+          "forks": 162,
+          "open_issues": 2,
+          "starGain": null,
+          "heat": 570.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 96,
+          "ageDays": 43,
+          "created_at": "2026-11-10T17:54:07Z",
+          "pushed_at": "2026-12-23T07:53:21Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 81.5,
+          "breakdown": {
+            "heat": 96,
+            "community": 66,
+            "activity": 54,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "MR Office is an AI office suite for real files: Word, Excel, PowerPoint and PDF, on the web and in a free desktop app, with an AI beside every document and live co-editing. This repository publishes the source code of its editors: the same editors MR Office runs, which you can build, run and embed on your own.\n\n- MR Office online and the desktop app — free: real Word, Excel, PowerPoint and PDF editing, live co-editing and sharing, on the web, on phones and offline on your computer. The AI comes with a free daily allowance; heavier AI use is an optional paid plan. - The embed, for your own app — free to start, with everything included: the full formula engine, real Office files, co-editing, every export format and the automation API (1,000 sessions a month on localhost, 100 on your own domains, up to 2 apps, no card). - Businesses with heavier use — pay as you go on a fully hosted service: Starter at US$29 a month with 5,000 sessions, Pro at US$149 a month with 40,000 sessions, white-label and priority support. No annual license, no servers to run, no upgrades to manage: updates, scaling and backups are ours.\n\nFor comparison, ONLYOFFICE Docs Developer Edition is listed from about US$6,000 a year for 250 simultaneous connections on servers you run yourself (reseller list price, November 2026); Univer Pro's price is not published. Pricing and limits →",
+            "features": [
+              "MR Office online and the desktop app — free: real Word, Excel, PowerPoint and PDF editing, live co-editing and sharing, on the web, on phone",
+              "The embed, for your own app — free to start, with everything included: the full formula engine, real Office files, co-editing, every export ",
+              "Businesses with heavier use — pay as you go on a fully hosted service: Starter at US$29 a month with 5,000 sessions, Pro at US$149 a month w",
+              "Copilot in every editor — documents, spreadsheets, presentations, PDF and code. Select or circle what you mean and say what you want: it edi",
+              "Changes you review — what the AI proposes is applied only when you confirm it; if the file changed in the meantime, the proposal is void and",
+              "An AI window that knows your workspace — ask about your files, notes and canvas and get answers that cite their sources; it drafts new docum",
+              "Memory — a memory graph keeps the people, projects and decisions that matter, so the AI does not start from zero in every conversation.",
+              "Leading models — pick the model for each conversation from today's leading AI models; your files stay in your workspace, or on your own comp"
+            ],
+            "sections": [
+              "MR Office",
+              "Free for individuals and small teams",
+              "AI that works inside your files",
+              "Let your AI agent edit Office files (MCP)",
+              "Claude Code",
+              "Codex",
+              "For developers",
+              "Embed the editors in your web app (recommended)",
+              "AI apps: the MCP server",
+              "Sign in with MR Office (OAuth)",
+              "Self-host the open-source editors",
+              "The editors",
+              "Run the editors",
+              "Desktop app"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16724
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "google/skills",
+          "owner": "google",
+          "name": "skills",
+          "url": "https://github.com/google/skills",
+          "homepage": "",
+          "description": "Agent Skills for Google products and technologies",
+          "language": "Python",
+          "topics": [
+            "google",
+            "googlecloud",
+            "skills"
+          ],
+          "stars": 27160,
+          "forks": 2258,
+          "open_issues": 56,
+          "starGain": 441,
+          "heat": 441,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 267,
+          "created_at": "2026-03-31T19:02:20Z",
+          "pushed_at": "2026-12-23T16:03:45Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 84.2,
+          "breakdown": {
+            "heat": 93,
+            "community": 84,
+            "activity": 66,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "This repository contains Agent Skills for Google products and technologies, including Google Cloud.\n\nWhen prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global).\n\nIf npx is not available in your environment, install Node.js, which includes npm and npx .",
+            "features": [
+              "Getting started with Google Cloud",
+              "Authenticating and Authorizing to Google Cloud (IAM)",
+              "Google Cloud Recipe: Foundation Builder",
+              "Onboarding to Google Cloud",
+              "Multi-product solution skills",
+              "Google Cloud solution-architecture workflow",
+              "Agent Gateway multi-agent security",
+              "Agentic analytics across cloud providers and data types"
+            ],
+            "sections": [
+              "Agent Skills",
+              "Installation",
+              "Updating Skills",
+              "Available Skills",
+              "Additional Google skills",
+              "Plugins",
+              "Support",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 26035
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "citrolabs/ego-lite",
+          "owner": "citrolabs",
+          "name": "ego-lite",
+          "url": "https://github.com/citrolabs/ego-lite",
+          "homepage": "https://lite.ego.app",
+          "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agent",
+            "automation",
+            "browser",
+            "browser-automation",
+            "claude-code",
+            "codex",
+            "hermes-agent"
+          ],
+          "stars": 29513,
+          "forks": 1676,
+          "open_issues": 430,
+          "starGain": 173,
+          "heat": 173,
+          "heatBasis": "snapshot",
+          "heatPercentile": 82,
+          "ageDays": 252,
+          "created_at": "2026-04-16T12:51:09Z",
+          "pushed_at": "2026-12-23T12:38:13Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.7,
+          "breakdown": {
+            "heat": 82,
+            "community": 84,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The fastest browser for AI agents to run web automation\n\nEnglish · 简体中文 · 日本語 · 한국어 · Português · Español · Français · Italiano · Русский\n\nego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their own Spaces, isolated workspaces inside the same browser, while you keep browsing in yours, so no agent ever takes the browser away from you. And the automation itself finishes faster, on fewer tokens.",
+            "features": [
+              "Discord, questions, setup help, and skill sharing",
+              "GitHub Discussions, ideas and longer threads",
+              "X/Twitter, updates and releases"
+            ],
+            "sections": [
+              "Demo",
+              "Quick Start",
+              "1. Install",
+              "2. Try your first task",
+              "Highlights of ego lite",
+              "ego lite vs existing products",
+              "Benchmarks",
+              "Docs",
+              "Community",
+              "Star History",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11281
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "JetBrains/kotlin",
+          "owner": "JetBrains",
+          "name": "kotlin",
+          "url": "https://github.com/JetBrains/kotlin",
+          "homepage": "https://kotlinlang.org",
+          "description": "The Kotlin Programming Language. ",
+          "language": "Kotlin",
+          "topics": [
+            "compiler",
+            "gradle-plugin",
+            "intellij-plugin",
+            "kotlin",
+            "kotlin-library",
+            "maven-plugin",
+            "programming-language",
+            "wasm"
+          ],
+          "stars": 53701,
+          "forks": 6532,
+          "open_issues": 578,
+          "starGain": null,
+          "heat": 474.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 5427,
+          "created_at": "2012-02-13T17:29:58Z",
+          "pushed_at": "2026-12-24T01:16:24Z",
+          "license": "",
+          "rating": 4.5,
+          "composite": 87.4,
+          "breakdown": {
+            "heat": 98,
+            "community": 90,
+            "activity": 76,
+            "maturity": 60
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "ReadMe.md",
+            "excerpt": "Welcome to Kotlin! Kotlin is a concise multiplatform language developed by JetBrains and contributors.\n\nKotlin Site Getting Started Guide Try Kotlin Kotlin Standard Library Issue Tracker Kotlin YouTube Channel Forum Kotlin Blog Subscribe to Kotlin YouTube channel Follow Kotlin on Twitter Public Slack channel TeamCity CI build Kotlin Foundation\n\nSupport for multiplatform programming is one of Kotlin’s key benefits. It reduces time spent writing and maintaining the same code for different platforms while retaining the flexibility and benefits of native programming.",
+            "features": [
+              "Kotlin Site",
+              "Getting Started Guide",
+              "Try Kotlin",
+              "Kotlin Standard Library",
+              "Issue Tracker",
+              "Kotlin YouTube Channel",
+              "Forum",
+              "Kotlin Blog"
+            ],
+            "sections": [
+              "Kotlin Programming Language",
+              "Kotlin Multiplatform capabilities",
+              "Editing Kotlin",
+              "Build environment requirements",
+              "Building",
+              "Important gradle tasks",
+              "Working with the project in IntelliJ IDEA",
+              "Dependency verification",
+              "Updating a dependency",
+              "Using -dev versions",
+              "License",
+              "Contributing",
+              "Kotlin Foundation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9981
+          },
+          "guard": {
+            "score": 1,
+            "signals": [
+              "noLicense"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "solidjs/solid",
+          "owner": "solidjs",
+          "name": "solid",
+          "url": "https://github.com/solidjs/solid",
+          "homepage": "https://solidjs.com",
+          "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+          "language": "TypeScript",
+          "topics": [
+            "declarative",
+            "fine-grained",
+            "javascript",
+            "jsx",
+            "performance",
+            "proxies",
+            "reactive",
+            "solid"
+          ],
+          "stars": 37194,
+          "forks": 1264,
+          "open_issues": 91,
+          "starGain": null,
+          "heat": 441.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 3165,
+          "created_at": "2018-04-24T16:36:27Z",
+          "pushed_at": "2026-12-23T22:36:42Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.1,
+          "breakdown": {
+            "heat": 97,
+            "community": 84,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivity. Declare your state and use it throughout your app — when a piece of state changes, only the code that depends on it re-runs.\n\nimport { createSignal } from \"solid-js\"; import { render } from \"@solidjs/web\";\n\nfunction Counter() { const [count, setCount] = createSignal(0); const doubled = () = count() 2;",
+            "features": [
+              "Fine-grained updates to the real DOM — no virtual DOM diff.",
+              "Declarative reactive primitives ( createSignal , createMemo , createStore ).",
+              "Render-once components — your component function is plain JavaScript that runs once.",
+              "Automatic dependency tracking — reading reactive state subscribes to it.",
+              "Microtask-batched updates with flush() for synchronous interop.",
+              "First-class async: any computation can return a Promise / AsyncIterable ; is the boundary.",
+              "Optimistic UI primitives ( createOptimistic , createOptimisticStore ) and structured action(...) mutations.",
+              "Streaming SSR and progressive hydration."
+            ],
+            "sections": [
+              "At a glance",
+              "Key features",
+              "Quick start",
+              "Coming from Solid 1.x?",
+              "For LLMs / AI assistants",
+              "Repository",
+              "Why Solid?",
+              "Performant",
+              "Powerful",
+              "Pragmatic",
+              "Productive",
+              "More",
+              "Browser support",
+              "Community"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14021
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "nrwl/nx",
+          "owner": "nrwl",
+          "name": "nx",
+          "url": "https://github.com/nrwl/nx",
+          "homepage": "https://nx.dev",
+          "description": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.",
+          "language": "TypeScript",
+          "topics": [
+            "angular",
+            "build",
+            "build-system",
+            "build-tool",
+            "building-tool",
+            "cli",
+            "cypress",
+            "hacktoberfest"
+          ],
+          "stars": 29529,
+          "forks": 2928,
+          "open_issues": 406,
+          "starGain": null,
+          "heat": 336.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 96,
+          "ageDays": 3421,
+          "created_at": "2017-08-11T18:50:23Z",
+          "pushed_at": "2026-12-24T01:39:09Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.9,
+          "breakdown": {
+            "heat": 96,
+            "community": 85,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Docs &nbsp;&bull;&nbsp; Changelog &nbsp;&bull;&nbsp; Blog &nbsp;&bull;&nbsp; Courses &nbsp;&bull;&nbsp; YouTube\n\nNx is a monorepo solution for TypeScript and polyglot codebases. Built with Rust for performance, extensible via TypeScript. Caches what didn't change, runs only what's affected, and comes with an integrated CI solution. Start simple, scale as you grow.\n\n- Incremental by design - Run npx nx init in any npm/pnpm/yarn workspace. Nx picks up your existing package.json scripts, caches their outputs, and runs only what's affected. No changes to your setup required. - AI-native tooling - The Nx CLI is optimized for autonomous AI agents so they get the context they need and can operate just like a human. Learn more &raquo; - Polyglot plugin system - Optional plugins auto-discover tasks, configure cache inputs/outputs, and scaffold code based on your actual tooling. Works with Vite, Webpack, Jest, Vitest, ESLint, Gradle, Maven, .NET, Go, and more. - Integrated CI solution - Connect Nx to your CI provider (GitHub Actions, GitLab, Azure, etc.) to enable remote caching, task distribution across machines, affected-only runs, and automatic e2e test splitting. Learn more &raquo; - Self-healing CI - An AI agent on your CI pipeline that detects failures, analyzes root cause, proposes a fix, and verifies it automatically. Local agents connect to CI via MCP to autonomously detect and fix failures. Learn more &raquo;",
+            "features": [
+              "Incremental by design - Run npx nx init in any npm/pnpm/yarn workspace. Nx picks up your existing package.json scripts, caches their outputs",
+              "AI-native tooling - The Nx CLI is optimized for autonomous AI agents so they get the context they need and can operate just like a human. Le",
+              "Polyglot plugin system - Optional plugins auto-discover tasks, configure cache inputs/outputs, and scaffold code based on your actual toolin",
+              "Integrated CI solution - Connect Nx to your CI provider (GitHub Actions, GitLab, Azure, etc.) to enable remote caching, task distribution ac",
+              "Self-healing CI - An AI agent on your CI pipeline that detects failures, analyzes root cause, proposes a fix, and verifies it automatically."
+            ],
+            "sections": [
+              "Quick Start",
+              "Why Nx?",
+              "Who uses Nx?",
+              "Want to help?",
+              "Core Team"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10332
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "onlook-dev/onlook",
+          "owner": "onlook-dev",
+          "name": "onlook",
+          "url": "https://github.com/onlook-dev/onlook",
+          "homepage": "https://onlook.com",
+          "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "astryx",
+            "claude-code",
+            "codex",
+            "cursor",
+            "design",
+            "design-system",
+            "design-to-code"
+          ],
+          "stars": 28583,
+          "forks": 2259,
+          "open_issues": 58,
+          "starGain": 85,
+          "heat": 85,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 911,
+          "created_at": "2024-06-25T19:16:02Z",
+          "pushed_at": "2026-12-23T22:50:35Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.3,
+          "breakdown": {
+            "heat": 89,
+            "community": 84,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Onlook The developer tool for Designers Onlook is a free, local-first editor where designers craft exceptional experiences in code → Download today 👨‍💻👩‍💻👨‍💻 We're hiring engineers and designers in SF! 👩‍💻👨‍💻👩‍💻\n\n中文 Español Deutsch français Português Русский 日本語 한국어\n\nCraft websites, prototypes, and designs with AI on a canvas built for creative work. See your real app running live, shape it visually, and let your own agent write the code. An open-source alternative to Figma, V0, Replit Agent, Base 44, Webflow, etc.",
+            "features": [
+              "🎨 Built for design. Onlook is the open-source developer tool for designers. You see your real app running live on a canvas, explore ideas s",
+              "🤖 Bring your own agent. We don't ship our own model. Connect the Claude Code or ChatGPT/Codex account you already have, and that agent does",
+              "📁 Works on your real repo. Onlook opens any Git repository on your machine and runs your own dev server, so what you design is your actual ",
+              "🖥️ A desktop app, local-first. Onlook runs on your computer. Your code stays on your computer, and the source build needs no Onlook account",
+              "📤 Share what you make. Export Samples as self-contained HTML, PNG, JPEG, or PDF to hand off, review, or post.",
+              "🧡 Open source. Apache 2.0. Read it, fork it, and customize it yourself (we'd love to hear how you customize it!)",
+              "[x] Design on your real codebase",
+              "[x] Live app on an infinite canvas"
+            ],
+            "sections": [
+              "An Open-Source, Visual-First Canvas for Code",
+              "Why Onlook",
+              "What you can do with Onlook",
+              "Getting Started",
+              "How it works",
+              "An example workflow",
+              "Our Tech Stack",
+              "Contributing",
+              "Contact",
+              "Looking for the previous version of Onlook?",
+              "Usage data",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10843
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "louislam/uptime-kuma",
+          "owner": "louislam",
+          "name": "uptime-kuma",
+          "url": "https://github.com/louislam/uptime-kuma",
+          "homepage": "https://uptime.kuma.pet",
+          "description": "A fancy self-hosted monitoring tool",
+          "language": "JavaScript",
+          "topics": [
+            "docker",
+            "monitor",
+            "monitoring",
+            "responsive",
+            "self-hosted",
+            "selfhosted",
+            "single-page-app",
+            "socket-io"
+          ],
+          "stars": 95879,
+          "forks": 8987,
+          "open_issues": 889,
+          "starGain": 39,
+          "heat": 39,
+          "heatBasis": "trending",
+          "heatPercentile": 77,
+          "ageDays": 2000,
+          "created_at": "2021-07-03T01:02:42Z",
+          "pushed_at": "2026-12-24T00:04:56Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.6,
+          "breakdown": {
+            "heat": 77,
+            "community": 93,
+            "activity": 77,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Uptime Kuma is an easy-to-use self-hosted monitoring tool.\n\nIt is a temporary live demo, all data will be deleted after 10 minutes. Sponsored by Uptime Kuma Sponsors.\n\n- Monitoring uptime for HTTP(s) / TCP / HTTP(s) Keyword / HTTP(s) Json Query / Websocket / Ping / DNS Record / Push / Steam Game Server / Docker Containers - Fancy, Reactive, Fast UI/UX - Notifications via Telegram, Discord, Gotify, Slack, Pushover, Email (SMTP), and 90+ notification services, click here for the full list - 20-second intervals - Multi Languages - Multiple status pages - Map status pages to specific domains - Ping chart - Certificate info - Proxy support - 2FA support",
+            "features": [
+              "Monitoring uptime for HTTP(s) / TCP / HTTP(s) Keyword / HTTP(s) Json Query / Websocket / Ping / DNS Record / Push / Steam Game Server / Dock",
+              "Fancy, Reactive, Fast UI/UX",
+              "Notifications via Telegram, Discord, Gotify, Slack, Pushover, Email (SMTP), and 90+ notification services, click here for the full list",
+              "20-second intervals",
+              "Multi Languages",
+              "Multiple status pages",
+              "Map status pages to specific domains",
+              "Certificate info"
+            ],
+            "sections": [
+              "Uptime Kuma",
+              "🥔 Live Demo",
+              "⭐ Features",
+              "🔧 How to Install",
+              "🐳 Docker Compose",
+              "🐳 Docker Command",
+              "💪🏻 Non-Docker",
+              "Option 1. Try it",
+              "(Recommended) Option 2. Run in the background using PM2",
+              "Install PM2 if you don't have it:",
+              "Start Server",
+              "If you want to see the current console output",
+              "If you want to add it to startup",
+              "Advanced Installation"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 8359
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "caddyserver/caddy",
+          "owner": "caddyserver",
+          "name": "caddy",
+          "url": "https://github.com/caddyserver/caddy",
+          "homepage": "https://caddyserver.com",
+          "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+          "language": "Go",
+          "topics": [
+            "acme",
+            "automatic-https",
+            "caddy",
+            "caddyfile",
+            "go",
+            "golang",
+            "http",
+            "http-server"
+          ],
+          "stars": 80416,
+          "forks": 5471,
+          "open_issues": 389,
+          "starGain": 39,
+          "heat": 39,
+          "heatBasis": "trending",
+          "heatPercentile": 77,
+          "ageDays": 4362,
+          "created_at": "2015-01-13T19:45:03Z",
+          "pushed_at": "2026-12-23T19:38:07Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.6,
+          "breakdown": {
+            "heat": 77,
+            "community": 91,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "a project Every site on HTTPS Releases · Documentation · Get Help &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Powered by\n\n- Features - Install - Build from source - For development - With version information and/or plugins - Quick start - Overview - Full documentation - Getting help - About\n\n- Easy configuration with the Caddyfile - Powerful configuration with its native JSON config - Dynamic configuration with the JSON API - Config adapters if you don't like JSON - Automatic HTTPS by default - ZeroSSL and Let's Encrypt for public names - Fully-managed local CA for internal names & IPs - Can coordinate with other Caddy instances in a cluster - Multi-issuer fallback - Encrypted ClientHello (ECH) support - Stays up when other servers go down due to TLS/OCSP/certificate-related issues - Production-ready after serving trillions of requests and managing millions of TLS certificates - Scales to hundreds of thousands of sites as proven in production - HTTP/1.1, HTTP/2, and HTTP/3 all supported by default - Highly extensible modular architecture lets Caddy do anything without bloat - Runs anywhere with no external dependencies (not even libc) - Written in Go, a language with higher memory safety guarantees than other servers - Actually fun to use - So much more to discover",
+            "features": [
+              "Features",
+              "Install",
+              "For development",
+              "With version information and/or plugins",
+              "Quick start",
+              "Overview",
+              "Full documentation",
+              "Getting help"
+            ],
+            "sections": [
+              "Warp, built for coding with multiple AI agents",
+              "Menu",
+              "Features",
+              "Install",
+              "Build from source",
+              "For development",
+              "With version information and/or plugins",
+              "Quick start",
+              "Overview",
+              "Full documentation",
+              "Getting help",
+              "About"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12657
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "astral-sh/ruff",
+          "owner": "astral-sh",
+          "name": "ruff",
+          "url": "https://github.com/astral-sh/ruff",
+          "homepage": "https://docs.astral.sh/ruff",
+          "description": "An extremely fast Python linter and code formatter, written in Rust.",
+          "language": "Rust",
+          "topics": [
+            "linter",
+            "pep8",
+            "python",
+            "python3",
+            "ruff",
+            "rust",
+            "rustpython",
+            "static-analysis"
+          ],
+          "stars": 52070,
+          "forks": 2852,
+          "open_issues": 2357,
+          "starGain": 37,
+          "heat": 37,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 1597,
+          "created_at": "2022-08-09T17:17:44Z",
+          "pushed_at": "2026-12-23T22:29:26Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.5,
+          "breakdown": {
+            "heat": 74,
+            "community": 88,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "An extremely fast Python linter and code formatter, written in Rust.\n\n- ⚡️ 10-100x faster than existing linters (like Flake8) and formatters (like Black) - 🐍 Installable via pip - 🛠️ pyproject.toml support - 🤝 Python 3.15 compatibility - ⚖️ Drop-in parity with Flake8, isort, and Black - 📦 Built-in caching, to avoid re-analyzing unchanged files - 🔧 Fix support, for automatic error correction (e.g., automatically remove unused imports) - 📏 Over 900 built-in rules, with native re-implementations of popular Flake8 plugins, like flake8-bugbear - ⌨️ First-party editor integrations for VS Code and more - 🌎 Monorepo-friendly, with hierarchical and cascading configuration\n\nRuff aims to be orders of magnitude faster than alternative tools while integrating more functionality behind a single, common interface.",
+            "features": [
+              "⚡️ 10-100x faster than existing linters (like Flake8) and formatters (like Black)",
+              "🐍 Installable via pip",
+              "🛠️ pyproject.toml support",
+              "🤝 Python 3.15 compatibility",
+              "⚖️ Drop-in parity with Flake8, isort, and Black",
+              "📦 Built-in caching, to avoid re-analyzing unchanged files",
+              "🔧 Fix support, for automatic error correction (e.g., automatically remove unused imports)",
+              "📏 Over 900 built-in rules, with native re-implementations"
+            ],
+            "sections": [
+              "Ruff",
+              "Testimonials",
+              "Table of Contents",
+              "Getting Started",
+              "Installation",
+              "With uv.",
+              "With pip.",
+              "With pipx.",
+              "On macOS and Linux.",
+              "On Windows.",
+              "For a specific version.",
+              "Usage",
+              "Configuration",
+              "Exclude a variety of commonly ignored directories."
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 19606
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "directus/directus",
+          "owner": "directus",
+          "name": "directus",
+          "url": "https://github.com/directus/directus",
+          "homepage": "https://directus.com",
+          "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+          "language": "TypeScript",
+          "topics": [
+            "api",
+            "app",
+            "cms",
+            "composable",
+            "data-visualization",
+            "database",
+            "directus",
+            "graphql"
+          ],
+          "stars": 39361,
+          "forks": 5018,
+          "open_issues": 335,
+          "starGain": 138,
+          "heat": 138,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 5125,
+          "created_at": "2012-12-12T01:35:36Z",
+          "pushed_at": "2026-12-22T20:16:06Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 90.8,
+          "breakdown": {
+            "heat": 100,
+            "community": 88,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 21,
+            "backend": 73,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "readme.md",
+            "excerpt": "Connect any SQL database and get instant REST and GraphQL APIs, a visual management Studio, and a native MCP server for AI agents.\n\nDirectus wraps any SQL database with a REST and GraphQL API layer and a visual Studio. Engineers control schema and access. Non-technical teammates and AI agents work directly with live data. No tickets, no boilerplate.\n\n- REST & GraphQL APIs: Automatically generated from your database schema. No configuration required. - Visual Studio: A full management interface for non-technical teammates. - AI Assistant: Embedded in the Studio. Creates, translates, and takes direct action on your content. - Native MCP Server: Connect Claude, Cursor, ChatGPT, or any MCP-compatible tool directly to your data. - Policy-based Access Control: Granular permissions down to the field level, for humans and AI agents alike. - Bring your own database: Postgres, MySQL, MariaDB, MS SQL, SQLite, OracleDB, CockroachDB, and more. - Fully extensible: Custom endpoints, hooks, interfaces, and modules. - Self-host or cloud: Run locally, on your own infrastructure, or on Directus Cloud.",
+            "features": [
+              "REST & GraphQL APIs: Automatically generated from your database schema. No configuration required.",
+              "Visual Studio: A full management interface for non-technical teammates.",
+              "AI Assistant: Embedded in the Studio. Creates, translates, and takes direct action on your content.",
+              "Native MCP Server: Connect Claude, Cursor, ChatGPT, or any MCP-compatible tool directly to your data.",
+              "Policy-based Access Control: Granular permissions down to the field level, for humans and AI agents alike.",
+              "Bring your own database: Postgres, MySQL, MariaDB, MS SQL, SQLite, OracleDB, CockroachDB, and more.",
+              "Fully extensible: Custom endpoints, hooks, interfaces, and modules.",
+              "Self-host or cloud: Run locally, on your own infrastructure, or on Directus Cloud."
+            ],
+            "sections": [
+              "The Collaborative Backend for Builders & AI",
+              "🐇 Introduction",
+              "🤖 AI & MCP",
+              "🚀 Directus Cloud",
+              "⚡ One-Click Deployment Options",
+              "Deploy on Railway",
+              "🙋 Community Help",
+              "❤️ Contributing",
+              "📄 License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4675
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "supabase/supabase",
+          "owner": "supabase",
+          "name": "supabase",
+          "url": "https://github.com/supabase/supabase",
+          "homepage": "https://supabase.com",
+          "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "alternative",
+            "auth",
+            "database",
+            "deno",
+            "embeddings",
+            "example",
+            "firebase"
+          ],
+          "stars": 116254,
+          "forks": 14798,
+          "open_issues": 1549,
+          "starGain": 50,
+          "heat": 50,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 2630,
+          "created_at": "2019-10-12T05:56:49Z",
+          "pushed_at": "2026-12-24T00:50:42Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 88.9,
+          "breakdown": {
+            "heat": 86,
+            "community": 96,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 21,
+            "backend": 73,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Supabase is the Postgres development platform. We're building the features of Firebase using enterprise-grade open source tools.\n\n- [x] Hosted Postgres Database. Docs - [x] Authentication and Authorization. Docs - [x] Auto-generated APIs. - [x] REST. Docs - [x] GraphQL. Docs - [x] Realtime subscriptions. Docs - [x] Functions. - [x] Database Functions. Docs - [x] Edge Functions. Docs - [x] File Storage. Docs - [x] AI + Vector/Embeddings Toolkit. Docs - [x] Dashboard.\n\nWatch \"releases\" of this repo to get notified of major updates.",
+            "features": [
+              "[x] Hosted Postgres Database. Docs",
+              "[x] Authentication and Authorization. Docs",
+              "[x] Auto-generated APIs.",
+              "[x] REST. Docs",
+              "[x] GraphQL. Docs",
+              "[x] Realtime subscriptions. Docs",
+              "[x] Functions.",
+              "[x] Database Functions. Docs"
+            ],
+            "sections": [
+              "Supabase",
+              "Documentation",
+              "Community & Support",
+              "How it works",
+              "Badges",
+              "Translations"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 16587
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "apache/airflow",
+          "owner": "apache",
+          "name": "airflow",
+          "url": "https://github.com/apache/airflow",
+          "homepage": "https://airflow.apache.org/",
+          "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+          "language": "Python",
+          "topics": [
+            "airflow",
+            "apache",
+            "apache-airflow",
+            "automation",
+            "dag",
+            "data-engineering",
+            "data-integration",
+            "data-orchestrator"
+          ],
+          "stars": 48059,
+          "forks": 18734,
+          "open_issues": 2392,
+          "starGain": 19,
+          "heat": 19,
+          "heatBasis": "trending",
+          "heatPercentile": 73,
+          "ageDays": 4272,
+          "created_at": "2015-04-13T18:04:58Z",
+          "pushed_at": "2026-12-24T01:42:50Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.2,
+          "breakdown": {
+            "heat": 73,
+            "community": 92,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 60,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "<!-- Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --\n\nsrc=\"https://github.com/apache/airflow/blob/19ebcac2395ef9a6b6ded3a2faa29dc960c1e635/docs/apache-airflow/img/logos/wordmark 1.png?raw=true\" alt=\"Apache Airflow logo\" /",
+            "features": [
+              "Project Focus",
+              "Principles",
+              "Requirements",
+              "Getting started",
+              "Installing from PyPI",
+              "Installation",
+              "Official source code",
+              "Convenience packages"
+            ],
+            "sections": [
+              "Apache Airflow",
+              "Project Focus",
+              "Principles",
+              "Requirements",
+              "Getting started",
+              "Installing from PyPI",
+              "Installation",
+              "Official source code",
+              "Convenience packages",
+              "User Interface",
+              "Semantic versioning",
+              "Version Life Cycle",
+              "Support for Python and Kubernetes versions",
+              "Base OS support for reference Airflow images"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 39605
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "n8n-io/n8n",
+          "owner": "n8n-io",
+          "name": "n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "homepage": "https://n8n.io",
+          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "apis",
+            "automation",
+            "cli",
+            "data-flow",
+            "development",
+            "integration-framework",
+            "integrations"
+          ],
+          "stars": 215151,
+          "forks": 61967,
+          "open_issues": 1159,
+          "starGain": 139,
+          "heat": 139,
+          "heatBasis": "trending",
+          "heatPercentile": 83,
+          "ageDays": 2742,
+          "created_at": "2019-06-22T09:24:21Z",
+          "pushed_at": "2026-12-24T00:53:59Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 88.4,
+          "breakdown": {
+            "heat": 83,
+            "community": 100,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 85,
+            "ai": 56,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.\n\n- AI-Native Automation Platform : Build and operationalize AI workflows and multi-step agents using your own data, models, and tools - Model Flexibility, No Lock-In : Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture - From Prototype to Production : Design multi-step AI workflows with logic, tool use, human approvals, and full observability - Code When You Need It : Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows - Enterprise-Ready AI : Self-host or deploy securely with role-based access, audit trails, and support for sensitive data - Leverage What Already Exists : 1500+ integrations and 9,000+ workflow templates to connect AI with your existing systems\n\nTry n8n instantly with our install script (requires Docker):",
+            "features": [
+              "AI-Native Automation Platform : Build and operationalize AI workflows and multi-step agents using your own data, models, and tools",
+              "Model Flexibility, No Lock-In : Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your archi",
+              "From Prototype to Production : Design multi-step AI workflows with logic, tool use, human approvals, and full observability",
+              "Code When You Need It : Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows",
+              "Enterprise-Ready AI : Self-host or deploy securely with role-based access, audit trails, and support for sensitive data",
+              "Leverage What Already Exists : 1500+ integrations and 9,000+ workflow templates to connect AI with your existing systems",
+              "📚 Documentation",
+              "🔧 1500+ Integrations"
+            ],
+            "sections": [
+              "n8n – The Platform for AI Agents and Workflow Automation",
+              "Key Capabilities",
+              "Quick Start",
+              "Resources",
+              "Support",
+              "License",
+              "Contributing",
+              "Join the Team",
+              "What does n8n mean?"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 3978
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "gelenmedya/rustyfiles",
+          "owner": "gelenmedya",
+          "name": "rustyfiles",
+          "url": "https://github.com/gelenmedya/rustyfiles",
+          "homepage": "https://rustyfiles.com",
+          "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+          "language": "Rust",
+          "topics": [
+            "archive-manager",
+            "desktop-app",
+            "dual-pane",
+            "explorer-alternative",
+            "file-browser",
+            "file-explorer",
+            "file-manager",
+            "fluent-design"
+          ],
+          "stars": 20031,
+          "forks": 1197,
+          "open_issues": 1349,
+          "starGain": 998,
+          "heat": 998,
+          "heatBasis": "snapshot",
+          "heatPercentile": 98,
+          "ageDays": 46,
+          "created_at": "2026-11-07T19:58:59Z",
+          "pushed_at": "2026-12-24T01:43:28Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 90.5,
+          "breakdown": {
+            "heat": 98,
+            "community": 81,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · Deutsch · हिंदी · മലയാളം · ગુજરાતી · Español · Français · العربية · Português (Brasil) · Русский · Türkçe\n\nA file manager that never waits on the disk. Tabs, dual panes, archives that open like folders and a preview on Space . Written from scratch in Rust, for Windows and now macOS.\n\n0.1 s to open a folder of 100,000 files File Explorer: 1.15 s 17× faster copying of 10,000 small files 1.0 s, File Explorer: 17 s 0.02 s to send 20,000 files to the Recycle Bin Windows' own engine: 2.3 s 10× faster RAR than the official UnRAR our own engine, rarchive",
+            "features": [
+              "Browsing. Tabs you can drag out into a window, saved sessions, dual pane, Details, grid, list,",
+              "Files. Undo and redo, bulk rename, folder sizes on demand, disk usage with a treemap, the full",
+              "Archives. ZIP, 7z, RAR, tar and ISO open like folders; ZIP, 7z and tar can be edited inside.",
+              "Convert. Right-click › Convert turns pictures, sound, video, documents, tables and archives into",
+              "Search. A name index of your drives, and quick search ( Alt + Space ) for",
+              "Windows. Optionally the default file manager, including Win + E and other",
+              "49 languages , following the system's.",
+              "Encrypted end to end (QUIC with TLS 1.3), straight from device to device: no server, no account,"
+            ],
+            "sections": [
+              "How fast",
+              "What it does",
+              "DirectLook",
+              "Ferry",
+              "HyperDownload",
+              "Add-ons",
+              "On Windows: HyperGlass (GPU only), and the experimental Dock",
+              "macOS (beta)",
+              "Install",
+              "Under the hood",
+              "Status",
+              "In the press",
+              "Listed on",
+              "Contributors"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 44009
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Louis-CFM/coucou",
+          "owner": "Louis-CFM",
+          "name": "coucou",
+          "url": "https://github.com/Louis-CFM/coucou",
+          "homepage": "https://louis-cfm.github.io/coucou/",
+          "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
+          "language": "Swift",
+          "topics": [
+            "ai-agents",
+            "anthropic",
+            "antigravity",
+            "claude",
+            "claude-code",
+            "codex",
+            "cursor",
+            "dynamic-island"
+          ],
+          "stars": 7740,
+          "forks": 1282,
+          "open_issues": 485,
+          "starGain": null,
+          "heat": 663.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 87,
+          "created_at": "2026-09-27T21:54:12Z",
+          "pushed_at": "2026-12-22T15:23:07Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.3,
+          "breakdown": {
+            "heat": 97,
+            "community": 75,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A tiny friend that lives in your Mac's notch — or at the top of your screen on Windows and Linux — and keeps an eye on your AI coding agent sessions. And now on your phone too: iPhone and Android.\n\nApprove permissions, watch your agents work, drop a file, chat with Claude — all without leaving what you're doing. Walk away from your Mac and Mochi follows you to your iPhone: Lock Screen, Dynamic Island, widgets, Siri.\n\nNew in 0.4: Coucou is a real Mac app. Hold a key anywhere, speak, let go: your words are pasted where you type, like Wispr Flow — free, open source, and offline with Parakeet. Record your calls without a bot in the meeting and get the transcript, the summary and the to-dos.",
+            "features": [
+              "🎙️ Flow dictation — hold a key anywhere on the Mac (right ⌥ by default, or fn, right ⌘ or right ⌃), speak, let go: your words are pasted wh",
+              "💊 The pill — a small see-through pill at the bottom of the screen (or on its left or right edge). Hover it for a toolbar: dictate, record a",
+              "🦜 Parakeet, offline — run NVIDIA's Parakeet on your Mac's Neural Engine through FluidAudio: more accurate, 25 languages, nothing leaves you",
+              "✍️ Your words, your way — a dictionary of names Coucou always spells right, replacements, snippets (say a short phrase, paste a whole text),",
+              "📝 Notetaker — click Record a call: Coucou records your microphone and what your Mac plays, no bot joins the call. Then you get the transcri",
+              "📊 Statistics — words dictated, time saved, words per minute, days in a row and the apps you dictate in. Counted on your Mac, never sent any",
+              "🧠 Memory — Coucou remembers your Claude Code sessions and your Claude conversations: search them, fly through your projects as a galaxy, se",
+              "🍡 Mochis — small agents that work from that memory: a morning brief of what moved on your projects, a draft reply when a mail arrives, or a"
+            ],
+            "sections": [
+              "Coucou",
+              "Why",
+              "Botan: Mochi in real life",
+              "Coucou on the Mac: dictation, notes, one window",
+              "Plans",
+              "Features",
+              "Coucou on iPhone",
+              "Coucou for Android",
+              "Versions",
+              "Demo mode",
+              "Install",
+              "App Store",
+              "iPhone",
+              "Android"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 67041
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "microsoft/PowerToys",
+          "owner": "microsoft",
+          "name": "PowerToys",
+          "url": "https://github.com/microsoft/PowerToys",
+          "homepage": "",
+          "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+          "language": "C",
+          "topics": [
+            "advanced-paste",
+            "color-picker",
+            "command-palette",
+            "desktop",
+            "fancyzones",
+            "keyboard-manager",
+            "microsoft-powertoys",
+            "powerrename"
+          ],
+          "stars": 142838,
+          "forks": 8796,
+          "open_issues": 6343,
+          "starGain": 93,
+          "heat": 93,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 2793,
+          "created_at": "2019-05-01T17:44:02Z",
+          "pushed_at": "2026-12-24T01:31:57Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.5,
+          "breakdown": {
+            "heat": 86,
+            "community": 95,
+            "activity": 80,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Microsoft PowerToys Microsoft PowerToys is a collection of utilities that help you customize Windows and streamline everyday tasks. Installation · Documentation · Blog · Release notes\n\nPowerToys includes over 30 utilities to help you customize and optimize your Windows experience:\n\nFor detailed installation instructions and system requirements, visit the installation docs.",
+            "features": [
+              "User scope installer (default)",
+              "Machine-wide scope installer"
+            ],
+            "sections": [
+              "🔨 Utilities",
+              "📦 Installation",
+              "✨ What's new?",
+              "🛣️ Roadmap",
+              "❤️ PowerToys Community",
+              "Contributing",
+              "Code of conduct",
+              "Privacy statement"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 9857
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "pepedd864/open-remote",
+          "owner": "pepedd864",
+          "name": "open-remote",
+          "url": "https://github.com/pepedd864/open-remote",
+          "homepage": "https://github.com/pepedd864/open-remote-releases/releases/latest",
+          "description": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+          "language": "Dart",
+          "topics": [
+            "android",
+            "cross-platform",
+            "flutter",
+            "golang",
+            "ios",
+            "linux",
+            "macos",
+            "remote-control"
+          ],
+          "stars": 899,
+          "forks": 136,
+          "open_issues": 27,
+          "starGain": 791,
+          "heat": 791,
+          "heatBasis": "snapshot",
+          "heatPercentile": 97,
+          "ageDays": 22,
+          "created_at": "2026-12-01T23:00:46Z",
+          "pushed_at": "2026-12-24T01:24:21Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 82.3,
+          "breakdown": {
+            "heat": 97,
+            "community": 56,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Control your computers from anywhere. Pair directly on your local network, or run your own server.\n\nDownload · Getting started · Self-hosting · Building · Contributing\n\nOpenRemote is an open-source remote desktop for macOS, Windows, Linux, Android, iOS and the web. Two devices on the same network can pair and connect without an account or a server. To reach your computers from elsewhere, host the server yourself.",
+            "features": [
+              "Native screen capture with hardware encoding and decoding. H.264, H.265 and AV1 are negotiated according to what both devices support.",
+              "Direct connections whenever the network allows, with automatic fallback to your relay.",
+              "Multiple monitors, separate windows for individual remote apps, and virtual displays for computers without a screen.",
+              "System audio, clipboard sync and remote microphone.",
+              "File transfer between your devices.",
+              "Remote terminal sessions that keep running after you disconnect.",
+              "Port mapping to reach services on a remote machine.",
+              "Remote assistance with a device ID and verification code."
+            ],
+            "sections": [
+              "Features",
+              "Screenshots",
+              "Platform support",
+              "Getting started",
+              "Install",
+              "Connect on your local network",
+              "Connect from anywhere",
+              "Self-hosting",
+              "Run the next command twice, once per secret.",
+              "Optional web client",
+              "Security",
+              "Command line",
+              "How it works",
+              "Building from source"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16297
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-12-23",
+      "times": 2
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 1
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "modelsphere/modelsphere",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "kvcache-ai/Mooncake",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [],
+  "reviewedAt": "2026-12-24T01:53:34.572Z"
+}
